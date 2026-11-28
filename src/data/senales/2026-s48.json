@@ -316,25 +316,25 @@
         },
         {
           "n": 18,
-          "titulo": "Nvidia frena envíos de servidores a 4 países asiáticos, según el FT",
-          "lugar": "Singapur / Malasia, Tailandia e Indonesia",
+          "titulo": "Singapur no puede confirmar el freno de Nvidia y consulta a empresas",
+          "lugar": "Singapur / Bangkok",
           "lugarMapa": "Singapur",
           "lat": 1.35,
           "lon": 103.82,
           "etiqueta": "der",
-          "fecha": "2026-11-26",
-          "hecho": "El jueves 26, el Financial Times informó, con tres personas al tanto, que Nvidia les indicó a sus socios fabricantes frenar los envíos de servidores con sus chips a Malasia, Singapur, Tailandia e Indonesia, y que Dell y Supermicro avisaron a compradores de esos países que Nvidia no permite despachar sus pedidos; Reuters no pudo verificarlo, las tres empresas no respondieron consultas y no está claro si la pausa es temporal. La regla del Departamento de Comercio de EE.UU. del lunes 16 exige licencia para exportar chips avanzados de IA a esos cuatro países y a Brasil, y da 90 días a los data centers que ya dan cómputo a empresas chinas para obtener la suya (Nextgov). El miércoles 25, Bloomberg informó que los prestamistas demoraron un préstamo de USD 6.600 millones para Bridge Data Centres, de Bain Capital, cuyas instalaciones en Malasia atienden a ByteDance, y que Citigroup, Standard Chartered y los mayores bancos de Singapur revisan a sus clientes de data centers.",
-          "lectura": "La regla de Washington pedía licencias y daba 90 días, y Nvidia, si el Financial Times está en lo cierto, eligió no esperar: frenó los servidores antes de que alguien le negara un permiso. Los bancos hicieron la misma cuenta con un préstamo de USD 6.600 millones, y así una norma de exportación con diez días de vida ya decide qué data center del Sudeste Asiático recibe máquinas y cuál recibe crédito.",
+          "fecha": "2026-11-27",
+          "hecho": "El viernes 27, el viceprimer ministro de Singapur, Gan Kim Yong, dijo en una cumbre local que no puede verificar los informes de que Nvidia frenó los envíos de servidores con sus chips a Singapur, Malasia, Tailandia e Indonesia, y que el gobierno está consultando a sus empresas para ver cómo las afecta la regla de EE.UU.; AFP pidió comentarios a Nvidia, y el freno lo habían informado el jueves 26 el Financial Times y otros medios, con fuentes anónimas y sin plazo. La viceprimera ministra y ministra de Comercio de Tailandia, Suphajee Suthumpun, había dicho que, según una revisión preliminar, los chips de EE.UU. de las categorías bajo examen son cerca de 0,7% de las importaciones tailandesas de chips (The Nation), y Fitch advirtió el jueves 26 que la inversión en data centers de Asia-Pacífico puede frenarse y volverse más selectiva. La regla del Departamento de Comercio de EE.UU. del lunes 16 exige licencia para exportar chips avanzados de IA a esos cuatro países y a Brasil.",
+          "lectura": "Un día después de la noticia, el gobierno de Singapur sabe del freno de Nvidia lo mismo que cualquier lector del Financial Times, y tiene que preguntarles a sus propias empresas qué les cambió. Tailandia ya midió su exposición en cerca de 0,7% de sus importaciones de chips y Fitch anticipa una inversión más lenta y selectiva: la regla de Washington se siente primero como incertidumbre, antes de que nadie confirme un solo envío frenado.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Chips Asia",
-          "dato": "USD 6.600 millones",
+          "dato": "0,7%",
           "objetivo": "Servidores de IA",
           "fuente": {
-            "nombre": "Reuters, con el Financial Times, vía WKZO",
-            "url": "https://wkzo.com/2026/11/26/nvidia-halts-server-shipments-to-four-southeast-asian-countries-ft-reports/"
+            "nombre": "AFP, vía The Korea Times",
+            "url": "https://www.koreatimes.co.kr/world/20261127/singapore-engaging-with-local-firms-over-us-chip-restrictions"
           },
-          "actualizado": "2026-11-26T07:15"
+          "actualizado": "2026-11-28T14:16"
         },
         {
           "n": 15,
@@ -496,7 +496,7 @@
         },
         {
           "n": 8,
-          "titulo": "Mueren dos oficiales libios por el ataque a la Merkury",
+          "titulo": "Zelenski admite que atacó en Libia sin coordinar con Europa",
           "lugar": "Bengasi / Golfo de Finlandia",
           "lugarMapa": "Bengasi, Libia",
           "lat": 32.12,
@@ -507,17 +507,17 @@
             "lon": 26.4,
             "nombre": "Golfo de Finlandia"
           },
-          "fecha": "2026-11-24",
-          "hecho": "El martes 24 a la noche murieron dos oficiales navales libios heridos en el ataque ucraniano del domingo 22 contra la corbeta rusa Merkury en la base naval de Bengasi, a unos 2.400 kilómetros del frente, informó el Ejército Nacional Libio (LNA), la fuerza que controla el este del país, y su comando general prometió responder \"en el momento y el lugar apropiados, y con los medios apropiados\". Según un funcionario libio hubo al menos 10 heridos, libios y rusos, y dos funcionarios ligados al LNA dijeron que una investigación inicial concluyó que los drones salieron de una base operada por fuerzas ucranianas en el oeste de Libia; Ucrania, que el martes había dicho que no apuntó a libios, no respondió el miércoles 25, y el vocero del Kremlin, Dmitri Peskov, dijo que ningún país deja sin castigo un atentado contra la vida de sus militares. El lunes 23, el presidente Volodímir Zelenski había escrito que fuerzas ucranianas usaron siete drones navales frente a la costa de Libia, y el Servicio de Seguridad de Ucrania (SBU) informó que hundieron a la corbeta y alcanzaron al carguero ruso Angara (Kyiv Post); el ataque llegó un día después del que alcanzó al carguero ruso Sparta II en el golfo de Finlandia.",
-          "lectura": "El costo de prestarle el muelle a la Armada rusa ya tiene nombre para el este de Libia: dos oficiales propios muertos y un comando que promete responder cuando y donde le convenga. Si la investigación del LNA sostiene que los drones salieron del oeste del país, la operación que Ucrania firmó contra Rusia queda metida en la pelea entre el este y el oeste de Libia, y Kiev suma un adversario declarado a 2.400 kilómetros de su frente.",
+          "fecha": "2026-11-27",
+          "hecho": "El viernes 27, después de una llamada con la primera ministra italiana, Giorgia Meloni, el presidente Volodímir Zelenski escribió en X que la operación del domingo 22 en Libia, en la que siete drones navales ucranianos atacaron a la corbeta rusa Merkury en la base naval de Bengasi, \"se hizo sin coordinación previa con nuestros socios europeos\"; el jueves 26 había dicho a la BBC que sus fuerzas nunca atacan sin coordinar con socios, y horas antes de la llamada el canciller Antonio Tajani dijo en Sky TG24 que nadie en Italia había sido informado. Ese viernes, tres fuentes militares y de seguridad dijeron a Reuters que un convoy ruso con vehículos militares que iba hacia Libia, escoltado por la fragata Golovko, dio la vuelta cerca del estrecho de Sicilia el mismo domingo 22 y fue rastreado por última vez el miércoles 25 cerca de Argelia; el Ministerio de Defensa ruso no respondió. Por el ataque murieron dos oficiales navales libios, y el Ejército Nacional Libio, la fuerza que controla el este del país, prometió responder (AP).",
+          "lectura": "Zelenski pasó en un día de decir que sus fuerzas nunca atacan sin coordinar a admitirle a Meloni que en Libia no avisó a nadie en Europa, y la corrección llegó después de que el canciller italiano lo desmintiera en televisión. El ataque tuvo efecto militar, porque el convoy ruso que iba hacia Libia dio la vuelta, y un costo diplomático que Kiev paga en Roma, la capital europea que tiene a Libia enfrente.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Merkury",
           "dato": "siete drones navales",
           "objetivo": "Corbeta rusa",
           "fuente": {
-            "nombre": "AP, vía Arab News",
-            "url": "https://arabnews.com/middle-east/libyan-army-vows-retaliation-after-2-naval-officers-die-of-wounds-from-ukrainian-drone-attack-3013949"
+            "nombre": "The Kyiv Independent",
+            "url": "https://kyivindependent.com/zelensky-says-ukraine-aligns-naval-strikes-with-partners-italy-denies-coordination-over-libya-attack/"
           },
           "anterior": {
             "titulo": "El Sparta II deja Finlandia a remolque; arde otro buque ruso en Libia",
@@ -529,7 +529,7 @@
               "url": "https://yle.fi/a/74-20258284"
             }
           },
-          "actualizado": "2026-11-25T22:17"
+          "actualizado": "2026-11-28T14:16"
         },
         {
           "n": 9,
