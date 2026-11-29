@@ -288,6 +288,28 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 21,
+          "titulo": "Corea del Sur inicia en Donghae un data center de IA de 2,4 GW",
+          "lugar": "Donghae, Corea del Sur",
+          "lugarMapa": "Donghae",
+          "lat": 37.52,
+          "lon": 129.11,
+          "etiqueta": "izq",
+          "fecha": "2026-11-28",
+          "hecho": "El sábado 28, el grupo surcoreano GS inició en Donghae, provincia de Gangwon, la construcción de un complejo de data centers de IA de 2,4 gigavatios en dos fases de 1,2, en una ceremonia con el presidente Lee Jae Myung, que prometió movilizar todas las capacidades del gobierno y dijo que el centro servirá para atraer inversión temprana de empresas globales. Según GS, el costo total puede llegar a USD 89.790 millones contando los procesadores gráficos y los chips de memoria, y la obra sin ese equipamiento ronda la cuarta parte de esa cifra; el primer centro, de 100 megavatios, está previsto para el segundo trimestre de 2028 y la primera fase completa para 2029 (The Korea Herald). Es el primero en entrar en obra de los tres megaproyectos que el gobierno anunció en junio.",
+          "lectura": "De los casi USD 90.000 millones que GS pone en el cartel, la obra es cerca de la cuarta parte y el resto son procesadores gráficos y memoria: el complejo de Donghae es una compra de chips con edificio alrededor. Lee lo presenta como una carrera entre naciones y promete todo el Estado, pero la primera sala, de 100 megavatios, está prevista recién para el segundo trimestre de 2028, y el anuncio corre más rápido que la obra.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Donghae",
+          "dato": "2,4 gigavatios",
+          "objetivo": "Data centers de IA",
+          "fuente": {
+            "nombre": "Yonhap, vía The Korea Times",
+            "url": "https://www.koreatimes.co.kr/southkorea/20261128/lee-vows-all-out-efforts-to-lead-ai-race-at-data-center-groundbreaking-in-gangwon"
+          },
+          "actualizado": "2026-11-29T14:08"
+        },
+        {
           "n": 20,
           "titulo": "La FCC autoriza a SpaceX un millón de satélites como data centers",
           "lugar": "Washington / Starbase, Texas",
@@ -312,7 +334,8 @@
             "nombre": "FCC, orden DA 26-1273",
             "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf"
           },
-          "actualizado": "2026-11-27T07:23"
+          "actualizado": "2026-11-27T07:23",
+          "rotada": "2026-11-29T14:08"
         },
         {
           "n": 18,
@@ -469,29 +492,28 @@
         },
         {
           "n": 14,
-          "titulo": "Arabia Saudita intercepta misiles hutíes sobre Riad y Abqaiq",
-          "lugar": "Riad, Arabia Saudita / Saada, Yemen",
-          "lugarMapa": "Riad",
-          "lat": 24.71,
-          "lon": 46.68,
-          "etiqueta": "arriba",
-          "fecha": "2026-11-28",
-          "hecho": "En la madrugada del domingo 29 en Riad (noche del sábado 28 en Montevideo), la coalición que encabeza Arabia Saudita informó que interceptó un misil balístico hutí dirigido a la capital y otro dirigido a las gobernaciones de Al-Ahsa y Abqaiq, en la Provincia Oriental, sin víctimas civiles; el sábado 28 había informado la destrucción de cuatro misiles balísticos y uno de crucero, el de crucero sobre la provincia de Riad y uno de los balísticos sobre Al-Shuqaiq, en Jizán, que aloja plantas desalinizadoras y eléctricas. Los hutíes dijeron que atacaron el aeropuerto internacional Rey Khalid de Riad y la planta de gas de Hawiyah, en el este (Reuters), y la coalición dijo que destruyó en la provincia yemení de Saada una plataforma de misiles balísticos. El jueves 26, un proyectil había alcanzado la refinería de Aramco en Jizán, de 400.000 barriles por día, donde murió un trabajador nepalí.",
-          "lectura": "En tres días los blancos subieron de una refinería en la frontera sur a la capital y a la Provincia Oriental, y la coalición, que el miércoles contaba drones, ahora cuenta misiles balísticos y de crucero. Riad informa que intercepta y responde sobre Yemen, pero los hutíes ya eligen blancos a lo largo de todo el reino, y cada uno tiene detrás agua, luz, gas o un aeropuerto.",
+          "titulo": "Pakistán envía tropas a Arabia Saudita; los hutíes amenazan Jeddah",
+          "lugar": "Jeddah, Arabia Saudita / Ras Isa, Yemen",
+          "lugarMapa": "Jeddah",
+          "lat": 21.49,
+          "lon": 39.19,
+          "etiqueta": "izq",
+          "fecha": "2026-11-29",
+          "hecho": "El domingo 29, el ejército de Pakistán anunció que envía tropas a Arabia Saudita para reforzar sus defensas frente a los ataques hutíes, sin informar cuántas, con qué tarea ni por cuánto tiempo, y precisó que cumplirán sus funciones \"dentro del territorio saudita\"; sería el primer despliegue conocido bajo el pacto de defensa que Arabia Saudita, Pakistán y Turquía firmaron en agosto (AP). El mismo día, el vocero de la coalición que encabeza Arabia Saudita, Turki al-Maliki, pidió a los civiles evacuar el puerto yemení de Ras Isa, en el Mar Rojo, y anunció una respuesta militar, y el vocero militar hutí, Yahya Saree, respondió que el puerto de Jeddah y todos los puertos sauditas del Mar Rojo serán atacados. La coalición informó además que interceptó otro misil balístico dirigido a Riad y que destruyó en la provincia yemení de Saada una plataforma de lanzamiento usada contra Jizán.",
+          "lectura": "Con el anuncio de Islamabad, el pacto de Arabia Saudita con Pakistán y Turquía pasa del texto a los cuarteles: un tercer país manda soldados al reino, aunque calle cuántos y aclare que actuarán dentro del territorio saudita. La amenaza hutí busca el otro flanco, los puertos del Mar Rojo que venían sirviendo de alternativa a Ormuz, y con Jeddah en la lista de blancos la guerra de Yemen alcanza a la salida de repuesto de la energía saudita.",
           "tendencia": "escala",
           "intensidad": 3,
-          "corto": "Riad",
-          "dato": "cuatro misiles balísticos y uno de crucero",
-          "objetivo": "Capital y este petrolero",
+          "corto": "Jeddah",
+          "objetivo": "Puertos del Mar Rojo",
           "fuente": {
-            "nombre": "Arab News",
-            "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443"
+            "nombre": "CNBC",
+            "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
           },
-          "actualizado": "2026-11-29T07:25",
+          "actualizado": "2026-11-29T14:08",
           "arco": {
-            "lat": 16.94,
-            "lon": 43.76,
-            "nombre": "Saada"
+            "lat": 15.13,
+            "lon": 42.6,
+            "nombre": "Ras Isa"
           }
         },
         {
