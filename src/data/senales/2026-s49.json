@@ -1,0 +1,357 @@
+{
+  "id": "2026-s49",
+  "semana": 49,
+  "fechaEdicion": "2026-11-30",
+  "corteDatos": "2026-11-28",
+  "ejes": [
+    {
+      "id": "min",
+      "slug": "minerales",
+      "nombre": "Minerales críticos",
+      "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
+      "senales": [
+        {
+          "n": 1,
+          "titulo": "El litio de Brasil cae a USD 1.105 y el carbonato queda bajo su costo",
+          "lugar": "Minas Gerais, Brasil / Shanghái",
+          "lugarMapa": "Valle del Jequitinhonha",
+          "lat": -16.85,
+          "lon": -42.07,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 31.23,
+            "lon": 121.47,
+            "nombre": "Shanghái"
+          },
+          "fecha": "2026-11-27",
+          "hecho": "El concentrado de espodumeno brasileño entregado en China bajó USD 100 por tonelada (8,3%) entre el martes 24 y el viernes 27, a USD 1.105, y el índice de SMM para las marcas australianas cayó 10,5%, a USD 1.060. El carbonato de litio grado batería cerró el viernes 27 en 84.350 yuanes por tonelada, 7,8% menos en la semana y 28,8% menos en el año, por debajo del costo en efectivo de producirlo con espodumeno comprado (84.601 yuanes).",
+          "lectura": "Con el carbonato 251 yuanes por debajo de lo que cuesta fabricarlo con mineral comprado, el ajuste lo absorbe quien vende la roca, y el espodumeno brasileño perdió USD 100 en tres días. El precio se fija en China en las dos puntas, la del mineral que entra y la del químico que sale, y para Brasil y la Argentina la única discusión con sentido económico es quién se queda con el margen de procesar.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Litio BR",
+          "dato": "USD 1.105",
+          "objetivo": "Espodumeno",
+          "fuente": {
+            "nombre": "SMM (Shanghai Metals Market)",
+            "url": "https://news.metal.com/newscontent/7LRXMPRVURGJO3WPKZ75BQBGVC4BG6UJIWQR7DQ-brazil-spodumene-falls-to-1105t-as-lithium-carbonate-slips-below-cost"
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Francia arma reservas estratégicas de tierras raras y metales críticos",
+          "lugar": "París",
+          "lugarMapa": "París",
+          "lat": 48.86,
+          "lon": 2.35,
+          "etiqueta": "izq",
+          "fecha": "2026-11-26",
+          "hecho": "El presidente de Francia, Emmanuel Macron, presentó en el Elíseo, ante unos 15 jefes de industria, un plan de reservas estratégicas de tierras raras y metales críticos para defensa, automotriz y aeroespacial, a cargo de la Caisse des dépôts, con compras conjuntas y garantías de precio; las empresas que no diversifiquen proveedores arriesgan perder apoyo público, y según el Elíseo el esquema ya generó cerca de €7.000 millones de inversión. En la cumbre europea del jueves 26, António Costa, presidente del Consejo Europeo, propuso recortar unos €200.000 millones del presupuesto 2028-2034 que preparó la Comisión, mientras Francia pide €25.000 millones de un fondo de competitividad de unos €300.000 millones.",
+          "lectura": "París compra tiempo con la lógica de un seguro: paga caro para que su industria de defensa, autos y aviones no quede parada el día que Beijing cierre una licencia, y ata el apoyo público a que las empresas diversifiquen proveedores. El mismo jueves en que Francia pedía €25.000 millones del fondo europeo, António Costa, presidente del Consejo Europeo, proponía recortar unos €200.000 millones, y la reserva queda con escala de país frente a un riesgo con escala de bloque.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Francia",
+          "dato": "€7.000 millones",
+          "objetivo": "Reservas estratégicas",
+          "fuente": {
+            "nombre": "Euronews",
+            "url": "https://www.euronews.com/2026/11/28/france-to-create-strategic-rare-earth-reserves-with-resilience-coming-at-a-cost"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "30 nov",
+          "texto": "Rige desde hoy la suspensión de exportaciones de cobalto del Congo; según el aviso 2026/004 del regulador ARECOMS, los volúmenes que no salieron antes no se reponen ni se reasignan."
+        },
+        {
+          "etiqueta": "24 nov",
+          "texto": "El APT de tungsteno en Róterdam cotiza USD 2.650 por unidad, contra el récord de USD 3.100 de julio; CME lanza el lunes 7 de diciembre sus primeros futuros occidentales de tungsteno."
+        },
+        {
+          "etiqueta": "23 nov",
+          "texto": "Energy Fuels deja de procesar tierras raras en diciembre en su planta de White Mesa (Utah) para una campaña de cerca de un millón de libras de concentrado de uranio."
+        }
+      ]
+    },
+    {
+      "id": "cho",
+      "slug": "chokepoints",
+      "nombre": "Chokepoints",
+      "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
+      "senales": [
+        {
+          "n": 3,
+          "titulo": "Maersk anuncia su vuelta completa a Suez; el canal duplica ingresos",
+          "lugar": "Canal de Suez, Egipto",
+          "lugarMapa": "Canal de Suez",
+          "lat": 30.58,
+          "lon": 32.33,
+          "etiqueta": "der",
+          "fecha": "2026-11-25",
+          "hecho": "El miércoles 25, el director ejecutivo de Maersk, Vincent Clerc, le dijo al presidente de Egipto, Abdel Fattah al Sisi, que la naviera apunta a restablecer en los próximos meses toda su red de servicios por Suez y el mar Rojo (The Middle East Observer); la alianza Gemini, de Maersk y Hapag-Lloyd, planea devolver por el canal sus últimos tres servicios entre Asia y el norte de Europa desde diciembre, de forma gradual hasta mediados de enero, si las condiciones de seguridad lo permiten. La Autoridad del Canal de Suez informó ingresos de USD 593 millones en lo que va de noviembre, 101% más que un año antes, con 1.194 tránsitos, 34,8% más.",
+          "lectura": "El canal ya factura el doble con 34,8% más de barcos, y todavía faltan los servicios de Gemini que Maersk y Hapag-Lloyd prometen devolver hasta mediados de enero, siempre que la seguridad lo permita. Esa cláusula pesa más que el calendario: la ruta que se reabre pasa frente a los puertos sauditas que los hutíes pusieron el domingo en su lista de blancos, y es probable que las aseguradoras lean esa amenaza antes que el anuncio de la naviera.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Suez",
+          "dato": "USD 593 millones",
+          "objetivo": "Canal",
+          "fuente": {
+            "nombre": "DataPortuaria, con datos de la Autoridad del Canal de Suez",
+            "url": "https://dataportuaria.com/en/destacadas/suez-canal-revenue-jumps-101-and-vessel-transits-rise-35-in-november-b54bdb"
+          }
+        },
+        {
+          "n": 4,
+          "titulo": "Paraná: el INA prevé 5,04 metros en Rosario el martes, sobre la alerta",
+          "lugar": "Rosario, Argentina",
+          "lugarMapa": "Rosario, Argentina",
+          "lat": -32.95,
+          "lon": -60.64,
+          "etiqueta": "izq",
+          "fecha": "2026-11-28",
+          "hecho": "El río Paraná marcó 4,98 metros en Rosario el viernes 27 y el sábado 28, a dos centímetros de la cota de alerta de 5,00; el pronóstico del INA emitido el viernes 27 da 5,04 metros para el martes 1 de diciembre, con un rango de 4,70 a 5,20, y 4,94 para el 8. La cota de evacuación es de 5,25 metros.",
+          "lectura": "Cuatro centímetros sobre la cota de alerta no inundan Rosario, pero cambian el problema de la hidrovía: después de los años en que la bajante obligaba a cargar de menos, ahora el riesgo viene del lado de la crecida, con más corriente y costas bajo vigilancia. El rango del INA va de 4,70 a 5,20 metros para el martes, y para quien despacha granos por el Gran Rosario ese medio metro de incertidumbre ya es un costo de planificación.",
+          "tendencia": "estable",
+          "intensidad": 1,
+          "corto": "Paraná",
+          "dato": "5,04 metros",
+          "objetivo": "Hidrovía",
+          "fuente": {
+            "nombre": "INA y Prefectura Naval Argentina, vía Agrofy News",
+            "url": "https://news.agrofy.com.ar/altura-de-los-rios/rosario"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "25 nov",
+          "texto": "EE.UU. propuso un arancel de 10% a los aviones brasileños; el gobierno de Brasil lo calificó de “acción inaceptable” y la Unión Europea pidió respetar el techo de 15% acordado en 2025."
+        },
+        {
+          "etiqueta": "27 nov",
+          "texto": "Qatar promedia en noviembre cerca de 1,4 cargamentos de GNL por día, 25% más que en octubre y cerca de la mitad del nivel previo a la guerra, según Kpler."
+        },
+        {
+          "etiqueta": "22 nov",
+          "texto": "La reparación del cable submarino SEA-ME-WE 5, con una falla a unos 11 kilómetros de la costa de Pakistán, terminaría el 6 de diciembre."
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "slug": "ia",
+      "nombre": "Infraestructura IA",
+      "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
+      "senales": [
+        {
+          "n": 5,
+          "titulo": "Corea del Sur inicia en Donghae un data center de IA de 2,4 GW",
+          "lugar": "Donghae, Corea del Sur",
+          "lugarMapa": "Donghae",
+          "lat": 37.52,
+          "lon": 129.11,
+          "etiqueta": "izq",
+          "fecha": "2026-11-28",
+          "hecho": "El sábado 28, el grupo surcoreano GS inició en Donghae, provincia de Gangwon, la construcción de un complejo de data centers de IA de 2,4 gigavatios en dos fases de 1,2, en una ceremonia con el presidente Lee Jae Myung, que prometió movilizar todas las capacidades del gobierno y dijo que el centro servirá para atraer inversión temprana de empresas globales. Según GS, el costo total puede llegar a USD 89.790 millones contando los procesadores gráficos y los chips de memoria, y la obra sin ese equipamiento ronda la cuarta parte de esa cifra; el primer centro, de 100 megavatios, está previsto para el segundo trimestre de 2028 y la primera fase completa para 2029 (The Korea Herald). Es el primero en entrar en obra de los tres megaproyectos que el gobierno anunció en junio.",
+          "lectura": "De los casi USD 90.000 millones del anuncio, la obra es cerca de la cuarta parte y el resto son procesadores y memoria, así que Donghae es antes que nada una compra de chips con un edificio alrededor, y la presencia de Lee Jae Myung, presidente de Corea del Sur, en la palada inicial muestra quién absorbe el riesgo. Los anuncios no dicen de dónde saldrán los 2,4 gigavatios, y la primera sala de 100 megavatios recién llega en 2028.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Donghae",
+          "dato": "2,4 gigavatios",
+          "objetivo": "Data centers de IA",
+          "fuente": {
+            "nombre": "Yonhap, vía The Korea Times",
+            "url": "https://www.koreatimes.co.kr/southkorea/20261128/lee-vows-all-out-efforts-to-lead-ai-race-at-data-center-groundbreaking-in-gangwon"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "25 nov",
+          "texto": "La FCC autorizó a SpaceX la constelación Starmind, de hasta 1.000.000 de satélites como data centers; la orden no licencia los enlaces láser con Starlink, que son su canal principal de datos."
+        },
+        {
+          "etiqueta": "26 nov",
+          "texto": "Según Bloomberg, quedó congelado un crédito de USD 480 millones para procesadores de un data center en Malasia tras la regla de chips de EE.UU., que exige licencia en cinco países, Brasil entre ellos."
+        }
+      ]
+    },
+    {
+      "id": "con",
+      "slug": "conflictos",
+      "nombre": "Conflictos",
+      "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
+      "senales": [
+        {
+          "n": 6,
+          "titulo": "El Tribunal del Mar rechaza frenar Sea Lion en Malvinas, por 18 a 3",
+          "lugar": "Hamburgo / Malvinas",
+          "lugarMapa": "Hamburgo",
+          "lat": 53.55,
+          "lon": 9.99,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -34.6,
+            "lon": -58.38,
+            "nombre": "Buenos Aires"
+          },
+          "fecha": "2026-11-28",
+          "hecho": "El sábado 28, el Tribunal Internacional del Derecho del Mar rechazó por 18 votos contra 3 las medidas provisionales que Argentina pidió contra el proyecto petrolero Sea Lion, de Navitas (65%) y Rockhopper (35%), al norte de las islas, porque no encontró a primera vista jurisdicción del tribunal arbitral: los reclamos requieren determinar la soberanía sobre las islas Malvinas. El tribunal dejó constancia de lo que el Reino Unido declaró en la audiencia (no perforar antes del 21 de marzo de 2027, no extraer antes de marzo de 2028 y no otorgar licencias nuevas), sin convertirlo en obligación, y alentó a las partes a constituir rápido el tribunal arbitral que debe resolver el fondo.",
+          "lectura": "Argentina pidió frenar un pozo y el tribunal le contestó que, para decidir sobre ese petróleo, antes habría que decidir de quién son las islas, algo que la Convención del Mar no le permite resolver. Londres salió con su calendario intacto, sin perforación antes del 21 de marzo de 2027 ni extracción antes de marzo de 2028, y Buenos Aires con un arbitraje abierto y esas fechas en el acta, escritas pero sin fuerza para obligar a nadie.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Sea Lion",
+          "dato": "18 votos contra 3",
+          "objetivo": "Cuenca petrolera",
+          "fuente": {
+            "nombre": "Tribunal Internacional del Derecho del Mar, orden del caso 37",
+            "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf"
+          }
+        },
+        {
+          "n": 7,
+          "titulo": "Gaza: Israel mata a dos guardias de MSF y la ONU pide investigar",
+          "lugar": "Ciudad de Gaza",
+          "lugarMapa": "Gaza",
+          "lat": 31.52,
+          "lon": 34.45,
+          "etiqueta": "izq",
+          "fecha": "2026-11-27",
+          "hecho": "En la noche del viernes 27, un ataque israelí con dron mató a dos guardias de una clínica de Médicos Sin Fronteras (MSF) en Ciudad de Gaza; MSF dice que estaban desarmados y que la clínica estaba señalizada y su ubicación era conocida por el ejército israelí, que los identificó como miembros de Hamás, sin mostrar pruebas, y negó haber atacado un hospital. El sábado 28, el secretario general de la ONU, António Guterres, pidió que “cualquier violación sea investigada y los responsables rindan cuentas”; desde la tregua de octubre de 2025 murieron más de 1.650 palestinos, según el conteo de AFP con datos del Ministerio de Salud de Gaza. La Junta de Paz había informado el lunes 23 que la aplicación de la hoja de ruta de desarme “sigue siendo limitada”, y la Autoridad Palestina postergó al 11 de setiembre de 2027 las legislativas previstas para el 28 de noviembre.",
+          "lectura": "Una clínica señalizada, cuya ubicación conocía el ejército según MSF, dos guardias muertos y una explicación israelí que los presenta como miembros de Hamás sin mostrar pruebas: así se administra la tregua, con cada muerte acompañada de su propia versión. Los muertos desde octubre de 2025 pasan de 1.650 según AFP, la Junta de Paz informa avances que no llegan al terreno y la elección que podía darle a Gaza una autoridad votada se corrió a setiembre de 2027.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Gaza",
+          "dato": "1.650 palestinos",
+          "objetivo": "Tregua",
+          "fuente": {
+            "nombre": "ONU Noticias",
+            "url": "https://news.un.org/en/story/2026/11/1168896"
+          }
+        },
+        {
+          "n": 8,
+          "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
+          "lugar": "Ucrania / Rusia",
+          "lugarMapa": "Kiev",
+          "lat": 50.45,
+          "lon": 30.52,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 55.75,
+            "lon": 37.62,
+            "nombre": "Moscú"
+          },
+          "fecha": "2026-11-29",
+          "hecho": "En la noche del sábado 28 al domingo 29, el Ministerio de Defensa de Rusia dijo que derribó 1.017 drones ucranianos sobre 19 regiones rusas y Crimea, después de 1.246 la noche anterior, sin decir cuántos se lanzaron ni cuántos llegaron a destino; la fuerza aérea de Ucrania informó que Rusia lanzó 140 drones, de los que 101 fueron derribados o neutralizados, y los ataques rusos mataron al menos a tres personas. Las negociaciones con mediación de EE.UU. siguen sin fecha: el miércoles 25, el presidente Volodímir Zelenski dijo que espera que Washington fije la próxima ronda, que debería ser a cuatro, con Europa (Anadolu).",
+          "lectura": "Según las cifras de cada parte, en la noche del domingo cruzaron el cielo ruso más de siete drones por cada uno que entró al ucraniano: 1.017 derribados según Moscú, 140 lanzados según Kiev. La guerra de desgaste se libra en el cielo de los dos países, y con la mesa de EE.UU. sin fecha, cada noche de mil drones funciona como una carta que alguien piensa cobrar cuando por fin se siente a negociar.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Ucrania",
+          "dato": "1.017 drones",
+          "objetivo": "Frente aéreo",
+          "fuente": {
+            "nombre": "AP, vía WSB Radio",
+            "url": "https://www.wsbradio.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/"
+          }
+        }
+      ],
+      "tambienTitulo": "Focos en observación",
+      "tambien": [
+        {
+          "etiqueta": "Arabia Saudita, 29 nov",
+          "texto": "Pakistán anunció que envía tropas a Arabia Saudita bajo el pacto de defensa de agosto, y los hutíes amenazaron Jeddah y todos los puertos sauditas del mar Rojo."
+        },
+        {
+          "etiqueta": "Libia, 27 nov",
+          "texto": "Zelenski reconoció que el ataque contra la corbeta rusa Merkury en Bengasi se hizo sin coordinación previa con los socios europeos."
+        },
+        {
+          "etiqueta": "Sudán, 18 nov",
+          "texto": "Amnistía Internacional pidió investigar como crímenes de guerra nueve ataques con drones de las RSF en El Obeid, con 37 civiles muertos entre junio y agosto."
+        },
+        {
+          "etiqueta": "Etiopía y Eritrea, 18 nov",
+          "texto": "Los dos ejércitos están a distancia de ataque en la frontera, según fuentes y monitores citados por Reuters."
+        }
+      ]
+    }
+  ],
+  "focos": [
+    {
+      "nombre": "Golfo y mar Rojo",
+      "lugarMapa": "Jeddah",
+      "lat": 21.49,
+      "lon": 39.19,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Sudán",
+      "lugarMapa": "El Obeid, Sudán",
+      "lat": 13.18,
+      "lon": 30.22,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Libia",
+      "lugarMapa": "Bengasi",
+      "lat": 32.12,
+      "lon": 20.07,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Etiopía y Eritrea",
+      "lugarMapa": "Badme",
+      "lat": 14.73,
+      "lon": 37.8,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Báltico",
+      "lugarMapa": "Kaliningrado",
+      "lat": 54.71,
+      "lon": 20.51,
+      "etiqueta": "izq",
+      "eje": "con"
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-11-30",
+      "texto": "30 nov",
+      "eje": "Minerales críticos",
+      "detalle": "Empieza la suspensión de exportaciones de cobalto del Congo, primer productor mundial."
+    },
+    {
+      "fecha": "2026-12-01",
+      "texto": "1 dic",
+      "eje": "Chokepoints",
+      "detalle": "Día para el que el INA pronostica 5,04 metros en Rosario, sobre la cota de alerta; Estonia cierra sus pasos carreteros con Rusia."
+    },
+    {
+      "fecha": "2026-12-03",
+      "texto": "3 dic",
+      "eje": "Chokepoints",
+      "detalle": "Primera sesión ministerial del Consejo de Comercio UE-Mercosur en Montevideo, un día después del foro empresarial de Punta del Este."
+    },
+    {
+      "fecha": "2026-12-04",
+      "texto": "4 dic",
+      "eje": "Chokepoints",
+      "detalle": "Cumbre de presidentes del Mercosur en Montevideo, primer cara a cara de Milei y Lula desde la segunda vuelta en Brasil."
+    },
+    {
+      "fecha": "2026-12-07",
+      "texto": "7 dic",
+      "eje": "Minerales críticos",
+      "detalle": "CME empieza a operar futuros de tungsteno con el precio de Róterdam y Baltimore como referencia."
+    }
+  ]
+}
