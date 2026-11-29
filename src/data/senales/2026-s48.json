@@ -11,6 +11,33 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 22,
+          "titulo": "Tailandia anuncia para el lunes la veda de químicos mineros a Myanmar",
+          "lugar": "Bangkok / estado de Shan, Myanmar",
+          "lugarMapa": "Bangkok",
+          "lat": 13.75,
+          "lon": 100.5,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 20.53,
+            "lon": 99.26,
+            "nombre": "Estado de Shan"
+          },
+          "fecha": "2026-11-28",
+          "hecho": "El sábado 28, el primer ministro de Tailandia, Anutin Charnvirakul, dijo en su programa semanal de televisión que el Ministerio de Defensa emitirá el lunes 30 una prohibición de exportar los químicos que se usan en la minería, sin detallar qué sustancias alcanza; la semana anterior el gobierno había adelantado que la medida apunta a la minería de tierras raras de Myanmar y a \"otros países relevantes\". El viceprimer ministro Yodchanan Wongsawat dijo el viernes 27 que los datos disponibles muestran que las minas del estado de Shan contaminan ríos que bajan al norte de Tailandia, donde las pruebas de agosto hallaron arsénico por encima de la norma en varios puntos de los ríos Kok, Sai y Ruak. Myanmar pidió más evidencia y los dos países acordaron 12 puntos de muestreo de agua, con tomas conjuntas previstas entre diciembre y enero.",
+          "lectura": "Las minas de Shan quedan fuera del alcance de Bangkok; los químicos que cruzan la frontera hacia ellas, adentro, y por ahí eligió Tailandia responder al arsénico que le llega por tres ríos. La orden sale de Defensa y todavía no dice qué sustancias alcanza ni a qué otros países: por ahora el anuncio pesa más como presión sobre Myanmar que como corte efectivo del insumo.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Tierras raras",
+          "dato": "12 puntos de muestreo",
+          "objetivo": "Químicos para minería",
+          "fuente": {
+            "nombre": "Reuters, vía DVB",
+            "url": "https://english.dvb.no/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining/"
+          },
+          "actualizado": "2026-11-29T19:12"
+        },
+        {
           "n": 17,
           "titulo": "El hidróxido de litio debuta en Guangzhou con una caída de 7,20%",
           "lugar": "Guangzhou, China",
@@ -90,7 +117,8 @@
               "nombre": "Mining.com",
               "url": "https://mining.com/china-lifts-export-ban-on-gallium-germanium-and-antimony-to-us"
             }
-          }
+          },
+          "rotada": "2026-11-29T19:12"
         },
         {
           "n": 2,
@@ -492,24 +520,25 @@
         },
         {
           "n": 14,
-          "titulo": "Pakistán envía tropas a Arabia Saudita; los hutíes amenazan Jeddah",
+          "titulo": "Los hutíes dicen que atacaron el puerto de Jeddah; Riad no confirma",
           "lugar": "Jeddah, Arabia Saudita / Ras Isa, Yemen",
           "lugarMapa": "Jeddah",
           "lat": 21.49,
           "lon": 39.19,
           "etiqueta": "izq",
           "fecha": "2026-11-29",
-          "hecho": "El domingo 29, el ejército de Pakistán anunció que envía tropas a Arabia Saudita para reforzar sus defensas frente a los ataques hutíes, sin informar cuántas, con qué tarea ni por cuánto tiempo, y precisó que cumplirán sus funciones \"dentro del territorio saudita\"; sería el primer despliegue conocido bajo el pacto de defensa que Arabia Saudita, Pakistán y Turquía firmaron en agosto (AP). El mismo día, el vocero de la coalición que encabeza Arabia Saudita, Turki al-Maliki, pidió a los civiles evacuar el puerto yemení de Ras Isa, en el Mar Rojo, y anunció una respuesta militar, y el vocero militar hutí, Yahya Saree, respondió que el puerto de Jeddah y todos los puertos sauditas del Mar Rojo serán atacados. La coalición informó además que interceptó otro misil balístico dirigido a Riad y que destruyó en la provincia yemení de Saada una plataforma de lanzamiento usada contra Jizán.",
-          "lectura": "Con el anuncio de Islamabad, el pacto de Arabia Saudita con Pakistán y Turquía pasa del texto a los cuarteles: un tercer país manda soldados al reino, aunque calle cuántos y aclare que actuarán dentro del territorio saudita. La amenaza hutí busca el otro flanco, los puertos del Mar Rojo que venían sirviendo de alternativa a Ormuz, y con Jeddah en la lista de blancos la guerra de Yemen alcanza a la salida de repuesto de la energía saudita.",
+          "hecho": "El domingo 29, los hutíes dijeron que atacaron el puerto saudita de Jeddah, en el Mar Rojo, y dos instalaciones de gas de la Provincia Oriental, horas después de amenazar a todos los puertos sauditas de esa costa y de pedirles a las navieras que retiraran sus buques \"de inmediato\"; las autoridades sauditas no lo confirmaron ni se pronunciaron, y no está claro si hubo daños (BBC). La coalición que encabeza Arabia Saudita informó ese día que destruyó cinco objetivos en el puerto yemení de Ras Isa, la principal entrada de combustible a la zona hutí, y otros 19 vinculados a los lanzamientos, y que interceptó tres misiles de crucero. También el domingo 29, el ejército de Pakistán anunció que envía tropas al reino, sin informar cuántas, en lo que sería el primer despliegue conocido bajo el pacto de defensa que Arabia Saudita, Pakistán y Turquía firmaron en agosto (AP).",
+          "lectura": "En pocas horas Jeddah pasó de figurar en una lista de blancos a ser, según los hutíes, un blanco atacado, sin que Riad confirme ni desmienta y sin un solo daño verificado. Con el aviso a las navieras de retirar sus buques, el parte busca más que un impacto: instalar la duda sobre los puertos del Mar Rojo, la salida que le quedaba al crudo saudita con Ormuz cerrado, mientras el reino suma soldados paquistaníes.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Jeddah",
+          "dato": "tres misiles de crucero",
           "objetivo": "Puertos del Mar Rojo",
           "fuente": {
-            "nombre": "CNBC",
-            "url": "https://www.cnbc.com/2026/11/29/saudi-houthi-ras-isa-jeddah-hormuz-tanker.html"
+            "nombre": "Reuters, vía ThePrint",
+            "url": "https://theprint.in/world/yemens-houthis-say-they-attacked-saudi-arabias-jeddah-port/3112646/"
           },
-          "actualizado": "2026-11-29T14:08",
+          "actualizado": "2026-11-29T19:12",
           "arco": {
             "lat": 15.13,
             "lon": 42.6,
