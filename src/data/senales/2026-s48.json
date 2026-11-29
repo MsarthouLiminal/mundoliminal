@@ -238,23 +238,23 @@
         },
         {
           "n": 3,
-          "titulo": "Ormuz: el Brent cierra en USD 95,44 tras otra denuncia iraní de minas",
+          "titulo": "Ormuz: Irán denuncia otros dos petroleros en minas, sin confirmar",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-11-27",
-          "hecho": "El viernes 27, el Brent cerró en USD 95,44 por barril, USD 1,13 abajo del jueves, después de tocar durante la rueda su nivel más alto desde el 9 de noviembre, y terminó la semana cerca de 3% arriba, su primera suba semanal del mes (Reuters). Ese día, la Armada de la Guardia Revolucionaria de Irán dijo, en un comunicado que difundió la agencia Fars y sin nombres de buques ni confirmación independiente, que un petrolero explotó al chocar con una mina al norte de la isla Ghavam, en el estrecho de Ormuz, cuando intentaba cruzar con otro por una ruta no autorizada, y que el segundo dio la vuelta (Anadolu); el jueves 26 había denunciado otros dos frente al puerto omaní de Khasab. El Comando Central de EE.UU. informó que el jueves 26 un avión suyo inutilizó con munición de precisión la propulsión del granelero Pacific Archer, de bandera de Palaos, que había salido de Bandar Abbas y, según el comando, intentó romper el bloqueo pese a varias advertencias: es el sexto buque que inutiliza desde que retomó el bloqueo, con 158 desviados (The Maritime Executive).",
-          "lectura": "La Guardia Revolucionaria denunció otra mina y el Comando Central contó su sexto buque inutilizado, y el Brent, que en la rueda había tocado su nivel más alto desde el 9 de noviembre, cerró USD 1,13 abajo. Ormuz sigue en disputa entre un parte iraní sin nombres de buques y un bloqueo que EE.UU. hace cumplir con munición, pero el viernes una denuncia sin confirmar ya no alcanzó para sostener el precio.",
+          "fecha": "2026-11-28",
+          "hecho": "El sábado 28, la Armada de la Guardia Revolucionaria de Irán dijo, en un comunicado que difundió su portal Sepah News y sin nombres de buques ni confirmación independiente, que ese día dos petroleros explotaron y se incendiaron al chocar con minas, uno frente al puerto omaní de Khasab y otro en una ruta \"no autorizada\" al este del estrecho de Ormuz, y que los dos llevaban el GPS apagado; advirtió que ese paso está minado por completo y que ni el apoyo aéreo de EE.UU. protege a los buques que lo usen. Con las denuncias del jueves 26 y del viernes 27, Irán suma cinco petroleros en tres días, ninguno identificado. El Comando Central de EE.UU., que no se refirió a las minas, respondió a otras afirmaciones del jefe de la Armada iraní con que \"Irán ya no tiene armada\" y que no existe un peaje para cruzar el estrecho (Briefs); el Brent había cerrado el viernes 27 en USD 95,44 por barril.",
+          "lectura": "Irán lleva tres días anunciando petroleros que estallan en minas, cinco en total, sin dar un solo nombre, y el sábado agregó que la ruta que no autoriza está minada entera. Verificable o no, el parte hace su trabajo, porque a un armador le alcanza la duda para dejar el buque afuera, y el Comando Central, que desmintió casi todo lo demás, sobre las minas eligió no decir nada.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "USD 95,44",
+          "dato": "cinco petroleros",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "Reuters, vía APA",
-            "url": "https://en.apa.az/energy-and-industry/oil-notches-first-weekly-gain-in-november-on-supply-fears-539023"
+            "nombre": "IANS, vía The Hans India",
+            "url": "https://www.thehansindia.com/news/international/iran-says-two-violating-tankers-exploded-in-hormuz-strait-1146627"
           },
           "anterior": {
             "titulo": "AIE: la crisis de Ormuz sacó 2.800 millones de barriles del mercado",
@@ -266,7 +266,7 @@
               "url": "https://www.iea.org/reports/world-energy-outlook-2026/executive-summary"
             }
           },
-          "actualizado": "2026-11-27T19:10"
+          "actualizado": "2026-11-29T07:25"
         }
       ],
       "tambienTitulo": "También en el radar",
@@ -469,29 +469,29 @@
         },
         {
           "n": 14,
-          "titulo": "Un proyectil alcanza la refinería de Aramco en Jizán: un muerto",
-          "lugar": "Jizán, Arabia Saudita / Hodeida, Yemen",
-          "lugarMapa": "Hodeida",
-          "lat": 14.8,
-          "lon": 42.95,
+          "titulo": "Arabia Saudita intercepta misiles hutíes sobre Riad y Abqaiq",
+          "lugar": "Riad, Arabia Saudita / Saada, Yemen",
+          "lugarMapa": "Riad",
+          "lat": 24.71,
+          "lon": 46.68,
           "etiqueta": "arriba",
-          "fecha": "2026-11-26",
-          "hecho": "El jueves 26, el Ministerio de Energía de Arabia Saudita informó que un proyectil aéreo hostil alcanzó la refinería de Jizán, de Aramco, con capacidad de diseño de 400.000 barriles por día: murió un trabajador nepalí, hubo varios heridos, el incendio fue controlado y parte de la operación se suspendió de forma temporal (SPA). La coalición que encabeza Arabia Saudita atribuyó el ataque a los hutíes y dijo que destruyó en Hodeida, Yemen, la plataforma de misiles balísticos que, según afirma, se usó para lanzarlo. El miércoles 25 un proyectil había caído en el puerto de Jizán y los hutíes habían reivindicado un ataque a Ras Tanura, la mayor refinería saudita, donde imágenes satelitales mostraron humo negro (NBC News) y, según una fuente naviera citada por CNN, las cargas de crudo quedaron suspendidas; la coalición solo informó allí cuatro drones interceptados.",
-          "lectura": "El miércoles Riad pudo hablar de daños menores en el puerto de Jizán; el jueves, en la refinería de la misma ciudad, el parte oficial incluyó un trabajador muerto, un incendio y operaciones suspendidas. Con Ras Tanura sin cargar crudo, según CNN, y Jizán detenida en parte, la cuenta de los ataques ya se lleva en barriles más que en drones interceptados, y la coalición respondió sobre Hodeida.",
+          "fecha": "2026-11-28",
+          "hecho": "En la madrugada del domingo 29 en Riad (noche del sábado 28 en Montevideo), la coalición que encabeza Arabia Saudita informó que interceptó un misil balístico hutí dirigido a la capital y otro dirigido a las gobernaciones de Al-Ahsa y Abqaiq, en la Provincia Oriental, sin víctimas civiles; el sábado 28 había informado la destrucción de cuatro misiles balísticos y uno de crucero, el de crucero sobre la provincia de Riad y uno de los balísticos sobre Al-Shuqaiq, en Jizán, que aloja plantas desalinizadoras y eléctricas. Los hutíes dijeron que atacaron el aeropuerto internacional Rey Khalid de Riad y la planta de gas de Hawiyah, en el este (Reuters), y la coalición dijo que destruyó en la provincia yemení de Saada una plataforma de misiles balísticos. El jueves 26, un proyectil había alcanzado la refinería de Aramco en Jizán, de 400.000 barriles por día, donde murió un trabajador nepalí.",
+          "lectura": "En tres días los blancos subieron de una refinería en la frontera sur a la capital y a la Provincia Oriental, y la coalición, que el miércoles contaba drones, ahora cuenta misiles balísticos y de crucero. Riad informa que intercepta y responde sobre Yemen, pero los hutíes ya eligen blancos a lo largo de todo el reino, y cada uno tiene detrás agua, luz, gas o un aeropuerto.",
           "tendencia": "escala",
           "intensidad": 3,
-          "corto": "Hodeida",
-          "dato": "400.000 barriles por día",
-          "objetivo": "Refinería de Aramco",
+          "corto": "Riad",
+          "dato": "cuatro misiles balísticos y uno de crucero",
+          "objetivo": "Capital y este petrolero",
           "fuente": {
-            "nombre": "Aaj English TV (con SPA, Reuters y AFP)",
-            "url": "https://english.aaj.tv/news/330482286/houthis-attack-saudi-aramcos-jazan-refinery-coalition-says"
+            "nombre": "Arab News",
+            "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-intercepts-missiles-as-houthis-target-riyadh-energy-sites-3014443"
           },
-          "actualizado": "2026-11-26T19:28",
+          "actualizado": "2026-11-29T07:25",
           "arco": {
-            "lat": 26.64,
-            "lon": 50.16,
-            "nombre": "Ras Tanura"
+            "lat": 16.94,
+            "lon": 43.76,
+            "nombre": "Saada"
           }
         },
         {
