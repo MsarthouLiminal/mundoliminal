@@ -11,6 +11,33 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 9,
+          "titulo": "Tailandia anuncia para el lunes la veda de químicos mineros a Myanmar",
+          "lugar": "Bangkok / estado de Shan, Myanmar",
+          "lugarMapa": "Bangkok",
+          "lat": 13.75,
+          "lon": 100.5,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 20.53,
+            "lon": 99.26,
+            "nombre": "Estado de Shan"
+          },
+          "fecha": "2026-11-28",
+          "hecho": "El sábado 28, el primer ministro de Tailandia, Anutin Charnvirakul, dijo en su programa semanal de televisión que el Ministerio de Defensa emitirá el lunes 30 una prohibición de exportar los químicos que se usan en la minería, sin detallar qué sustancias alcanza; la semana anterior el gobierno había adelantado que la medida apunta a la minería de tierras raras de Myanmar y a \"otros países relevantes\". El viceprimer ministro Yodchanan Wongsawat dijo el viernes 27 que los datos disponibles muestran que las minas del estado de Shan contaminan ríos que bajan al norte de Tailandia, donde las pruebas de agosto hallaron arsénico por encima de la norma en varios puntos de los ríos Kok, Sai y Ruak. Myanmar pidió más evidencia y los dos países acordaron 12 puntos de muestreo de agua, con tomas conjuntas previstas entre diciembre y enero.",
+          "lectura": "Las minas de Shan quedan fuera del alcance de Bangkok; los químicos que cruzan la frontera hacia ellas, adentro, y por ahí eligió Tailandia responder al arsénico que le llega por tres ríos. La orden sale de Defensa y todavía no dice qué sustancias alcanza ni a qué otros países: por ahora el anuncio pesa más como presión sobre Myanmar que como corte efectivo del insumo.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Tierras raras",
+          "dato": "12 puntos de muestreo",
+          "objetivo": "Químicos para minería",
+          "fuente": {
+            "nombre": "Reuters, vía DVB",
+            "url": "https://english.dvb.no/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining/"
+          },
+          "actualizado": "2026-11-29T22:11"
+        },
+        {
           "n": 1,
           "titulo": "El litio de Brasil cae a USD 1.105 y el carbonato queda bajo su costo",
           "lugar": "Minas Gerais, Brasil / Shanghái",
@@ -55,7 +82,8 @@
           "fuente": {
             "nombre": "Euronews",
             "url": "https://www.euronews.com/2026/11/28/france-to-create-strategic-rare-earth-reserves-with-resilience-coming-at-a-cost"
-          }
+          },
+          "rotada": "2026-11-29T22:11"
         }
       ],
       "tambienTitulo": "También en el radar",
