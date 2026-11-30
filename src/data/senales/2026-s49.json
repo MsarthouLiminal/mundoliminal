@@ -12,30 +12,30 @@
       "senales": [
         {
           "n": 9,
-          "titulo": "Tailandia anuncia para el lunes la veda de químicos mineros a Myanmar",
-          "lugar": "Bangkok / estado de Shan, Myanmar",
-          "lugarMapa": "Bangkok",
-          "lat": 13.75,
-          "lon": 100.5,
+          "titulo": "Tailandia pide a Myanmar parar seis meses la minería en Shan",
+          "lugar": "Tachileik, Myanmar / Bangkok",
+          "lugarMapa": "Tachileik",
+          "lat": 20.45,
+          "lon": 99.88,
           "etiqueta": "izq",
           "arco": {
-            "lat": 20.53,
-            "lon": 99.26,
-            "nombre": "Estado de Shan"
+            "lat": 13.75,
+            "lon": 100.5,
+            "nombre": "Bangkok"
           },
-          "fecha": "2026-11-28",
-          "hecho": "El sábado 28, el primer ministro de Tailandia, Anutin Charnvirakul, dijo en su programa semanal de televisión que el Ministerio de Defensa emitirá el lunes 30 una prohibición de exportar los químicos que se usan en la minería, sin detallar qué sustancias alcanza; la semana anterior el gobierno había adelantado que la medida apunta a la minería de tierras raras de Myanmar y a \"otros países relevantes\". El viceprimer ministro Yodchanan Wongsawat dijo el viernes 27 que los datos disponibles muestran que las minas del estado de Shan contaminan ríos que bajan al norte de Tailandia, donde las pruebas de agosto hallaron arsénico por encima de la norma en varios puntos de los ríos Kok, Sai y Ruak. Myanmar pidió más evidencia y los dos países acordaron 12 puntos de muestreo de agua, con tomas conjuntas previstas entre diciembre y enero.",
-          "lectura": "Las minas de Shan quedan fuera del alcance de Bangkok; los químicos que cruzan la frontera hacia ellas, adentro, y por ahí eligió Tailandia responder al arsénico que le llega por tres ríos. La orden sale de Defensa y todavía no dice qué sustancias alcanza ni a qué otros países: por ahora el anuncio pesa más como presión sobre Myanmar que como corte efectivo del insumo.",
+          "fecha": "2026-11-30",
+          "hecho": "El lunes 30, en una reunión en Tachileik, estado de Shan, el viceprimer ministro de Tailandia Yodchanan Wongsawat le pidió al gobierno de Myanmar detener la minería de forma temporal por al menos 6 meses y dijo que el 5 de noviembre el arsénico llegó a entre 20 y 30 veces la norma; las autoridades de Shan respondieron que sus mediciones están dentro de la norma nacional, y el embajador de China en Tailandia, Zhang Jianwei, asistió como observador de la toma de muestras en el río Sai. Según la parte tailandesa, Myanmar no rechazó el pedido y se acordaron 6 estaciones de monitoreo del lado birmano y una segunda reunión en diciembre en Naipyidó (Daily News). Las crónicas de la reunión no mencionan la prohibición de exportar químicos mineros que el primer ministro Anutin Charnvirakul había anunciado el sábado 28 para este lunes.",
+          "lectura": "Además de los químicos que cruzan la frontera, Bangkok ahora apunta a las minas: fue a Tachileik a pedir que paren seis meses, con el embajador de China mirando cómo se toma la muestra del río Sai. Myanmar no dijo que no y tampoco aceptó el dato del arsénico, y mientras cada lado mida con su propia norma, la palanca de Tailandia sigue siendo la veda de químicos anunciada para este lunes, de la que las crónicas no dicen nada.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Tierras raras",
-          "dato": "12 puntos de muestreo",
-          "objetivo": "Químicos para minería",
+          "dato": "6 meses",
+          "objetivo": "Minería en Shan",
           "fuente": {
-            "nombre": "Reuters, vía DVB",
-            "url": "https://english.dvb.no/thailand-to-issue-ban-on-exports-of-chemicals-used-in-myanmar-rare-earth-mining/"
+            "nombre": "The Standard (Tailandia)",
+            "url": "https://thestandard.co/thailand-myanmar-mine-toxic-talks"
           },
-          "actualizado": "2026-11-29T22:11"
+          "actualizado": "2026-11-30T07:21"
         },
         {
           "n": 1,
@@ -109,6 +109,28 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 11,
+          "titulo": "Ormuz: Irán dice que un tercer petrolero chocó con una mina",
+          "lugar": "Estrecho de Ormuz",
+          "lugarMapa": "Estrecho de Ormuz",
+          "lat": 26.57,
+          "lon": 56.25,
+          "etiqueta": "der",
+          "fecha": "2026-11-29",
+          "hecho": "En la noche del domingo 29, la Armada de la Guardia Revolucionaria de Irán dijo que un tercer petrolero explotó y se incendió tras chocar con una mina a unos dos kilómetros de la isla Ghanam (Rudaw) y quedó abandonado en el sur del estrecho de Ormuz, sin dar nombre, bandera ni tripulación y sin confirmación independiente. El mismo domingo, el Comando Central de EE.UU. informó que atacó una embarcación no tripulada iraní que intentaba sembrar minas y que las rutas principales de tránsito siguen libres de minas. El centro de información marítima JMIC contó 109 cruces en las últimas 72 horas, contra un promedio de unos 138 por día en 2025.",
+          "lectura": "Por Ormuz pasaron en tres días menos barcos que en un día de 2025, y cada parte explica ese vacío a su manera: Teherán cuenta petroleros que chocan con minas en la ruta sur, y Washington dice que las rutas están limpias el mismo día en que informa haber atacado una embarcación que iba a minarlas. Para un armador las dos versiones describen el mismo riesgo, y la cuenta de JMIC muestra cuántos lo aceptan: 109 cruces en 72 horas.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Ormuz",
+          "dato": "109 cruces",
+          "objetivo": "Estrecho",
+          "fuente": {
+            "nombre": "CNBC",
+            "url": "https://cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+          },
+          "actualizado": "2026-11-30T07:21"
+        },
+        {
           "n": 3,
           "titulo": "Maersk anuncia su vuelta completa a Suez; el canal duplica ingresos",
           "lugar": "Canal de Suez, Egipto",
@@ -127,7 +149,8 @@
           "fuente": {
             "nombre": "DataPortuaria, con datos de la Autoridad del Canal de Suez",
             "url": "https://dataportuaria.com/en/destacadas/suez-canal-revenue-jumps-101-and-vessel-transits-rise-35-in-november-b54bdb"
-          }
+          },
+          "rotada": "2026-11-30T07:21"
         },
         {
           "n": 4,
@@ -173,6 +196,28 @@
       "nombre": "Infraestructura IA",
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
+        {
+          "n": 10,
+          "titulo": "Google frena su data center de Farciennes tras una orden de Valonia",
+          "lugar": "Farciennes, Bélgica",
+          "lugarMapa": "Farciennes",
+          "lat": 50.43,
+          "lon": 4.54,
+          "etiqueta": "izq",
+          "fecha": "2026-11-29",
+          "hecho": "El domingo 29, el portavoz de Google Michiel Sallaets le confirmó a Politico que la empresa detuvo las obras de su data center de Farciennes, cerca de Charleroi, después de que inspectores de la región de Valonia ordenaran parar a unos 300 trabajadores a fines de la semana pasada. El permiso de 2024 era para un campus enfriado por aire; Google pidió cambiarlo para enfriar con agua del río Sambre, y el ministro valón François Desquesnes rechazó ese cambio en agosto, tras un recurso ciudadano, pero los inspectores encontraron un edificio de 30.000 metros cuadrados casi terminado. El campus supone una inversión de €1.000 millones y la apelación de Google se trata el 7 de enero.",
+          "lectura": "Un recurso ciudadano tumbó en agosto el permiso para enfriar con agua del Sambre, y tres meses después los inspectores de Valonia encontraron 30.000 metros cuadrados casi terminados y mandaron a parar a 300 obreros. Google apeló y la audiencia es el 7 de enero, pero la obra ya está frenada: en Farciennes el agua de un río pesó más que €1.000 millones, y el límite lo puso un gobierno regional.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Farciennes",
+          "dato": "€1.000 millones",
+          "objetivo": "Data center de Google",
+          "fuente": {
+            "nombre": "The Next Web",
+            "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+          },
+          "actualizado": "2026-11-30T07:21"
+        },
         {
           "n": 5,
           "titulo": "Corea del Sur inicia en Donghae un data center de IA de 2,4 GW",
