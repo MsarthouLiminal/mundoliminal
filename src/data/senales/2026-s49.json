@@ -109,6 +109,28 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 13,
+          "titulo": "Bolivia: el paro por el diésel corta el paso a Chile en Tambo Quemado",
+          "lugar": "Tambo Quemado, Bolivia",
+          "lugarMapa": "Tambo Quemado",
+          "lat": -18.28,
+          "lon": -69.0,
+          "etiqueta": "der",
+          "fecha": "2026-11-30",
+          "hecho": "El lunes 30, primer día del paro indefinido del transporte boliviano contra el precio del diésel, la Administradora Boliviana de Carreteras contó 11 puntos de bloqueo en cuatro departamentos a las 15:25, entre ellos el puente del río Tomarapi, junto al retén de Tambo Quemado, sobre la ruta que une a Bolivia con Chile; la troncal hacia Perú seguía expedita (Visión 360). El litro había bajado esa madrugada de 20,57 a 18,86 bolivianos, pero el sector exige derogar el decreto 5716, que ata el precio al mercado internacional, y volver a 17,95. A la noche, un ampliado del transporte ratificó el paro y condicionó el diálogo a una invitación formal del gobierno (El Deber).",
+          "lectura": "Bolivia ató el precio del diésel al mercado por decreto y la primera factura llegó en la frontera: el corte junto a Tambo Quemado cae sobre la ruta que une al país con Chile. El gobierno bajó el litro a 18,86 bolivianos la madrugada del paro y no alcanzó, porque el reclamo apunta al decreto más que al precio del día, y con 11 bloqueos y el diálogo en suspenso la fórmula se discute con los camiones parados.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Tambo Quemado",
+          "dato": "11 puntos de bloqueo",
+          "objetivo": "Paso fronterizo",
+          "fuente": {
+            "nombre": "Opinión (Bolivia), con datos de la ABC",
+            "url": "https://www.opinion.com.bo/pais/diesel-abc-cuantifica-11-puntos-bloqueo-cuatro-departamentos/20261130161039999896.html"
+          },
+          "actualizado": "2026-12-01T07:15"
+        },
+        {
           "n": 11,
           "titulo": "Ormuz: Irán dice que un tercer petrolero chocó con una mina",
           "lugar": "Estrecho de Ormuz",
@@ -171,7 +193,8 @@
           "fuente": {
             "nombre": "INA y Prefectura Naval Argentina, vía Agrofy News",
             "url": "https://news.agrofy.com.ar/altura-de-los-rios/rosario"
-          }
+          },
+          "rotada": "2026-12-01T07:15"
         }
       ],
       "tambienTitulo": "También en el radar",
@@ -196,6 +219,33 @@
       "nombre": "Infraestructura IA",
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
+        {
+          "n": 12,
+          "titulo": "Nvidia exigirá rastrear la ubicación de sus chips fuera de EE.UU.",
+          "lugar": "Santa Clara, EE.UU. / Washington",
+          "lugarMapa": "Santa Clara",
+          "lat": 37.35,
+          "lon": -121.96,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 38.9,
+            "lon": -77.04,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-11-30",
+          "hecho": "El lunes 30, Nvidia anunció que exigirá a los proveedores de nube de IA de fuera de EE.UU. usar Fleet Intelligence, una herramienta que verifica la identidad y la ubicación de sus chips para las auditorías del Departamento de Comercio y que, según la empresa, ya corre en más de 100.000 procesadores gráficos de data centers (CNBC). También dijo que aplica en todo el mundo las nuevas reglas de acceso remoto de Comercio, anunciadas el 16 de noviembre, y creó el cargo de director de cumplimiento. El anuncio salió un día antes de que Jensen Huang, su director ejecutivo, declare a puertas cerradas ante dos comisiones de la Cámara de Representantes; el jueves 3 va en público a la Comisión Bancaria del Senado.",
+          "lectura": "El control de exportaciones que Washington escribe en una regla, Nvidia lo convierte en condición de venta: quien ofrezca cómputo fuera de EE.UU. tendrá que dejar que el fabricante verifique dónde está cada chip. El anuncio salió la víspera de que Huang declare ante la Cámara, y deja a los data centers de terceros países con dos ventanillas para el mismo permiso, la del Departamento de Comercio y la de su proveedor.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Nvidia",
+          "dato": "100.000 procesadores gráficos",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "ABC News",
+            "url": "https://abcnews.com/Business/nvidia-announces-new-measures-national-security-export-control/story?id=138534267"
+          },
+          "actualizado": "2026-12-01T07:15"
+        },
         {
           "n": 10,
           "titulo": "Google frena su data center de Farciennes tras una orden de Valonia",
@@ -237,7 +287,8 @@
           "fuente": {
             "nombre": "Yonhap, vía The Korea Times",
             "url": "https://www.koreatimes.co.kr/southkorea/20261128/lee-vows-all-out-efforts-to-lead-ai-race-at-data-center-groundbreaking-in-gangwon"
-          }
+          },
+          "rotada": "2026-12-01T07:15"
         }
       ],
       "tambienTitulo": "También en el radar",
@@ -286,23 +337,34 @@
         },
         {
           "n": 7,
-          "titulo": "Gaza: Israel mata a dos guardias de MSF y la ONU pide investigar",
-          "lugar": "Ciudad de Gaza",
+          "titulo": "Gaza: Israel firma el acuerdo para que entre la fuerza internacional",
+          "lugar": "Franja de Gaza",
           "lugarMapa": "Gaza",
           "lat": 31.52,
           "lon": 34.45,
           "etiqueta": "izq",
-          "fecha": "2026-11-27",
-          "hecho": "En la noche del viernes 27, un ataque israelí con dron mató a dos guardias de una clínica de Médicos Sin Fronteras (MSF) en Ciudad de Gaza; MSF dice que estaban desarmados y que la clínica estaba señalizada y su ubicación era conocida por el ejército israelí, que los identificó como miembros de Hamás, sin mostrar pruebas, y negó haber atacado un hospital. El sábado 28, el secretario general de la ONU, António Guterres, pidió que “cualquier violación sea investigada y los responsables rindan cuentas”; desde la tregua de octubre de 2025 murieron más de 1.650 palestinos, según el conteo de AFP con datos del Ministerio de Salud de Gaza. La Junta de Paz había informado el lunes 23 que la aplicación de la hoja de ruta de desarme “sigue siendo limitada”, y la Autoridad Palestina postergó al 11 de setiembre de 2027 las legislativas previstas para el 28 de noviembre.",
-          "lectura": "Una clínica señalizada, cuya ubicación conocía el ejército según MSF, dos guardias muertos y una explicación israelí que los presenta como miembros de Hamás sin mostrar pruebas: así se administra la tregua, con cada muerte acompañada de su propia versión. Los muertos desde octubre de 2025 pasan de 1.650 según AFP, la Junta de Paz informa avances que no llegan al terreno y la elección que podía darle a Gaza una autoridad votada se corrió a setiembre de 2027.",
-          "tendencia": "escala",
+          "fecha": "2026-11-30",
+          "hecho": "El lunes 30, Nickolay Mladenov, alto representante de la Junta de Paz, informó al Consejo de Seguridad de la ONU que Israel aprobó y firmó el domingo 29 el acuerdo sobre el estatuto de las fuerzas que habilita el primer despliegue de la Fuerza Internacional de Estabilización en Gaza, sin dar tamaño ni calendario, con Marruecos, Kosovo y Albania como países participantes (Jewish Insider). El gabinete israelí, en funciones, aprobó un “piloto inicial” con “una misión: desarmar a Hamás”, con el voto en contra del ministro Itamar Ben-Gvir, y la cancillería avisó que no habrá reconstrucción antes del desarme (Al Jazeera). Mladenov le pidió a Israel frenar los ataques que no respondan a una amenaza inmediata; desde la tregua de octubre de 2025 murieron 1.679 palestinos, según las autoridades de salud locales que cita OCHA.",
+          "lectura": "Israel firmó la entrada de tropas extranjeras con un gobierno en funciones y una sola tarea escrita, desarmar a Hamás, y dejó la reconstrucción atada a que esa tarea termine. El papel que faltaba ya existe, pero sin tamaño ni fecha, y el mismo Mladenov que lo celebró ante el Consejo tuvo que pedirle a Israel que frene los ataques: en Gaza la tregua avanza más rápido en los documentos que en el terreno, donde ya van 1.679 muertos.",
+          "tendencia": "estable",
           "intensidad": 2,
           "corto": "Gaza",
-          "dato": "1.650 palestinos",
-          "objetivo": "Tregua",
+          "dato": "1.679 palestinos",
+          "objetivo": "Fuerza internacional",
           "fuente": {
             "nombre": "ONU Noticias",
-            "url": "https://news.un.org/en/story/2026/11/1168896"
+            "url": "https://news.un.org/en/story/2026/11/1168899"
+          },
+          "actualizado": "2026-12-01T07:15",
+          "anterior": {
+            "titulo": "Gaza: Israel mata a dos guardias de MSF y la ONU pide investigar",
+            "fecha": "2026-11-27",
+            "hecho": "En la noche del viernes 27, un ataque israelí con dron mató a dos guardias de una clínica de Médicos Sin Fronteras (MSF) en Ciudad de Gaza; MSF dice que estaban desarmados y que la clínica estaba señalizada y su ubicación era conocida por el ejército israelí, que los identificó como miembros de Hamás, sin mostrar pruebas, y negó haber atacado un hospital. El sábado 28, el secretario general de la ONU, António Guterres, pidió que “cualquier violación sea investigada y los responsables rindan cuentas”; desde la tregua de octubre de 2025 murieron más de 1.650 palestinos, según el conteo de AFP con datos del Ministerio de Salud de Gaza. La Junta de Paz había informado el lunes 23 que la aplicación de la hoja de ruta de desarme “sigue siendo limitada”, y la Autoridad Palestina postergó al 11 de setiembre de 2027 las legislativas previstas para el 28 de noviembre.",
+            "lectura": "Una clínica señalizada, cuya ubicación conocía el ejército según MSF, dos guardias muertos y una explicación israelí que los presenta como miembros de Hamás sin mostrar pruebas: así se administra la tregua, con cada muerte acompañada de su propia versión. Los muertos desde octubre de 2025 pasan de 1.650 según AFP, la Junta de Paz informa avances que no llegan al terreno y la elección que podía darle a Gaza una autoridad votada se corrió a setiembre de 2027.",
+            "fuente": {
+              "nombre": "ONU Noticias",
+              "url": "https://news.un.org/en/story/2026/11/1168896"
+            }
           }
         },
         {
