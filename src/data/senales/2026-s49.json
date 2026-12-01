@@ -110,25 +110,25 @@
       "senales": [
         {
           "n": 13,
-          "titulo": "Bolivia: el paro por el diésel corta el paso a Chile en Tambo Quemado",
+          "titulo": "Bolivia: fracasa el diálogo por el diésel y el paro sigue con 5 cortes",
           "lugar": "Tambo Quemado, Bolivia",
           "lugarMapa": "Tambo Quemado",
           "lat": -18.28,
           "lon": -69.0,
           "etiqueta": "der",
-          "fecha": "2026-11-30",
-          "hecho": "El lunes 30, primer día del paro indefinido del transporte boliviano contra el precio del diésel, la Administradora Boliviana de Carreteras contó 11 puntos de bloqueo en cuatro departamentos a las 15:25, entre ellos el puente del río Tomarapi, junto al retén de Tambo Quemado, sobre la ruta que une a Bolivia con Chile; la troncal hacia Perú seguía expedita (Visión 360). El litro había bajado esa madrugada de 20,57 a 18,86 bolivianos, pero el sector exige derogar el decreto 5716, que ata el precio al mercado internacional, y volver a 17,95. A la noche, un ampliado del transporte ratificó el paro y condicionó el diálogo a una invitación formal del gobierno (El Deber).",
-          "lectura": "Bolivia ató el precio del diésel al mercado por decreto y la primera factura llegó en la frontera: el corte junto a Tambo Quemado cae sobre la ruta que une al país con Chile. El gobierno bajó el litro a 18,86 bolivianos la madrugada del paro y no alcanzó, porque el reclamo apunta al decreto más que al precio del día, y con 11 bloqueos y el diálogo en suspenso la fórmula se discute con los camiones parados.",
-          "tendencia": "escala",
+          "fecha": "2026-12-01",
+          "hecho": "El martes 1, segundo día del paro indefinido del transporte boliviano, la reunión entre los dirigentes y los ministros de Hidrocarburos y de Economía terminó sin acuerdo: el ministro Marcelo Blanco dijo que “el decreto 5716 no se toca” y los choferes, que exigen abrogarlo, se retiraron, mantuvieron el paro y convocaron a un cabildo para el 7 de diciembre (Visión 360). Hasta las 11:00, la Administradora Boliviana de Carreteras contaba 5 puntos de bloqueo en Oruro, Potosí y Santa Cruz, contra 11 el lunes a las 15:25; el puente del río Tomarapi, junto al retén de Tambo Quemado, sobre la ruta que une a Bolivia con Chile, cortado el lunes, ya no figura en la lista. La Policía de La Paz informó 52 arrestados en dos días, bajo un estado de excepción que prohíbe los bloqueos (Visión 360).",
+          "lectura": "El gobierno fue a la mesa a decir que el decreto 5716 no se toca y los choferes se levantaron a preparar un cabildo para el 7: el diálogo duró lo que tardó cada parte en repetir su posición. Mientras, bajo estado de excepción, los cortes pasaron de 11 a 5 y el de Tambo Quemado dejó de figurar en la lista de la ABC, así que el paro pierde ruta más rápido de lo que el decreto pierde enemigos.",
+          "tendencia": "estable",
           "intensidad": 2,
           "corto": "Tambo Quemado",
-          "dato": "11 puntos de bloqueo",
+          "dato": "5 puntos de bloqueo",
           "objetivo": "Paso fronterizo",
           "fuente": {
-            "nombre": "Opinión (Bolivia), con datos de la ABC",
-            "url": "https://www.opinion.com.bo/pais/diesel-abc-cuantifica-11-puntos-bloqueo-cuatro-departamentos/20261130161039999896.html"
+            "nombre": "Unitel (Bolivia), con datos de la ABC",
+            "url": "https://unitel.bo/noticias/economia/paro-del-transporte-la-abc-reporta-cinco-puntos-de-bloqueo-en-oruro-potosi-y-santa-cruz-FF25204551"
           },
-          "actualizado": "2026-12-01T07:15"
+          "actualizado": "2026-12-01T19:20"
         },
         {
           "n": 11,
