@@ -12,8 +12,9 @@ const vigente = readdirSync(DIR_SENALES)
   .map((f) => ({ id: f.replace(/\.json$/, ''), fecha: JSON.parse(readFileSync(new URL(f, DIR_SENALES), 'utf8')).fechaEdicion ?? '' }))
   .sort((a, b) => b.fecha.localeCompare(a.fecha))[0]?.id;
 
-// Fuera del mapa del sitio: rutas de pilares sin uso, la vista de sala del Big board y la edición vigente.
-const SIN_INDEXAR = [/\/catalogo\/[^/]+\/?$/, /\/senales\/sala\/?$/];
+// Fuera del mapa del sitio: rutas de pilares sin uso, la vista de sala del Big board, el enlace de la bio
+// de Instagram y la edición vigente.
+const SIN_INDEXAR = [/\/catalogo\/[^/]+\/?$/, /\/senales\/sala\/?$/, /\/bio\/?$/];
 if (vigente) SIN_INDEXAR.push(new RegExp(`/senales/${vigente}/?$`));
 
 export default defineConfig({

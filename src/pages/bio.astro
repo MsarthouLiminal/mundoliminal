@@ -1,0 +1,285 @@
+---
+/**
+ * /bio: el enlace de la bio de Instagram.
+ *
+ * Los reels dicen "la columna completa está en el link de la bio", así que lo
+ * primero es la última columna de Substack con un solo botón. Abajo, las
+ * anteriores (para quien llega desde un reel viejo) y el resto de LIMINAL.
+ * Lee el feed de Substack en el build: el sitio se reconstruye cada 6 horas y
+ * con cada publicación; "Publicar LIMINAL" lo fuerza al instante.
+ * No se indexa: es una página de paso, no un contenido propio.
+ */
+import BaseLayout from '../layouts/BaseLayout.astro';
+import {
+  getSubstackLatestList,
+  getYouTubeLatest,
+  getSpotifyLatest,
+  formatPubDate,
+  type LatestItem,
+} from '../lib/feeds';
+import { fechaCorta } from '../lib/senales';
+
+const [publicaciones, video, podcast] = await Promise.all([
+  getSubstackLatestList(10).catch((): LatestItem[] => []),
+  getYouTubeLatest().catch((): LatestItem | null => null),
+  getSpotifyLatest().catch((): LatestItem | null => null),
+]);
+// La edición de Señales también sale por Substack, pero los reels hablan de la columna:
+// Señales tiene su propio enlace más abajo.
+const columnas = publicaciones.filter((p) => !/^señales\b/i.test(p.title)).slice(0, 5);
+const [ultima, ...anteriores] = columnas;
+
+/** Día en Montevideo, corto ("2 dic"). */
+const dia = (d: Date) => fechaCorta(new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Montevideo' }).format(d));
+/** Día en Montevideo, largo ("2 de diciembre de 2026"). */
+const diaLargo = (d: Date) => formatPubDate(new Date(`${new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Montevideo' }).format(d)}T12:00:00Z`));
+
+const mas = [
+  { href: '/senales/', titulo: 'Señales de esta semana', texto: 'El monitor: IA, conflictos, minerales y chokepoints, con fuente y fecha.' },
+  { href: video?.url ?? 'https://www.youtube.com/@trimaxmediaok', titulo: 'El último video', texto: video?.title ?? 'En YouTube.', fuera: true },
+  { href: podcast?.url ?? 'https://open.spotify.com/show/5iy7NKRkKbcOZxLzld1nNX', titulo: 'El podcast', texto: podcast?.title ?? 'En Spotify.', fuera: true },
+  { href: '/talks/', titulo: 'Charlas para empresas', texto: 'LIMINAL Talks: geopolítica, tecnología y economía para quienes deciden.' },
+  { href: '/sobre-martin/', titulo: 'Sobre Martín Sarthou', texto: 'Periodista y Director de LIMINAL.' },
+];
+---
+
+<BaseLayout
+  title="La columna completa"
+  description="La última columna de LIMINAL en Substack, las anteriores y todo lo demás de Martín Sarthou en un solo lugar."
+  noindex
+>
+  <div class="bio">
+    <section class="bio__columna" aria-labelledby="bio-h">
+      <p class="bio__kick">LIMINAL / Columna en Substack</p>
+      <h1 id="bio-h">La columna completa</h1>
+
+      {ultima ? (
+        <a class="ultima" href={ultima.url} target="_blank" rel="noopener">
+          <span class="ultima__img" aria-hidden="true">
+            {ultima.thumbnail ? (
+              <img
+                src={ultima.thumbnail}
+                alt=""
+                data-respaldo={ultima.thumbnailRespaldo}
+                onerror={ultima.thumbnailRespaldo ? 'this.onerror=null;this.src=this.dataset.respaldo' : undefined}
+              />
+            ) : (
+              <span class="ultima__marca">LIMINAL</span>
+            )}
+          </span>
+          <time class="ultima__fecha" datetime={ultima.pubDate.toISOString()}>{diaLargo(ultima.pubDate)}</time>
+          <span class="ultima__titulo">{ultima.title}</span>
+          <span class="ultima__boton">Leer la columna <span aria-hidden="true">→</span></span>
+        </a>
+      ) : (
+        <a class="ultima ultima--sin" href="https://mundoliminal.substack.com/archive" target="_blank" rel="noopener">
+          <span class="ultima__titulo">Todas las columnas están en Substack</span>
+          <span class="ultima__boton">Ir al archivo <span aria-hidden="true">→</span></span>
+        </a>
+      )}
+    </section>
+
+    {anteriores.length > 0 && (
+      <section class="bio__anteriores" aria-labelledby="bio-ant">
+        <h2 id="bio-ant">¿Venís de un reel anterior?</h2>
+        <ul>
+          {anteriores.map((c) => (
+            <li>
+              <a href={c.url} target="_blank" rel="noopener">
+                <span class="ant__titulo">{c.title}</span>
+                <time datetime={c.pubDate.toISOString()}>{dia(c.pubDate)}</time>
+              </a>
+            </li>
+          ))}
+        </ul>
+        <a class="bio__archivo" href="https://mundoliminal.substack.com/archive" target="_blank" rel="noopener">Todas las columnas <span aria-hidden="true">→</span></a>
+      </section>
+    )}
+
+    <section class="bio__mas" aria-labelledby="bio-mas">
+      <h2 id="bio-mas">Más de LIMINAL</h2>
+      <ul>
+        {mas.map((m) => (
+          <li>
+            <a href={m.href} target={m.fuera ? '_blank' : undefined} rel={m.fuera ? 'noopener' : undefined}>
+              <span class="mas__titulo">{m.titulo}</span>
+              <span class="mas__texto">{m.texto}</span>
+            </a>
+          </li>
+        ))}
+      </ul>
+      <a class="bio__suscribir" href="https://mundoliminal.substack.com/subscribe" target="_blank" rel="noopener">
+        Recibir la columna por correo <span aria-hidden="true">→</span>
+      </a>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  /* Brand Kit v2.1: títulos en Big Shoulders Display 800 (caja mixta), el resto en Chivo.
+     Pensada para el navegador de Instagram: una columna angosta y la columna arriba de todo. */
+  .bio {
+    max-width: 620px;
+    margin: 0 auto;
+    display: grid;
+    gap: var(--space-12);
+    font-family: var(--font-text-v2);
+    color: var(--tinta);
+  }
+  .bio h1,
+  .bio h2 {
+    font-family: var(--font-display-v2);
+    font-weight: 800;
+    text-transform: none;
+    letter-spacing: -0.005em;
+    color: var(--tinta-fuerte);
+  }
+  .bio h1 {
+    font-size: clamp(2.6rem, 9vw, 3.6rem);
+    line-height: 0.92;
+  }
+  .bio h2 {
+    font-size: 1.7rem;
+    line-height: 1;
+    padding-bottom: var(--space-3);
+    border-bottom: 3px solid var(--tinta-fuerte);
+  }
+  .bio__columna {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .bio__kick {
+    font-weight: 700;
+    font-size: 0.8rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--tinta-meta);
+  }
+
+  .ultima {
+    display: grid;
+    gap: var(--space-3);
+    padding: var(--space-4);
+    background: var(--fondo-caja);
+    border: 1px solid var(--color-teal);
+    color: var(--tinta);
+    text-decoration: none;
+  }
+  .ultima__img {
+    display: grid;
+    place-items: center;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    background: var(--color-selva);
+  }
+  .ultima__img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .ultima__marca {
+    font: 800 1.6rem/1 var(--font-display-v2);
+    color: var(--color-hueso);
+  }
+  .ultima__fecha {
+    font-weight: 700;
+    font-size: 0.82rem;
+    color: var(--tinta-meta);
+  }
+  .ultima__titulo {
+    font-family: var(--font-display-v2);
+    font-weight: 800;
+    font-size: clamp(1.7rem, 6vw, 2.2rem);
+    line-height: 0.98;
+    letter-spacing: -0.005em;
+    color: var(--tinta-fuerte);
+    text-wrap: balance;
+  }
+  .ultima__boton {
+    justify-self: stretch;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: var(--space-2);
+    padding: 16px 20px;
+    background: var(--boton);
+    color: var(--sobre-boton);
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+  .ultima:hover .ultima__boton {
+    background: var(--boton-hover);
+  }
+  .ultima:focus-visible,
+  .bio a:focus-visible {
+    outline: 2px solid var(--senal);
+    outline-offset: 3px;
+  }
+
+  .bio__anteriores,
+  .bio__mas {
+    display: grid;
+    gap: var(--space-4);
+  }
+  .bio ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .bio__anteriores li a {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: var(--space-4);
+    padding: var(--space-3) 0;
+    border-bottom: 1px solid var(--color-teal);
+    color: var(--tinta-fuerte);
+    text-decoration: none;
+  }
+  .ant__titulo {
+    font-weight: 700;
+    font-size: 1rem;
+    line-height: 1.35;
+  }
+  .bio__anteriores time {
+    flex: none;
+    font-size: 0.82rem;
+    color: var(--tinta-meta);
+  }
+  .bio__anteriores li a:hover .ant__titulo,
+  .bio__mas li a:hover .mas__titulo {
+    color: var(--senal);
+  }
+
+  .bio__mas li a {
+    display: grid;
+    gap: 4px;
+    padding: var(--space-4) 0;
+    border-bottom: 1px solid var(--color-teal);
+    text-decoration: none;
+  }
+  .mas__titulo {
+    font-family: var(--font-display-v2);
+    font-weight: 800;
+    font-size: 1.4rem;
+    line-height: 1;
+    color: var(--tinta-fuerte);
+  }
+  .mas__texto {
+    font-size: 0.92rem;
+    line-height: 1.45;
+    color: var(--tinta);
+  }
+  .bio__archivo,
+  .bio__suscribir {
+    justify-self: start;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--senal);
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--tinta-fuerte);
+    text-decoration: none;
+  }
+</style>
