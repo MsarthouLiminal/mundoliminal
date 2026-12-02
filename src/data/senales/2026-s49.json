@@ -160,25 +160,25 @@
         },
         {
           "n": 11,
-          "titulo": "Ormuz: Irán dice que cinco petroleros chocaron con minas el martes",
+          "titulo": "Ormuz: un proyectil alcanza a un metanero al salir del estrecho",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-12-01",
-          "hecho": "El martes 1, la Armada de la Guardia Revolucionaria de Irán dijo que tres petroleros chocaron con minas y sufrieron explosiones e incendios al intentar salir del estrecho de Ormuz por una ruta que Irán considera no autorizada, al norte de la península de Musandam, en Omán, sin identificar los buques ni sus banderas y sin confirmación independiente (Reuters); el miércoles 2 sumó otros dos que, según su versión, chocaron con minas el martes a la noche (Iran International). El mismo martes, el presidente de EE.UU., Donald Trump, dijo que su gobierno ya no busca un acuerdo con Irán, y el Brent cerró en USD 94,79 por barril, con una suba de USD 4,35 (4,81%).",
-          "lectura": "Teherán ya cuenta de a varios por día los petroleros que, según su versión, chocan con minas en la ruta que declaró no autorizada, sin identificar un solo barco. Al mercado le alcanzó con la versión: el mismo martes en que Trump dijo que ya no busca un acuerdo, el Brent subió USD 4,35, y esa prima se paga igual mientras las minas sigan sin confirmarse y sin desmentirse.",
+          "fecha": "2026-12-02",
+          "hecho": "El miércoles 2, la agencia marítima británica UKMTO informó que un buque de gas natural licuado fue alcanzado por un proyectil de origen desconocido cuando salía del estrecho de Ormuz, con la tripulación a salvo y sin datos todavía sobre los daños; el ministro de Puertos de la India, Sarbananda Sonowal, lo identificó como el Glasgow, de bandera de Liberia y 174.000 metros cúbicos de capacidad, y nadie se atribuyó el ataque. La Guardia Revolucionaria de Irán sostiene desde el martes que cinco petroleros chocaron con minas en una ruta que considera no autorizada, sin identificar los buques y sin confirmación independiente, y un funcionario de EE.UU. le dijo ese día a ABC News que ningún barco había sido alcanzado en las 24 horas previas. El Brent, que el martes cerró en USD 94,79 por barril, operaba el miércoles a USD 95,43 (Reuters).",
+          "lectura": "Teherán lleva dos días contando petroleros sin nombre que chocan con minas, y el barco que sí tiene nombre apareció por otra vía: el Glasgow, un metanero de 174.000 metros cúbicos, alcanzado por un proyectil que nadie se atribuye. Las minas siguen siendo una versión que Washington desmiente, pero el golpe al Glasgow lo registró la agencia marítima británica, y para un armador pesa más un buque alcanzado al salir del estrecho que cinco que nadie identificó.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "USD 94,79",
+          "dato": "174.000 metros cúbicos",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html"
+            "nombre": "gCaptain",
+            "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/"
           },
-          "actualizado": "2026-12-02T07:24"
+          "actualizado": "2026-12-02T19:12"
         },
         {
           "n": 3,
