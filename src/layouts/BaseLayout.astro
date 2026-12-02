@@ -12,6 +12,8 @@ interface Props {
   imagen?: string;
   /** Ruta canónica cuando la página repite otra (por ejemplo, la edición vigente de Señales apunta a /senales/). */
   canonica?: string;
+  /** El título va tal cual, sin " · LIMINAL" al final (cuando ya nombra a LIMINAL). */
+  tituloSolo?: boolean;
 }
 
 const {
@@ -20,9 +22,10 @@ const {
   noindex = false,
   imagen = '/og/liminal.jpg',
   canonica,
+  tituloSolo = false,
 } = Astro.props;
 
-const fullTitle = title === 'LIMINAL' ? 'LIMINAL · Señales que importan.' : `${title} · LIMINAL`;
+const fullTitle = title === 'LIMINAL' ? 'LIMINAL · Señales que importan.' : tituloSolo ? title : `${title} · LIMINAL`;
 
 // URL canónica: siempre mundoliminal.com (sin www) y con barra final,
 // que es la forma en que Cloudflare Pages sirve cada página. Así Google
@@ -58,6 +61,7 @@ const imagenAbsoluta = new URL(imagen, Astro.site ?? 'https://mundoliminal.com')
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={imagenAbsoluta} />
     <meta name="theme-color" content="#E8EAE3" />
+    <slot name="head" />
   </head>
   <body>
     <SiteHeader />

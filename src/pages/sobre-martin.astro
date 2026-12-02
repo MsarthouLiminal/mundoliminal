@@ -1,11 +1,42 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+
+// Ficha para buscadores: le dice a Google que esta página, el LinkedIn y la
+// cuenta de X son la misma persona, y que LIMINAL es donde trabaja hoy.
+const ficha = {
+  '@context': 'https://schema.org',
+  '@type': 'ProfilePage',
+  url: 'https://mundoliminal.com/sobre-martin/',
+  mainEntity: {
+    '@type': 'Person',
+    '@id': 'https://mundoliminal.com/sobre-martin/#martin-sarthou',
+    name: 'Martín Sarthou',
+    alternateName: 'Martin Sarthou',
+    jobTitle: 'Director de LIMINAL',
+    description:
+      'Periodista uruguayo con tres décadas de cobertura internacional en prensa, televisión y digital. Director de LIMINAL, conferencista para empresas y docente en la Universidad de la Empresa (UDE).',
+    image: 'https://mundoliminal.com/images/martin-sarthou-sobre-wtc.jpg',
+    url: 'https://mundoliminal.com/sobre-martin/',
+    workLocation: { '@type': 'Place', name: 'Montevideo, Uruguay' },
+    worksFor: {
+      '@type': 'Organization',
+      name: 'LIMINAL',
+      url: 'https://mundoliminal.com/',
+      sameAs: ['https://mundoliminal.substack.com', 'https://open.spotify.com/show/5iy7NKRkKbcOZxLzld1nNX'],
+    },
+    affiliation: { '@type': 'CollegeOrUniversity', name: 'Universidad de la Empresa (UDE)' },
+    knowsAbout: ['Geopolítica', 'Tecnología', 'Economía', 'Periodismo internacional', 'Comunicación estratégica'],
+    sameAs: ['https://www.linkedin.com/in/martinsarthou/', 'https://x.com/msarthou', 'https://www.instagram.com/liminalsarthou/'],
+  },
+};
 ---
 
 <BaseLayout
-  title="Sobre Martín"
-  description="Martín Sarthou, periodista uruguayo con tres décadas de cobertura internacional en prensa, televisión y digital. Creador y conductor de LIMINAL."
+  title="Martín Sarthou: periodista y Director de LIMINAL"
+  tituloSolo
+  description="Martín Sarthou, periodista uruguayo y Director de LIMINAL. Treinta años de cobertura internacional; hoy da charlas para empresas y enseña en la UDE."
 >
+  <script slot="head" is:inline type="application/ld+json" set:html={JSON.stringify(ficha)} />
   <article class="about">
     <header class="about__opening">
       <h1>Martín Sarthou.</h1>
@@ -24,6 +55,21 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </figure>
 
       <div class="about__text">
+        <section class="bio-block bio-block--hoy">
+          <h2>Hoy.</h2>
+          <p>
+            Dirijo LIMINAL desde Montevideo. Cada lunes sale Señales, el monitor de
+            infraestructura de la IA, conflictos, minerales críticos y chokepoints.
+            En la semana, la columna en Substack, el video en YouTube y el podcast
+            en Spotify.
+          </p>
+          <p>
+            Doy charlas para empresas, cámaras y foros sobre geopolítica, tecnología
+            y economía. Y enseño Narrativa y Escritura Periodística y Análisis de
+            Audiencias y Comunidades en la Universidad de la Empresa (UDE).
+          </p>
+        </section>
+
         <section class="bio-block">
           <h2>Cobertura internacional.</h2>
           <p>
