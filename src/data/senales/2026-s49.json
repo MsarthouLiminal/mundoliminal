@@ -11,6 +11,33 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 15,
+          "titulo": "El cobre rebota 1,9% tras caer 15% en noviembre, peor mes en 15 años",
+          "lugar": "Londres / Santiago",
+          "lugarMapa": "Londres",
+          "lat": 51.51,
+          "lon": -0.13,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -33.45,
+            "lon": -70.67,
+            "nombre": "Santiago"
+          },
+          "fecha": "2026-12-01",
+          "hecho": "El martes 1, el cobre a tres meses subía 1,9% en la Bolsa de Metales de Londres, a USD 12.326,50 por tonelada, después de caer 15% en noviembre, su mayor baja mensual en 15 años, en un mes de ventas de acciones ligadas a la IA. Los inventarios de la bolsa llegaron a 352.275 toneladas, el nivel más alto desde junio, con existencias altas sobre todo en EE.UU., mientras la prima de Yangshan, indicador de la demanda de importación de China, subió 18%, a USD 400 por tonelada. En Chile, el cierre del 25 de noviembre (USD 5,31 por libra, según Cochilco) quedó por debajo de los USD 5,65 que Hacienda proyectó como promedio para 2027 (La Tercera).",
+          "lectura": "El cobre tuvo su peor mes en 15 años en el mismo noviembre en que se vendieron las acciones de la IA, y un rebote de 1,9% convive con depósitos en su nivel más alto desde junio. La cuenta queda abierta en Santiago, donde el metal de fines de noviembre ya cotizaba por debajo del promedio que Hacienda proyectó para 2027, mientras China paga 18% más de prima por traerlo.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Cobre",
+          "dato": "15% en noviembre",
+          "objetivo": "Precio en la LME",
+          "fuente": {
+            "nombre": "Reuters, vía Business Recorder",
+            "url": "https://www.brecorder.com/news/40451644/copper-bounces-after-worst-monthly-loss-in-15-years-as-dollar-softens"
+          },
+          "actualizado": "2026-12-02T07:24"
+        },
+        {
           "n": 9,
           "titulo": "Tailandia pide a Myanmar parar seis meses la minería en Shan",
           "lugar": "Tachileik, Myanmar / Bangkok",
@@ -61,7 +88,8 @@
           "fuente": {
             "nombre": "SMM (Shanghai Metals Market)",
             "url": "https://news.metal.com/newscontent/7LRXMPRVURGJO3WPKZ75BQBGVC4BG6UJIWQR7DQ-brazil-spodumene-falls-to-1105t-as-lithium-carbonate-slips-below-cost"
-          }
+          },
+          "rotada": "2026-12-02T07:24"
         },
         {
           "n": 2,
@@ -132,25 +160,25 @@
         },
         {
           "n": 11,
-          "titulo": "Ormuz: Irán dice que un tercer petrolero chocó con una mina",
+          "titulo": "Ormuz: Irán dice que cinco petroleros chocaron con minas el martes",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-11-29",
-          "hecho": "En la noche del domingo 29, la Armada de la Guardia Revolucionaria de Irán dijo que un tercer petrolero explotó y se incendió tras chocar con una mina a unos dos kilómetros de la isla Ghanam (Rudaw) y quedó abandonado en el sur del estrecho de Ormuz, sin dar nombre, bandera ni tripulación y sin confirmación independiente. El mismo domingo, el Comando Central de EE.UU. informó que atacó una embarcación no tripulada iraní que intentaba sembrar minas y que las rutas principales de tránsito siguen libres de minas. El centro de información marítima JMIC contó 109 cruces en las últimas 72 horas, contra un promedio de unos 138 por día en 2025.",
-          "lectura": "Por Ormuz pasaron en tres días menos barcos que en un día de 2025, y cada parte explica ese vacío a su manera: Teherán cuenta petroleros que chocan con minas en la ruta sur, y Washington dice que las rutas están limpias el mismo día en que informa haber atacado una embarcación que iba a minarlas. Para un armador las dos versiones describen el mismo riesgo, y la cuenta de JMIC muestra cuántos lo aceptan: 109 cruces en 72 horas.",
+          "fecha": "2026-12-01",
+          "hecho": "El martes 1, la Armada de la Guardia Revolucionaria de Irán dijo que tres petroleros chocaron con minas y sufrieron explosiones e incendios al intentar salir del estrecho de Ormuz por una ruta que Irán considera no autorizada, al norte de la península de Musandam, en Omán, sin identificar los buques ni sus banderas y sin confirmación independiente (Reuters); el miércoles 2 sumó otros dos que, según su versión, chocaron con minas el martes a la noche (Iran International). El mismo martes, el presidente de EE.UU., Donald Trump, dijo que su gobierno ya no busca un acuerdo con Irán, y el Brent cerró en USD 94,79 por barril, con una suba de USD 4,35 (4,81%).",
+          "lectura": "Teherán ya cuenta de a varios por día los petroleros que, según su versión, chocan con minas en la ruta que declaró no autorizada, sin identificar un solo barco. Al mercado le alcanzó con la versión: el mismo martes en que Trump dijo que ya no busca un acuerdo, el Brent subió USD 4,35, y esa prima se paga igual mientras las minas sigan sin confirmarse y sin desmentirse.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "109 cruces",
+          "dato": "USD 94,79",
           "objetivo": "Estrecho",
           "fuente": {
             "nombre": "CNBC",
-            "url": "https://cnbc.com/2026/11/30/us-iran-war-trump-hormuz-tanker-mine-irgc.html"
+            "url": "https://www.cnbc.com/2026/12/01/oil-mideast-disruptions-supply-wti-brent-hormuz.html"
           },
-          "actualizado": "2026-11-30T07:21"
+          "actualizado": "2026-12-02T07:24"
         },
         {
           "n": 3,
@@ -220,6 +248,28 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 14,
+          "titulo": "EE.UU. aprueba la ley que hace pagar su energía a los data centers",
+          "lugar": "Washington",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-01",
+          "hecho": "El martes 1, la Cámara de Representantes de EE.UU. aprobó por 249 votos contra 176 la Bipartisan American Affordability and Jobs Act (BAAJA), una reforma de permisos que el Senado había votado el 19 de noviembre (Fortune) y que pasa a la firma del presidente Donald Trump, que prometió promulgarla. La ley pone plazos legales a las revisiones ambientales, dificulta los juicios para frenar proyectos, facilita las líneas de transmisión que cruzan estados e incluye una disposición para obligar a los data centers a pagar sus costos de energía asociados. Los demócratas votaron divididos, y se oponen tribus nativas y grupos ambientalistas.",
+          "lectura": "La ley que acorta revisiones y juicios para tender líneas de transmisión trae adentro la factura: el data center paga los costos de energía que genera. Washington resolvió en un solo texto, con votos de los dos partidos, lo que venía trabando obras por los dos lados, el permiso que tarda años y la discusión sobre quién paga la electricidad que esas obras consumen.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Ley BAAJA",
+          "dato": "249 votos contra 176",
+          "objetivo": "Ley de permisos",
+          "fuente": {
+            "nombre": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+          },
+          "actualizado": "2026-12-02T07:24"
+        },
+        {
           "n": 12,
           "titulo": "Nvidia exigirá rastrear la ubicación de sus chips fuera de EE.UU.",
           "lugar": "Santa Clara, EE.UU. / Washington",
@@ -266,7 +316,8 @@
             "nombre": "The Next Web",
             "url": "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
           },
-          "actualizado": "2026-11-30T07:21"
+          "actualizado": "2026-11-30T07:21",
+          "rotada": "2026-12-02T07:24"
         },
         {
           "n": 5,
@@ -369,7 +420,7 @@
         },
         {
           "n": 8,
-          "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
+          "titulo": "Ucrania: Rusia ataca Kiev a plena luz, con cinco muertos y sin mesa",
           "lugar": "Ucrania / Rusia",
           "lugarMapa": "Kiev",
           "lat": 50.45,
@@ -380,17 +431,28 @@
             "lon": 37.62,
             "nombre": "Moscú"
           },
-          "fecha": "2026-11-29",
-          "hecho": "En la noche del sábado 28 al domingo 29, el Ministerio de Defensa de Rusia dijo que derribó 1.017 drones ucranianos sobre 19 regiones rusas y Crimea, después de 1.246 la noche anterior, sin decir cuántos se lanzaron ni cuántos llegaron a destino; la fuerza aérea de Ucrania informó que Rusia lanzó 140 drones, de los que 101 fueron derribados o neutralizados, y los ataques rusos mataron al menos a tres personas. Las negociaciones con mediación de EE.UU. siguen sin fecha: el miércoles 25, el presidente Volodímir Zelenski dijo que espera que Washington fije la próxima ronda, que debería ser a cuatro, con Europa (Anadolu).",
-          "lectura": "Según las cifras de cada parte, en la noche del domingo cruzaron el cielo ruso más de siete drones por cada uno que entró al ucraniano: 1.017 derribados según Moscú, 140 lanzados según Kiev. La guerra de desgaste se libra en el cielo de los dos países, y con la mesa de EE.UU. sin fecha, cada noche de mil drones funciona como una carta que alguien piensa cobrar cuando por fin se siente a negociar.",
+          "fecha": "2026-12-01",
+          "hecho": "El martes 1, a plena luz del día, un ataque combinado ruso mató a cinco personas y dejó 58 heridos en Kiev, y dañó un hospital municipal y un edificio universitario en el distrito de Obolon; el presidente Volodímir Zelenski dio como cifras preliminares 4 misiles balísticos, 36 de crucero y cerca de 100 drones en todo el país. Esa mañana, tras ataques anteriores, había consumidores sin electricidad en nueve regiones y cortes de emergencia en las de Kiev y Chernígov, según el operador Ukrenergo (Ukrinform). El mismo martes, los enviados de EE.UU. Steve Witkoff y Jared Kushner informaron a puertas cerradas a la Comisión de Relaciones Exteriores del Senado, y la próxima ronda de negociación sigue sin fecha (LB.ua).",
+          "lectura": "Rusia eligió la luz del día para pegarle a Kiev con misiles balísticos y de crucero, en una región que esa mañana ya tenía cortes de emergencia, mientras en Washington los enviados de Trump le explicaban al Senado una negociación que no tiene fecha. Con la mesa sin convocar, el calendario lo ponen los ataques, y cada uno deja a Kiev con menos luz y a Moscú con menos apuro por sentarse.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ucrania",
-          "dato": "1.017 drones",
+          "dato": "58 heridos",
           "objetivo": "Frente aéreo",
           "fuente": {
-            "nombre": "AP, vía WSB Radio",
-            "url": "https://www.wsbradio.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/"
+            "nombre": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/91714"
+          },
+          "actualizado": "2026-12-02T07:24",
+          "anterior": {
+            "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
+            "fecha": "2026-11-29",
+            "hecho": "En la noche del sábado 28 al domingo 29, el Ministerio de Defensa de Rusia dijo que derribó 1.017 drones ucranianos sobre 19 regiones rusas y Crimea, después de 1.246 la noche anterior, sin decir cuántos se lanzaron ni cuántos llegaron a destino; la fuerza aérea de Ucrania informó que Rusia lanzó 140 drones, de los que 101 fueron derribados o neutralizados, y los ataques rusos mataron al menos a tres personas. Las negociaciones con mediación de EE.UU. siguen sin fecha: el miércoles 25, el presidente Volodímir Zelenski dijo que espera que Washington fije la próxima ronda, que debería ser a cuatro, con Europa (Anadolu).",
+            "lectura": "Según las cifras de cada parte, en la noche del domingo cruzaron el cielo ruso más de siete drones por cada uno que entró al ucraniano: 1.017 derribados según Moscú, 140 lanzados según Kiev. La guerra de desgaste se libra en el cielo de los dos países, y con la mesa de EE.UU. sin fecha, cada noche de mil drones funciona como una carta que alguien piensa cobrar cuando por fin se siente a negociar.",
+            "fuente": {
+              "nombre": "AP, vía WSB Radio",
+              "url": "https://www.wsbradio.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/"
+            }
           }
         }
       ],
