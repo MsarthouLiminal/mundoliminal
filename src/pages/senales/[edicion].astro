@@ -16,6 +16,7 @@ const archivada = edicion.id !== edicionVigente().id;
 ---
 
 <BaseLayout
+  canonica={archivada ? undefined : '/senales/'}
   title={`Señales, semana ${edicion.semana}`}
   description={`Monitor Señales de LIMINAL, ${semanaDel(edicion.fechaEdicion).toLowerCase()}: ${contarSenales(edicion)} señales en infraestructura de la IA, conflictos, minerales críticos y chokepoints, con fuente y fecha.`}
 >

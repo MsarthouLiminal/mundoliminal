@@ -10,6 +10,8 @@ interface Props {
   noindex?: boolean;
   /** Imagen para compartir (1200x630). Por defecto, la de LIMINAL. */
   imagen?: string;
+  /** Ruta canónica cuando la página repite otra (por ejemplo, la edición vigente de Señales apunta a /senales/). */
+  canonica?: string;
 }
 
 const {
@@ -17,6 +19,7 @@ const {
   description = 'Monitor semanal de infraestructura de la IA, conflictos, minerales críticos y chokepoints, con fuente y fecha. Análisis de Martín Sarthou desde Montevideo.',
   noindex = false,
   imagen = '/og/liminal.jpg',
+  canonica,
 } = Astro.props;
 
 const fullTitle = title === 'LIMINAL' ? 'LIMINAL · Señales que importan.' : `${title} · LIMINAL`;
@@ -24,9 +27,8 @@ const fullTitle = title === 'LIMINAL' ? 'LIMINAL · Señales que importan.' : `$
 // URL canónica: siempre mundoliminal.com (sin www) y con barra final,
 // que es la forma en que Cloudflare Pages sirve cada página. Así Google
 // deja de tratar www/sin www y con/sin barra como páginas duplicadas.
-const ruta = Astro.url.pathname === '/' || Astro.url.pathname.endsWith('/')
-  ? Astro.url.pathname
-  : `${Astro.url.pathname}/`;
+const propia = canonica ?? Astro.url.pathname;
+const ruta = propia === '/' || propia.endsWith('/') ? propia : `${propia}/`;
 const canonical = new URL(ruta, Astro.site ?? 'https://mundoliminal.com').href;
 const imagenAbsoluta = new URL(imagen, Astro.site ?? 'https://mundoliminal.com').href;
 ---
