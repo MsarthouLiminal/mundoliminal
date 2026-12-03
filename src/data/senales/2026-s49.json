@@ -294,7 +294,7 @@
         },
         {
           "n": 12,
-          "titulo": "Nvidia no verificó el destino de sus H200 en China, según Meeks",
+          "titulo": "El Senado habilita citar a Lutnick tras la audiencia a Nvidia",
           "lugar": "Santa Clara, EE.UU. / Washington",
           "lugarMapa": "Santa Clara",
           "lat": 37.35,
@@ -305,19 +305,19 @@
             "lon": -77.04,
             "nombre": "Washington"
           },
-          "fecha": "2026-12-02",
-          "hecho": "El miércoles 2, dos días después de que Nvidia anunciara que exigirá rastrear la ubicación de sus chips fuera de EE.UU., el representante Gregory Meeks, principal demócrata de la Comisión de Asuntos Exteriores de la Cámara, dijo en un comunicado que el abogado general de la empresa, Tim Teter, declaró en una entrevista transcripta que no le constaba que Nvidia hubiera verificado después del envío ninguno de los chips H200 mandados a China, y que el presidente Donald Trump negoció en persona con Jensen Huang, director ejecutivo de Nvidia, una parte de esas ventas para el gobierno, resuelta después con un arancel de 25%; no hay transcripción pública. El Departamento de Justicia envió citaciones a Nvidia, como testigo y no como investigada, por presuntas violaciones de los controles de exportación de Megaspeed, con sede en Singapur, y de Super Micro, y la empresa respondió que coopera con todos los pedidos de información del gobierno (NBC News). Huang declara este jueves 3, en público, ante la Comisión Bancaria del Senado.",
-          "lectura": "La empresa que el lunes prometió rastrear cada chip fuera de EE.UU. llega al Senado con su propio abogado admitiendo, según Meeks, que no le consta ninguna verificación de los H200 que ya viajaron a China. Si la versión del demócrata se sostiene, el control posterior al envío empezó después de los envíos, y el 25% que cobra el gobierno sobre esas ventas deja a Washington como regulador y como socio de la misma operación.",
+          "fecha": "2026-12-03",
+          "hecho": "El jueves 3, al cierre de una audiencia de casi cuatro horas, la Comisión Bancaria del Senado de EE.UU. autorizó por voto a viva voz y sin oposición a su presidente, Tim Scott, a emitir una citación obligatoria contra el secretario de Comercio, Howard Lutnick, si no se presenta a la audiencia pública del 17 de diciembre (CNBC); la moción fue del republicano Thom Tillis, y Lutnick escribió ese día en X que estará. Bajo juramento, Jensen Huang, director ejecutivo de Nvidia, dijo: “Lamentablemente, creo que hay computadoras con nuestros chips que se están contrabandeando”, sostuvo que no cree que Megaspeed, la empresa de Singapur por la que el Departamento de Justicia envió citaciones a Nvidia, haya desviado chips a China, y admitió que no les informó a funcionarios de EE.UU. ni al directorio de su relación de más de un año con una ejecutiva de esa empresa (NBC News). Scott le exigió por carta a Nvidia preservar sus registros desde enero de 2023 (CNBC), y la víspera el representante Gregory Meeks había dicho que el abogado general de la empresa, Tim Teter, declaró que no le constaba ninguna verificación posterior al envío de los chips H200 mandados a China.",
+          "lectura": "La audiencia convocada para interrogar a Nvidia terminó con la mira en el gabinete: una moción republicana, aprobada sin oposición, deja lista la citación para el secretario de Comercio si falta el 17. Huang admitió bajo juramento que sus chips se contrabandean y a la vez defendió a Megaspeed, la empresa por la que la Justicia ya citó a Nvidia, y esa defensa llega con un dato que su directorio no conocía.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Nvidia",
-          "dato": "arancel de 25%",
+          "dato": "17 de diciembre",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "Comisión de Asuntos Exteriores de la Cámara (bancada demócrata), comunicado de Gregory Meeks",
-            "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/"
+            "nombre": "CBS News",
+            "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
           },
-          "actualizado": "2026-12-03T08:56"
+          "actualizado": "2026-12-03T19:17"
         },
         {
           "n": 10,
