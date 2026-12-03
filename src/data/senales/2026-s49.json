@@ -11,6 +11,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 16,
+          "titulo": "BHP y Lundin aprueban USD 8.700 millones para el cobre de Vicuña",
+          "lugar": "San Juan, Argentina",
+          "lugarMapa": "Josemaría, San Juan",
+          "lat": -28.43,
+          "lon": -69.55,
+          "etiqueta": "izq",
+          "fecha": "2026-12-02",
+          "hecho": "El miércoles 2, Lundin Mining y BHP anunciaron que aprobaron la decisión final de inversión de la primera etapa de Vicuña, el proyecto de cobre, oro y plata que comparten por mitades en San Juan, sobre la frontera con Chile: USD 8.700 millones para una mina en el yacimiento Josemaría y una planta de 175.000 toneladas diarias, con primera producción prevista para el segundo semestre de 2030 y unas 200.000 toneladas de cobre por año. El monto supera en USD 1.600 millones, cerca de 23%, la estimación preliminar de febrero, y BHP lo atribuye a la inflación, a más ingeniería y al aumento de los costos de capital en la Argentina; Lundin Mining advierte en su comunicado que la etapa no tiene reservas minerales definidas y que la decisión no se apoya en un estudio de factibilidad. Las etapas 2 y 3, que suman el yacimiento Filo del Sol, siguen sujetas a estudios, permisos y aprobaciones aparte.",
+          "lectura": "BHP y Lundin comprometen USD 8.700 millones en la cordillera de San Juan sin reservas definidas ni estudio de factibilidad, y la advertencia la firma una de las dos dueñas en el comunicado que anuncia la obra. El presupuesto ya subió 23% antes de empezar a construir, con los costos argentinos entre las causas, y el primer cobre recién sale en 2030: hasta esa fecha Vicuña es puro gasto, y las etapas que suman Filo del Sol todavía esperan permisos.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Cobre Vicuña",
+          "dato": "USD 8.700 millones",
+          "objetivo": "Proyecto de cobre",
+          "fuente": {
+            "nombre": "BHP, comunicado presentado ante la SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/0000811809/000119312526485855/d191362d6k.htm"
+          },
+          "actualizado": "2026-12-03T13:12"
+        },
+        {
           "n": 15,
           "titulo": "El cobre rebota 1,9% tras caer 15% en noviembre, peor mes en 15 años",
           "lugar": "Londres / Santiago",
@@ -62,7 +84,8 @@
             "nombre": "The Standard (Tailandia)",
             "url": "https://thestandard.co/thailand-myanmar-mine-toxic-talks"
           },
-          "actualizado": "2026-11-30T07:21"
+          "actualizado": "2026-11-30T07:21",
+          "rotada": "2026-12-03T13:12"
         },
         {
           "n": 1,
