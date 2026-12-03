@@ -271,7 +271,7 @@
         },
         {
           "n": 12,
-          "titulo": "Nvidia exigirá rastrear la ubicación de sus chips fuera de EE.UU.",
+          "titulo": "Nvidia no verificó el destino de sus H200 en China, según Meeks",
           "lugar": "Santa Clara, EE.UU. / Washington",
           "lugarMapa": "Santa Clara",
           "lat": 37.35,
@@ -282,19 +282,19 @@
             "lon": -77.04,
             "nombre": "Washington"
           },
-          "fecha": "2026-11-30",
-          "hecho": "El lunes 30, Nvidia anunció que exigirá a los proveedores de nube de IA de fuera de EE.UU. usar Fleet Intelligence, una herramienta que verifica la identidad y la ubicación de sus chips para las auditorías del Departamento de Comercio y que, según la empresa, ya corre en más de 100.000 procesadores gráficos de data centers (CNBC). También dijo que aplica en todo el mundo las nuevas reglas de acceso remoto de Comercio, anunciadas el 16 de noviembre, y creó el cargo de director de cumplimiento. El anuncio salió un día antes de que Jensen Huang, su director ejecutivo, declare a puertas cerradas ante dos comisiones de la Cámara de Representantes; el jueves 3 va en público a la Comisión Bancaria del Senado.",
-          "lectura": "El control de exportaciones que Washington escribe en una regla, Nvidia lo convierte en condición de venta: quien ofrezca cómputo fuera de EE.UU. tendrá que dejar que el fabricante verifique dónde está cada chip. El anuncio salió la víspera de que Huang declare ante la Cámara, y deja a los data centers de terceros países con dos ventanillas para el mismo permiso, la del Departamento de Comercio y la de su proveedor.",
+          "fecha": "2026-12-02",
+          "hecho": "El miércoles 2, dos días después de que Nvidia anunciara que exigirá rastrear la ubicación de sus chips fuera de EE.UU., el representante Gregory Meeks, principal demócrata de la Comisión de Asuntos Exteriores de la Cámara, dijo en un comunicado que el abogado general de la empresa, Tim Teter, declaró en una entrevista transcripta que no le constaba que Nvidia hubiera verificado después del envío ninguno de los chips H200 mandados a China, y que el presidente Donald Trump negoció en persona con Jensen Huang, director ejecutivo de Nvidia, una parte de esas ventas para el gobierno, resuelta después con un arancel de 25%; no hay transcripción pública. El Departamento de Justicia envió citaciones a Nvidia, como testigo y no como investigada, por presuntas violaciones de los controles de exportación de Megaspeed, con sede en Singapur, y de Super Micro, y la empresa respondió que coopera con todos los pedidos de información del gobierno (NBC News). Huang declara este jueves 3, en público, ante la Comisión Bancaria del Senado.",
+          "lectura": "La empresa que el lunes prometió rastrear cada chip fuera de EE.UU. llega al Senado con su propio abogado admitiendo, según Meeks, que no le consta ninguna verificación de los H200 que ya viajaron a China. Si la versión del demócrata se sostiene, el control posterior al envío empezó después de los envíos, y el 25% que cobra el gobierno sobre esas ventas deja a Washington como regulador y como socio de la misma operación.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Nvidia",
-          "dato": "100.000 procesadores gráficos",
+          "dato": "arancel de 25%",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "ABC News",
-            "url": "https://abcnews.com/Business/nvidia-announces-new-measures-national-security-export-control/story?id=138534267"
+            "nombre": "Comisión de Asuntos Exteriores de la Cámara (bancada demócrata), comunicado de Gregory Meeks",
+            "url": "https://democrats-foreignaffairs.house.gov/2026/12/meeks-issues-statement-following-transcribed-interview-with-nvidia-general-counsel-tim-teter/"
           },
-          "actualizado": "2026-12-01T07:15"
+          "actualizado": "2026-12-03T08:56"
         },
         {
           "n": 10,
@@ -420,7 +420,7 @@
         },
         {
           "n": 8,
-          "titulo": "Ucrania: Rusia ataca Kiev a plena luz, con cinco muertos y sin mesa",
+          "titulo": "Ucrania: Rusia ataca Kiev de día por tercera jornada seguida",
           "lugar": "Ucrania / Rusia",
           "lugarMapa": "Kiev",
           "lat": 50.45,
@@ -431,19 +431,19 @@
             "lon": 37.62,
             "nombre": "Moscú"
           },
-          "fecha": "2026-12-01",
-          "hecho": "El martes 1, a plena luz del día, un ataque combinado ruso mató a cinco personas y dejó 58 heridos en Kiev, y dañó un hospital municipal y un edificio universitario en el distrito de Obolon; el presidente Volodímir Zelenski dio como cifras preliminares 4 misiles balísticos, 36 de crucero y cerca de 100 drones en todo el país. Esa mañana, tras ataques anteriores, había consumidores sin electricidad en nueve regiones y cortes de emergencia en las de Kiev y Chernígov, según el operador Ukrenergo (Ukrinform). El mismo martes, los enviados de EE.UU. Steve Witkoff y Jared Kushner informaron a puertas cerradas a la Comisión de Relaciones Exteriores del Senado, y la próxima ronda de negociación sigue sin fecha (LB.ua).",
-          "lectura": "Rusia eligió la luz del día para pegarle a Kiev con misiles balísticos y de crucero, en una región que esa mañana ya tenía cortes de emergencia, mientras en Washington los enviados de Trump le explicaban al Senado una negociación que no tiene fecha. Con la mesa sin convocar, el calendario lo ponen los ataques, y cada uno deja a Kiev con menos luz y a Moscú con menos apuro por sentarse.",
+          "fecha": "2026-12-03",
+          "hecho": "El jueves 3, cerca de las 8:50 de Kiev, un ataque ruso alcanzó un centro comercial ubicado sobre la estación de metro Heroiv Dnipra, en el distrito de Obolon, y mató al menos a cuatro personas e hirió a 26, según el alcalde Vitali Klitschko; no había alerta aérea activa, según periodistas del Kyiv Independent en la zona. Fue el tercer día seguido de ataques diurnos sobre la capital, después de dos jornadas que dejaron al menos 15 muertos y más de 120 heridos, y el miércoles 2 un misil mató al menos a seis personas e hirió a 13 en la estación de ómnibus de Járkov, según el primer ministro Serhii Koretskyi. Ese mismo miércoles, 38 legisladores de EE.UU. de los dos partidos le pidieron por carta al presidente Donald Trump apartar a su enviado Steve Witkoff de la negociación y reemplazarlo por un diplomático confirmado.",
+          "lectura": "Tres días seguidos a plena luz, y el tercero sin alerta aérea sobre un centro comercial montado encima de una estación de metro: Moscú ya pega en Kiev a la hora en que la ciudad está en la calle. En Washington la discusión es otra, con 38 legisladores de los dos partidos que piden cambiar al negociador, y una mesa que todavía debate quién se sienta le deja a Rusia el calendario entero.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ucrania",
-          "dato": "58 heridos",
+          "dato": "más de 120 heridos",
           "objetivo": "Frente aéreo",
           "fuente": {
-            "nombre": "Kyiv Post",
-            "url": "https://www.kyivpost.com/post/91714"
+            "nombre": "Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
           },
-          "actualizado": "2026-12-02T07:24",
+          "actualizado": "2026-12-03T08:56",
           "anterior": {
             "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
             "fecha": "2026-11-29",
