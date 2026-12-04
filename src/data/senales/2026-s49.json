@@ -34,7 +34,7 @@
         },
         {
           "n": 15,
-          "titulo": "El cobre cae 3% en Londres y borra el rebote de la semana",
+          "titulo": "El cobre toca su mínimo en una semana y recorta la caída a 1,8%",
           "lugar": "Londres / Santiago",
           "lugarMapa": "Londres",
           "lat": 51.51,
@@ -46,18 +46,18 @@
             "nombre": "Santiago"
           },
           "fecha": "2026-12-04",
-          "hecho": "El viernes 4, a las 07:00 GMT, el cobre a tres meses caía 3,01% en la Bolsa de Metales de Londres, a USD 12.050 por tonelada, con lo que borraba las subas de los primeros días de la semana y se encaminaba a una baja semanal de 1,6%; en Shanghái, el contrato más negociado bajó 2,73%, a 91.540 yuanes por tonelada. La caída acompañó nuevas dudas sobre la recuperación de las acciones tecnológicas, que golpearon a las ligadas a la IA, y un dólar más fuerte; el estaño perdía 5,88% en Londres. El metal venía de rebotar 1,9% el martes 1, a USD 12.326,50, después de caer 15% en noviembre, su mayor baja mensual en 15 años.",
+          "hecho": "El viernes 4, el cobre a tres meses llegó a caer 3,3% en la Bolsa de Metales de Londres, a USD 12.015 por tonelada, su nivel más bajo desde el 27 de noviembre, y a las 10:30 GMT recortaba la baja a 1,8%, en USD 12.201, con lo que se encaminaba a una caída semanal de 0,4% que borra las subas de los primeros días de la semana. La baja acompañó nuevas dudas sobre las acciones ligadas a la IA, que el cobre viene siguiendo de cerca, y un dólar en su máximo de 21 meses; el estaño perdía 3,4%, a USD 41.010, después de caer más de 6% en la rueda. Las existencias de cobre en la Bolsa de Futuros de Shanghái bajaron 15,4% en la semana, a 30.003 toneladas, y el metal venía de rebotar 1,9% el martes 1 después de caer 15% en noviembre, su mayor baja mensual en 15 años.",
           "lectura": "El rebote del martes duró tres ruedas: bastó que volvieran las dudas sobre las acciones ligadas a la IA para que el cobre devolviera en una mañana lo ganado en la semana. Después de su peor mes en 15 años, el metal se mueve al compás de las tecnológicas más que de las fundiciones, y mientras esa correa siga tensa el precio se decide en una pantalla donde no se negocia una sola tonelada.",
           "tendencia": "afloja",
           "intensidad": 2,
           "corto": "Cobre",
-          "dato": "3,01%",
+          "dato": "USD 12.015",
           "objetivo": "Precio en la LME",
           "fuente": {
-            "nombre": "Rallies",
-            "url": "https://rallies.ai/news/copper-falls-erases-weeks-gains-as-ai-fears-return-3730258f35cbd676"
+            "nombre": "Reuters, vía Business Recorder",
+            "url": "https://www.brecorder.com/news/40452100/copper-falls-to-one-week-low-as-ai-fears-return"
           },
-          "actualizado": "2026-12-04T07:18"
+          "actualizado": "2026-12-04T13:13"
         },
         {
           "n": 9,
@@ -161,30 +161,29 @@
       "senales": [
         {
           "n": 17,
-          "titulo": "Mercosur: sin acuerdo para repartir las cuotas de exportación a la UE",
-          "lugar": "Montevideo / Bruselas",
+          "titulo": "Mercosur: Lula anuncia que Brasil negociará solo con terceros países",
+          "lugar": "Montevideo / Brasilia",
           "lugarMapa": "Montevideo",
           "lat": -34.9,
           "lon": -56.16,
           "etiqueta": "der",
           "arco": {
-            "lat": 50.85,
-            "lon": 4.35,
-            "nombre": "Bruselas"
+            "lat": -15.79,
+            "lon": -47.88,
+            "nombre": "Brasilia"
           },
-          "fecha": "2026-12-03",
-          "hecho": "El jueves 3, tras la primera reunión ministerial del acuerdo interino de comercio entre el Mercosur y la Unión Europea, en Montevideo, el canciller de Uruguay, Mario Lubetkin, dijo junto al comisario europeo de Comercio, Maroš Šefčovič: “No hemos llegado a un acuerdo” sobre el reparto de las cuotas de exportación. Paraguay pide repartir los cupos en partes iguales de 25% y la Argentina, Brasil y Uruguay prefieren una distribución proporcional a la capacidad productiva y a los antecedentes de exportación; mientras tanto, el acceso al mercado europeo funciona sobre todo con un mecanismo que beneficia al “primero que llega con sus productos”. Según Šefčovič, las exportaciones del Mercosur a la UE subieron 27% desde el 1 de mayo, cuando empezó a regir el acuerdo (La Nación, Paraguay), y Lubetkin dejó el tema para la presidencia argentina del bloque, que asume este viernes 4.",
-          "lectura": "El acuerdo con Europa lleva siete meses rigiendo y las ventas del bloque subieron 27%, pero los cuatro socios todavía no resolvieron cómo se reparte lo que firmaron, y mientras discuten gana el que llega primero. Cada mes sin reparto consolida a los que ya exportan y encarece el 25% parejo que pide Paraguay, y el expediente pasa ahora a la Argentina, uno de los tres socios que prefieren el reparto proporcional.",
-          "tendencia": "estable",
-          "intensidad": 2,
-          "corto": "Cuotas UE",
-          "dato": "27% desde el 1 de mayo",
-          "objetivo": "Cuotas de exportación",
+          "fecha": "2026-12-04",
+          "hecho": "El viernes 4, en la cumbre de presidentes del Mercosur en Montevideo, el presidente de Brasil, Luiz Inácio Lula da Silva, dijo: “Hemos decidido continuar solos con las negociaciones con terceros países”, nombró a Canadá, Japón, Vietnam y Corea del Sur (texto del discurso, Brasil 247) y sostuvo que los acuerdos individuales con Estados Unidos “violan la letra y el espíritu del Mercosur”. Advirtió que, si los socios avanzan con tratativas unilaterales, Brasil propondrá revisar las normas de origen del bloque, aumentará el control aduanero en sus fronteras y evaluará si las líneas arancelarias de esos acuerdos siguen en el Arancel Externo Común. Antes había hablado Javier Milei, cuyo país asume ese día la presidencia del bloque: dijo que la Argentina “no acepta de ninguna manera” que un socio tenga “la facultad de vetar los acuerdos que nuestro país decida negociar”, y el reparto de las cuotas de exportación a la Unión Europea, sin acuerdo en la reunión ministerial del jueves 3, sigue pendiente según el presidente Yamandú Orsi (Subrayado).",
+          "lectura": "Lula llegó a Montevideo a reprocharles a sus socios los acuerdos por fuera del bloque y terminó anunciando que Brasil hará lo mismo, con cuatro países ya nombrados. Milei recibe la presidencia de un Mercosur donde ni la Argentina ni Brasil sostienen ya la negociación conjunta, y lo que queda por discutir es el precio, que Brasil dejó anotado: normas de origen, aduana y arancel común.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Mercosur",
+          "objetivo": "Negociación conjunta",
           "fuente": {
-            "nombre": "AFP, vía Unitel",
-            "url": "https://unitel.bo/noticias/agencias/mercosur-aun-sin-acuerdo-sobre-cuotas-de-exportacion-a-la-ue-afirma-canciller-de-uruguay-FN25281620"
+            "nombre": "La Nación (Argentina)",
+            "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/"
           },
-          "actualizado": "2026-12-04T07:18"
+          "actualizado": "2026-12-04T13:13"
         },
         {
           "n": 13,
@@ -495,30 +494,30 @@
         },
         {
           "n": 8,
-          "titulo": "Ucrania: Rusia ataca Kiev de día por tercera jornada seguida",
-          "lugar": "Ucrania / Rusia",
+          "titulo": "Berlín convoca al embajador ruso tras el daño a su embajada en Kiev",
+          "lugar": "Kiev / Berlín",
           "lugarMapa": "Kiev",
           "lat": 50.45,
           "lon": 30.52,
           "etiqueta": "der",
           "arco": {
-            "lat": 55.75,
-            "lon": 37.62,
-            "nombre": "Moscú"
+            "lat": 52.52,
+            "lon": 13.4,
+            "nombre": "Berlín"
           },
           "fecha": "2026-12-03",
-          "hecho": "El jueves 3, cerca de las 8:50 de Kiev, un ataque ruso alcanzó un centro comercial ubicado sobre la estación de metro Heroiv Dnipra, en el distrito de Obolon, y mató al menos a cuatro personas e hirió a 26, según el alcalde Vitali Klitschko; no había alerta aérea activa, según periodistas del Kyiv Independent en la zona. Fue el tercer día seguido de ataques diurnos sobre la capital, después de dos jornadas que dejaron al menos 15 muertos y más de 120 heridos, y el miércoles 2 un misil mató al menos a seis personas e hirió a 13 en la estación de ómnibus de Járkov, según el primer ministro Serhii Koretskyi. Ese mismo miércoles, 38 legisladores de EE.UU. de los dos partidos le pidieron por carta al presidente Donald Trump apartar a su enviado Steve Witkoff de la negociación y reemplazarlo por un diplomático confirmado.",
-          "lectura": "Tres días seguidos a plena luz, y el tercero sin alerta aérea sobre un centro comercial montado encima de una estación de metro: Moscú ya pega en Kiev a la hora en que la ciudad está en la calle. En Washington la discusión es otra, con 38 legisladores de los dos partidos que piden cambiar al negociador, y una mesa que todavía debate quién se sienta le deja a Rusia el calendario entero.",
+          "hecho": "El jueves 3, Alemania convocó al embajador ruso, Serguéi Necháyev, y anunció el envío a Ucrania de más misiles antiaéreos IRIS-T SLM, sin precisar cantidad, después de que el miércoles 2 un dron dañara su embajada en Kiev durante un ataque ruso, sin heridos entre el personal; el ministro de Defensa, Boris Pistorius, le habló en ruso a Vladímir Putin: “Eso fue peligroso, eso fue provocador y eso es inaceptable”. No está establecido que el blanco fuera la embajada: Pistorius habló de un “potencial de escalada significativo” haya sido o no deliberado, y la embajada rusa en Berlín sostuvo que no hay pruebas de que el daño lo causara un dron ruso y no la defensa aérea ucraniana. Ese jueves, tercer día seguido de ataques diurnos sobre Kiev, los bombardeos rusos dejaron al menos ocho muertos en Ucrania, cuatro de ellos en un centro comercial de la capital, y Rusia convocó a los embajadores del Reino Unido y de Francia por la supuesta transcripción de una llamada que Londres y París califican de falsa (AFP).",
+          "lectura": "Berlín no sabe si el dron buscaba su embajada y eligió responder como si la respuesta no dependiera de eso: convocó al embajador, sacó misiles para Ucrania y puso a su ministro de Defensa a hablarle a Putin en ruso. Moscú contesta pidiendo pruebas y convocando a su vez a los embajadores británico y francés, y mientras las cancillerías se citan unas a otras Kiev suma su tercer día seguido de bombardeos a plena luz.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ucrania",
-          "dato": "más de 120 heridos",
-          "objetivo": "Frente aéreo",
+          "dato": "al menos ocho muertos",
+          "objetivo": "Embajada alemana",
           "fuente": {
-            "nombre": "Kyiv Independent",
-            "url": "https://kyivindependent.com/russia-strikes-shopping-center-in-kyiv-at-least-4-dead-12-injured/"
+            "nombre": "Euronews",
+            "url": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
           },
-          "actualizado": "2026-12-03T08:56",
+          "actualizado": "2026-12-04T13:13",
           "anterior": {
             "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
             "fecha": "2026-11-29",
