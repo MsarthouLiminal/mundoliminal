@@ -34,7 +34,7 @@
         },
         {
           "n": 15,
-          "titulo": "El cobre rebota 1,9% tras caer 15% en noviembre, peor mes en 15 años",
+          "titulo": "El cobre cae 3% en Londres y borra el rebote de la semana",
           "lugar": "Londres / Santiago",
           "lugarMapa": "Londres",
           "lat": 51.51,
@@ -45,19 +45,19 @@
             "lon": -70.67,
             "nombre": "Santiago"
           },
-          "fecha": "2026-12-01",
-          "hecho": "El martes 1, el cobre a tres meses subía 1,9% en la Bolsa de Metales de Londres, a USD 12.326,50 por tonelada, después de caer 15% en noviembre, su mayor baja mensual en 15 años, en un mes de ventas de acciones ligadas a la IA. Los inventarios de la bolsa llegaron a 352.275 toneladas, el nivel más alto desde junio, con existencias altas sobre todo en EE.UU., mientras la prima de Yangshan, indicador de la demanda de importación de China, subió 18%, a USD 400 por tonelada. En Chile, el cierre del 25 de noviembre (USD 5,31 por libra, según Cochilco) quedó por debajo de los USD 5,65 que Hacienda proyectó como promedio para 2027 (La Tercera).",
-          "lectura": "El cobre tuvo su peor mes en 15 años en el mismo noviembre en que se vendieron las acciones de la IA, y un rebote de 1,9% convive con depósitos en su nivel más alto desde junio. La cuenta queda abierta en Santiago, donde el metal de fines de noviembre ya cotizaba por debajo del promedio que Hacienda proyectó para 2027, mientras China paga 18% más de prima por traerlo.",
+          "fecha": "2026-12-04",
+          "hecho": "El viernes 4, a las 07:00 GMT, el cobre a tres meses caía 3,01% en la Bolsa de Metales de Londres, a USD 12.050 por tonelada, con lo que borraba las subas de los primeros días de la semana y se encaminaba a una baja semanal de 1,6%; en Shanghái, el contrato más negociado bajó 2,73%, a 91.540 yuanes por tonelada. La caída acompañó nuevas dudas sobre la recuperación de las acciones tecnológicas, que golpearon a las ligadas a la IA, y un dólar más fuerte; el estaño perdía 5,88% en Londres. El metal venía de rebotar 1,9% el martes 1, a USD 12.326,50, después de caer 15% en noviembre, su mayor baja mensual en 15 años.",
+          "lectura": "El rebote del martes duró tres ruedas: bastó que volvieran las dudas sobre las acciones ligadas a la IA para que el cobre devolviera en una mañana lo ganado en la semana. Después de su peor mes en 15 años, el metal se mueve al compás de las tecnológicas más que de las fundiciones, y mientras esa correa siga tensa el precio se decide en una pantalla donde no se negocia una sola tonelada.",
           "tendencia": "afloja",
           "intensidad": 2,
           "corto": "Cobre",
-          "dato": "15% en noviembre",
+          "dato": "3,01%",
           "objetivo": "Precio en la LME",
           "fuente": {
-            "nombre": "Reuters, vía Business Recorder",
-            "url": "https://www.brecorder.com/news/40451644/copper-bounces-after-worst-monthly-loss-in-15-years-as-dollar-softens"
+            "nombre": "Rallies",
+            "url": "https://rallies.ai/news/copper-falls-erases-weeks-gains-as-ai-fears-return-3730258f35cbd676"
           },
-          "actualizado": "2026-12-02T07:24"
+          "actualizado": "2026-12-04T07:18"
         },
         {
           "n": 9,
@@ -160,6 +160,33 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 17,
+          "titulo": "Mercosur: sin acuerdo para repartir las cuotas de exportación a la UE",
+          "lugar": "Montevideo / Bruselas",
+          "lugarMapa": "Montevideo",
+          "lat": -34.9,
+          "lon": -56.16,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 50.85,
+            "lon": 4.35,
+            "nombre": "Bruselas"
+          },
+          "fecha": "2026-12-03",
+          "hecho": "El jueves 3, tras la primera reunión ministerial del acuerdo interino de comercio entre el Mercosur y la Unión Europea, en Montevideo, el canciller de Uruguay, Mario Lubetkin, dijo junto al comisario europeo de Comercio, Maroš Šefčovič: “No hemos llegado a un acuerdo” sobre el reparto de las cuotas de exportación. Paraguay pide repartir los cupos en partes iguales de 25% y la Argentina, Brasil y Uruguay prefieren una distribución proporcional a la capacidad productiva y a los antecedentes de exportación; mientras tanto, el acceso al mercado europeo funciona sobre todo con un mecanismo que beneficia al “primero que llega con sus productos”. Según Šefčovič, las exportaciones del Mercosur a la UE subieron 27% desde el 1 de mayo, cuando empezó a regir el acuerdo (La Nación, Paraguay), y Lubetkin dejó el tema para la presidencia argentina del bloque, que asume este viernes 4.",
+          "lectura": "El acuerdo con Europa lleva siete meses rigiendo y las ventas del bloque subieron 27%, pero los cuatro socios todavía no resolvieron cómo se reparte lo que firmaron, y mientras discuten gana el que llega primero. Cada mes sin reparto consolida a los que ya exportan y encarece el 25% parejo que pide Paraguay, y el expediente pasa ahora a la Argentina, uno de los tres socios que prefieren el reparto proporcional.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "Cuotas UE",
+          "dato": "27% desde el 1 de mayo",
+          "objetivo": "Cuotas de exportación",
+          "fuente": {
+            "nombre": "AFP, vía Unitel",
+            "url": "https://unitel.bo/noticias/agencias/mercosur-aun-sin-acuerdo-sobre-cuotas-de-exportacion-a-la-ue-afirma-canciller-de-uruguay-FN25281620"
+          },
+          "actualizado": "2026-12-04T07:18"
+        },
+        {
           "n": 13,
           "titulo": "Bolivia: fracasa el diálogo por el diésel y el paro sigue con 5 cortes",
           "lugar": "Tambo Quemado, Bolivia",
@@ -179,7 +206,8 @@
             "nombre": "Unitel (Bolivia), con datos de la ABC",
             "url": "https://unitel.bo/noticias/economia/paro-del-transporte-la-abc-reporta-cinco-puntos-de-bloqueo-en-oruro-potosi-y-santa-cruz-FF25204551"
           },
-          "actualizado": "2026-12-01T19:20"
+          "actualizado": "2026-12-01T19:20",
+          "rotada": "2026-12-04T07:18"
         },
         {
           "n": 11,
@@ -272,14 +300,14 @@
       "senales": [
         {
           "n": 14,
-          "titulo": "EE.UU. aprueba la ley que hace pagar su energía a los data centers",
+          "titulo": "Trump promulga la ley que hace pagar su energía a los data centers",
           "lugar": "Washington",
           "lugarMapa": "Washington",
           "lat": 38.9,
           "lon": -77.04,
           "etiqueta": "arriba",
-          "fecha": "2026-12-01",
-          "hecho": "El martes 1, la Cámara de Representantes de EE.UU. aprobó por 249 votos contra 176 la Bipartisan American Affordability and Jobs Act (BAAJA), una reforma de permisos que el Senado había votado el 19 de noviembre (Fortune) y que pasa a la firma del presidente Donald Trump, que prometió promulgarla. La ley pone plazos legales a las revisiones ambientales, dificulta los juicios para frenar proyectos, facilita las líneas de transmisión que cruzan estados e incluye una disposición para obligar a los data centers a pagar sus costos de energía asociados. Los demócratas votaron divididos, y se oponen tribus nativas y grupos ambientalistas.",
+          "fecha": "2026-12-03",
+          "hecho": "El jueves 3, el presidente Donald Trump promulgó en el Departamento del Interior, en Washington, la Bipartisan American Affordability and Jobs Act (BAAJA), la reforma de permisos que el Senado votó en noviembre y la Cámara de Representantes aprobó el martes 1 por 249 votos contra 176, y la llamó “uno de los actos de legislación económica más monumentales de la historia de Estados Unidos”. La ley pone límites a la duración de las revisiones ambientales, restringe los juicios contra los proyectos, facilita las líneas de transmisión que cruzan estados (CNBC) y obliga a los data centers a pagar el costo de la nueva generación y transmisión eléctrica. El senador demócrata Tim Kaine, que votó en contra, advirtió que la mayor demanda “hace subir los precios” (Fox 5 DC), y se oponen tribus nativas y muchos grupos ambientalistas.",
           "lectura": "La ley que acorta revisiones y juicios para tender líneas de transmisión trae adentro la factura: el data center paga los costos de energía que genera. Washington resolvió en un solo texto, con votos de los dos partidos, lo que venía trabando obras por los dos lados, el permiso que tarda años y la discusión sobre quién paga la electricidad que esas obras consumen.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -287,10 +315,10 @@
           "dato": "249 votos contra 176",
           "objetivo": "Ley de permisos",
           "fuente": {
-            "nombre": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/01/baaja-permitting-bill-house-vote-trump.html"
+            "nombre": "CBS News",
+            "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/"
           },
-          "actualizado": "2026-12-02T07:24"
+          "actualizado": "2026-12-04T07:18"
         },
         {
           "n": 12,
@@ -384,6 +412,29 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 18,
+          "titulo": "Muere el jefe naval sirio en Arabia Saudita; Riad habla de accidente",
+          "lugar": "Riad, Arabia Saudita",
+          "lugarMapa": "Riad",
+          "lat": 24.71,
+          "lon": 46.68,
+          "etiqueta": "izq",
+          "fecha": "2026-12-03",
+          "hecho": "El jueves 3 murieron en una base naval de Arabia Saudita cuatro oficiales sirios, entre ellos el general de brigada Mohammed al-Saud, comandante de las fuerzas navales de Siria: cuatro funcionarios sirios le dijeron a Reuters que fue un ataque de los hutíes, mientras los ministerios de Defensa de los dos países hablaron de un accidente durante un ejercicio naval conjunto y anunciaron una comisión investigadora (Gulf News), y los hutíes reivindicaron después un ataque contra fuerzas sirias (CBS News). Ese mismo día, los restos de un misil de crucero hutí interceptado cayeron sobre una torre de oficinas del distrito de Al-Olaya, en el centro de Riad, e hirieron a cuatro personas, según la Defensa Civil saudita (Al Jazeera). Siria había enviado recientemente un número limitado de militares para asesorar y entrenar, y según Reuters serían las primeras bajas de tropas sirias en el conflicto regional.",
+          "lectura": "Los dos gobiernos hablan de accidente y cuatro funcionarios sirios, de un ataque hutí: hasta que la comisión conjunta diga algo, la muerte del jefe de la armada siria en una base saudita tiene dos versiones y una certeza, que Siria ya pone bajas en una guerra a la que llegó a asesorar. El mismo jueves cayeron restos de un misil sobre oficinas del centro de Riad, y cada militar extranjero que el reino recibe es también un blanco más.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Riad",
+          "dato": "cuatro oficiales sirios",
+          "objetivo": "Base naval saudita",
+          "fuente": {
+            "nombre": "Reuters, vía Business Recorder",
+            "url": "https://www.brecorder.com/news/40452013/houthi-strike-kills-syrian-officers-deployed-in-saudi-mission"
+          },
+          "actualizado": "2026-12-04T07:18",
+          "ultimoMomento": true
+        },
+        {
           "n": 6,
           "titulo": "El Tribunal del Mar rechaza frenar Sea Lion en Malvinas, por 18 a 3",
           "lugar": "Hamburgo / Malvinas",
@@ -407,7 +458,8 @@
           "fuente": {
             "nombre": "Tribunal Internacional del Derecho del Mar, orden del caso 37",
             "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf"
-          }
+          },
+          "rotada": "2026-12-04T07:18"
         },
         {
           "n": 7,
