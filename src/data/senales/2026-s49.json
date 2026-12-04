@@ -34,7 +34,7 @@
         },
         {
           "n": 15,
-          "titulo": "El cobre toca su mínimo en una semana y recorta la caída a 1,8%",
+          "titulo": "El cobre recorta la caída tras el empleo de EE.UU. y sube 1% semanal",
           "lugar": "Londres / Santiago",
           "lugarMapa": "Londres",
           "lat": 51.51,
@@ -46,18 +46,18 @@
             "nombre": "Santiago"
           },
           "fecha": "2026-12-04",
-          "hecho": "El viernes 4, el cobre a tres meses llegó a caer 3,3% en la Bolsa de Metales de Londres, a USD 12.015 por tonelada, su nivel más bajo desde el 27 de noviembre, y a las 10:30 GMT recortaba la baja a 1,8%, en USD 12.201, con lo que se encaminaba a una caída semanal de 0,4% que borra las subas de los primeros días de la semana. La baja acompañó nuevas dudas sobre las acciones ligadas a la IA, que el cobre viene siguiendo de cerca, y un dólar en su máximo de 21 meses; el estaño perdía 3,4%, a USD 41.010, después de caer más de 6% en la rueda. Las existencias de cobre en la Bolsa de Futuros de Shanghái bajaron 15,4% en la semana, a 30.003 toneladas, y el metal venía de rebotar 1,9% el martes 1 después de caer 15% en noviembre, su mayor baja mensual en 15 años.",
-          "lectura": "El rebote del martes duró tres ruedas: bastó que volvieran las dudas sobre las acciones ligadas a la IA para que el cobre devolviera en una mañana lo ganado en la semana. Después de su peor mes en 15 años, el metal se mueve al compás de las tecnológicas más que de las fundiciones, y mientras esa correa siga tensa el precio se decide en una pantalla donde no se negocia una sola tonelada.",
-          "tendencia": "afloja",
+          "hecho": "El viernes 4, el cobre a tres meses llegó a caer 3,3% en la Bolsa de Metales de Londres, a USD 12.015 por tonelada, su nivel más bajo en una semana, y después del dato de empleo de EE.UU. recortó la baja a 0,5%, en USD 12.367,50 a las 17:00 GMT, con lo que se encaminaba a una suba semanal de 1%, la mayor desde la semana que terminó el 9 de octubre. Las nóminas no agrícolas de EE.UU. cayeron en 6.000 puestos en noviembre, contra un pronóstico de 90.000 más, y el dato debilitó al dólar; el cierre quedó en USD 12.342,50, 0,7% abajo y primera baja en cuatro ruedas (Bloomberg, vía Emergent). Las existencias de cobre en la Bolsa de Futuros de Shanghái bajaron 15,4% en la semana, a 30.003 toneladas, y el metal venía de caer 15% en noviembre, su mayor baja mensual en 15 años.",
+          "lectura": "El cobre amaneció en su mínimo de una semana por las dudas sobre la IA y terminó la rueda cerca de donde había empezado, rescatado por un dato de empleo malo que debilitó al dólar. En un mismo viernes el metal siguió primero a las tecnológicas y después a la moneda, y la semana se le encamina a 1% arriba con un precio que se decidió, las dos veces, lejos de las minas y de las fundiciones.",
+          "tendencia": "estable",
           "intensidad": 2,
           "corto": "Cobre",
-          "dato": "USD 12.015",
+          "dato": "suba semanal de 1%",
           "objetivo": "Precio en la LME",
           "fuente": {
-            "nombre": "Reuters, vía Business Recorder",
-            "url": "https://www.brecorder.com/news/40452100/copper-falls-to-one-week-low-as-ai-fears-return"
+            "nombre": "Rallies.ai, con el cable de Reuters que publica Mining.com",
+            "url": "https://rallies.ai/news/copper-pares-losses-after-us-jobs-data-set-for-weekly-gain-7ad09b6a6104b993"
           },
-          "actualizado": "2026-12-04T13:13"
+          "actualizado": "2026-12-04T19:10"
         },
         {
           "n": 9,
