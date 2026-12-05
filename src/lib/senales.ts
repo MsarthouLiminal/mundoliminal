@@ -107,8 +107,9 @@ const lugarDelEje = (id: string) => {
 };
 
 /**
- * Los ejes en el orden de la web y, dentro de cada uno, las señales de la más
- * reciente a la más antigua (empates en orden de archivo).
+ * Los ejes en el orden de la web y, dentro de cada uno, primero las señales con
+ * "Último momento" vigente y después de la más reciente a la más antigua
+ * (empates en orden de archivo).
  */
 function ordenarSenales(e: Edicion): Edicion {
   return {
@@ -117,7 +118,10 @@ function ordenarSenales(e: Edicion): Edicion {
       .sort((a, b) => lugarDelEje(a.id) - lugarDelEje(b.id))
       .map((eje) => ({
         ...eje,
-        senales: [...eje.senales].sort((a, b) => b.fecha.localeCompare(a.fecha)),
+        senales: [...eje.senales].sort(
+          (a, b) =>
+            Number(umVigente(b)) - Number(umVigente(a)) || b.fecha.localeCompare(a.fecha),
+        ),
       })),
   };
 }
