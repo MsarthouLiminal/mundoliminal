@@ -161,25 +161,25 @@
       "senales": [
         {
           "n": 11,
-          "titulo": "Ormuz: cae un F-16 de EE.UU.; se investiga si fue un misil",
+          "titulo": "Ormuz: EE.UU. investiga la caída del F-16; Irán da dos versiones",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-12-04",
-          "hecho": "El viernes 4, un caza F-16 de la Fuerza Aérea de EE.UU. cayó cerca del estrecho de Ormuz y el piloto fue rescatado por una lancha no tripulada, según dos funcionarios estadounidenses; uno de ellos dijo que se cree que lo derribó un misil tierra-aire, y el presidente Donald Trump dijo que el piloto está “en gran forma” y que el avión “pudo haber sido alcanzado o pudo haber tenido algún problema propio”. Ese mismo día, el Comando Central de EE.UU. informó que el jueves 3 destruyó un dron iraní que intentaba minar el estrecho, el segundo en una semana, la Guardia Revolucionaria de Irán sostuvo que tres petroleros chocaron con minas en 24 horas, sin confirmación independiente, y la agencia marítima británica UKMTO reportó un incendio de causa desconocida en la sala de máquinas de un petrolero frente a Emiratos Árabes Unidos, con tripulantes heridos. Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, dijo que el estrecho seguirá cerrado hasta que se cumplan sus siete condiciones, después de que Trump afirmara esta semana que EE.UU. no necesita un acuerdo con Irán; el miércoles 2, un proyectil había alcanzado al metanero Glasgow cuando salía del estrecho (UKMTO).",
-          "lectura": "Hasta el viernes, la disputa por Ormuz se contaba en buques mercantes: petroleros sin nombre según Teherán, un metanero con nombre según la agencia británica. Con un F-16 en el agua y un funcionario propio que habla de un misil tierra-aire, Washington tiene que decidir si lo llama derribo, la misma semana en que Trump dijo que no necesita un acuerdo y Teherán ató la apertura del estrecho a siete condiciones.",
+          "fecha": "2026-12-05",
+          "hecho": "El sábado 5, el cuartel central Jatam al-Anbiya, el mando militar conjunto de Irán, afirmó por la televisión estatal que el F-16 de EE.UU. que cayó el viernes 4 cerca del estrecho de Ormuz fue derribado por un misil de otro F-16 estadounidense, por “un grave error operativo y una identificación errónea” del Comando Central; antes, la agencia iraní Mehr había atribuido el derribo al sistema antiaéreo iraní 15 de Jordad (Gulf News). El Comando Central de EE.UU. confirmó que el piloto fue rescatado tras una eyección de emergencia cerca de la costa de Omán, que está en buen estado y que “la causa exacta del incidente está bajo investigación”; un funcionario estadounidense había dicho a CBS News que se cree que lo derribó un misil tierra-aire, y el presidente Donald Trump, que el avión “pudo haber sido alcanzado o pudo haber tenido algún problema propio”. La Armada de la Guardia Revolucionaria sostiene que tres petroleros sufrieron explosiones al chocar con minas en el estrecho desde la noche del jueves 3, sin verificación independiente (Gulf News), y Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, había dicho que el estrecho seguirá cerrado hasta que se cumplan sus siete condiciones.",
+          "lectura": "Teherán tenía a mano el trofeo de un caza estadounidense derribado y su mando militar eligió otra versión: que al F-16 lo bajó un misil de otro F-16, cuando una agencia iraní ya se lo había adjudicado a la defensa antiaérea propia. Washington investiga y no nombra causa, y con dos relatos iraníes que se contradicen y uno estadounidense que todavía no existe, lo firme sobre Ormuz sigue siendo que el estrecho está atado a siete condiciones.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
           "dato": "siete condiciones",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "CBS News",
-            "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
           },
-          "actualizado": "2026-12-04T22:10",
+          "actualizado": "2026-12-05T07:13",
           "ultimoMomento": true
         },
         {
@@ -322,7 +322,7 @@
         },
         {
           "n": 12,
-          "titulo": "El Senado habilita citar a Lutnick tras la audiencia a Nvidia",
+          "titulo": "Tesari: Zhipu, vetada por EE.UU., entrena su IA en nube con Nvidia",
           "lugar": "Santa Clara, EE.UU. / Washington",
           "lugarMapa": "Santa Clara",
           "lat": 37.35,
@@ -333,19 +333,19 @@
             "lon": -77.04,
             "nombre": "Washington"
           },
-          "fecha": "2026-12-03",
-          "hecho": "El jueves 3, al cierre de una audiencia de casi cuatro horas, la Comisión Bancaria del Senado de EE.UU. autorizó por voto a viva voz y sin oposición a su presidente, Tim Scott, a emitir una citación obligatoria contra el secretario de Comercio, Howard Lutnick, si no se presenta a la audiencia pública del 17 de diciembre (CNBC); la moción fue del republicano Thom Tillis, y Lutnick escribió ese día en X que estará. Bajo juramento, Jensen Huang, director ejecutivo de Nvidia, dijo: “Lamentablemente, creo que hay computadoras con nuestros chips que se están contrabandeando”, sostuvo que no cree que Megaspeed, la empresa de Singapur por la que el Departamento de Justicia envió citaciones a Nvidia, haya desviado chips a China, y admitió que no les informó a funcionarios de EE.UU. ni al directorio de su relación de más de un año con una ejecutiva de esa empresa (NBC News). Scott le exigió por carta a Nvidia preservar sus registros desde enero de 2023 (CNBC), y la víspera el representante Gregory Meeks había dicho que el abogado general de la empresa, Tim Teter, declaró que no le constaba ninguna verificación posterior al envío de los chips H200 mandados a China.",
-          "lectura": "La audiencia convocada para interrogar a Nvidia terminó con la mira en el gabinete: una moción republicana, aprobada sin oposición, deja lista la citación para el secretario de Comercio si falta el 17. Huang admitió bajo juramento que sus chips se contrabandean y a la vez defendió a Megaspeed, la empresa por la que la Justicia ya citó a Nvidia, y esa defensa llega con un dato que su directorio no conocía.",
+          "fecha": "2026-12-04",
+          "hecho": "El viernes 4, CNN publicó una investigación de la firma de inteligencia Tesari, de Houston, según la cual Zhipu, la empresa china de IA que el Departamento de Comercio de EE.UU. puso en su lista de entidades en enero de 2025, entrena sus modelos con capacidad de cómputo que parece apoyarse en gran medida en chips de Nvidia: los registros comerciales chinos muestran una relación extensa con Capital Online, una empresa china de nube que declara a Nvidia como proveedor de la mayoría de sus chips. CNN dice que corroboró los hallazgos con su propia revisión de registros comerciales y de prensa china; Zhipu declaró en su prospecto de salida a bolsa en Hong Kong que no compra chips de Nvidia sujetos a control desde agosto de 2023, y Nvidia no respondió a los pedidos de comentario. La publicación llegó un día después de que Jensen Huang, director ejecutivo de Nvidia, dijera bajo juramento ante la Comisión Bancaria del Senado que cree que computadoras con sus chips se contrabandean, y de que esa comisión autorizara una citación obligatoria contra el secretario de Comercio, Howard Lutnick, si no se presenta a la audiencia del 17 de diciembre.",
+          "lectura": "El jueves Huang admitió ante el Senado que sus chips se contrabandean, y el viernes una investigación privada mostró un camino que ni requiere contrabando: alquilar cómputo a una nube china que declara a Nvidia como su principal proveedor. Zhipu puede decir, como en su prospecto, que no compra chips controlados desde 2023 y, si Tesari está en lo cierto, seguir entrenando sobre ellos: la lista de entidades de Comercio vigila una puerta por la que nadie necesita pasar.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Nvidia",
           "dato": "17 de diciembre",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "CBS News",
-            "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/"
+            "nombre": "CNN, vía KEYT",
+            "url": "https://keyt.com/politics/cnn-us-politics/2026/12/04/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say/"
           },
-          "actualizado": "2026-12-03T19:17"
+          "actualizado": "2026-12-05T07:13"
         },
         {
           "n": 10,
@@ -431,8 +431,7 @@
             "nombre": "Reuters, vía Business Recorder",
             "url": "https://www.brecorder.com/news/40452013/houthi-strike-kills-syrian-officers-deployed-in-saudi-mission"
           },
-          "actualizado": "2026-12-04T07:18",
-          "ultimoMomento": true
+          "actualizado": "2026-12-04T07:18"
         },
         {
           "n": 6,
@@ -495,7 +494,7 @@
         },
         {
           "n": 8,
-          "titulo": "Berlín convoca al embajador ruso tras el daño a su embajada en Kiev",
+          "titulo": "Rusia ataca Kiev con misiles balísticos: dos muertos y 17 heridos",
           "lugar": "Kiev / Berlín",
           "lugarMapa": "Kiev",
           "lat": 50.45,
@@ -506,19 +505,19 @@
             "lon": 13.4,
             "nombre": "Berlín"
           },
-          "fecha": "2026-12-03",
-          "hecho": "El jueves 3, Alemania convocó al embajador ruso, Serguéi Necháyev, y anunció el envío a Ucrania de más misiles antiaéreos IRIS-T SLM, sin precisar cantidad, después de que el miércoles 2 un dron dañara su embajada en Kiev durante un ataque ruso, sin heridos entre el personal; el ministro de Defensa, Boris Pistorius, le habló en ruso a Vladímir Putin: “Eso fue peligroso, eso fue provocador y eso es inaceptable”. No está establecido que el blanco fuera la embajada: Pistorius habló de un “potencial de escalada significativo” haya sido o no deliberado, y la embajada rusa en Berlín sostuvo que no hay pruebas de que el daño lo causara un dron ruso y no la defensa aérea ucraniana. Ese jueves, tercer día seguido de ataques diurnos sobre Kiev, los bombardeos rusos dejaron al menos ocho muertos en Ucrania, cuatro de ellos en un centro comercial de la capital, y Rusia convocó a los embajadores del Reino Unido y de Francia por la supuesta transcripción de una llamada que Londres y París califican de falsa (AFP).",
-          "lectura": "Berlín no sabe si el dron buscaba su embajada y eligió responder como si la respuesta no dependiera de eso: convocó al embajador, sacó misiles para Ucrania y puso a su ministro de Defensa a hablarle a Putin en ruso. Moscú contesta pidiendo pruebas y convocando a su vez a los embajadores británico y francés, y mientras las cancillerías se citan unas a otras Kiev suma su tercer día seguido de bombardeos a plena luz.",
+          "fecha": "2026-12-05",
+          "hecho": "Desde la noche del viernes 4 y hasta la mañana del sábado 5, Rusia atacó Kiev con misiles balísticos y de crucero y con drones: murieron dos personas y 17 resultaron heridas, entre ellas un chico de 15 años, con daños en cuatro distritos, según la Policía de Kiev (Ukrinform), y seis edificios de viviendas fueron alcanzados en el distrito de Dniprovski, según el servicio de emergencias. La Fuerza Aérea de Ucrania informó que derribó 25 misiles de crucero Kh-101 y 92 drones Shahed, 73 de ellos a reacción, sin dar cifra de misiles balísticos interceptados; el presidente Volodímir Zelenski contó cuatro muertos en todo el país, incluida la ciudad de Kániv, en la región de Cherkasy, y Polonia hizo despegar cazas dos veces para proteger su espacio aéreo. El ataque llegó un día después de que Alemania convocara al embajador ruso y anunciara más misiles antiaéreos IRIS-T SLM para Ucrania, por el dron que el miércoles 2 dañó su embajada en Kiev.",
+          "lectura": "Berlín prometió el jueves más misiles antiaéreos y el viernes a la noche Rusia mostró para qué harían falta: Ucrania cuenta 25 misiles de crucero y 92 drones derribados, y no informa cuántos balísticos frenó. Ese silencio pesa más que las cifras, porque el ataque alcanzó seis edificios de viviendas en Dniprovski, y cuando Polonia saca cazas dos veces en una noche el bombardeo ya se mide también del otro lado de la frontera.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ucrania",
-          "dato": "al menos ocho muertos",
-          "objetivo": "Embajada alemana",
+          "dato": "92 drones Shahed",
+          "objetivo": "Capital de Ucrania",
           "fuente": {
-            "nombre": "Euronews",
-            "url": "https://www.euronews.com/2026/12/03/berlin-summons-russian-envoy-and-pledges-more-missiles-to-ukraine"
+            "nombre": "The Kyiv Independent",
+            "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
           },
-          "actualizado": "2026-12-04T13:13",
+          "actualizado": "2026-12-05T07:13",
           "anterior": {
             "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
             "fecha": "2026-11-29",
