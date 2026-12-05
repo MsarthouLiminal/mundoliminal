@@ -12,25 +12,25 @@
       "senales": [
         {
           "n": 19,
-          "titulo": "Atacan Reko Diq, proyecto de cobre de Barrick en Pakistán: 5 muertos",
+          "titulo": "Reko Diq: ocho muertos, tres extranjeros, y Barrick suspende todo",
           "lugar": "Chagai, Baluchistán, Pakistán",
           "lugarMapa": "Reko Diq",
           "lat": 29.1,
           "lon": 62.1,
           "etiqueta": "der",
           "fecha": "2026-12-05",
-          "hecho": "En la madrugada del sábado 5, hora de Pakistán, militantes separatistas atacaron el campamento del proyecto de cobre y oro Reko Diq, en el distrito de Chagai, Baluchistán, cerca de las fronteras con Afganistán e Irán: murieron un agente de seguridad y cuatro civiles, según el jefe de gobierno provincial, Sarfraz Bugti, que dijo que cerca de dos docenas de rehenes, entre ellos algunos extranjeros, seguían en manos de los atacantes, que más de 950 personas fueron puestas a salvo y que el operativo continúa. El Frente de Liberación Baluche se adjudicó el ataque y dijo tener trabajadores de Australia y Sudáfrica, mientras Bugti lo atribuyó a militantes ligados al Ejército de Liberación Baluche; la cancillería australiana habló de al menos dos australianos entre unos 30 mineros retenidos (AFP, vía Arab News). Barrick, que opera el proyecto y tiene el 50%, confirmó el ataque; la mina todavía no produce, tiene reservas probables de 14,6 millones de toneladas de cobre según la empresa (Arab News) y este año Barrick ya había frenado su desarrollo y extendido su revisión hasta mediados de 2027 por el deterioro de la seguridad.",
-          "lectura": "Barrick había frenado Reko Diq este año por la seguridad, y el ataque del sábado le puso cifras a ese riesgo: cinco muertos y rehenes extranjeros, con el operativo todavía abierto. Los 14,6 millones de toneladas de cobre siguen bajo tierra, y la revisión que vence a mediados de 2027 ahora tiene que contestar algo anterior a cualquier cálculo de costos, que es si en Chagai se puede trabajar.",
+          "hecho": "El sábado 5, el gobierno de Pakistán dio por terminado, tras unas 24 horas, el operativo en el campamento del proyecto de cobre y oro Reko Diq, en el distrito de Chagai, Baluchistán: los atacantes mataron a ocho personas, tres empleados extranjeros (un australiano y dos sudafricanos, según la cancillería paquistaní) y cinco paquistaníes, y murieron además un soldado y los siete atacantes, mientras más de 1.000 empleados fueron evacuados, según el comunicado oficial (Aaj News). Barrick, que opera el proyecto y tiene el 50%, suspendió todas las operaciones en Reko Diq tras confirmar ocho muertes. El Frente de Liberación Baluche se adjudicó el ataque, que el gobierno atribuye a grupos que actuarían por cuenta de India; la mina todavía no produce, tiene reservas probables de 14,6 millones de toneladas de cobre según la empresa (Arab News) y este año Barrick ya había frenado su desarrollo y extendido su revisión hasta mediados de 2027 por el deterioro de la seguridad.",
+          "lectura": "El viernes Reko Diq era un proyecto frenado por la seguridad; el sábado terminó suspendido, con ocho muertos, tres de ellos empleados extranjeros. Los 14,6 millones de toneladas de cobre siguen bajo tierra, y la revisión que Barrick estiró hasta mediados de 2027 ya tiene escrito su primer párrafo: en Chagai, el costo que ordena todos los demás es el de mantener vivo al personal.",
           "tendencia": "escala",
-          "intensidad": 2,
+          "intensidad": 3,
           "corto": "Reko Diq",
           "dato": "14,6 millones de toneladas de cobre",
           "objetivo": "Proyecto de cobre y oro",
           "fuente": {
             "nombre": "Reuters, vía Al-Monitor",
-            "url": "https://www.al-monitor.com/originals/2026/12/militants-kill-5-barricks-pakistan-gold-mine-foreign-hostages-held-950-rescued"
+            "url": "https://www.al-monitor.com/originals/2026/12/australian-south-african-nationals-among-eight-killed-pakistans-barricks-gold"
           },
-          "actualizado": "2026-12-05T13:11",
+          "actualizado": "2026-12-05T19:11",
           "ultimoMomento": true
         },
         {
@@ -185,25 +185,25 @@
       "senales": [
         {
           "n": 11,
-          "titulo": "Ormuz: Irán retira el derribo del F-16 y lo atribuye a fuego amigo",
+          "titulo": "Ormuz: Irán dice que ardieron 5 petroleros y que capturó un dron naval",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
           "fecha": "2026-12-05",
-          "hecho": "El sábado 5, la agencia iraní Mehr retiró por “inexacta” su información de que el sistema antiaéreo 15 de Jordad había derribado el F-16 de EE.UU. que cayó el viernes 4 cerca del estrecho de Ormuz, y el cuartel central Jatam al-Anbiya, el mando militar conjunto de Irán, sostuvo que lo alcanzó por error un misil de otro F-16 estadounidense, por un “error operativo” y una identificación errónea del Comando Central, que no respondió al pedido de comentario de Reuters. Un funcionario de EE.UU. le dijo a The Washington Post que la evaluación inicial del Pentágono es que probablemente lo alcanzó un misil tierra-aire iraní (Iran International), mientras el Comando Central mantiene que “la causa exacta del incidente está bajo investigación” y que el piloto, rescatado tras eyectarse cerca de la costa de Omán, está en buen estado. El presidente Donald Trump dijo a Fox News que un acuerdo con Irán “tiene que ser duradero; si no, los vamos a golpear de nuevo” (The Jerusalem Post), y Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, había dicho que el estrecho seguirá cerrado hasta que se cumplan sus siete condiciones.",
-          "lectura": "Irán borró la versión que le daba el trofeo y se quedó con la que le carga el error a Washington, mientras en el Pentágono la primera evaluación apunta a un misil iraní: cada parte le atribuye a la otra el disparo que bajó al F-16. Con Trump avisando que sin acuerdo duradero vuelve a golpear, adjudicarse el derribo podía salir caro, y Teherán prefirió retirar un titular antes que averiguarlo.",
+          "hecho": "El sábado 5, la fuerza naval de la Guardia Revolucionaria de Irán dijo por la televisión estatal que cinco petroleros “infractores” fueron alcanzados por “explosiones e incendios intensos” en el sector este del estrecho de Ormuz, mientras traspasaban crudo a superpetroleros por una ruta no autorizada y con los sistemas de posicionamiento apagados; no identificó los buques ni la causa, y AP no pudo verificar de forma independiente las imágenes ni el relato iraní (AP, vía WISH-TV). La oficina británica UKMTO informó ese día de un buque alcanzado por un “proyectil desconocido” en el golfo de Omán, con el fuego apagado y la tripulación a salvo, que la firma de seguridad Vanguard ubicó fondeado a unas 18 millas náuticas al este de Fujairah, en Emiratos Árabes Unidos. La Guardia también dijo que capturó el viernes 4 a la noche en el estrecho una embarcación no tripulada de EE.UU., que no informó ninguna pérdida (CBS News), y la caída del F-16 de ese día sigue sin causa oficial: Irán la atribuye a un misil de otro F-16 estadounidense, un funcionario de EE.UU. le dijo a CBS News que se cree que fue un misil tierra-aire, y el Comando Central mantiene que la investiga.",
+          "lectura": "La Guardia Revolucionaria calló qué hizo explotar a los cinco petroleros y detalló qué habían hecho mal: ruta no autorizada, posicionamiento apagado, trasbordo de crudo. Ese orden, la falta primero y la causa nunca, convierte un comunicado en reglamento, y aunque lo único que otra fuente registra es un buque alcanzado frente a Fujairah, el aviso para quien cruce por el sur ya quedó dictado por televisión estatal.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "siete condiciones",
+          "dato": "cinco petroleros",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "Reuters, vía Yahoo Noticias",
-            "url": "https://www.yahoo.com/news/articles/irans-military-blames-friendly-fire-091011728.html"
+            "nombre": "AFP, vía Arab News",
+            "url": "https://www.arabnews.pk/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3009065"
           },
-          "actualizado": "2026-12-05T13:11",
+          "actualizado": "2026-12-05T19:11",
           "ultimoMomento": true
         },
         {
