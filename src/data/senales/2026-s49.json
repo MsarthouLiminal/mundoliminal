@@ -11,6 +11,29 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 19,
+          "titulo": "Atacan Reko Diq, proyecto de cobre de Barrick en Pakistán: 5 muertos",
+          "lugar": "Chagai, Baluchistán, Pakistán",
+          "lugarMapa": "Reko Diq",
+          "lat": 29.1,
+          "lon": 62.1,
+          "etiqueta": "der",
+          "fecha": "2026-12-05",
+          "hecho": "En la madrugada del sábado 5, hora de Pakistán, militantes separatistas atacaron el campamento del proyecto de cobre y oro Reko Diq, en el distrito de Chagai, Baluchistán, cerca de las fronteras con Afganistán e Irán: murieron un agente de seguridad y cuatro civiles, según el jefe de gobierno provincial, Sarfraz Bugti, que dijo que cerca de dos docenas de rehenes, entre ellos algunos extranjeros, seguían en manos de los atacantes, que más de 950 personas fueron puestas a salvo y que el operativo continúa. El Frente de Liberación Baluche se adjudicó el ataque y dijo tener trabajadores de Australia y Sudáfrica, mientras Bugti lo atribuyó a militantes ligados al Ejército de Liberación Baluche; la cancillería australiana habló de al menos dos australianos entre unos 30 mineros retenidos (AFP, vía Arab News). Barrick, que opera el proyecto y tiene el 50%, confirmó el ataque; la mina todavía no produce, tiene reservas probables de 14,6 millones de toneladas de cobre según la empresa (Arab News) y este año Barrick ya había frenado su desarrollo y extendido su revisión hasta mediados de 2027 por el deterioro de la seguridad.",
+          "lectura": "Barrick había frenado Reko Diq este año por la seguridad, y el ataque del sábado le puso cifras a ese riesgo: cinco muertos y rehenes extranjeros, con el operativo todavía abierto. Los 14,6 millones de toneladas de cobre siguen bajo tierra, y la revisión que vence a mediados de 2027 ahora tiene que contestar algo anterior a cualquier cálculo de costos, que es si en Chagai se puede trabajar.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Reko Diq",
+          "dato": "14,6 millones de toneladas de cobre",
+          "objetivo": "Proyecto de cobre y oro",
+          "fuente": {
+            "nombre": "Reuters, vía Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/militants-kill-5-barricks-pakistan-gold-mine-foreign-hostages-held-950-rescued"
+          },
+          "actualizado": "2026-12-05T13:11",
+          "ultimoMomento": true
+        },
+        {
           "n": 16,
           "titulo": "BHP y Lundin aprueban USD 8.700 millones para el cobre de Vicuña",
           "lugar": "San Juan, Argentina",
@@ -30,7 +53,8 @@
             "nombre": "BHP, comunicado presentado ante la SEC",
             "url": "https://www.sec.gov/Archives/edgar/data/0000811809/000119312526485855/d191362d6k.htm"
           },
-          "actualizado": "2026-12-03T13:12"
+          "actualizado": "2026-12-03T13:12",
+          "rotada": "2026-12-05T13:11"
         },
         {
           "n": 15,
@@ -161,25 +185,25 @@
       "senales": [
         {
           "n": 11,
-          "titulo": "Ormuz: EE.UU. investiga la caída del F-16; Irán da dos versiones",
+          "titulo": "Ormuz: Irán retira el derribo del F-16 y lo atribuye a fuego amigo",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
           "fecha": "2026-12-05",
-          "hecho": "El sábado 5, el cuartel central Jatam al-Anbiya, el mando militar conjunto de Irán, afirmó por la televisión estatal que el F-16 de EE.UU. que cayó el viernes 4 cerca del estrecho de Ormuz fue derribado por un misil de otro F-16 estadounidense, por “un grave error operativo y una identificación errónea” del Comando Central; antes, la agencia iraní Mehr había atribuido el derribo al sistema antiaéreo iraní 15 de Jordad (Gulf News). El Comando Central de EE.UU. confirmó que el piloto fue rescatado tras una eyección de emergencia cerca de la costa de Omán, que está en buen estado y que “la causa exacta del incidente está bajo investigación”; un funcionario estadounidense había dicho a CBS News que se cree que lo derribó un misil tierra-aire, y el presidente Donald Trump, que el avión “pudo haber sido alcanzado o pudo haber tenido algún problema propio”. La Armada de la Guardia Revolucionaria sostiene que tres petroleros sufrieron explosiones al chocar con minas en el estrecho desde la noche del jueves 3, sin verificación independiente (Gulf News), y Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, había dicho que el estrecho seguirá cerrado hasta que se cumplan sus siete condiciones.",
-          "lectura": "Teherán tenía a mano el trofeo de un caza estadounidense derribado y su mando militar eligió otra versión: que al F-16 lo bajó un misil de otro F-16, cuando una agencia iraní ya se lo había adjudicado a la defensa antiaérea propia. Washington investiga y no nombra causa, y con dos relatos iraníes que se contradicen y uno estadounidense que todavía no existe, lo firme sobre Ormuz sigue siendo que el estrecho está atado a siete condiciones.",
+          "hecho": "El sábado 5, la agencia iraní Mehr retiró por “inexacta” su información de que el sistema antiaéreo 15 de Jordad había derribado el F-16 de EE.UU. que cayó el viernes 4 cerca del estrecho de Ormuz, y el cuartel central Jatam al-Anbiya, el mando militar conjunto de Irán, sostuvo que lo alcanzó por error un misil de otro F-16 estadounidense, por un “error operativo” y una identificación errónea del Comando Central, que no respondió al pedido de comentario de Reuters. Un funcionario de EE.UU. le dijo a The Washington Post que la evaluación inicial del Pentágono es que probablemente lo alcanzó un misil tierra-aire iraní (Iran International), mientras el Comando Central mantiene que “la causa exacta del incidente está bajo investigación” y que el piloto, rescatado tras eyectarse cerca de la costa de Omán, está en buen estado. El presidente Donald Trump dijo a Fox News que un acuerdo con Irán “tiene que ser duradero; si no, los vamos a golpear de nuevo” (The Jerusalem Post), y Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, había dicho que el estrecho seguirá cerrado hasta que se cumplan sus siete condiciones.",
+          "lectura": "Irán borró la versión que le daba el trofeo y se quedó con la que le carga el error a Washington, mientras en el Pentágono la primera evaluación apunta a un misil iraní: cada parte le atribuye a la otra el disparo que bajó al F-16. Con Trump avisando que sin acuerdo duradero vuelve a golpear, adjudicarse el derribo podía salir caro, y Teherán prefirió retirar un titular antes que averiguarlo.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
           "dato": "siete condiciones",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape"
+            "nombre": "Reuters, vía Yahoo Noticias",
+            "url": "https://www.yahoo.com/news/articles/irans-military-blames-friendly-fire-091011728.html"
           },
-          "actualizado": "2026-12-05T07:13",
+          "actualizado": "2026-12-05T13:11",
           "ultimoMomento": true
         },
         {
