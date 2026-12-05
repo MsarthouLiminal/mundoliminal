@@ -210,25 +210,25 @@
         },
         {
           "n": 11,
-          "titulo": "Ormuz: un proyectil alcanza a un metanero al salir del estrecho",
+          "titulo": "Ormuz: cae un F-16 de EE.UU.; se investiga si fue un misil",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-12-02",
-          "hecho": "El miércoles 2, la agencia marítima británica UKMTO informó que un buque de gas natural licuado fue alcanzado por un proyectil de origen desconocido cuando salía del estrecho de Ormuz, con la tripulación a salvo y sin datos todavía sobre los daños; el ministro de Puertos de la India, Sarbananda Sonowal, lo identificó como el Glasgow, de bandera de Liberia y 174.000 metros cúbicos de capacidad, y nadie se atribuyó el ataque. La Guardia Revolucionaria de Irán sostiene desde el martes que cinco petroleros chocaron con minas en una ruta que considera no autorizada, sin identificar los buques y sin confirmación independiente, y un funcionario de EE.UU. le dijo ese día a ABC News que ningún barco había sido alcanzado en las 24 horas previas. El Brent, que el martes cerró en USD 94,79 por barril, operaba el miércoles a USD 95,43 (Reuters).",
-          "lectura": "Teherán lleva dos días contando petroleros sin nombre que chocan con minas, y el barco que sí tiene nombre apareció por otra vía: el Glasgow, un metanero de 174.000 metros cúbicos, alcanzado por un proyectil que nadie se atribuye. Las minas siguen siendo una versión que Washington desmiente, pero el golpe al Glasgow lo registró la agencia marítima británica, y para un armador pesa más un buque alcanzado al salir del estrecho que cinco que nadie identificó.",
+          "fecha": "2026-12-04",
+          "hecho": "El viernes 4, un caza F-16 de la Fuerza Aérea de EE.UU. cayó cerca del estrecho de Ormuz y el piloto fue rescatado por una lancha no tripulada, según dos funcionarios estadounidenses; uno de ellos dijo que se cree que lo derribó un misil tierra-aire, y el presidente Donald Trump dijo que el piloto está “en gran forma” y que el avión “pudo haber sido alcanzado o pudo haber tenido algún problema propio”. Ese mismo día, el Comando Central de EE.UU. informó que el jueves 3 destruyó un dron iraní que intentaba minar el estrecho, el segundo en una semana, la Guardia Revolucionaria de Irán sostuvo que tres petroleros chocaron con minas en 24 horas, sin confirmación independiente, y la agencia marítima británica UKMTO reportó un incendio de causa desconocida en la sala de máquinas de un petrolero frente a Emiratos Árabes Unidos, con tripulantes heridos. Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, dijo que el estrecho seguirá cerrado hasta que se cumplan sus siete condiciones, después de que Trump afirmara esta semana que EE.UU. no necesita un acuerdo con Irán; el miércoles 2, un proyectil había alcanzado al metanero Glasgow cuando salía del estrecho (UKMTO).",
+          "lectura": "Hasta el viernes, la disputa por Ormuz se contaba en buques mercantes: petroleros sin nombre según Teherán, un metanero con nombre según la agencia británica. Con un F-16 en el agua y un funcionario propio que habla de un misil tierra-aire, Washington tiene que decidir si lo llama derribo, la misma semana en que Trump dijo que no necesita un acuerdo y Teherán ató la apertura del estrecho a siete condiciones.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "174.000 metros cúbicos",
+          "dato": "siete condiciones",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "gCaptain",
-            "url": "https://gcaptain.com/lng-carrier-struck-by-projectile-in-strait-of-hormuz/"
+            "nombre": "CBS News",
+            "url": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/"
           },
-          "actualizado": "2026-12-02T19:12"
+          "actualizado": "2026-12-04T22:10"
         },
         {
           "n": 3,
