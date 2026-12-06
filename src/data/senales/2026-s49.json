@@ -30,8 +30,7 @@
             "nombre": "Reuters, vía Al-Monitor",
             "url": "https://www.al-monitor.com/originals/2026/12/australian-south-african-nationals-among-eight-killed-pakistans-barricks-gold"
           },
-          "actualizado": "2026-12-05T19:11",
-          "ultimoMomento": true
+          "actualizado": "2026-12-05T19:11"
         },
         {
           "n": 16,
@@ -185,25 +184,25 @@
       "senales": [
         {
           "n": 11,
-          "titulo": "Ormuz: EE.UU. investiga si al F-16 lo derribó fuego amigo",
+          "titulo": "Ormuz: EE.UU. confirma que otro avión propio derribó a su F-16",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-12-05",
-          "hecho": "El sábado 5, dos funcionarios de EE.UU. le dijeron a NBC News que la caída del F-16 del viernes 4 cerca del estrecho de Ormuz se investiga como un posible derribo por fuego amigo y que no está claro si algo alcanzó al avión; según CBS News, los militares no descartan un misil tierra-aire y al piloto lo rescató una embarcación no tripulada, mientras Irán, que atribuye la caída a un misil de otro F-16 estadounidense, dice haber capturado esa noche una embarcación no tripulada de EE.UU., que no informó ninguna pérdida. Ese día, la fuerza naval de la Guardia Revolucionaria dijo que cinco petroleros “infractores” sufrieron explosiones e incendios en el sector este del estrecho mientras traspasaban crudo a superpetroleros por una ruta no autorizada y con el posicionamiento apagado, sin identificar los buques ni la causa, y advirtió que desoír sus avisos pone “en grave riesgo” las cargas y la vida de las tripulaciones; AP no pudo verificar el relato ni las imágenes. La oficina británica UKMTO registró dos buques alcanzados por proyectiles no identificados frente a Fujairah, en Emiratos Árabes Unidos: uno el viernes 4, a unas 9 millas náuticas, con tripulantes heridos, y otro el sábado 5, a unas 18, con el fuego apagado y la tripulación a salvo (Reuters, vía Geo News).",
-          "lectura": "Irán dijo que al F-16 lo había bajado un misil estadounidense, y horas después dos funcionarios de Washington contaron que esa hipótesis se investiga. La Guardia Revolucionaria, mientras, detalla las faltas de cinco petroleros sin decir qué los hizo arder, y con dos buques alcanzados frente a Fujairah en el registro británico, en Ormuz la versión de Teherán empieza a ser la que los demás tienen que desmentir.",
+          "fecha": "2026-12-06",
+          "hecho": "El domingo 6, el Comando Central de EE.UU. informó que, según su evaluación preliminar, el piloto del F-16 caído el viernes 4 cerca del estrecho de Ormuz se eyectó por la “selección incorrecta de blanco” de otro avión estadounidense, que no identificó, en medio de amenazas de drones y misiles de la Guardia Revolucionaria contra buques y fuerzas de EE.UU., y que la investigación sigue; Irán había dicho el sábado 5 que al caza lo derribó por error otro F-16 estadounidense. Ese mismo domingo, el Comando Central dijo que un avión militar inutilizó con munición de precisión al petrolero Fogas, de bandera de Angola, en el golfo de Omán, después de advertir a la tripulación, que según el comunicado desoyó varias órdenes al intentar violar el bloqueo naval a Irán tras zarpar de un puerto iraní, sin heridos informados: desde julio suma 166 buques comerciales desviados y siete inutilizados (ABC News). La oficina británica UKMTO informó ese día que un petrolero fondeado a 13 millas náuticas al este de Khor Fakkan, en Emiratos Árabes Unidos, fue alcanzado por un proyectil no identificado, con la tripulación a salvo (France 24).",
+          "lectura": "Irán dijo el sábado que al F-16 lo había derribado otro avión estadounidense, y el domingo el Comando Central lo puso por escrito con otro nombre: “selección incorrecta de blanco”. El mismo día en que reconoció haberle apuntado a un caza propio, Washington inutilizó con munición de precisión un petrolero de bandera angoleña, y van siete desde julio: en el golfo de Omán, el bloqueo ya contabiliza sus aciertos junto a sus errores.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "cinco petroleros",
+          "dato": "166 buques comerciales",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "NBC News",
-            "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916"
+            "nombre": "Reuters, vía Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/another-american-aircraft-brought-down-us-f-16-jet-near-strait-hormuz-us-military"
           },
-          "actualizado": "2026-12-05T23:59",
+          "actualizado": "2026-12-06T19:42",
           "ultimoMomento": true
         },
         {
@@ -437,25 +436,25 @@
       "senales": [
         {
           "n": 18,
-          "titulo": "Riad: un dron alcanza la torre Al Faisaliah tras la amenaza hutí",
+          "titulo": "Los hutíes se adjudican el dron contra la torre Al Faisaliah, en Riad",
           "lugar": "Riad / Saná",
           "lugarMapa": "Riad",
           "lat": 24.71,
           "lon": 46.68,
           "etiqueta": "izq",
           "fecha": "2026-12-06",
-          "hecho": "El domingo 6, un dron alcanzó la torre Al Faisaliah, un rascacielos de 267 metros con oficinas, hotel, centro comercial y viviendas en una zona comercial de Riad: un periodista de Reuters lo vio volar bajo sobre la ciudad antes del impacto, que produjo una bola de fuego, y la coalición que encabeza Arabia Saudita confirmó que una torre de oficinas de la capital “fue alcanzada por un proyectil”, sin heridos según la evaluación inicial (AP). Los hutíes, que el sábado 5 habían amenazado con atacar esa torre y la sede de Aramco si la coalición bombardeaba Saná, no se habían adjudicado el ataque en las primeras horas; AP lo describe como el primer impacto directo confirmado en el edificio. Ese día la coalición informó además seis drones hutíes interceptados, tres sobre la región de Riad y tres hacia el sur del reino (Anadolu), un día después de anunciar una “respuesta militar decisiva” y de pedir la evacuación de un depósito de combustible en Saná, donde medios hutíes informaron bombardeos y 12 heridos.",
-          "lectura": "La amenaza del sábado tenía nombre y dirección, y el domingo un dron llegó a la torre Al Faisaliah el mismo día en que la coalición contó seis interceptados. No hubo heridos ni adjudicación hutí, pero un rascacielos de 267 metros en la zona comercial de Riad pasó de figurar en un comunicado a recibir el impacto, y la sede de Aramco sigue en la misma lista.",
+          "hecho": "El domingo 6, el vocero militar hutí Yahya Saree se adjudicó el ataque con dron contra la torre Al Faisaliah, un rascacielos de 267 metros en una zona comercial de Riad, y lo presentó como respuesta a los bombardeos sauditas sobre Saná; la Defensa Civil saudita informó que un dron lanzado por los hutíes alcanzó una torre de oficinas a las 18:15, hora local, con daños materiales limitados y sin heridos (Arab News). Ese día la coalición que encabeza Arabia Saudita contó siete drones hutíes interceptados, cuatro hacia la región de Riad y tres hacia el sur del reino (Arab News), y poco después de la medianoche local informó un ataque hutí contra la central eléctrica de la isla de Farasán, en el mar Rojo, sin heridos y sin precisar los daños (Anadolu). Los hutíes habían amenazado el sábado 5 con atacar esa torre y la sede de Aramco si la coalición bombardeaba Saná, y el secretario general del Consejo de Cooperación del Golfo, Jasem Mohamed AlBudaiwi, calificó el ataque a la torre de “acto de terrorismo”.",
+          "lectura": "La amenaza del sábado tenía nombre y dirección, y el domingo un dron llegó a la torre Al Faisaliah el mismo día en que la coalición contó siete interceptados. No hubo heridos y los daños fueron limitados, pero los hutíes ya firmaron el ataque: un rascacielos de 267 metros en la zona comercial de Riad pasó de figurar en un comunicado a recibir el impacto, y la sede de Aramco sigue en la misma lista.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Riad",
           "dato": "267 metros",
           "objetivo": "Torre Al Faisaliah",
           "fuente": {
-            "nombre": "Reuters, vía Yahoo News",
-            "url": "https://www.yahoo.com/news/articles/drone-strikes-riyadh-landmark-faisaliah-153330813.html"
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/6/houthi-drone-strikes-iconic-riyadh-tower"
           },
-          "actualizado": "2026-12-06T13:11",
+          "actualizado": "2026-12-06T19:42",
           "arco": {
             "lat": 15.37,
             "lon": 44.19,
