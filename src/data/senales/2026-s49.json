@@ -323,6 +323,33 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 12,
+          "titulo": "NBC: firmas chinas alquilan chips de punta en data centers de EE.UU.",
+          "lugar": "Santa Clara, EE.UU. / Washington",
+          "lugarMapa": "Santa Clara",
+          "lat": 37.35,
+          "lon": -121.96,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 38.9,
+            "lon": -77.04,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-12-05",
+          "hecho": "El sábado 5, NBC News publicó que empresas chinas de IA, entre ellas Alibaba, ByteDance y Tencent, gastan miles de millones de dólares para acceder a chips avanzados de Nvidia y AMD, como los de la serie Blackwell, en data centers ubicados en suelo estadounidense, por lo que los expertos consultados describen como un vacío en la regulación vigente. Según la nota, es la vía que sigue abierta mientras Washington restringe el acceso de las firmas chinas a esos chips en el exterior: desde el 19 de noviembre, las reglas de EE.UU. exigen licencia para exportar ciertos chips avanzados a Indonesia, Malasia, Singapur, Tailandia y Brasil (Reuters, vía Free Malaysia Today). La publicación llegó un día después de la investigación de Tesari que difundió CNN, según la cual Zhipu, en la lista de entidades del Departamento de Comercio desde enero de 2025, entrena sus modelos en una nube china que declara a Nvidia como proveedor de la mayoría de sus chips, y a doce días de la audiencia del 17 de diciembre a la que la Comisión Bancaria del Senado espera al secretario de Comercio, Howard Lutnick.",
+          "lectura": "Washington puso en noviembre licencias sobre los chips que van a cinco países y, según NBC, la vía que sigue abierta queda dentro de Estados Unidos: Alibaba, ByteDance y Tencent alquilan por miles de millones el cómputo que no pueden comprar. El control de exportaciones sigue al chip hasta la aduana y lo pierde de vista cuando lo que cruza la frontera es el acceso, y esa cuenta espera a Lutnick el 17 de diciembre.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Nvidia",
+          "dato": "17 de diciembre",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "NBC News",
+            "url": "https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234"
+          },
+          "actualizado": "2026-12-06T07:58"
+        },
+        {
           "n": 14,
           "titulo": "Trump promulga la ley que hace pagar su energía a los data centers",
           "lugar": "Washington",
@@ -343,33 +370,6 @@
             "url": "https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/"
           },
           "actualizado": "2026-12-04T07:18"
-        },
-        {
-          "n": 12,
-          "titulo": "Tesari: Zhipu, vetada por EE.UU., entrena su IA en nube con Nvidia",
-          "lugar": "Santa Clara, EE.UU. / Washington",
-          "lugarMapa": "Santa Clara",
-          "lat": 37.35,
-          "lon": -121.96,
-          "etiqueta": "der",
-          "arco": {
-            "lat": 38.9,
-            "lon": -77.04,
-            "nombre": "Washington"
-          },
-          "fecha": "2026-12-04",
-          "hecho": "El viernes 4, CNN publicó una investigación de la firma de inteligencia Tesari, de Houston, según la cual Zhipu, la empresa china de IA que el Departamento de Comercio de EE.UU. puso en su lista de entidades en enero de 2025, entrena sus modelos con capacidad de cómputo que parece apoyarse en gran medida en chips de Nvidia: los registros comerciales chinos muestran una relación extensa con Capital Online, una empresa china de nube que declara a Nvidia como proveedor de la mayoría de sus chips. CNN dice que corroboró los hallazgos con su propia revisión de registros comerciales y de prensa china; Zhipu declaró en su prospecto de salida a bolsa en Hong Kong que no compra chips de Nvidia sujetos a control desde agosto de 2023, y Nvidia no respondió a los pedidos de comentario. La publicación llegó un día después de que Jensen Huang, director ejecutivo de Nvidia, dijera bajo juramento ante la Comisión Bancaria del Senado que cree que computadoras con sus chips se contrabandean, y de que esa comisión autorizara una citación obligatoria contra el secretario de Comercio, Howard Lutnick, si no se presenta a la audiencia del 17 de diciembre.",
-          "lectura": "El jueves Huang admitió ante el Senado que sus chips se contrabandean, y el viernes una investigación privada mostró un camino que ni requiere contrabando: alquilar cómputo a una nube china que declara a Nvidia como su principal proveedor. Zhipu puede decir, como en su prospecto, que no compra chips controlados desde 2023 y, si Tesari está en lo cierto, seguir entrenando sobre ellos: la lista de entidades de Comercio vigila una puerta por la que nadie necesita pasar.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Nvidia",
-          "dato": "17 de diciembre",
-          "objetivo": "Chips de IA",
-          "fuente": {
-            "nombre": "CNN, vía KEYT",
-            "url": "https://keyt.com/politics/cnn-us-politics/2026/12/04/blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips-researchers-say/"
-          },
-          "actualizado": "2026-12-05T07:13"
         },
         {
           "n": 10,
@@ -435,6 +435,44 @@
       "nombre": "Conflictos",
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
+        {
+          "n": 8,
+          "titulo": "Rusia ataca la represa de Kániv; los muertos del sábado llegan a 12",
+          "lugar": "Kániv / Kiev",
+          "lugarMapa": "Kániv",
+          "lat": 49.75,
+          "lon": 31.47,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 50.45,
+            "lon": 30.52,
+            "nombre": "Kiev"
+          },
+          "fecha": "2026-12-05",
+          "hecho": "El sábado 5, los ataques rusos mataron al menos a 12 personas en Ucrania entre la madrugada y la tarde, según el recuento de funcionarios ucranianos que publicó Reuters: cuatro en un ataque de la tarde sobre la ciudad de Zaporiyia, dos por una bomba planeadora de 3 toneladas en la aldea de Balabyne, una en Rivne y una en Izium, además de las muertes en Kiev y en la región de Járkov. El primer ministro, Serhii Koretskyi, dijo que la central hidroeléctrica de Kániv, sobre el Dniéper, fue uno de los blancos principales del ataque, y el gobernador regional informó que la represa, único cruce carretero del río en esa ciudad, quedó cerrada al tránsito. Según el presidente Volodímir Zelenski, Rusia lanzó 25 misiles de crucero, todos derribados, y 123 drones de largo alcance, la mayoría neutralizados, pero los misiles balísticos, para los que Ucrania no tiene interceptores, dieron en Kiev y en Kániv; en la capital murieron dos personas y 17 resultaron heridas, según la Policía de Kiev (Ukrinform).",
+          "lectura": "Zelenski dijo lo que el parte de la mañana callaba: para los misiles balísticos Ucrania no tiene interceptores, y por eso llegaron a Kiev y a Kániv mientras los 25 de crucero caían todos. Rusia eligió como blanco una central del Dniéper cuya represa es además el único cruce carretero de la ciudad, de modo que un mismo golpe apunta a la electricidad y deja a Kániv sin su puente.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Ucrania",
+          "dato": "12 personas",
+          "objetivo": "Central hidroeléctrica",
+          "fuente": {
+            "nombre": "Reuters, vía Devdiscourse",
+            "url": "https://www.devdiscourse.com/article/international/4017164-twelve-killed-by-russian-attacks-on-ukraine-key-dam-targeted"
+          },
+          "actualizado": "2026-12-06T07:58",
+          "anterior": {
+            "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
+            "fecha": "2026-11-29",
+            "hecho": "En la noche del sábado 28 al domingo 29, el Ministerio de Defensa de Rusia dijo que derribó 1.017 drones ucranianos sobre 19 regiones rusas y Crimea, después de 1.246 la noche anterior, sin decir cuántos se lanzaron ni cuántos llegaron a destino; la fuerza aérea de Ucrania informó que Rusia lanzó 140 drones, de los que 101 fueron derribados o neutralizados, y los ataques rusos mataron al menos a tres personas. Las negociaciones con mediación de EE.UU. siguen sin fecha: el miércoles 25, el presidente Volodímir Zelenski dijo que espera que Washington fije la próxima ronda, que debería ser a cuatro, con Europa (Anadolu).",
+            "lectura": "Según las cifras de cada parte, en la noche del domingo cruzaron el cielo ruso más de siete drones por cada uno que entró al ucraniano: 1.017 derribados según Moscú, 140 lanzados según Kiev. La guerra de desgaste se libra en el cielo de los dos países, y con la mesa de EE.UU. sin fecha, cada noche de mil drones funciona como una carta que alguien piensa cobrar cuando por fin se siente a negociar.",
+            "fuente": {
+              "nombre": "AP, vía WSB Radio",
+              "url": "https://www.wsbradio.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/"
+            }
+          },
+          "ultimoMomento": true
+        },
         {
           "n": 18,
           "titulo": "Riad anuncia una “respuesta decisiva”; los hutíes amenazan a Aramco",
@@ -519,43 +557,6 @@
             "fuente": {
               "nombre": "ONU Noticias",
               "url": "https://news.un.org/en/story/2026/11/1168896"
-            }
-          }
-        },
-        {
-          "n": 8,
-          "titulo": "Rusia ataca Kiev con misiles balísticos: dos muertos y 17 heridos",
-          "lugar": "Kiev / Berlín",
-          "lugarMapa": "Kiev",
-          "lat": 50.45,
-          "lon": 30.52,
-          "etiqueta": "der",
-          "arco": {
-            "lat": 52.52,
-            "lon": 13.4,
-            "nombre": "Berlín"
-          },
-          "fecha": "2026-12-05",
-          "hecho": "Desde la noche del viernes 4 y hasta la mañana del sábado 5, Rusia atacó Kiev con misiles balísticos y de crucero y con drones: murieron dos personas y 17 resultaron heridas, entre ellas un chico de 15 años, con daños en cuatro distritos, según la Policía de Kiev (Ukrinform), y seis edificios de viviendas fueron alcanzados en el distrito de Dniprovski, según el servicio de emergencias. La Fuerza Aérea de Ucrania informó que derribó 25 misiles de crucero Kh-101 y 92 drones Shahed, 73 de ellos a reacción, sin dar cifra de misiles balísticos interceptados; el presidente Volodímir Zelenski contó cuatro muertos en todo el país, incluida la ciudad de Kániv, en la región de Cherkasy, y Polonia hizo despegar cazas dos veces para proteger su espacio aéreo. El ataque llegó un día después de que Alemania convocara al embajador ruso y anunciara más misiles antiaéreos IRIS-T SLM para Ucrania, por el dron que el miércoles 2 dañó su embajada en Kiev.",
-          "lectura": "Berlín prometió el jueves más misiles antiaéreos y el viernes a la noche Rusia mostró para qué harían falta: Ucrania cuenta 25 misiles de crucero y 92 drones derribados, y no informa cuántos balísticos frenó. Ese silencio pesa más que las cifras, porque el ataque alcanzó seis edificios de viviendas en Dniprovski, y cuando Polonia saca cazas dos veces en una noche el bombardeo ya se mide también del otro lado de la frontera.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Ucrania",
-          "dato": "92 drones Shahed",
-          "objetivo": "Capital de Ucrania",
-          "fuente": {
-            "nombre": "The Kyiv Independent",
-            "url": "https://kyivindependent.com/ballistic-missiles-slam-kyiv-after-air-raid-alarms-sound/"
-          },
-          "actualizado": "2026-12-05T07:13",
-          "anterior": {
-            "titulo": "Ucrania y Rusia: más de mil drones por noche y sin fecha para negociar",
-            "fecha": "2026-11-29",
-            "hecho": "En la noche del sábado 28 al domingo 29, el Ministerio de Defensa de Rusia dijo que derribó 1.017 drones ucranianos sobre 19 regiones rusas y Crimea, después de 1.246 la noche anterior, sin decir cuántos se lanzaron ni cuántos llegaron a destino; la fuerza aérea de Ucrania informó que Rusia lanzó 140 drones, de los que 101 fueron derribados o neutralizados, y los ataques rusos mataron al menos a tres personas. Las negociaciones con mediación de EE.UU. siguen sin fecha: el miércoles 25, el presidente Volodímir Zelenski dijo que espera que Washington fije la próxima ronda, que debería ser a cuatro, con Europa (Anadolu).",
-            "lectura": "Según las cifras de cada parte, en la noche del domingo cruzaron el cielo ruso más de siete drones por cada uno que entró al ucraniano: 1.017 derribados según Moscú, 140 lanzados según Kiev. La guerra de desgaste se libra en el cielo de los dos países, y con la mesa de EE.UU. sin fecha, cada noche de mil drones funciona como una carta que alguien piensa cobrar cuando por fin se siente a negociar.",
-            "fuente": {
-              "nombre": "AP, vía WSB Radio",
-              "url": "https://www.wsbradio.com/news/world/russian-attacks-kill/LBPJLCGUCE5VVCS3WTTMXLDEGI/"
             }
           }
         }
