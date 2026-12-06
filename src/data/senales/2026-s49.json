@@ -436,6 +436,67 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 18,
+          "titulo": "Riad: un dron alcanza la torre Al Faisaliah tras la amenaza hutí",
+          "lugar": "Riad / Saná",
+          "lugarMapa": "Riad",
+          "lat": 24.71,
+          "lon": 46.68,
+          "etiqueta": "izq",
+          "fecha": "2026-12-06",
+          "hecho": "El domingo 6, un dron alcanzó la torre Al Faisaliah, un rascacielos de 267 metros con oficinas, hotel, centro comercial y viviendas en una zona comercial de Riad: un periodista de Reuters lo vio volar bajo sobre la ciudad antes del impacto, que produjo una bola de fuego, y la coalición que encabeza Arabia Saudita confirmó que una torre de oficinas de la capital “fue alcanzada por un proyectil”, sin heridos según la evaluación inicial (AP). Los hutíes, que el sábado 5 habían amenazado con atacar esa torre y la sede de Aramco si la coalición bombardeaba Saná, no se habían adjudicado el ataque en las primeras horas; AP lo describe como el primer impacto directo confirmado en el edificio. Ese día la coalición informó además seis drones hutíes interceptados, tres sobre la región de Riad y tres hacia el sur del reino (Anadolu), un día después de anunciar una “respuesta militar decisiva” y de pedir la evacuación de un depósito de combustible en Saná, donde medios hutíes informaron bombardeos y 12 heridos.",
+          "lectura": "La amenaza del sábado tenía nombre y dirección, y el domingo un dron llegó a la torre Al Faisaliah el mismo día en que la coalición contó seis interceptados. No hubo heridos ni adjudicación hutí, pero un rascacielos de 267 metros en la zona comercial de Riad pasó de figurar en un comunicado a recibir el impacto, y la sede de Aramco sigue en la misma lista.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Riad",
+          "dato": "267 metros",
+          "objetivo": "Torre Al Faisaliah",
+          "fuente": {
+            "nombre": "Reuters, vía Yahoo News",
+            "url": "https://www.yahoo.com/news/articles/drone-strikes-riyadh-landmark-faisaliah-153330813.html"
+          },
+          "actualizado": "2026-12-06T13:11",
+          "arco": {
+            "lat": 15.37,
+            "lon": 44.19,
+            "nombre": "Saná"
+          },
+          "ultimoMomento": true
+        },
+        {
+          "n": 7,
+          "titulo": "Israel mata al jefe militar de Hamás en Gaza, con la tregua vigente",
+          "lugar": "Ciudad de Gaza",
+          "lugarMapa": "Gaza",
+          "lat": 31.52,
+          "lon": 34.45,
+          "etiqueta": "izq",
+          "fecha": "2026-12-06",
+          "hecho": "El domingo 6, el ejército de Israel informó que mató a Nafez Sbeih, jefe del brazo armado de Hamás, en un ataque aéreo nocturno sobre un edificio de apartamentos en la ciudad de Gaza; Hamás confirmó su muerte y dijo que murieron además tres de sus comandantes, y las autoridades de salud palestinas contaron seis muertos, entre ellos dos chicos de 6 y 17 años, y 12 heridos. El primer ministro Benjamin Netanyahu y su ministro de Defensa dijeron en una declaración conjunta que ordenaron el ataque y prometieron “ajustar cuentas” con todos los dirigentes de Hamás; es el quinto jefe del brazo armado que Israel mata desde el 7 de octubre de 2023. El ataque llegó a una semana de que Israel firmara el acuerdo que habilita el despliegue de la Fuerza Internacional de Estabilización y a seis días de que Nickolay Mladenov, de la Junta de Paz, le pidiera frenar los ataques que no respondan a una amenaza inmediata; desde la tregua de octubre de 2025 murieron 1.739 palestinos, según el Ministerio de Salud de Gaza.",
+          "lectura": "Hace una semana Israel firmó el papel que habilita una fuerza internacional en Gaza, y este domingo mató por su cuenta al jefe del brazo armado de Hamás, el quinto desde octubre de 2023. Mladenov había pedido frenar los ataques sin amenaza inmediata y lo que llegó fue la promesa de “ajustar cuentas” con toda la dirigencia: la tregua sigue escrita, y desde que rige ya murieron 1.739 palestinos.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Gaza",
+          "dato": "1.739 palestinos",
+          "objetivo": "Jefe del brazo armado",
+          "fuente": {
+            "nombre": "Reuters, vía Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/israeli-military-kills-chief-hamas-armed-wing-gaza-strike"
+          },
+          "actualizado": "2026-12-06T13:11",
+          "anterior": {
+            "titulo": "Gaza: Israel mata a dos guardias de MSF y la ONU pide investigar",
+            "fecha": "2026-11-27",
+            "hecho": "En la noche del viernes 27, un ataque israelí con dron mató a dos guardias de una clínica de Médicos Sin Fronteras (MSF) en Ciudad de Gaza; MSF dice que estaban desarmados y que la clínica estaba señalizada y su ubicación era conocida por el ejército israelí, que los identificó como miembros de Hamás, sin mostrar pruebas, y negó haber atacado un hospital. El sábado 28, el secretario general de la ONU, António Guterres, pidió que “cualquier violación sea investigada y los responsables rindan cuentas”; desde la tregua de octubre de 2025 murieron más de 1.650 palestinos, según el conteo de AFP con datos del Ministerio de Salud de Gaza. La Junta de Paz había informado el lunes 23 que la aplicación de la hoja de ruta de desarme “sigue siendo limitada”, y la Autoridad Palestina postergó al 11 de setiembre de 2027 las legislativas previstas para el 28 de noviembre.",
+            "lectura": "Una clínica señalizada, cuya ubicación conocía el ejército según MSF, dos guardias muertos y una explicación israelí que los presenta como miembros de Hamás sin mostrar pruebas: así se administra la tregua, con cada muerte acompañada de su propia versión. Los muertos desde octubre de 2025 pasan de 1.650 según AFP, la Junta de Paz informa avances que no llegan al terreno y la elección que podía darle a Gaza una autoridad votada se corrió a setiembre de 2027.",
+            "fuente": {
+              "nombre": "ONU Noticias",
+              "url": "https://news.un.org/en/story/2026/11/1168896"
+            }
+          },
+          "ultimoMomento": true
+        },
+        {
           "n": 8,
           "titulo": "Rusia ataca la represa de Kániv; los muertos del sábado llegan a 12",
           "lugar": "Kániv / Kiev",
@@ -474,34 +535,6 @@
           "ultimoMomento": true
         },
         {
-          "n": 18,
-          "titulo": "Riad anuncia una “respuesta decisiva”; los hutíes amenazan a Aramco",
-          "lugar": "Riad / Saná",
-          "lugarMapa": "Riad",
-          "lat": 24.71,
-          "lon": 46.68,
-          "etiqueta": "izq",
-          "fecha": "2026-12-05",
-          "hecho": "El sábado 5, la coalición que encabeza Arabia Saudita anunció una “respuesta militar decisiva” contra los hutíes por sus ataques a civiles e infraestructura del reino, y su vocero, Turki al-Maliki, pidió a los civiles evacuar el depósito de combustible de Al-Sabaha, de la Compañía Yemení de Petróleo, en Saná; medios hutíes informaron después bombardeos sobre esa instalación y 12 heridos en la capital, y un periodista de AFP oyó cuatro grandes explosiones (Gulf News). El vocero militar hutí, Yahya Saree, amenazó con atacar la torre Al Faisaliah y la sede de Aramco en Riad si se concretaba ese ataque, y avisó a las aerolíneas que el espacio aéreo saudita no sería seguro durante horas, salvo sobre La Meca y Medina. Horas antes, según la coalición, un misil balístico hutí había alcanzado un muelle del puerto de Farasan, en el mar Rojo, con daños limitados y sin heridos, dos días después de la muerte de cuatro oficiales sirios en una base naval saudita, que Riad y Damasco atribuyen a un accidente y funcionarios sirios, a un ataque hutí.",
-          "lectura": "Riad avisó antes de bombardear y los hutíes contestaron con la misma moneda, dos direcciones de la capital saudita: la torre Al Faisaliah y la sede de Aramco. Cuando los dos bandos publican de antemano qué van a golpear, la guerra deja de medirse en misiles interceptados, y el aviso a las aerolíneas sobre el espacio aéreo saudita suma al conflicto a quien solo pasaba por arriba.",
-          "tendencia": "escala",
-          "intensidad": 3,
-          "corto": "Riad",
-          "dato": "12 heridos",
-          "objetivo": "Blancos en Riad y Saná",
-          "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
-          },
-          "actualizado": "2026-12-05T23:59",
-          "arco": {
-            "lat": 15.37,
-            "lon": 44.19,
-            "nombre": "Saná"
-          },
-          "ultimoMomento": true
-        },
-        {
           "n": 6,
           "titulo": "El Tribunal del Mar rechaza frenar Sea Lion en Malvinas, por 18 a 3",
           "lugar": "Hamburgo / Malvinas",
@@ -527,38 +560,6 @@
             "url": "https://www.itlos.org/fileadmin/itlos/documents/cases/37/Order_281126/C37_Order_28.11.2026_orig.pdf"
           },
           "rotada": "2026-12-04T07:18"
-        },
-        {
-          "n": 7,
-          "titulo": "Gaza: Israel firma el acuerdo para que entre la fuerza internacional",
-          "lugar": "Franja de Gaza",
-          "lugarMapa": "Gaza",
-          "lat": 31.52,
-          "lon": 34.45,
-          "etiqueta": "izq",
-          "fecha": "2026-11-30",
-          "hecho": "El lunes 30, Nickolay Mladenov, alto representante de la Junta de Paz, informó al Consejo de Seguridad de la ONU que Israel aprobó y firmó el domingo 29 el acuerdo sobre el estatuto de las fuerzas que habilita el primer despliegue de la Fuerza Internacional de Estabilización en Gaza, sin dar tamaño ni calendario, con Marruecos, Kosovo y Albania como países participantes (Jewish Insider). El gabinete israelí, en funciones, aprobó un “piloto inicial” con “una misión: desarmar a Hamás”, con el voto en contra del ministro Itamar Ben-Gvir, y la cancillería avisó que no habrá reconstrucción antes del desarme (Al Jazeera). Mladenov le pidió a Israel frenar los ataques que no respondan a una amenaza inmediata; desde la tregua de octubre de 2025 murieron 1.679 palestinos, según las autoridades de salud locales que cita OCHA.",
-          "lectura": "Israel firmó la entrada de tropas extranjeras con un gobierno en funciones y una sola tarea escrita, desarmar a Hamás, y dejó la reconstrucción atada a que esa tarea termine. El papel que faltaba ya existe, pero sin tamaño ni fecha, y el mismo Mladenov que lo celebró ante el Consejo tuvo que pedirle a Israel que frene los ataques: en Gaza la tregua avanza más rápido en los documentos que en el terreno, donde ya van 1.679 muertos.",
-          "tendencia": "estable",
-          "intensidad": 2,
-          "corto": "Gaza",
-          "dato": "1.679 palestinos",
-          "objetivo": "Fuerza internacional",
-          "fuente": {
-            "nombre": "ONU Noticias",
-            "url": "https://news.un.org/en/story/2026/11/1168899"
-          },
-          "actualizado": "2026-12-01T07:15",
-          "anterior": {
-            "titulo": "Gaza: Israel mata a dos guardias de MSF y la ONU pide investigar",
-            "fecha": "2026-11-27",
-            "hecho": "En la noche del viernes 27, un ataque israelí con dron mató a dos guardias de una clínica de Médicos Sin Fronteras (MSF) en Ciudad de Gaza; MSF dice que estaban desarmados y que la clínica estaba señalizada y su ubicación era conocida por el ejército israelí, que los identificó como miembros de Hamás, sin mostrar pruebas, y negó haber atacado un hospital. El sábado 28, el secretario general de la ONU, António Guterres, pidió que “cualquier violación sea investigada y los responsables rindan cuentas”; desde la tregua de octubre de 2025 murieron más de 1.650 palestinos, según el conteo de AFP con datos del Ministerio de Salud de Gaza. La Junta de Paz había informado el lunes 23 que la aplicación de la hoja de ruta de desarme “sigue siendo limitada”, y la Autoridad Palestina postergó al 11 de setiembre de 2027 las legislativas previstas para el 28 de noviembre.",
-            "lectura": "Una clínica señalizada, cuya ubicación conocía el ejército según MSF, dos guardias muertos y una explicación israelí que los presenta como miembros de Hamás sin mostrar pruebas: así se administra la tregua, con cada muerte acompañada de su propia versión. Los muertos desde octubre de 2025 pasan de 1.650 según AFP, la Junta de Paz informa avances que no llegan al terreno y la elección que podía darle a Gaza una autoridad votada se corrió a setiembre de 2027.",
-            "fuente": {
-              "nombre": "ONU Noticias",
-              "url": "https://news.un.org/en/story/2026/11/1168896"
-            }
-          }
         }
       ],
       "tambienTitulo": "Focos en observación",
