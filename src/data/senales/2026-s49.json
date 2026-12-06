@@ -185,25 +185,25 @@
       "senales": [
         {
           "n": 11,
-          "titulo": "Ormuz: Irán dice que ardieron 5 petroleros y que capturó un dron naval",
+          "titulo": "Ormuz: EE.UU. investiga si al F-16 lo derribó fuego amigo",
           "lugar": "Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
           "fecha": "2026-12-05",
-          "hecho": "El sábado 5, la fuerza naval de la Guardia Revolucionaria de Irán dijo por la televisión estatal que cinco petroleros “infractores” fueron alcanzados por “explosiones e incendios intensos” en el sector este del estrecho de Ormuz, mientras traspasaban crudo a superpetroleros por una ruta no autorizada y con los sistemas de posicionamiento apagados; no identificó los buques ni la causa, y AP no pudo verificar de forma independiente las imágenes ni el relato iraní (AP, vía WISH-TV). La oficina británica UKMTO informó ese día de un buque alcanzado por un “proyectil desconocido” en el golfo de Omán, con el fuego apagado y la tripulación a salvo, que la firma de seguridad Vanguard ubicó fondeado a unas 18 millas náuticas al este de Fujairah, en Emiratos Árabes Unidos. La Guardia también dijo que capturó el viernes 4 a la noche en el estrecho una embarcación no tripulada de EE.UU., que no informó ninguna pérdida (CBS News), y la caída del F-16 de ese día sigue sin causa oficial: Irán la atribuye a un misil de otro F-16 estadounidense, un funcionario de EE.UU. le dijo a CBS News que se cree que fue un misil tierra-aire, y el Comando Central mantiene que la investiga.",
-          "lectura": "La Guardia Revolucionaria calló qué hizo explotar a los cinco petroleros y detalló qué habían hecho mal: ruta no autorizada, posicionamiento apagado, trasbordo de crudo. Ese orden, la falta primero y la causa nunca, convierte un comunicado en reglamento, y aunque lo único que otra fuente registra es un buque alcanzado frente a Fujairah, el aviso para quien cruce por el sur ya quedó dictado por televisión estatal.",
+          "hecho": "El sábado 5, dos funcionarios de EE.UU. le dijeron a NBC News que la caída del F-16 del viernes 4 cerca del estrecho de Ormuz se investiga como un posible derribo por fuego amigo y que no está claro si algo alcanzó al avión; según CBS News, los militares no descartan un misil tierra-aire y al piloto lo rescató una embarcación no tripulada, mientras Irán, que atribuye la caída a un misil de otro F-16 estadounidense, dice haber capturado esa noche una embarcación no tripulada de EE.UU., que no informó ninguna pérdida. Ese día, la fuerza naval de la Guardia Revolucionaria dijo que cinco petroleros “infractores” sufrieron explosiones e incendios en el sector este del estrecho mientras traspasaban crudo a superpetroleros por una ruta no autorizada y con el posicionamiento apagado, sin identificar los buques ni la causa, y advirtió que desoír sus avisos pone “en grave riesgo” las cargas y la vida de las tripulaciones; AP no pudo verificar el relato ni las imágenes. La oficina británica UKMTO registró dos buques alcanzados por proyectiles no identificados frente a Fujairah, en Emiratos Árabes Unidos: uno el viernes 4, a unas 9 millas náuticas, con tripulantes heridos, y otro el sábado 5, a unas 18, con el fuego apagado y la tripulación a salvo (Reuters, vía Geo News).",
+          "lectura": "Irán dijo que al F-16 lo había bajado un misil estadounidense, y horas después dos funcionarios de Washington contaron que esa hipótesis se investiga. La Guardia Revolucionaria, mientras, detalla las faltas de cinco petroleros sin decir qué los hizo arder, y con dos buques alcanzados frente a Fujairah en el registro británico, en Ormuz la versión de Teherán empieza a ser la que los demás tienen que desmentir.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
           "dato": "cinco petroleros",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "AFP, vía Arab News",
-            "url": "https://www.arabnews.pk/middle-east/irans-guards-say-five-tankers-catch-fire-in-hormuz-strait-3009065"
+            "nombre": "NBC News",
+            "url": "https://www.nbcnews.com/news/us-news/f-16-goes-strait-hormuz-pilot-rescued-us-drone-boat-rcna612916"
           },
-          "actualizado": "2026-12-05T19:11",
+          "actualizado": "2026-12-05T23:59",
           "ultimoMomento": true
         },
         {
@@ -437,25 +437,31 @@
       "senales": [
         {
           "n": 18,
-          "titulo": "Muere el jefe naval sirio en Arabia Saudita; Riad habla de accidente",
-          "lugar": "Riad, Arabia Saudita",
+          "titulo": "Riad anuncia una “respuesta decisiva”; los hutíes amenazan a Aramco",
+          "lugar": "Riad / Saná",
           "lugarMapa": "Riad",
           "lat": 24.71,
           "lon": 46.68,
           "etiqueta": "izq",
-          "fecha": "2026-12-03",
-          "hecho": "El jueves 3 murieron en una base naval de Arabia Saudita cuatro oficiales sirios, entre ellos el general de brigada Mohammed al-Saud, comandante de las fuerzas navales de Siria: cuatro funcionarios sirios le dijeron a Reuters que fue un ataque de los hutíes, mientras los ministerios de Defensa de los dos países hablaron de un accidente durante un ejercicio naval conjunto y anunciaron una comisión investigadora (Gulf News), y los hutíes reivindicaron después un ataque contra fuerzas sirias (CBS News). Ese mismo día, los restos de un misil de crucero hutí interceptado cayeron sobre una torre de oficinas del distrito de Al-Olaya, en el centro de Riad, e hirieron a cuatro personas, según la Defensa Civil saudita (Al Jazeera). Siria había enviado recientemente un número limitado de militares para asesorar y entrenar, y según Reuters serían las primeras bajas de tropas sirias en el conflicto regional.",
-          "lectura": "Los dos gobiernos hablan de accidente y cuatro funcionarios sirios, de un ataque hutí: hasta que la comisión conjunta diga algo, la muerte del jefe de la armada siria en una base saudita tiene dos versiones y una certeza, que Siria ya pone bajas en una guerra a la que llegó a asesorar. El mismo jueves cayeron restos de un misil sobre oficinas del centro de Riad, y cada militar extranjero que el reino recibe es también un blanco más.",
+          "fecha": "2026-12-05",
+          "hecho": "El sábado 5, la coalición que encabeza Arabia Saudita anunció una “respuesta militar decisiva” contra los hutíes por sus ataques a civiles e infraestructura del reino, y su vocero, Turki al-Maliki, pidió a los civiles evacuar el depósito de combustible de Al-Sabaha, de la Compañía Yemení de Petróleo, en Saná; medios hutíes informaron después bombardeos sobre esa instalación y 12 heridos en la capital, y un periodista de AFP oyó cuatro grandes explosiones (Gulf News). El vocero militar hutí, Yahya Saree, amenazó con atacar la torre Al Faisaliah y la sede de Aramco en Riad si se concretaba ese ataque, y avisó a las aerolíneas que el espacio aéreo saudita no sería seguro durante horas, salvo sobre La Meca y Medina. Horas antes, según la coalición, un misil balístico hutí había alcanzado un muelle del puerto de Farasan, en el mar Rojo, con daños limitados y sin heridos, dos días después de la muerte de cuatro oficiales sirios en una base naval saudita, que Riad y Damasco atribuyen a un accidente y funcionarios sirios, a un ataque hutí.",
+          "lectura": "Riad avisó antes de bombardear y los hutíes contestaron con la misma moneda, dos direcciones de la capital saudita: la torre Al Faisaliah y la sede de Aramco. Cuando los dos bandos publican de antemano qué van a golpear, la guerra deja de medirse en misiles interceptados, y el aviso a las aerolíneas sobre el espacio aéreo saudita suma al conflicto a quien solo pasaba por arriba.",
           "tendencia": "escala",
-          "intensidad": 2,
+          "intensidad": 3,
           "corto": "Riad",
-          "dato": "cuatro oficiales sirios",
-          "objetivo": "Base naval saudita",
+          "dato": "12 heridos",
+          "objetivo": "Blancos en Riad y Saná",
           "fuente": {
-            "nombre": "Reuters, vía Business Recorder",
-            "url": "https://www.brecorder.com/news/40452013/houthi-strike-kills-syrian-officers-deployed-in-saudi-mission"
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition"
           },
-          "actualizado": "2026-12-04T07:18"
+          "actualizado": "2026-12-05T23:59",
+          "arco": {
+            "lat": 15.37,
+            "lon": 44.19,
+            "nombre": "Saná"
+          },
+          "ultimoMomento": true
         },
         {
           "n": 6,
