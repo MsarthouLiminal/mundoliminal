@@ -11,6 +11,12 @@ export interface LatestItem {
   thumbnail: string | null;
   /** Imagen alternativa si la principal no carga (hoy, solo Substack). */
   thumbnailRespaldo?: string;
+  /**
+   * Proporción real de la imagen ("1456 / 480"), cuando se conoce. Substack la
+   * lleva en el nombre del archivo; con ella la tarjeta muestra la imagen
+   * entera, sea la cabecera ancha del correo o una 16:9.
+   */
+  thumbnailProporcion?: string;
   author?: string;
   durationLabel?: string;
 }
@@ -229,16 +235,20 @@ export async function getYouTubeLatestList(limit = 5): Promise<LatestItem[]> {
  * reciben un 404 con la versión firmada. Se arma la misma imagen sin firma,
  * a 800 px (unos 60 KB), y se guarda el original de S3 como respaldo.
  */
-export function imagenSubstack(url: string | null): { src: string | null; respaldo?: string } {
+export function imagenSubstack(url: string | null): { src: string | null; respaldo?: string; proporcion?: string } {
   if (!url) return { src: null };
   const corte = url.search(/\/https?(%3A|:)/i);
   const original = url.includes('substackcdn.com/image/fetch/') && corte > -1
     ? decodeURIComponent(url.slice(corte + 1))
     : url;
-  if (!/^https:\/\/substack-post-media\.s3\.amazonaws\.com\//.test(original)) return { src: url };
+  // Substack guarda el tamaño en el nombre: ".../uuid_1456x480.png".
+  const medidas = original.match(/_(\d{2,5})x(\d{2,5})\.(?:png|jpe?g|webp|gif)(?:$|\?)/i);
+  const proporcion = medidas ? `${medidas[1]} / ${medidas[2]}` : undefined;
+  if (!/^https:\/\/substack-post-media\.s3\.amazonaws\.com\//.test(original)) return { src: url, proporcion };
   return {
     src: `https://substackcdn.com/image/fetch/w_800,c_limit,f_auto,q_auto:good,fl_progressive:steep/${encodeURIComponent(original)}`,
     respaldo: original,
+    proporcion,
   };
 }
 
@@ -268,6 +278,7 @@ export async function getSubstackLatestList(limit = 5): Promise<LatestItem[]> {
         pubDate,
         thumbnail: imagen.src,
         thumbnailRespaldo: imagen.respaldo,
+        thumbnailProporcion: imagen.proporcion,
         author: typeof it?.['dc:creator'] === 'string' ? it['dc:creator'] : undefined,
       });
     }

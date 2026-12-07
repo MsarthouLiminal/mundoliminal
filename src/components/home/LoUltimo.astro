@@ -53,7 +53,7 @@ const tarjetas: { platform: Platform; item: LatestItem | null }[] = [
     {tarjetas.map(({ platform, item }) => (
       <li class="lu__item">
         <a class="pieza" href={item?.url ?? respaldoHref[platform]} target="_blank" rel="noopener">
-          <span class="pieza__img" aria-hidden="true">
+          <span class="pieza__img" aria-hidden="true" style={item?.thumbnailProporcion ? `aspect-ratio: ${item.thumbnailProporcion}` : undefined}>
             {item?.thumbnail ? (
               <img
                 src={item.thumbnail}

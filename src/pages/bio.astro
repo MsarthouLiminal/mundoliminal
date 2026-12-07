@@ -55,7 +55,7 @@ const mas = [
 
       {ultima ? (
         <a class="ultima" href={ultima.url} target="_blank" rel="noopener">
-          <span class="ultima__img" aria-hidden="true">
+          <span class="ultima__img" aria-hidden="true" style={ultima.thumbnailProporcion ? `aspect-ratio: ${ultima.thumbnailProporcion}` : undefined}>
             {ultima.thumbnail ? (
               <img
                 src={ultima.thumbnail}
