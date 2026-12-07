@@ -1,0 +1,412 @@
+{
+  "id": "2026-s50",
+  "semana": 50,
+  "fechaEdicion": "2026-12-07",
+  "corteDatos": "2026-12-07",
+  "ejes": [
+    {
+      "id": "min",
+      "slug": "minerales",
+      "nombre": "Minerales críticos",
+      "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
+      "senales": [
+        {
+          "n": 1,
+          "titulo": "Según Bloomberg, el Pentágono dará excepciones a minerales chinos",
+          "lugar": "Washington",
+          "lugarMapa": "Washington",
+          "lat": 38.87,
+          "lon": -77.06,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-04",
+          "hecho": "El viernes 4, Bloomberg informó, con fuentes que no identificó, que funcionarios del Pentágono les dijeron a grandes contratistas que habrá excepciones en casos urgentes a la prohibición de usar minerales críticos chinos, que se endurece el 1 de enero por una orden ejecutiva que el presidente Donald Trump firmó en julio y que limita las excepciones a casos acotados. Los proveedores dijeron que no pueden entregar misiles, municiones y motores, entre ellos para la guerra con Irán, solo con insumos propios o de aliados, y la industria no logró escalar la producción, sobre todo de imanes permanentes y tungsteno. Un funcionario del Pentágono dijo que la orden permite excepciones caso por caso, y las acciones de MP Materials y USA Rare Earth llegaron a caer 7% y 9%.",
+          "lectura": "En julio la Casa Blanca escribió que la excepción sería la salvedad, y en diciembre el Pentágono les avisa a sus contratistas que la va a necesitar para sus propios misiles: la veda llega antes que los imanes y el tungsteno que debían reemplazar a China. Es probable que el 1 de enero cambie más el papeleo de cada contratista que la cadena de suministro, y la dependencia podría seguir intacta con un sello nuevo.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Pentágono",
+          "dato": "9%",
+          "objetivo": "Compras de defensa",
+          "fuente": {
+            "nombre": "Bloomberg, vía Yahoo Finance",
+            "url": "https://uk.finance.yahoo.com/news/us-allow-chinese-critical-minerals-152821260.html"
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Indonesia proyecta bajar su cuota de mineral de níquel para 2027",
+          "lugar": "Jakarta, Indonesia",
+          "lugarMapa": "Jakarta",
+          "lat": -6.21,
+          "lon": 106.85,
+          "etiqueta": "der",
+          "fecha": "2026-12-01",
+          "hecho": "El martes 1, Tri Winarno, director general de Minerales y Carbón del Ministerio de Energía y Recursos Minerales de Indonesia, proyectó una cuota de mineral de níquel de 225 a 250 millones de toneladas para 2027. Dijo que \"si los precios se derrumban así, no hay un beneficio real\" y que, \"idealmente, queremos que los precios estén lo más altos posible\".",
+          "lectura": "Indonesia dejó de hablar como un productor que compite por volumen y empezó a hablar como uno que fija el precio: el funcionario que firma la cuota dice en voz alta que lo quiere lo más alto posible. Si el número se confirma, el níquel podría depender menos de lo que hay bajo tierra que de una oficina en Jakarta que decide cuánto sale cada año.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Níquel",
+          "dato": "225 a 250 millones de toneladas",
+          "objetivo": "Cuota minera",
+          "fuente": {
+            "nombre": "The Star, con The Jakarta Post",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/indonesia-to-slash-nickel-ore-quota-to-250-million-tonnes-next-year"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "1 dic",
+          "texto": "Vale proyecta unas 380.000 toneladas de cobre en 2026 y cerca de un millón en 2040, con unos USD 1.200 millones de inversión de crecimiento en 2027."
+        },
+        {
+          "etiqueta": "24 nov",
+          "texto": "China extendió hasta el 27 de enero de 2027 la suspensión de su veda a la exportación de galio, germanio y antimonio a EE.UU., que vencía el 27 de noviembre."
+        }
+      ]
+    },
+    {
+      "id": "cho",
+      "slug": "chokepoints",
+      "nombre": "Chokepoints",
+      "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
+      "senales": [
+        {
+          "n": 3,
+          "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
+          "lugar": "Estrecho de Ormuz, Irán",
+          "lugarMapa": "Isla de Qeshm",
+          "lat": 26.85,
+          "lon": 55.9,
+          "etiqueta": "der",
+          "fecha": "2026-12-06",
+          "hecho": "En la noche del domingo 6, el ejército de Irán dijo que su defensa antiaérea derribó con guerra electrónica un dron estadounidense MQM-170 al sur de la isla de Qeshm, cerca del estrecho de Ormuz, y que \"se hundió en el mar\", mientras la Guardia Revolucionaria había dicho ese mismo domingo que su armada capturó un dron de EE.UU. en la misma zona y lo hizo aterrizar intacto (agencia Mehr, vía The Express Tribune). El ejército y la Guardia Revolucionaria informaron además por la televisión estatal que dos petroleros se incendiaron al chocar con minas en rutas no autorizadas, sin nombrar los buques y sin confirmación independiente (AFP, vía GMA News). La nota no registra respuesta de EE.UU. sobre el dron.",
+          "lectura": "Por segunda vez en tres días, Irán cuenta lo que pasó con un aparato estadounidense en dos versiones que se contradicen, y esta vez las dos salen de sus propias fuerzas armadas: el ejército dice que lo derribó y la Guardia Revolucionaria, que lo capturó entero. Con petroleros que arden según Teherán y sin un nombre que alguien más confirme, es probable que en Ormuz los comunicados pesen tanto como lo que pasa en el agua.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Ormuz",
+          "dato": "dos petroleros",
+          "objetivo": "Estrecho",
+          "fuente": {
+            "nombre": "The Express Tribune, con Mehr",
+            "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+          }
+        },
+        {
+          "n": 4,
+          "titulo": "Flota en la sombra: en París prometen más abordajes a petroleros rusos",
+          "lugar": "París, Francia",
+          "lugarMapa": "París",
+          "lat": 48.86,
+          "lon": 2.35,
+          "etiqueta": "izq",
+          "fecha": "2026-12-04",
+          "hecho": "El viernes 4, en una reunión de 40 países en París copresidida por Francia y el Reino Unido, una declaración conjunta firmada, entre otros, por Alemania, Canadá, Australia, Polonia, Ucrania y la Unión Europea compromete más operaciones coordinadas de abordaje e inspección a buques de la flota en la sombra rusa, y se acordaron medidas para restringir el acceso de Rusia a importaciones de combustible. El canciller británico, Ed Miliband, dijo: \"Vamos a sancionar más buques. Vamos a frenar el falso abanderamiento. Vamos a interceptar esos buques\"; el Reino Unido sancionó 655 buques y la UE 677, y Catherine Vautrin, ministra de Defensa de Francia, dijo que esa flota lleva el 80% de las exportaciones de petróleo de Rusia. Dmitri Peskov, vocero del Kremlin, llamó \"bandidaje\" a los intentos de restringir las importaciones rusas de combustible.",
+          "lectura": "Europa pasó de sancionar barcos en una lista a prometer subirse a ellos, un salto que convierte cada inspección en un roce físico con el Estado cuyo petróleo transportan. Con el 80% de las exportaciones rusas de petróleo a bordo de esa flota, según París, cada abordaje podría pesar más que una lista nueva, y Moscú ya eligió la palabra para contestar: bandidaje.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Flota sombra",
+          "dato": "677",
+          "objetivo": "Petroleros",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet"
+          }
+        },
+        {
+          "n": 5,
+          "titulo": "Países Bajos rechaza la oferta de EE.UU. para suavizar el freno a ASML",
+          "lugar": "La Haya / Washington",
+          "lugarMapa": "La Haya",
+          "lat": 52.08,
+          "lon": 4.3,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 38.9,
+            "lon": -77.04,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-12-04",
+          "hecho": "El viernes 4, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, le dijo a Bloomberg que la posición de su gobierno \"sigue absolutamente igual\" y que quieren \"el MATCH Act fuera de la mesa\", después de que legisladores de EE.UU. ofrecieran que las máquinas de ASML ya instaladas en China reciban servicio con licencia estadounidense, en lugar de quedar prohibido; la restricción a la venta de máquinas nuevas se mantendría. El proyecto, que endurece los controles a la exportación de equipos para fabricar chips a China, se acercó a su aprobación cuando un legislador clave aceptó sumarlo a la ley anual de defensa, y Sjoerdsma dijo que La Haya buscará cómo bloquear su aplicación si se aprueba. JPMorgan estima que, si se aprueba tal como está, los ingresos de ASML en 2028 quedarían cerca de 10% por debajo de lo proyectado.",
+          "lectura": "La concesión estadounidense apuntaba al servicio técnico, el punto más sensible para ASML, y Países Bajos la rechazó porque lo que discute es quién fija los controles sobre sus propias exportaciones. Con el proyecto atado a la ley de defensa, es probable que la disputa se resuelva en el Congreso de EE.UU. antes que en La Haya, y un aliado podría terminar cumpliendo una regla que votaron otros.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "ASML",
+          "dato": "10%",
+          "objetivo": "Litografía",
+          "fuente": {
+            "nombre": "Bloomberg, vía Yahoo Finance",
+            "url": "https://finance.yahoo.com/economy/policy/articles/dutch-reject-u-tweaks-asml-162839258.html"
+          }
+        },
+        {
+          "n": 6,
+          "titulo": "Panamá recorta el calado en las esclusas neopanamax a 49 pies",
+          "lugar": "Canal de Panamá",
+          "lugarMapa": "Canal de Panamá",
+          "lat": 9.08,
+          "lon": -79.68,
+          "etiqueta": "izq",
+          "fecha": "2026-12-02",
+          "hecho": "El miércoles 2, la Autoridad del Canal de Panamá anunció que desde el 27 de diciembre el calado máximo autorizado en las esclusas neopanamax baja de 50 a 49 pies (14,94 metros), y dijo que noviembre de 2026 fue el mes más seco de su registro hidrológico. El lago Gatún estaba en 86,29 pies al momento del anuncio, y la autoridad advirtió que podría haber más ajustes según los niveles de agua y las proyecciones hidrológicas.",
+          "lectura": "Un pie menos de calado obliga a los barcos más grandes a cargar menos o a esperar, y la autoridad del canal ya avisó que podría no ser el último ajuste. Con noviembre como el mes más seco de su registro, es probable que el costo de cruzar Panamá vuelva a medirse en carga que se queda en el muelle, y que el agua del lago Gatún entre en el flete como un insumo más.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Panamá",
+          "dato": "49 pies",
+          "objetivo": "Canal",
+          "fuente": {
+            "nombre": "Autoridad del Canal de Panamá",
+            "url": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "6 dic",
+          "texto": "Según el Comando Central de EE.UU., el bloqueo a Irán suma desde julio 166 buques desviados y siete inutilizados."
+        },
+        {
+          "etiqueta": "4 dic",
+          "texto": "Trump y Xi Jinping se verían en el G20 de Miami el 14 y 15 de diciembre, con la tregua comercial entre EE.UU. y China por vencer en enero."
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "slug": "ia",
+      "nombre": "Infraestructura IA",
+      "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
+      "senales": [
+        {
+          "n": 7,
+          "titulo": "Suecia frena hasta 2027 las conexiones eléctricas de 50 MW o más",
+          "lugar": "Estocolmo, Suecia",
+          "lugarMapa": "Estocolmo",
+          "lat": 59.33,
+          "lon": 18.07,
+          "etiqueta": "der",
+          "fecha": "2026-12-03",
+          "hecho": "El jueves 3, Svenska kraftnät, el operador de la red eléctrica de alta tensión de Suecia, suspendió hasta el 30 de junio de 2027 las decisiones sobre conexiones nuevas de 50 MW o más, incluidas las decisiones preliminares y los cambios importantes a contratos ya ofrecidos, por un aumento fuerte de las solicitudes, en buena parte de data centers. Solo podrán recibir decisión los proyectos que creen nueva generación eléctrica equivalente a su consumo en la misma zona, y Daniel Gustafsson, jefe de la división Sistema del operador, dijo que las conexiones grandes \"solo pueden concederse si se hacen según las condiciones del sistema eléctrico\".",
+          "lectura": "El operador eléctrico de Suecia puso por escrito la condición que en otros países se discute en audiencias vecinales: quien quiera conectar 50 MW o más tendrá que traer generación propia en la misma zona, o esperar hasta mediados de 2027. Es probable que la regla empuje proyectos hacia acuerdos con generadores o hacia otros países, y en Suecia el mapa de la IA lo dibuja el cable antes que el permiso.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Suecia",
+          "dato": "50 MW",
+          "objetivo": "Red eléctrica",
+          "fuente": {
+            "nombre": "Svenska kraftnät",
+            "url": "https://via.tt.se/pressmeddelande/4672000/besked-om-nya-stora-elanslutningar-pausas-for-att-varna-elforsorjningen?lang=sv"
+          }
+        },
+        {
+          "n": 8,
+          "titulo": "Cromwell, Connecticut, frena seis meses los data centers",
+          "lugar": "Cromwell, Connecticut, EE.UU.",
+          "lugarMapa": "Cromwell",
+          "lat": 41.6,
+          "lon": -72.65,
+          "etiqueta": "der",
+          "fecha": "2026-12-03",
+          "hecho": "El jueves 3, el mismo día en que Trump promulgó la ley federal de permisos, la comisión de planificación y zonificación de Cromwell, Connecticut, aprobó por unanimidad una moratoria de seis meses a los data centers, prorrogable por otros seis, en una audiencia con unas 500 personas que el alcalde James Demetriades llamó la más concurrida de la historia del pueblo. La pausa frena el campus que Global Common LLC planea en un predio de 159 acres, con unos 40 MW iniciales y 240 o 280 MW al completarse según su sitio web, y el senador estatal Matt Lesser dijo que una moratoria o protecciones a nivel estatal \"tendría sentido\".",
+          "lectura": "El mismo jueves en que Washington firmó una ley para acelerar permisos, un pueblo de Connecticut usó su comisión de zonificación para frenarlos, y esa es la escala donde hoy se decide dónde se construye la IA. La ley federal puede acortar trámites, pero es poco probable que alcance a la ordenanza municipal, y una audiencia con 500 vecinos podría pesar más que cualquier cronograma federal.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "Cromwell",
+          "dato": "40 MW",
+          "objetivo": "Data centers",
+          "fuente": {
+            "nombre": "Connecticut Public",
+            "url": "https://www.ctpublic.org/news/2026-12-04/data-center-moratorium-cromwell-ct"
+          }
+        },
+        {
+          "n": 9,
+          "titulo": "Brasil licitará en abril líneas para data centers en Pecém y Parnaíba",
+          "lugar": "Pecém (Ceará) / Parnaíba (Piauí), Brasil",
+          "lugarMapa": "Pecém",
+          "lat": -3.55,
+          "lon": -38.82,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -2.9,
+            "lon": -41.78,
+            "nombre": "Parnaíba"
+          },
+          "fecha": "2026-12-02",
+          "hecho": "El miércoles 2, TeleSíntese informó que la subasta de transmisión que la Aneel prevé para el 30 de abril de 2027 incluye obras para ampliar la conexión de data centers y plantas de hidrógeno en el Nordeste, y que su documentación va al Tribunal de Cuentas de la Unión en diciembre. La planificación de la EPE prevé R$ 5.680 millones para sumar hasta 4 GW de conexión para grandes consumidores en Pecém y Parnaíba desde 2032, y según el volumen de transmisión del PDE 2036 ya hay 588 MW de data centers en la región de Pecém con contratos de uso del sistema firmados en marzo.",
+          "lectura": "En Brasil el data center ya tiene contrato firmado y la línea que lo alimenta recién se licita, con obras que suman capacidad desde 2032: en la región, el cuello de botella de la IA pasa más por el cable de alta tensión que por el chip. Si la subasta de abril se demora o queda desierta, es probable que los 588 MW de Pecém esperen su energía más de lo que esperaron su permiso.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "Pecém",
+          "dato": "588 MW",
+          "objetivo": "Red eléctrica",
+          "fuente": {
+            "nombre": "TeleSíntese",
+            "url": "https://telesintese.com.br/leilao-de-energia-de-2027-inclui-obras-para-data-centers-no-nordeste/"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "4 dic",
+          "texto": "Jensen Huang, director ejecutivo de Nvidia, dijo que el gobierno de EE.UU. recibiría el 25% de las ventas de chips H200 a China, en vez del 50% propuesto."
+        },
+        {
+          "etiqueta": "30 nov",
+          "texto": "Google pagará USD 4,5 millones por un terreno del condado de Columbia (Georgia), cuyos comisionados dejaron de lado una pausa de un año a nuevos data centers."
+        }
+      ]
+    },
+    {
+      "id": "con",
+      "slug": "conflictos",
+      "nombre": "Conflictos",
+      "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
+      "senales": [
+        {
+          "n": 10,
+          "titulo": "Israel: Eisenkot anuncia gobierno y la Knéset votaría el miércoles",
+          "lugar": "Jerusalén, Israel",
+          "lugarMapa": "Jerusalén",
+          "lat": 31.78,
+          "lon": 35.22,
+          "etiqueta": "izq",
+          "fecha": "2026-12-06",
+          "hecho": "En la noche del domingo 6, a horas de que venciera su mandato de 28 días y el mismo día en que Israel mató al jefe militar de Hamás en Gaza, Gadi Eisenkot, líder de Yashar, le informó al presidente Isaac Herzog que puede formar el gobierno número 38 de Israel, al que llamó \"gobierno de emergencia\" y que después buscará ampliar. Su bloque tiene 47 escaños sobre 120 y los partidos de mayoría árabe, con 19, dicen que lo apoyarán; el ultraortodoxo Judaísmo Unido de la Torá sigue negociando y dice que quedan temas \"de peso\" sin resolver. El voto de confianza en la Knéset, en el que le alcanza con más votos a favor que en contra, sería el miércoles 9, y el primer ministro en funciones sigue siendo Benjamin Netanyahu.",
+          "lectura": "Israel puede cambiar de primer ministro con un gobierno que nace en minoría, sostenido desde afuera por los partidos árabes y pendiente de los ultraortodoxos, el mismo fin de semana en que el gobierno saliente mató al jefe militar de Hamás. Si la Knéset lo confirma el miércoles, es probable que la primera prueba de Eisenkot llegue desde Gaza antes que desde su propia coalición.",
+          "tendencia": "estable",
+          "intensidad": 3,
+          "corto": "Israel",
+          "dato": "47 escaños",
+          "objetivo": "Gobierno",
+          "fuente": {
+            "nombre": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
+          }
+        },
+        {
+          "n": 11,
+          "titulo": "Cuba: panfletos sobre La Habana; Trump dice que pronto será libre",
+          "lugar": "La Habana, Cuba / Simi Valley, EE.UU.",
+          "lugarMapa": "La Habana",
+          "lat": 23.13,
+          "lon": -82.38,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 34.27,
+            "lon": -118.78,
+            "nombre": "Simi Valley"
+          },
+          "fecha": "2026-12-05",
+          "hecho": "El sábado 5, en el Foro de Defensa Nacional Reagan, en Simi Valley (California), el presidente Donald Trump dijo que Cuba \"pronto será libre\", que sus autoridades \"están llamando todo el tiempo\" porque \"quieren llegar a un acuerdo\" y que probablemente le encargue el tema al secretario de Estado, Marco Rubio; en el mismo foro, John Ratcliffe, director de la CIA, contó que en su visita a La Habana de mayo les dijo a las autoridades cubanas \"no dejen que les pase lo que le sucedió a Maduro\", capturado por fuerzas de EE.UU. el 3 de enero. El viernes 4, una avioneta ultraliviana con matrícula canadiense sobrevoló el centro de La Habana y arrojó panfletos que piden elecciones libres y libertad de expresión; el presidente Miguel Díaz-Canel la llamó \"flagrante violación del espacio aéreo cubano\" y \"clara provocación contrarrevolucionaria\", y el Departamento de Estado le dijo a Reuters que EE.UU. no participó. Según Diario Las Américas, el piloto, el canadiense Steven Edwin Mylrea, aterrizó de emergencia en los cayos de Florida y quedó detenido por la Oficina de Aduanas y Protección Fronteriza de EE.UU.",
+          "lectura": "Washington niega cualquier vínculo con la avioneta, y al día siguiente el presidente y el jefe de la CIA usaron la misma tribuna para decir en público una versión más dura de lo que los panfletos pedían desde el aire. Con la captura de Maduro como el antecedente que Ratcliffe eligió citar, es probable que La Habana lea cada vuelo y cada frase como parte de una misma presión, la haya coordinado alguien o no.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Cuba",
+          "objetivo": "Gobierno cubano",
+          "fuente": {
+            "nombre": "Diario Las Américas",
+            "url": "https://www.diariolasamericas.com/eeuu/trump-asegura-que-cuba-sera-libre-muy-pronto-y-apunta-marco-rubio-una-mision-clave-n5406288"
+          }
+        }
+      ],
+      "tambienTitulo": "Focos en observación",
+      "tambien": [
+        {
+          "etiqueta": "Congo, 6 dic",
+          "texto": "El FRN de Joseph Kabila habría tomado Luvungi, a unos 65 kilómetros de Uvira, y al menos 1.725 congoleños cruzaron a Burundi desde el 30 de noviembre, según el Comité Internacional de Rescate."
+        },
+        {
+          "etiqueta": "Ucrania, 5 dic",
+          "texto": "El Kremlin no dio fecha para la negociación a cuatro que pidieron EE.UU., Europa y Ucrania, y su vocero dijo que ese formato puede ser \"completamente inútil\"."
+        },
+        {
+          "etiqueta": "Colombia, 4 dic",
+          "texto": "Los combates entre el ELN y el Clan del Golfo en Santa Rosa, sur de Bolívar, dejaron 60 viviendas quemadas y al menos 8 muertos, según autoridades y comunidades locales."
+        }
+      ]
+    }
+  ],
+  "focos": [
+    {
+      "nombre": "Golfo y mar Rojo",
+      "lugarMapa": "Riad",
+      "lat": 24.71,
+      "lon": 46.68,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Este del Congo",
+      "lugarMapa": "Uvira",
+      "lat": -3.4,
+      "lon": 29.14,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Sudán",
+      "lugarMapa": "El Obeid, Sudán",
+      "lat": 13.18,
+      "lon": 30.22,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Ucrania",
+      "lugarMapa": "Kiev",
+      "lat": 50.45,
+      "lon": 30.52,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Báltico",
+      "lugarMapa": "Kaliningrado",
+      "lat": 54.71,
+      "lon": 20.51,
+      "etiqueta": "izq",
+      "eje": "con"
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-07",
+      "texto": "7 dic",
+      "eje": "Chokepoints",
+      "detalle": "Vence el plazo de los choferes bolivianos y el gobierno retoma la negociación por el diésel; si no hay respuesta, convocan a un cabildo nacional."
+    },
+    {
+      "fecha": "2026-12-09",
+      "texto": "9 dic",
+      "eje": "Conflictos",
+      "detalle": "La Knéset votaría la confianza al gobierno de Gadi Eisenkot, que nace en minoría y depende del apoyo de los partidos árabes."
+    },
+    {
+      "fecha": "2026-12-11",
+      "texto": "11 dic",
+      "eje": "Minerales críticos",
+      "detalle": "Narendra Modi, primer ministro de la India, visita Canadá el 11 y 12, con los minerales críticos en la agenda."
+    },
+    {
+      "fecha": "2026-12-14",
+      "texto": "14 dic",
+      "eje": "Chokepoints",
+      "detalle": "G20 en Miami hasta el 15, con un posible encuentro de Trump y Xi Jinping y la tregua comercial por vencer en enero."
+    },
+    {
+      "fecha": "2026-12-17",
+      "texto": "17 dic",
+      "eje": "Infraestructura IA",
+      "detalle": "La Comisión Bancaria del Senado de EE.UU. espera al secretario de Comercio, Howard Lutnick, con una citación lista si no se presenta."
+    }
+  ]
+}
