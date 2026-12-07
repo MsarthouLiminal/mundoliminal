@@ -185,6 +185,33 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 12,
+          "titulo": "Nvidia: el fiscal dice no tener evidencia y sigue la investigación",
+          "lugar": "Washington / Santa Clara, EE.UU.",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 37.35,
+            "lon": -121.96,
+            "nombre": "Santa Clara"
+          },
+          "fecha": "2026-12-06",
+          "hecho": "El domingo 6, el fiscal general de EE.UU., Todd Blanche, dijo en CBS que las fuerzas federales investigan el posible desvío a China de servidores restringidos con chips de Nvidia y que, si alguien de la empresa cometió un delito, \"será acusado, pero no tengo esa información ahora\"; en ABC habló de \"múltiples investigaciones\" del Departamento de Justicia sobre empresas que podrían violar las leyes de exportación y dijo que Nvidia coopera. Días antes, Nvidia había informado a los reguladores que demora su informe trimestral y que reevalúa si ciertos envíos de productos controlados en Taiwán cumplen las reglas de EE.UU.; sus clientes con sede en Taiwán le aportaron USD 30.300 millones en el trimestre cerrado el 25 de octubre, más de un cuarto de sus ventas (Bloomberg, vía Taipei Times).",
+          "lectura": "El fiscal general dijo que hoy no tiene evidencia contra Nvidia en las mismas entrevistas en que confirmó que la investigación por el desvío de servidores a China sigue abierta, y la empresa ya revisa envíos en el mercado que le deja más de un cuarto de sus ventas. Es probable que el control de exportaciones se juegue cada vez más puertas adentro de las compañías, donde una auditoría propia puede frenar un embarque antes que cualquier licencia.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "Nvidia",
+          "dato": "USD 30.300 millones",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+          },
+          "actualizado": "2026-12-07T13:16"
+        },
+        {
           "n": 7,
           "titulo": "Suecia frena hasta 2027 las conexiones eléctricas de 50 MW o más",
           "lugar": "Estocolmo, Suecia",
@@ -250,7 +277,8 @@
           "fuente": {
             "nombre": "TeleSíntese",
             "url": "https://telesintese.com.br/leilao-de-energia-de-2027-inclui-obras-para-data-centers-no-nordeste/"
-          }
+          },
+          "rotada": "2026-12-07T13:16"
         }
       ],
       "tambienTitulo": "También en el radar",
@@ -273,24 +301,36 @@
       "senales": [
         {
           "n": 10,
-          "titulo": "Israel: Eisenkot anuncia gobierno y la Knéset votaría el miércoles",
+          "titulo": "Israel: el voto por el gobierno de Eisenkot no sería antes del jueves",
           "lugar": "Jerusalén, Israel",
           "lugarMapa": "Jerusalén",
           "lat": 31.78,
           "lon": 35.22,
           "etiqueta": "izq",
-          "fecha": "2026-12-06",
-          "hecho": "En la noche del domingo 6, a horas de que venciera su mandato de 28 días y el mismo día en que Israel mató al jefe militar de Hamás en Gaza, Gadi Eisenkot, líder de Yashar, le informó al presidente Isaac Herzog que puede formar el gobierno número 38 de Israel, al que llamó \"gobierno de emergencia\" y que después buscará ampliar. Su bloque tiene 47 escaños sobre 120 y los partidos de mayoría árabe, con 19, dicen que lo apoyarán; el ultraortodoxo Judaísmo Unido de la Torá sigue negociando y dice que quedan temas \"de peso\" sin resolver. El voto de confianza en la Knéset, en el que le alcanza con más votos a favor que en contra, sería el miércoles 9, y el primer ministro en funciones sigue siendo Benjamin Netanyahu.",
-          "lectura": "Israel puede cambiar de primer ministro con un gobierno que nace en minoría, sostenido desde afuera por los partidos árabes y pendiente de los ultraortodoxos, el mismo fin de semana en que el gobierno saliente mató al jefe militar de Hamás. Si la Knéset lo confirma el miércoles, es probable que la primera prueba de Eisenkot llegue desde Gaza antes que desde su propia coalición.",
+          "fecha": "2026-12-07",
+          "hecho": "El lunes 7, el presidente de la Knéset, Matan Kahana, notificó al pleno que Gadi Eisenkot, líder de Yashar, se propone jurar un gobierno, lo que abre un plazo de siete días: la sesión debe hacerse a más tardar el lunes 14, según un vocero de la Knéset, y medios en hebreo dicen que Eisenkot difícilmente la convoque antes del jueves 10, cuando se esperaba para el miércoles 9, mientras negocia con Judaísmo Unido de la Torá. Yaakov Asher, jefe de ese partido ultraortodoxo, advirtió que sus siete diputados votarán en contra si el gobierno llega al pleno antes de un acuerdo; sin ellos, Eisenkot juraría un gobierno de minoría de 47 diputados como máximo sobre 120, con apoyo externo de Ra'am y la Lista Conjunta, que suman 19. Eisenkot le había informado el domingo 6 al presidente Isaac Herzog que podía formar gobierno, y Benjamin Netanyahu sigue como primer ministro en funciones.",
+          "lectura": "Israel puede cambiar de primer ministro con un gobierno que nace en minoría, sostenido desde afuera por los partidos árabes y pendiente de los ultraortodoxos, el mismo fin de semana en que el gobierno saliente mató al jefe militar de Hamás. Si la Knéset lo confirma, es probable que la primera prueba de Eisenkot llegue desde Gaza antes que desde su propia coalición.",
           "tendencia": "estable",
           "intensidad": 3,
           "corto": "Israel",
-          "dato": "47 escaños",
+          "dato": "47 diputados",
           "objetivo": "Gobierno",
           "fuente": {
-            "nombre": "The National",
-            "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
-          }
+            "nombre": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/"
+          },
+          "anterior": {
+            "titulo": "Israel: Eisenkot anuncia gobierno y la Knéset votaría el miércoles",
+            "fecha": "2026-12-06",
+            "hecho": "En la noche del domingo 6, a horas de que venciera su mandato de 28 días y el mismo día en que Israel mató al jefe militar de Hamás en Gaza, Gadi Eisenkot, líder de Yashar, le informó al presidente Isaac Herzog que puede formar el gobierno número 38 de Israel, al que llamó \"gobierno de emergencia\" y que después buscará ampliar. Su bloque tiene 47 escaños sobre 120 y los partidos de mayoría árabe, con 19, dicen que lo apoyarán; el ultraortodoxo Judaísmo Unido de la Torá sigue negociando y dice que quedan temas \"de peso\" sin resolver. El voto de confianza en la Knéset, en el que le alcanza con más votos a favor que en contra, sería el miércoles 9, y el primer ministro en funciones sigue siendo Benjamin Netanyahu.",
+            "lectura": "Israel puede cambiar de primer ministro con un gobierno que nace en minoría, sostenido desde afuera por los partidos árabes y pendiente de los ultraortodoxos, el mismo fin de semana en que el gobierno saliente mató al jefe militar de Hamás. Si la Knéset lo confirma el miércoles, es probable que la primera prueba de Eisenkot llegue desde Gaza antes que desde su propia coalición.",
+            "fuente": {
+              "nombre": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
+            }
+          },
+          "actualizado": "2026-12-07T13:16",
+          "ultimoMomento": true
         },
         {
           "n": 11,
@@ -385,16 +425,16 @@
       "detalle": "Vence el plazo de los choferes bolivianos y el gobierno retoma la negociación por el diésel; si no hay respuesta, convocan a un cabildo nacional."
     },
     {
-      "fecha": "2026-12-09",
-      "texto": "9 dic",
-      "eje": "Conflictos",
-      "detalle": "La Knéset votaría la confianza al gobierno de Gadi Eisenkot, que nace en minoría y depende del apoyo de los partidos árabes."
-    },
-    {
       "fecha": "2026-12-11",
       "texto": "11 dic",
       "eje": "Minerales críticos",
       "detalle": "Narendra Modi, primer ministro de la India, visita Canadá el 11 y 12, con los minerales críticos en la agenda."
+    },
+    {
+      "fecha": "2026-12-14",
+      "texto": "14 dic",
+      "eje": "Conflictos",
+      "detalle": "Vence el plazo para que la Knéset vote la confianza al gobierno de Gadi Eisenkot, que nace en minoría y depende del apoyo de los partidos árabes; la sesión no sería antes del jueves 10."
     },
     {
       "fecha": "2026-12-14",
