@@ -11,6 +11,33 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 13,
+          "titulo": "Glencore demora la venta del 40% de sus minas del Congo a Orion",
+          "lugar": "Kolwezi, RD Congo / Washington",
+          "lugarMapa": "Kolwezi",
+          "lat": -10.71,
+          "lon": 25.47,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 38.9,
+            "lon": -77.04,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-12-07",
+          "hecho": "El lunes 7, Gary Nagle, director ejecutivo de Glencore, dijo en una llamada con inversores que la venta del 40% de sus minas de cobre y cobalto en la República Democrática del Congo, Mutanda y Kamoto Copper Company, al consorcio Orion CMC \"está llevando más tiempo del que esperábamos\" y que es \"un proceso bastante complicado\"; la empresa apunta a un anuncio para el final del primer trimestre de 2027. El consorcio, respaldado por la Corporación Financiera de Desarrollo Internacional de EE.UU. y por ADQ, el fondo soberano de Abu Dabi, firmó en febrero un memorando no vinculante que valúa las dos operaciones en unos USD 9.000 millones (The National).",
+          "lectura": "El negocio que pondría a un consorcio respaldado por Washington dentro de dos minas de cobre y cobalto del Congo lleva diez meses como memorando no vinculante, y el propio vendedor admite que el proceso resultó más complicado de lo que esperaba. Es probable que el acceso de EE.UU. a ese mineral se decida menos en los anuncios de alianzas que en una revisión de activos que todavía no llegó a la firma.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "Cobalto RDC",
+          "dato": "USD 9.000 millones",
+          "objetivo": "Minas de cobre y cobalto",
+          "fuente": {
+            "nombre": "Reuters, vía Global Banking & Finance Review",
+            "url": "https://www.globalbankingandfinance.com/glencore-aims-close-sale-congo-assets-stake-orion-end-first/"
+          },
+          "actualizado": "2026-12-07T22:17"
+        },
+        {
           "n": 1,
           "titulo": "Según Bloomberg, el Pentágono dará excepciones a minerales chinos",
           "lugar": "Washington",
@@ -55,7 +82,8 @@
           "fuente": {
             "nombre": "The Star, con The Jakarta Post",
             "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/02/indonesia-to-slash-nickel-ore-quota-to-250-million-tonnes-next-year"
-          }
+          },
+          "rotada": "2026-12-07T22:17"
         }
       ],
       "tambienTitulo": "También en el radar",
