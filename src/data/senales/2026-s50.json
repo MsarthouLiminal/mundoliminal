@@ -106,14 +106,14 @@
       "senales": [
         {
           "n": 3,
-          "titulo": "Qatar acusa a Irán por el ataque a un buque de gas en el Golfo",
+          "titulo": "Arabia Saudita y el Consejo del Golfo respaldan a Qatar ante Irán",
           "lugar": "Golfo Pérsico / Estrecho de Ormuz",
           "lugarMapa": "Isla de Qeshm",
           "lat": 26.85,
           "lon": 55.9,
           "etiqueta": "der",
           "fecha": "2026-12-08",
-          "hecho": "El martes 8, la cancillería de Qatar condenó \"en los términos más enérgicos\" el ataque al metanero Umm Salal, de la naviera qatarí Nakilat, dañado por un \"objeto no identificado\" cuando cruzaba el Golfo y sin tripulantes heridos; lo llamó \"acto hostil\" y \"grave escalada\", le pidió a Irán que detenga los actos hostiles contra sus vecinos y dijo que Qatar \"se reserva el derecho de tomar todas las medidas necesarias\". Qatar es mediador clave entre Irán y EE.UU., y la nota no registra respuesta iraní. El lunes 7, el centro británico UKMTO informó que un petrolero fue alcanzado por un \"proyectil desconocido\" en el estrecho de Ormuz, sin daños y con la tripulación a salvo (Anadolu), mientras el ejército y la Guardia Revolucionaria de Irán dijeron que cuatro petroleros se incendiaron al chocar con minas, sin nombrar los buques (AFP, vía Arab News).",
+          "hecho": "El martes 8, la cancillería de Arabia Saudita dijo que el reino rechaza \"totalmente\" la \"continua agresión\" de Irán contra los países vecinos, y Jassim Al-Budaiwi, secretario general del Consejo de Cooperación del Golfo, dijo que un ataque a un país del bloque es un ataque a todos y le pidió al Consejo de Seguridad de la ONU \"pasos serios\" para frenar los ataques iraníes. El mismo día, Qatar había condenado como \"acto hostil\" y \"grave escalada\" el ataque al metanero Umm Salal, de la naviera qatarí Nakilat, dañado por un \"objeto no identificado\" cuando cruzaba el Golfo y sin tripulantes heridos, y se había reservado \"el derecho de tomar todas las medidas necesarias\". El mismo martes, la Armada de Irán dijo que un buque se incendió al chocar con una mina en una zona restringida al este del estrecho y que Ormuz no reabrirá hasta que se cumplan las demandas de Teherán, entre ellas el fin del bloqueo de EE.UU. y el alivio de sanciones (Al Jazeera, que no identifica el buque); el lunes 7, el ejército y la Guardia Revolucionaria habían dicho que cuatro petroleros se incendiaron al chocar con minas.",
           "lectura": "El ataque alcanzó a un buque de gas del país que media entre Teherán y Washington, y Doha contestó por escrito con tres fórmulas que no dejan margen: acto hostil, grave escalada y derecho a tomar medidas. Si el mediador pasa a contarse entre los damnificados, es probable que la negociación se resienta antes que el tránsito, y que en el Golfo el gas natural licuado empiece a correr el mismo riesgo que el crudo.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -122,7 +122,7 @@
           "objetivo": "Estrecho",
           "fuente": {
             "nombre": "Reuters, vía Arab News",
-            "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623"
+            "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3015623"
           },
           "anterior": {
             "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
@@ -134,7 +134,7 @@
               "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
             }
           },
-          "actualizado": "2026-12-08T09:29"
+          "actualizado": "2026-12-08T13:21"
         },
         {
           "n": 4,
@@ -367,8 +367,7 @@
               "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
             }
           },
-          "actualizado": "2026-12-07T13:16",
-          "ultimoMomento": true
+          "actualizado": "2026-12-07T13:16"
         },
         {
           "n": 11,
