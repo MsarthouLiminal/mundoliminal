@@ -106,24 +106,35 @@
       "senales": [
         {
           "n": 3,
-          "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
-          "lugar": "Estrecho de Ormuz, Irán",
+          "titulo": "Qatar acusa a Irán por el ataque a un buque de gas en el Golfo",
+          "lugar": "Golfo Pérsico / Estrecho de Ormuz",
           "lugarMapa": "Isla de Qeshm",
           "lat": 26.85,
           "lon": 55.9,
           "etiqueta": "der",
-          "fecha": "2026-12-06",
-          "hecho": "En la noche del domingo 6, el ejército de Irán dijo que su defensa antiaérea derribó con guerra electrónica un dron estadounidense MQM-170 al sur de la isla de Qeshm, cerca del estrecho de Ormuz, y que \"se hundió en el mar\", mientras la Guardia Revolucionaria había dicho ese mismo domingo que su armada capturó un dron de EE.UU. en la misma zona y lo hizo aterrizar intacto (agencia Mehr, vía The Express Tribune). El ejército y la Guardia Revolucionaria informaron además por la televisión estatal que dos petroleros se incendiaron al chocar con minas en rutas no autorizadas, sin nombrar los buques y sin confirmación independiente (AFP, vía GMA News). La nota no registra respuesta de EE.UU. sobre el dron.",
-          "lectura": "Por segunda vez en tres días, Irán cuenta lo que pasó con un aparato estadounidense en dos versiones que se contradicen, y esta vez las dos salen de sus propias fuerzas armadas: el ejército dice que lo derribó y la Guardia Revolucionaria, que lo capturó entero. Con petroleros que arden según Teherán y sin un nombre que alguien más confirme, es probable que en Ormuz los comunicados pesen tanto como lo que pasa en el agua.",
+          "fecha": "2026-12-08",
+          "hecho": "El martes 8, la cancillería de Qatar condenó \"en los términos más enérgicos\" el ataque al metanero Umm Salal, de la naviera qatarí Nakilat, dañado por un \"objeto no identificado\" cuando cruzaba el Golfo y sin tripulantes heridos; lo llamó \"acto hostil\" y \"grave escalada\", le pidió a Irán que detenga los actos hostiles contra sus vecinos y dijo que Qatar \"se reserva el derecho de tomar todas las medidas necesarias\". Qatar es mediador clave entre Irán y EE.UU., y la nota no registra respuesta iraní. El lunes 7, el centro británico UKMTO informó que un petrolero fue alcanzado por un \"proyectil desconocido\" en el estrecho de Ormuz, sin daños y con la tripulación a salvo (Anadolu), mientras el ejército y la Guardia Revolucionaria de Irán dijeron que cuatro petroleros se incendiaron al chocar con minas, sin nombrar los buques (AFP, vía Arab News).",
+          "lectura": "El ataque alcanzó a un buque de gas del país que media entre Teherán y Washington, y Doha contestó por escrito con tres fórmulas que no dejan margen: acto hostil, grave escalada y derecho a tomar medidas. Si el mediador pasa a contarse entre los damnificados, es probable que la negociación se resienta antes que el tránsito, y que en el Golfo el gas natural licuado empiece a correr el mismo riesgo que el crudo.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "dos petroleros",
+          "dato": "cuatro petroleros",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "The Express Tribune, con Mehr",
-            "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
-          }
+            "nombre": "Reuters, vía Arab News",
+            "url": "https://www.arabnews.com/middle-east/qatar-condemns-iranian-attack-on-lng-tanker-as-dangerous-escalation-3015623"
+          },
+          "anterior": {
+            "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
+            "fecha": "2026-12-06",
+            "hecho": "En la noche del domingo 6, el ejército de Irán dijo que su defensa antiaérea derribó con guerra electrónica un dron estadounidense MQM-170 al sur de la isla de Qeshm, cerca del estrecho de Ormuz, y que \"se hundió en el mar\", mientras la Guardia Revolucionaria había dicho ese mismo domingo que su armada capturó un dron de EE.UU. en la misma zona y lo hizo aterrizar intacto (agencia Mehr, vía The Express Tribune). El ejército y la Guardia Revolucionaria informaron además por la televisión estatal que dos petroleros se incendiaron al chocar con minas en rutas no autorizadas, sin nombrar los buques y sin confirmación independiente (AFP, vía GMA News). La nota no registra respuesta de EE.UU. sobre el dron.",
+            "lectura": "Por segunda vez en tres días, Irán cuenta lo que pasó con un aparato estadounidense en dos versiones que se contradicen, y esta vez las dos salen de sus propias fuerzas armadas: el ejército dice que lo derribó y la Guardia Revolucionaria, que lo capturó entero. Con petroleros que arden según Teherán y sin un nombre que alguien más confirme, es probable que en Ormuz los comunicados pesen tanto como lo que pasa en el agua.",
+            "fuente": {
+              "nombre": "The Express Tribune, con Mehr",
+              "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+            }
+          },
+          "actualizado": "2026-12-08T09:29"
         },
         {
           "n": 4,
@@ -214,7 +225,7 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Nvidia: el fiscal dice no tener evidencia y sigue la investigación",
+          "titulo": "Nvidia: el abogado contradice a Huang y Vance pide más controles",
           "lugar": "Washington / Santa Clara, EE.UU.",
           "lugarMapa": "Washington",
           "lat": 38.9,
@@ -225,19 +236,18 @@
             "lon": -121.96,
             "nombre": "Santa Clara"
           },
-          "fecha": "2026-12-06",
-          "hecho": "El domingo 6, el fiscal general de EE.UU., Todd Blanche, dijo en CBS que las fuerzas federales investigan el posible desvío a China de servidores restringidos con chips de Nvidia y que, si alguien de la empresa cometió un delito, \"será acusado, pero no tengo esa información ahora\"; en ABC habló de \"múltiples investigaciones\" del Departamento de Justicia sobre empresas que podrían violar las leyes de exportación y dijo que Nvidia coopera. Días antes, Nvidia había informado a los reguladores que demora su informe trimestral y que reevalúa si ciertos envíos de productos controlados en Taiwán cumplen las reglas de EE.UU.; sus clientes con sede en Taiwán le aportaron USD 30.300 millones en el trimestre cerrado el 25 de octubre, más de un cuarto de sus ventas (Bloomberg, vía Taipei Times).",
-          "lectura": "El fiscal general dijo que hoy no tiene evidencia contra Nvidia en las mismas entrevistas en que confirmó que la investigación por el desvío de servidores a China sigue abierta, y la empresa ya revisa envíos en el mercado que le deja más de un cuarto de sus ventas. Es probable que el control de exportaciones se juegue cada vez más puertas adentro de las compañías, donde una auditoría propia puede frenar un embarque antes que cualquier licencia.",
+          "fecha": "2026-12-07",
+          "hecho": "El lunes 7, los presidentes de dos comisiones de la Cámara de Representantes de EE.UU., John Moolenaar y Brian Mast, publicaron la transcripción de la entrevista bajo juramento del 2 de diciembre a Tim Teter, abogado general de Nvidia, que dijo haber ordenado en octubre de 2025 el bloqueo de ventas a Megaspeed, una empresa con sede en Singapur, y haberle avisado \"enseguida\" a Jensen Huang; el director ejecutivo había declarado el 1 de diciembre que lo supo \"bastante más tarde\" (CNBC). Los dos legisladores dijeron que hay \"dudas reales\" sobre si Nvidia mantuvo sistemas básicos de cumplimiento de los controles de exportación y pidieron más investigación y controles más fuertes. El mismo lunes, el vicepresidente JD Vance dijo que a Huang le informaron que no está ni estuvo bajo investigación del Departamento de Justicia y alentó al Congreso a reforzar los controles de exportación (CNBC); Huang declara el jueves 10, a puertas cerradas, ante la Comisión de Inteligencia de la Cámara.",
+          "lectura": "El abogado de Nvidia declaró bajo juramento que frenó las ventas a Megaspeed y se lo avisó enseguida a Huang, que un día antes había dicho que se enteró bastante más tarde: más que entre la empresa y el Congreso, la contradicción quedó dentro de la empresa. Con el vicepresidente diciendo que Huang no está bajo investigación y pidiendo a la vez controles más duros, es probable que el costo para Nvidia llegue por ley antes que por un tribunal.",
           "tendencia": "estable",
           "intensidad": 2,
           "corto": "Nvidia",
-          "dato": "USD 30.300 millones",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "CNBC",
-            "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html"
+            "nombre": "Comisión Selecta sobre China, Cámara de Representantes de EE.UU.",
+            "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"
           },
-          "actualizado": "2026-12-07T13:16"
+          "actualizado": "2026-12-08T09:29"
         },
         {
           "n": 7,
