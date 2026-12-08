@@ -225,29 +225,29 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Nvidia: el abogado contradice a Huang y Vance pide más controles",
-          "lugar": "Washington / Santa Clara, EE.UU.",
-          "lugarMapa": "Washington",
-          "lat": 38.9,
-          "lon": -77.04,
+          "titulo": "EE.UU. acusa a un ejecutivo chino de desviar chips para Megaspeed",
+          "lugar": "Nueva York / Santa Clara, EE.UU.",
+          "lugarMapa": "Nueva York",
+          "lat": 40.71,
+          "lon": -74.01,
           "etiqueta": "der",
           "arco": {
             "lat": 37.35,
             "lon": -121.96,
             "nombre": "Santa Clara"
           },
-          "fecha": "2026-12-07",
-          "hecho": "El lunes 7, los presidentes de dos comisiones de la Cámara de Representantes de EE.UU., John Moolenaar y Brian Mast, publicaron la transcripción de la entrevista bajo juramento del 2 de diciembre a Tim Teter, abogado general de Nvidia, que dijo haber ordenado en octubre de 2025 el bloqueo de ventas a Megaspeed, una empresa con sede en Singapur, y haberle avisado \"enseguida\" a Jensen Huang; el director ejecutivo había declarado el 1 de diciembre que lo supo \"bastante más tarde\" (CNBC). Los dos legisladores dijeron que hay \"dudas reales\" sobre si Nvidia mantuvo sistemas básicos de cumplimiento de los controles de exportación y pidieron más investigación y controles más fuertes. El mismo lunes, el vicepresidente JD Vance dijo que a Huang le informaron que no está ni estuvo bajo investigación del Departamento de Justicia y alentó al Congreso a reforzar los controles de exportación (CNBC); Huang declara el jueves 10, a puertas cerradas, ante la Comisión de Inteligencia de la Cámara.",
-          "lectura": "El abogado de Nvidia declaró bajo juramento que frenó las ventas a Megaspeed y se lo avisó enseguida a Huang, que un día antes había dicho que se enteró bastante más tarde: más que entre la empresa y el Congreso, la contradicción quedó dentro de la empresa. Con el vicepresidente diciendo que Huang no está bajo investigación y pidiendo a la vez controles más duros, es probable que el costo para Nvidia llegue por ley antes que por un tribunal.",
-          "tendencia": "estable",
+          "fecha": "2026-12-08",
+          "hecho": "El martes 8, el Departamento de Justicia de EE.UU. hizo pública en Nueva York una acusación ampliada que suma como imputado a Shuwei \"Sam\" Shao, ciudadano chino de 52 años y prófugo, por conspirar para violar la ley de control de exportaciones, contrabandear bienes y defraudar a EE.UU.: según los fiscales, financió la compra de servidores con procesadores de Nvidia para Megaspeed y sus clientes y coordinó su envío a China. El comunicado dice que Megaspeed, con sede en Singapur, \"aparenta prestar servicios legítimos de computación en la nube\" y facilita el desvío de tecnología controlada a China; no acusa a nadie de Nvidia, que dijo que coopera con el gobierno, y Megaspeed negó irregularidades (CNBC y CBS News). El lunes 7, dos comisiones de la Cámara de Representantes habían publicado el testimonio bajo juramento de Tim Teter, abogado general de Nvidia, que dijo haber ordenado en octubre de 2025 el bloqueo de ventas a Megaspeed y haberle avisado \"enseguida\" a Jensen Huang; el director ejecutivo declara el jueves 10, a puertas cerradas, ante la Comisión de Inteligencia de la Cámara.",
+          "lectura": "El Departamento de Justicia puso por escrito que Megaspeed aparenta ser una empresa de nube y sirve para desviar tecnología controlada a China, y es la misma firma a la que el abogado de Nvidia dijo bajo juramento haberle bloqueado las ventas en octubre de 2025. La acusación no toca a Nvidia, pero es probable que el jueves a Huang le pregunten menos por lo que la empresa vendió que por lo que él sabía de Megaspeed y desde cuándo.",
+          "tendencia": "escala",
           "intensidad": 2,
           "corto": "Nvidia",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "Comisión Selecta sobre China, Cámara de Representantes de EE.UU.",
-            "url": "https://chinaselectcommittee.house.gov/media/press-releases/chairmen-moolenaar-and-mast-release-complete-transcript-of-nvidia-general-counsel-tim-teter-s-transcribed-interview"
+            "nombre": "Departamento de Justicia de EE.UU.",
+            "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
           },
-          "actualizado": "2026-12-08T09:29"
+          "actualizado": "2026-12-08T20:01"
         },
         {
           "n": 7,
