@@ -1,0 +1,69 @@
+---
+/**
+ * Formulario oficial de suscripción de Substack, con título y una línea.
+ * Quien llega a Substack desde la web se suscribe más que desde cualquier red,
+ * así que va pegado a la columna en /bio y en la portada: se suscribe sin
+ * salir de la página. El formulario lo dibuja Substack con los colores de la
+ * publicación; la letra chica y la marca de Substack no se pueden quitar.
+ */
+interface Props {
+  /** Nivel del título según la página: h2 en /bio, h3 dentro de "Lo último". */
+  nivel?: 'h2' | 'h3';
+  titulo?: string;
+  texto?: string;
+  /** Alto del formulario: crece cuando la columna es angosta y el texto ocupa más líneas. */
+  alto?: number;
+}
+
+const {
+  nivel = 'h2',
+  titulo = 'Recibila en tu correo',
+  texto = 'La próxima columna te llega apenas sale. Es gratis.',
+  alto = 300,
+} = Astro.props;
+const Titulo = nivel;
+---
+
+<div class="suscribir">
+  <Titulo class="suscribir__titulo">{titulo}</Titulo>
+  <p class="suscribir__texto">{texto}</p>
+  <iframe
+    src="https://mundoliminal.substack.com/embed"
+    title="Suscribirse a LIMINAL en Substack"
+    width="100%"
+    height={alto}
+    frameborder="0"
+    scrolling="no"
+    loading="lazy"
+  ></iframe>
+</div>
+
+<style>
+  .suscribir {
+    display: grid;
+    gap: var(--space-2);
+  }
+  .suscribir__titulo {
+    padding-bottom: var(--space-3);
+    border-bottom: 3px solid var(--tinta-fuerte);
+    font-family: var(--font-display-v2);
+    font-weight: 800;
+    font-size: 1.5rem;
+    line-height: 1;
+    letter-spacing: -0.005em;
+    text-transform: none;
+    color: var(--tinta-fuerte);
+  }
+  .suscribir__texto {
+    font-family: var(--font-text-v2);
+    font-size: 0.95rem;
+    line-height: 1.45;
+    color: var(--tinta);
+  }
+  .suscribir iframe {
+    display: block;
+    width: 100%;
+    border: 0;
+    background: transparent;
+  }
+</style>

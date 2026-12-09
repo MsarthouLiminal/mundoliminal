@@ -10,6 +10,7 @@
  * No se indexa: es una página de paso, no un contenido propio.
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SuscribirSubstack from '../components/SuscribirSubstack.astro';
 import {
   getSubstackLatestList,
   getYouTubeLatest,
@@ -78,19 +79,8 @@ const mas = [
         </a>
       )}
 
-      {/* Quien llega desde la web se suscribe más que desde cualquier red: el formulario
-          oficial de Substack va pegado a la columna, para suscribirse sin salir de la página. */}
-      <div class="suscribir" aria-labelledby="bio-sus">
-        <h2 id="bio-sus">Recibila en tu correo</h2>
-        <p>La próxima columna te llega apenas sale. Es gratis.</p>
-        <iframe
-          src="https://mundoliminal.substack.com/embed"
-          title="Suscribirse a LIMINAL en Substack"
-          width="100%"
-          height="300"
-          frameborder="0"
-          scrolling="no"
-        ></iframe>
+      <div class="bio__suscribir">
+        <SuscribirSubstack />
       </div>
     </section>
 
@@ -284,24 +274,8 @@ const mas = [
     line-height: 1.45;
     color: var(--tinta);
   }
-  .suscribir {
-    display: grid;
-    gap: var(--space-2);
+  .bio__suscribir {
     margin-top: var(--space-6);
-  }
-  .suscribir h2 {
-    font-size: 1.5rem;
-  }
-  .suscribir p {
-    font-size: 0.95rem;
-    line-height: 1.45;
-    color: var(--tinta);
-  }
-  .suscribir iframe {
-    display: block;
-    width: 100%;
-    border: 0;
-    background: transparent;
   }
   .bio__archivo {
     justify-self: start;

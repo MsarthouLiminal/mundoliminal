@@ -6,6 +6,7 @@
  * a formato compacto (imagen chica a la izquierda) y la sección va antes que
  * Señales.
  */
+import SuscribirSubstack from '../SuscribirSubstack.astro';
 import type { LatestItem, Platform } from '../../lib/feeds';
 import { fechaCorta } from '../../lib/senales';
 
@@ -86,6 +87,7 @@ const tarjetas: { platform: Platform; item: LatestItem | null }[] = [
             </ul>
           </div>
         )}
+        {platform === 'substack' && <SuscribirSubstack nivel="h3" alto={330} />}
       </li>
     ))}
   </ul>
