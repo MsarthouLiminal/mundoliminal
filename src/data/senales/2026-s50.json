@@ -367,19 +367,19 @@
       "senales": [
         {
           "n": 10,
-          "titulo": "Israel: la Knéset vota el jueves 10 el gobierno de Eisenkot",
+          "titulo": "Israel: los ultraortodoxos firman con Eisenkot; votan el jueves 10",
           "lugar": "Israel",
           "lugarMapa": "Israel",
           "lat": 31.78,
           "lon": 35.22,
           "etiqueta": "izq",
           "fecha": "2026-12-09",
-          "hecho": "El miércoles 9, el presidente de la Knéset, Matan Kahana, convocó al pleno para el jueves 10 a las 14:00 (9:00 de Montevideo) para votar el gobierno de Gadi Eisenkot, con el acuerdo con Judaísmo Unido de la Torá todavía sin anunciar: los acuerdos de coalición deben presentarse 24 horas antes de la sesión, y Yaakov Asher, jefe de ese partido ultraortodoxo, había advertido que sus siete diputados votarán en contra si no hay acuerdo previo. El martes 8, el rabino Dov Lando, principal autoridad espiritual del partido, había autorizado a Asher a cerrar la negociación (The Jerusalem Post); con esos siete votos Eisenkot llegaría a 61 sobre 120, y sin ellos cuenta 54, los 46 de su bloque y los 8 de Ra'am (Ynet). El mismo miércoles, la Knéset votó por 65 a 44, con el apoyo de Ra'am y la Lista Conjunta, derogar la ley que le daba al gobierno poder de veto sobre los nombramientos de jueces, la primera de las leyes de la reforma judicial de Benjamin Netanyahu en caer.",
-          "lectura": "Antes de jurar, el bloque de Eisenkot ya derogó con los votos de los partidos árabes una ley de la reforma judicial de Netanyahu, mientras su mayoría para gobernar sigue pendiente de siete diputados ultraortodoxos que todavía no firmaron. Si el acuerdo llega antes del jueves, es probable que el gobierno nazca con 61 votos justos, y con ese margen cada socio podría cobrar su apoyo votación por votación.",
+          "hecho": "El miércoles 9, Yashar, el partido de Gadi Eisenkot, y Judaísmo Unido de la Torá anunciaron que firmaron un acuerdo de coalición, y a las 16:12 de Israel Yashar presentó en la Knéset ese acuerdo y los de Israel Beitenu, Los Demócratas y B'Yachad; la Comisión de Arreglos pasó la votación del gobierno del jueves 10 a las 15:30 (10:30 de Montevideo). El acuerdo le asegura al partido ultraortodoxo NIS 2.300 millones (unos USD 700 millones) para instituciones y programas haredíes, poder de veto sobre leyes y decisiones de servicio militar, educación y religión, y la opción de dejar la coalición sin aviso previo si en 10 días desde la jura no se firma un acuerdo complementario. Dos de sus siete diputados, Meir Porush y Eliakim Stark, dijeron que se firmó \"sin su consentimiento\" y quedan por ahora fuera de la coalición (Xinhua); con los siete y los ocho de Ra'am, el bloque de 47 de Eisenkot sumaría 62 sobre 120.",
+          "lectura": "El partido ultraortodoxo le puso precio por escrito a sus votos: NIS 2.300 millones, veto sobre servicio militar, educación y religión, y una cláusula para irse sin aviso previo si en diez días no hay acuerdo complementario. Si el jueves la Knéset lo confirma, es probable que Eisenkot llegue al gobierno con un socio que conserva la llave de la salida, y dos de sus siete diputados ya dicen que el acuerdo se firmó sin su consentimiento.",
           "tendencia": "estable",
           "intensidad": 3,
           "corto": "Israel",
-          "dato": "61 sobre 120",
+          "dato": "62 sobre 120",
           "objetivo": "Gobierno",
           "fuente": {
             "nombre": "The Times of Israel",
@@ -395,7 +395,8 @@
               "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
             }
           },
-          "actualizado": "2026-12-09T07:15"
+          "actualizado": "2026-12-09T13:11",
+          "ultimoMomento": true
         },
         {
           "n": 11,
