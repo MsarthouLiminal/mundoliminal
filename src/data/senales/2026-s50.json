@@ -11,6 +11,33 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 14,
+          "titulo": "La UE elige 19 proyectos de minerales fuera del bloque, con Argentina",
+          "lugar": "Bruselas / San Juan, Argentina",
+          "lugarMapa": "Bruselas",
+          "lat": 50.85,
+          "lon": 4.35,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -31.1,
+            "lon": -70.2,
+            "nombre": "Los Azules"
+          },
+          "fecha": "2026-12-08",
+          "hecho": "El martes 8, la Comisión Europea seleccionó 19 proyectos estratégicos de materias primas en terceros países y territorios de ultramar, entre 68 solicitudes completas, al amparo de su Ley de Materias Primas Críticas; con los 13 designados en 2025 son 32 fuera de la UE. Quince están en países con asociación estratégica con el bloque, entre ellos la Argentina (cobre y litio, con el proyecto de cobre Los Azules, de McEwen Copper, según Mining SEE), Canadá, Australia, Namibia, Noruega y Sudáfrica, y doce apuntan a materiales para baterías. La condición de estratégico da apoyo coordinado de la Comisión, los Estados miembros y las instituciones financieras, con acceso facilitado al financiamiento y ayuda para encontrar compradores; el comunicado no informa montos.",
+          "lectura": "Bruselas le puso el sello de estratégico a un proyecto de cobre y a litio argentinos, y el comunicado ofrece coordinación, acceso facilitado al financiamiento y ayuda para conseguir compradores, sin informar un solo monto. Para la Argentina el sello vale como carta de presentación ante bancos y clientes europeos, pero es probable que cada mina se defina donde siempre, en quién pone el capital, y por ahora la Comisión puso la lista.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "UE minerales",
+          "dato": "19 proyectos",
+          "objetivo": "Proyectos estratégicos",
+          "fuente": {
+            "nombre": "Comisión Europea",
+            "url": "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/2712&language=en"
+          },
+          "actualizado": "2026-12-09T07:15"
+        },
+        {
           "n": 13,
           "titulo": "Glencore demora la venta del 40% de sus minas del Congo a Orion",
           "lugar": "Kolwezi, RD Congo / Washington",
@@ -61,7 +88,8 @@
           "fuente": {
             "nombre": "Bloomberg, vía Yahoo Finance",
             "url": "https://uk.finance.yahoo.com/news/us-allow-chinese-critical-minerals-152821260.html"
-          }
+          },
+          "rotada": "2026-12-09T07:15"
         },
         {
           "n": 2,
@@ -339,23 +367,23 @@
       "senales": [
         {
           "n": 10,
-          "titulo": "Israel: el voto por el gobierno de Eisenkot no sería antes del jueves",
-          "lugar": "Jerusalén, Israel",
-          "lugarMapa": "Jerusalén",
+          "titulo": "Israel: la Knéset vota el jueves 10 el gobierno de Eisenkot",
+          "lugar": "Israel",
+          "lugarMapa": "Israel",
           "lat": 31.78,
           "lon": 35.22,
           "etiqueta": "izq",
-          "fecha": "2026-12-07",
-          "hecho": "El lunes 7, el presidente de la Knéset, Matan Kahana, notificó al pleno que Gadi Eisenkot, líder de Yashar, se propone jurar un gobierno, lo que abre un plazo de siete días: la sesión debe hacerse a más tardar el lunes 14, según un vocero de la Knéset, y medios en hebreo dicen que Eisenkot difícilmente la convoque antes del jueves 10, cuando se esperaba para el miércoles 9, mientras negocia con Judaísmo Unido de la Torá. Yaakov Asher, jefe de ese partido ultraortodoxo, advirtió que sus siete diputados votarán en contra si el gobierno llega al pleno antes de un acuerdo; sin ellos, Eisenkot juraría un gobierno de minoría de 47 diputados como máximo sobre 120, con apoyo externo de Ra'am y la Lista Conjunta, que suman 19. Eisenkot le había informado el domingo 6 al presidente Isaac Herzog que podía formar gobierno, y Benjamin Netanyahu sigue como primer ministro en funciones.",
-          "lectura": "Israel puede cambiar de primer ministro con un gobierno que nace en minoría, sostenido desde afuera por los partidos árabes y pendiente de los ultraortodoxos, el mismo fin de semana en que el gobierno saliente mató al jefe militar de Hamás. Si la Knéset lo confirma, es probable que la primera prueba de Eisenkot llegue desde Gaza antes que desde su propia coalición.",
+          "fecha": "2026-12-09",
+          "hecho": "El miércoles 9, el presidente de la Knéset, Matan Kahana, convocó al pleno para el jueves 10 a las 14:00 (9:00 de Montevideo) para votar el gobierno de Gadi Eisenkot, con el acuerdo con Judaísmo Unido de la Torá todavía sin anunciar: los acuerdos de coalición deben presentarse 24 horas antes de la sesión, y Yaakov Asher, jefe de ese partido ultraortodoxo, había advertido que sus siete diputados votarán en contra si no hay acuerdo previo. El martes 8, el rabino Dov Lando, principal autoridad espiritual del partido, había autorizado a Asher a cerrar la negociación (The Jerusalem Post); con esos siete votos Eisenkot llegaría a 61 sobre 120, y sin ellos cuenta 54, los 46 de su bloque y los 8 de Ra'am (Ynet). El mismo miércoles, la Knéset votó por 65 a 44, con el apoyo de Ra'am y la Lista Conjunta, derogar la ley que le daba al gobierno poder de veto sobre los nombramientos de jueces, la primera de las leyes de la reforma judicial de Benjamin Netanyahu en caer.",
+          "lectura": "Antes de jurar, el bloque de Eisenkot ya derogó con los votos de los partidos árabes una ley de la reforma judicial de Netanyahu, mientras su mayoría para gobernar sigue pendiente de siete diputados ultraortodoxos que todavía no firmaron. Si el acuerdo llega antes del jueves, es probable que el gobierno nazca con 61 votos justos, y con ese margen cada socio podría cobrar su apoyo votación por votación.",
           "tendencia": "estable",
           "intensidad": 3,
           "corto": "Israel",
-          "dato": "47 diputados",
+          "dato": "61 sobre 120",
           "objetivo": "Gobierno",
           "fuente": {
             "nombre": "The Times of Israel",
-            "url": "https://www.timesofisrael.com/vote-on-new-government-not-expected-before-thursday-as-eisenkot-said-to-be-holding-out-for-utj-deal/"
+            "url": "https://www.timesofisrael.com/liveblog-december-09-2026/"
           },
           "anterior": {
             "titulo": "Israel: Eisenkot anuncia gobierno y la Knéset votaría el miércoles",
@@ -367,7 +395,7 @@
               "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
             }
           },
-          "actualizado": "2026-12-07T13:16"
+          "actualizado": "2026-12-09T07:15"
         },
         {
           "n": 11,
