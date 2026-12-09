@@ -87,7 +87,11 @@ const tarjetas: { platform: Platform; item: LatestItem | null }[] = [
             </ul>
           </div>
         )}
-        {platform === 'substack' && <SuscribirSubstack nivel="h3" alto={330} />}
+        {platform === 'substack' && (
+          <div class="lu__suscribir">
+            <SuscribirSubstack nivel="h3" alto={360} />
+          </div>
+        )}
       </li>
     ))}
   </ul>
@@ -195,6 +199,9 @@ const tarjetas: { platform: Platform; item: LatestItem | null }[] = [
   .pieza__fecha {
     font-size: 0.82rem;
     color: var(--tinta-meta);
+  }
+  .lu__suscribir {
+    margin-top: var(--space-4);
   }
   .anteriores {
     display: grid;
