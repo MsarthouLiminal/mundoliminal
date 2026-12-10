@@ -11,6 +11,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 15,
+          "titulo": "Canadá suma 35 acuerdos de minerales críticos con 13 países",
+          "lugar": "Ottawa, Canadá",
+          "lugarMapa": "Ottawa",
+          "lat": 45.42,
+          "lon": -75.7,
+          "etiqueta": "der",
+          "fecha": "2026-12-09",
+          "hecho": "El miércoles 9, Tim Hodgson, ministro de Energía y Recursos Naturales de Canadá, anunció en Ottawa, después de una reunión de los ministros del G7 a cargo de minerales críticos, 35 asociaciones e inversiones nuevas con 13 países, que respaldan 16 proyectos canadienses por CAD 15.700 millones. Es la cuarta ronda de la Alianza de Resiliencia y Producción de Minerales Críticos, lanzada en la cumbre del G7 de Kananaskis en 2025, que suma 104 asociaciones e iniciativas con 20 países y socios y respalda proyectos por CAD 27.500 millones. El comunicado no nombra los 13 países, los proyectos ni los minerales de esta ronda.",
+          "lectura": "Canadá convirtió su presidencia del G7 de 2025 en una ventanilla que sigue abierta: cuatro rondas, 104 acuerdos y CAD 27.500 millones en proyectos propios respaldados por socios aliados. El comunicado da el total y calla países, proyectos y minerales, y es probable que el club de proveedores confiables se esté armando así, contrato por contrato y con la lista de nombres fuera de la vista.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Canadá G7",
+          "dato": "CAD 15.700 millones",
+          "objetivo": "Proyectos mineros",
+          "fuente": {
+            "nombre": "Gobierno de Canadá, vía Newswire",
+            "url": "https://www.newswire.ca/news-releases/canada-secures-35-new-partnerships-to-unlock-15-7-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-resilience-and-production-alliance-817407027.html"
+          },
+          "actualizado": "2026-12-10T08:46"
+        },
+        {
           "n": 14,
           "titulo": "La UE elige 19 proyectos de minerales fuera del bloque, con Argentina",
           "lugar": "Bruselas / San Juan, Argentina",
@@ -62,7 +84,8 @@
             "nombre": "Reuters, vía Global Banking & Finance Review",
             "url": "https://www.globalbankingandfinance.com/glencore-aims-close-sale-congo-assets-stake-orion-end-first/"
           },
-          "actualizado": "2026-12-07T22:17"
+          "actualizado": "2026-12-07T22:17",
+          "rotada": "2026-12-10T08:46"
         },
         {
           "n": 1,
@@ -133,6 +156,33 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 16,
+          "titulo": "La UE presenta DiversifyEU y arranca por imanes e inversores",
+          "lugar": "Bruselas / Beijing",
+          "lugarMapa": "Bruselas",
+          "lat": 50.85,
+          "lon": 4.35,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-09",
+          "hecho": "El miércoles 9, la Comisión Europea presentó DiversifyEU, un paquete para reducir la dependencia en los productos en los que un solo país aporta más de 50% del suministro de la UE; la Comisión había identificado 204 productos de sectores estratégicos en esa situación, y en más de la mitad de los casos ese país es China. Maroš Šefčovič, comisario de Comercio, dijo que los imanes permanentes y los inversores son los primeros de la lista y que la Comisión podría actuar apenas se apruebe la legislación, probablemente hacia mediados de 2027; las opciones incluyen apoyo financiero para cambiar de proveedor, compras conjuntas, aranceles o cuotas de importación y límites a la exportación de chatarra, y una herramienta de respuesta rápida permitiría imponer restricciones en cuestión de semanas, salvo que se oponga una mayoría calificada de 15 países con 65% de la población del bloque. El mismo día, Mao Ning, vocera de la cancillería china, dijo que Beijing seguirá de cerca las medidas y que \"salvaguardará con firmeza sus derechos e intereses legítimos\"; China tiene con la UE un superávit comercial de más de EUR 1.000 millones (USD 1.100 millones) por día.",
+          "lectura": "Bruselas convirtió la dependencia en materia de defensa comercial: una lista de 204 productos, un umbral de 50% y una herramienta que se activa en semanas, salvo que una mayoría calificada la frene. Como la legislación recién estaría aprobada hacia mediados de 2027, a Beijing le quedan meses para negociar, y es probable que los use capital por capital, donde se arma la mayoría que puede frenar la herramienta.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "DiversifyEU",
+          "dato": "204 productos",
+          "objetivo": "Defensa comercial",
+          "fuente": {
+            "nombre": "Reuters, vía GMA News",
+            "url": "https://www.gmanetwork.com/news/money/economy/1012173/eu-to-target-magnets-inverters-as-first-step-to-cut-reliance-on-china/story/"
+          },
+          "actualizado": "2026-12-10T08:46"
+        },
+        {
           "n": 3,
           "titulo": "Arabia Saudita y el Consejo del Golfo respaldan a Qatar ante Irán",
           "lugar": "Golfo Pérsico / Estrecho de Ormuz",
@@ -187,7 +237,7 @@
         },
         {
           "n": 5,
-          "titulo": "Países Bajos rechaza la oferta de EE.UU. para suavizar el freno a ASML",
+          "titulo": "Países Bajos da más de 90% a la ley de EE.UU. que frena a ASML",
           "lugar": "La Haya / Washington",
           "lugarMapa": "La Haya",
           "lat": 52.08,
@@ -198,18 +248,29 @@
             "lon": -77.04,
             "nombre": "Washington"
           },
-          "fecha": "2026-12-04",
-          "hecho": "El viernes 4, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, le dijo a Bloomberg que la posición de su gobierno \"sigue absolutamente igual\" y que quieren \"el MATCH Act fuera de la mesa\", después de que legisladores de EE.UU. ofrecieran que las máquinas de ASML ya instaladas en China reciban servicio con licencia estadounidense, en lugar de quedar prohibido; la restricción a la venta de máquinas nuevas se mantendría. El proyecto, que endurece los controles a la exportación de equipos para fabricar chips a China, se acercó a su aprobación cuando un legislador clave aceptó sumarlo a la ley anual de defensa, y Sjoerdsma dijo que La Haya buscará cómo bloquear su aplicación si se aprueba. JPMorgan estima que, si se aprueba tal como está, los ingresos de ASML en 2028 quedarían cerca de 10% por debajo de lo proyectado.",
+          "fecha": "2026-12-09",
+          "hecho": "El miércoles 9, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, dijo en Washington, después de reunirse con senadores y representantes de los dos partidos, que la probabilidad de que el Congreso de EE.UU. apruebe el MATCH Act es de \"más de 90 por ciento\", y que si la ley pasa contra la voluntad de su país el gabinete hará todo lo que esté a su alcance (NOS). El texto final de la ley anual de defensa, que la Comisión de Servicios Armados del Senado publicó el martes 8 y que la Comisión de Reglas de la Cámara de Representantes tenía en agenda el miércoles 9, incluye en su sección 10323 todas las máquinas de litografía ultravioleta profunda de inmersión, exige licencia para dar servicio a los equipos ya instalados en fábricas de los países bajo control y fija 150 días desde la promulgación para certificar si cada país aliado armonizó sus controles; si no lo hizo, el Departamento de Comercio extiende la jurisdicción de EE.UU. a los equipos producidos en ese país. JPMorgan estima que la ley le restaría a ASML cerca de 10% de sus ingresos de 2028 (NL Times).",
           "lectura": "La concesión estadounidense apuntaba al servicio técnico, el punto más sensible para ASML, y Países Bajos la rechazó porque lo que discute es quién fija los controles sobre sus propias exportaciones. Con el proyecto atado a la ley de defensa, es probable que la disputa se resuelva en el Congreso de EE.UU. antes que en La Haya, y un aliado podría terminar cumpliendo una regla que votaron otros.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "ASML",
-          "dato": "10%",
+          "dato": "150 días",
           "objetivo": "Litografía",
           "fuente": {
-            "nombre": "Bloomberg, vía Yahoo Finance",
-            "url": "https://finance.yahoo.com/economy/policy/articles/dutch-reject-u-tweaks-asml-162839258.html"
-          }
+            "nombre": "Comisión de Servicios Armados del Senado de EE.UU.",
+            "url": "https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf"
+          },
+          "anterior": {
+            "titulo": "Países Bajos rechaza la oferta de EE.UU. para suavizar el freno a ASML",
+            "fecha": "2026-12-04",
+            "hecho": "El viernes 4, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, le dijo a Bloomberg que la posición de su gobierno \"sigue absolutamente igual\" y que quieren \"el MATCH Act fuera de la mesa\", después de que legisladores de EE.UU. ofrecieran que las máquinas de ASML ya instaladas en China reciban servicio con licencia estadounidense, en lugar de quedar prohibido; la restricción a la venta de máquinas nuevas se mantendría. El proyecto, que endurece los controles a la exportación de equipos para fabricar chips a China, se acercó a su aprobación cuando un legislador clave aceptó sumarlo a la ley anual de defensa, y Sjoerdsma dijo que La Haya buscará cómo bloquear su aplicación si se aprueba. JPMorgan estima que, si se aprueba tal como está, los ingresos de ASML en 2028 quedarían cerca de 10% por debajo de lo proyectado.",
+            "lectura": "La concesión estadounidense apuntaba al servicio técnico, el punto más sensible para ASML, y Países Bajos la rechazó porque lo que discute es quién fija los controles sobre sus propias exportaciones. Con el proyecto atado a la ley de defensa, es probable que la disputa se resuelva en el Congreso de EE.UU. antes que en La Haya, y un aliado podría terminar cumpliendo una regla que votaron otros.",
+            "fuente": {
+              "nombre": "Bloomberg, vía Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/policy/articles/dutch-reject-u-tweaks-asml-162839258.html"
+            }
+          },
+          "actualizado": "2026-12-10T08:46"
         },
         {
           "n": 6,
@@ -230,7 +291,8 @@
           "fuente": {
             "nombre": "Autoridad del Canal de Panamá",
             "url": "https://pancanal.com/en/the-panama-canal-announces-draft-adjustment-as-part-of-its-operational-water-strategy/"
-          }
+          },
+          "rotada": "2026-12-10T08:46"
         }
       ],
       "tambienTitulo": "También en el radar",
@@ -253,7 +315,7 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "EE.UU. acusa a un ejecutivo chino de desviar chips para Megaspeed",
+          "titulo": "Nvidia informa a la SEC posibles multas por entregas en Taiwán",
           "lugar": "Nueva York / Santa Clara, EE.UU.",
           "lugarMapa": "Nueva York",
           "lat": 40.71,
@@ -264,18 +326,18 @@
             "lon": -121.96,
             "nombre": "Santa Clara"
           },
-          "fecha": "2026-12-08",
-          "hecho": "El martes 8, el Departamento de Justicia de EE.UU. hizo pública en Nueva York una acusación ampliada que suma como imputado a Shuwei \"Sam\" Shao, ciudadano chino de 52 años y prófugo, por conspirar para violar la ley de control de exportaciones, contrabandear bienes y defraudar a EE.UU.: según los fiscales, financió la compra de servidores con procesadores de Nvidia para Megaspeed y sus clientes y coordinó su envío a China. El comunicado dice que Megaspeed, con sede en Singapur, \"aparenta prestar servicios legítimos de computación en la nube\" y facilita el desvío de tecnología controlada a China; no acusa a nadie de Nvidia, que dijo que coopera con el gobierno, y Megaspeed negó irregularidades (CNBC y CBS News). El lunes 7, dos comisiones de la Cámara de Representantes habían publicado el testimonio bajo juramento de Tim Teter, abogado general de Nvidia, que dijo haber ordenado en octubre de 2025 el bloqueo de ventas a Megaspeed y haberle avisado \"enseguida\" a Jensen Huang; el director ejecutivo declara el jueves 10, a puertas cerradas, ante la Comisión de Inteligencia de la Cámara.",
-          "lectura": "El Departamento de Justicia puso por escrito que Megaspeed aparenta ser una empresa de nube y sirve para desviar tecnología controlada a China, y es la misma firma a la que el abogado de Nvidia dijo bajo juramento haberle bloqueado las ventas en octubre de 2025. La acusación no toca a Nvidia, pero es probable que el jueves a Huang le pregunten menos por lo que la empresa vendió que por lo que él sabía de Megaspeed y desde cuándo.",
+          "fecha": "2026-12-09",
+          "hecho": "El miércoles 9, Nvidia presentó ante la Comisión de Bolsa y Valores de EE.UU. (SEC) su informe trimestral demorado, menos de 50 minutos antes del último plazo (Yahoo Finance), y allí dice que sigue revisando \"ciertas entregas en Taiwán de productos controlados que involucran a un cliente\" y que las multas y sanciones por ese asunto son \"razonablemente posibles y podrían ser materiales\", sin que pueda estimar su monto. Según el informe, la SEC, los departamentos de Justicia y de Comercio y autoridades de varios estados investigan asuntos vinculados a Megaspeed y a otros clientes, el cumplimiento de los controles de exportación y las relaciones, decisiones y acciones de Jensen Huang (Oninvest, que cita el documento); el director ejecutivo declara el jueves 10, a puertas cerradas, ante la Comisión de Inteligencia de la Cámara de Representantes. El martes 8, el Departamento de Justicia había sumado a Shuwei \"Sam\" Shao, ciudadano chino y prófugo, a la acusación por desviar a China servidores con procesadores de Nvidia a través de Megaspeed, sin acusar a nadie de la empresa.",
+          "lectura": "Hasta el martes el caso Megaspeed lo contaban los fiscales y los legisladores; desde el miércoles lo cuenta la propia Nvidia, en un documento que firma ante la SEC y que admite entregas en Taiwán bajo revisión y multas posibles que todavía no sabe calcular. Con cuatro frentes de investigación abiertos sobre la empresa y sobre las decisiones de Huang, es probable que el control de exportaciones pase de riesgo regulatorio a renglón del balance.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Nvidia",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "Departamento de Justicia de EE.UU.",
-            "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china"
+            "nombre": "Nvidia, informe trimestral ante la SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
           },
-          "actualizado": "2026-12-08T20:01"
+          "actualizado": "2026-12-10T08:46"
         },
         {
           "n": 7,
