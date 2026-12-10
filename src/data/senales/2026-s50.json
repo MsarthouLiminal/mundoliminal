@@ -429,23 +429,23 @@
       "senales": [
         {
           "n": 10,
-          "titulo": "Israel: Eisenkot llega al voto del jueves 10 con 59 apoyos proyectados",
+          "titulo": "Israel: la Knéset aprueba el gobierno de Eisenkot por 58 votos a 50",
           "lugar": "Israel",
           "lugarMapa": "Israel",
           "lat": 31.78,
           "lon": 35.22,
           "etiqueta": "izq",
-          "fecha": "2026-12-09",
-          "hecho": "El miércoles 9 a la noche, la prensa israelí informó que Eliakim Stark, uno de los siete diputados de Judaísmo Unido de la Torá, recibió del líder espiritual de Belz la instrucción de votar en contra del gobierno de Gadi Eisenkot, y que Meir Porush espera una decisión rabínica (The Jerusalem Post); los dos habían dicho que el acuerdo de coalición se firmó \"sin su consentimiento\" (Xinhua). Aun si los dos, Elyasaf Peretz, de Yashar, y Naftali Bennett votan en contra, Eisenkot tendría 59 votos contra 50, con 46 de su bloque, cinco ultraortodoxos y ocho de Ra'am, según la cuenta de The Times of Israel; la Knéset vota el jueves 10 a las 17:30 de Israel (12:30 de Montevideo) y al gobierno le alcanza con más votos a favor que en contra. El acuerdo que Yashar y el partido ultraortodoxo firmaron y presentaron el mismo miércoles le asegura a ese partido NIS 2.300 millones (unos USD 700 millones) para instituciones y programas haredíes, poder de veto sobre leyes y decisiones de servicio militar, educación y religión, y la opción de dejar la coalición sin aviso previo si en 10 días desde la jura no se firma un acuerdo complementario.",
-          "lectura": "El partido ultraortodoxo le puso precio por escrito a sus votos: NIS 2.300 millones, veto sobre servicio militar, educación y religión, y una cláusula para irse sin aviso previo si en diez días no hay acuerdo complementario. Si el jueves la Knéset lo confirma, es probable que Eisenkot llegue al gobierno con un socio que conserva la llave de la salida, y dos de sus siete diputados ya dicen que el acuerdo se firmó sin su consentimiento.",
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, la Knéset aprobó por 58 votos contra 50 el gobierno de Gadi Eisenkot, con 12 abstenciones y ausencias (The Times of Israel), y Eisenkot juró como el decimoquinto primer ministro de Israel, en reemplazo de Benjamin Netanyahu; es un gobierno de minoría, por debajo de los 61 escaños de la mayoría absoluta. Votaron a favor los diputados de Ra'am y en contra Naftali Bennett, Elyasaf Peretz, de Yashar, Sharon Sharabi, de Yisrael Beytenu, y Meir Porush y Eliakim Stark, de Judaísmo Unido de la Torá; se abstuvieron los de la Lista Conjunta y Nir Barkat, del Likud. Avigdor Liberman quedó en Defensa y Yair Lapid en Exteriores, y el acuerdo que Yashar firmó el miércoles 9 con el partido ultraortodoxo le deja a ese partido la opción de salir de la coalición sin aviso previo si en 10 días desde la jura no se firma un acuerdo complementario.",
+          "lectura": "Eisenkot llega al cargo con 58 votos, tres menos que la mayoría absoluta, y la cuenta depende de los votos de Ra'am y de la abstención de la Lista Conjunta. Con dos diputados ultraortodoxos votando en contra del acuerdo que su propio partido firmó el día anterior, es probable que el primer plazo que pese sobre el gobierno sea el de los diez días de la cláusula de salida, antes que cualquier balance de los primeros cien.",
           "tendencia": "estable",
           "intensidad": 3,
           "corto": "Israel",
-          "dato": "59 votos contra 50",
+          "dato": "58 votos contra 50",
           "objetivo": "Gobierno",
           "fuente": {
-            "nombre": "The Times of Israel",
-            "url": "https://www.timesofisrael.com/liveblog-december-09-2026/"
+            "nombre": "The Jerusalem Post",
+            "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917786"
           },
           "anterior": {
             "titulo": "Israel: Eisenkot anuncia gobierno y la Knéset votaría el miércoles",
@@ -457,7 +457,7 @@
               "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
             }
           },
-          "actualizado": "2026-12-09T22:11",
+          "actualizado": "2026-12-10T19:14",
           "ultimoMomento": true
         },
         {
