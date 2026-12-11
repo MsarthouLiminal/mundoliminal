@@ -11,6 +11,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 17,
+          "titulo": "Reuters: la reserva de minerales de Trump sigue sin compradores",
+          "lugar": "Washington",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "izq",
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, Reuters informó que Vault, la empresa privada que administra la reserva de minerales críticos de USD 12.000 millones que el presidente Donald Trump presentó en febrero, tiene un solo empleado, su presidente ejecutivo, Brett Lambert, y que ninguna empresa firmó todavía para comprarle. Vault se financia con un préstamo de USD 10.000 millones del Banco de Exportación e Importación de EE.UU. (EXIM) y USD 2.000 millones de prestamistas privados, no compra minerales hasta que un fabricante los pide y planea abastecerse al principio en cualquier origen, incluida China, por una dispensa que Trump emitió en julio; según Reuters, eso les permitiría a las empresas sortear el plazo federal de enero de 2027 para dejar de comprar tierras raras a China. John Jovanovic, presidente del EXIM, dijo que \"nunca se pensó como una reserva tradicional\".",
+          "lectura": "La reserva que Trump presentó en febrero es, diez meses después, una empresa con un empleado y ningún comprador, autorizada además a abastecerse en China. Con el plazo de enero de 2027 a semanas, es probable que Vault sirva antes para sortear la veda con respaldo oficial que para reemplazar el mineral chino, y la reserva estratégica quedaría, por ahora, en un balance.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Vault",
+          "dato": "USD 12.000 millones",
+          "objetivo": "Reserva de minerales",
+          "fuente": {
+            "nombre": "Reuters, vía Investing.com",
+            "url": "https://www.investing.com/news/stock-market-news/the-private-company-at-the-center-of-trumps-strategic-minerals-plan-5078841"
+          },
+          "actualizado": "2026-12-11T07:29"
+        },
+        {
           "n": 15,
           "titulo": "Canadá suma 35 acuerdos de minerales críticos con 13 países",
           "lugar": "Ottawa, Canadá",
@@ -57,7 +79,8 @@
             "nombre": "Comisión Europea",
             "url": "https://ec.europa.eu/commission/presscorner/api/documents?reference=IP/26/2712&language=en"
           },
-          "actualizado": "2026-12-09T07:15"
+          "actualizado": "2026-12-09T07:15",
+          "rotada": "2026-12-11T07:29"
         },
         {
           "n": 13,
@@ -316,29 +339,29 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Nvidia informa a la SEC posibles multas por entregas en Taiwán",
-          "lugar": "Nueva York / Santa Clara, EE.UU.",
-          "lugarMapa": "Nueva York",
-          "lat": 40.71,
-          "lon": -74.01,
+          "titulo": "Nvidia dice que seguirá siendo dueña de los sistemas en nubes chicas",
+          "lugar": "Washington / Santa Clara, EE.UU.",
+          "lugarMapa": "Washington",
+          "lat": 38.89,
+          "lon": -77.01,
           "etiqueta": "der",
           "arco": {
             "lat": 37.35,
             "lon": -121.96,
             "nombre": "Santa Clara"
           },
-          "fecha": "2026-12-09",
-          "hecho": "El miércoles 9, Nvidia presentó ante la Comisión de Bolsa y Valores de EE.UU. (SEC) su informe trimestral demorado, menos de 50 minutos antes del último plazo (Yahoo Finance), y allí dice que sigue revisando \"ciertas entregas en Taiwán de productos controlados que involucran a un cliente\" y que las multas y sanciones por ese asunto son \"razonablemente posibles y podrían ser materiales\", sin que pueda estimar su monto. Según el informe, la SEC, los departamentos de Justicia y de Comercio y autoridades de varios estados investigan asuntos vinculados a Megaspeed y a otros clientes, el cumplimiento de los controles de exportación y las relaciones, decisiones y acciones de Jensen Huang (Oninvest, que cita el documento); el director ejecutivo declara el jueves 10, a puertas cerradas, ante la Comisión de Inteligencia de la Cámara de Representantes. El martes 8, el Departamento de Justicia había sumado a Shuwei \"Sam\" Shao, ciudadano chino y prófugo, a la acusación por desviar a China servidores con procesadores de Nvidia a través de Megaspeed, sin acusar a nadie de la empresa.",
-          "lectura": "Hasta el martes el caso Megaspeed lo contaban los fiscales y los legisladores; desde el miércoles lo cuenta la propia Nvidia, en un documento que firma ante la SEC y que admite entregas en Taiwán bajo revisión y multas posibles que todavía no sabe calcular. Con cuatro frentes de investigación abiertos sobre la empresa y sobre las decisiones de Huang, es probable que el control de exportaciones pase de riesgo regulatorio a renglón del balance.",
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, Jensen Huang, director ejecutivo de Nvidia, declaró a puertas cerradas ante la Comisión de Inteligencia de la Cámara de Representantes de EE.UU., su tercera comparecencia en el Congreso en diez días, y en su testimonio escrito anunció que, para los proveedores de nube más chicos, la empresa va a entregar \"sistemas informáticos completos e integrados\" y a \"conservar su propiedad durante toda su vida útil\"; esos proveedores tendrán que informarle quiénes son sus clientes finales. A la salida, Pat Fallon, republicano de Texas e integrante de la comisión, dijo \"no creo que deba ser director ejecutivo\", y Jim Himes, el demócrata de mayor rango, habló de una \"enorme falla de contrainteligencia\" de la que Nvidia fue \"una parte muy grande\". El miércoles 9, Nvidia había informado a la Comisión de Bolsa y Valores (SEC), en su informe trimestral, que las multas por \"ciertas entregas en Taiwán de productos controlados\" son \"razonablemente posibles y podrían ser materiales\".",
+          "lectura": "Nvidia ofrece quedarse como dueña de las máquinas que entrega a las nubes chicas y saber quién las usa: es la empresa la que propone, en una sala cerrada del Congreso, el control que hasta ahora le reclamaban desde afuera. A la salida, un republicano dijo que Huang no debería seguir en el cargo, y es probable que el modelo nuevo responda adónde van los chips y deje abierta la pregunta que le hacen a él.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Nvidia",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "Nvidia, informe trimestral ante la SEC",
-            "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+            "nombre": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html"
           },
-          "actualizado": "2026-12-10T08:46"
+          "actualizado": "2026-12-11T07:29"
         },
         {
           "n": 7,
