@@ -156,6 +156,44 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 5,
+          "titulo": "EE.UU.: la Cámara frena la ley de defensa que lleva el freno a ASML",
+          "lugar": "La Haya / Washington",
+          "lugarMapa": "La Haya",
+          "lat": 52.08,
+          "lon": 4.3,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 38.9,
+            "lon": -77.04,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, la Cámara de Representantes de EE.UU. rechazó por 197 votos contra 224 la regla que habilitaba el debate de la ley anual de defensa, que incluye el MATCH Act, junto con la renovación por tres años de la sección 702 de la ley de vigilancia de inteligencia extranjera (FISA); 14 republicanos votaron en contra con los demócratas, y la Comisión de Reglas vuelve a tratar las dos iniciativas el lunes 14. La ley de defensa lleva además el texto del AI Overwatch Act y del Chip Security Act, y este Congreso termina el 3 de enero (CNBC). El miércoles 9, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, había dicho en Washington que la probabilidad de que el Congreso apruebe el MATCH Act es de \"más de 90 por ciento\"; el texto que la Comisión de Servicios Armados del Senado publicó el martes 8 fija 150 días desde la promulgación para certificar si cada país aliado armonizó sus controles sobre las máquinas de litografía ultravioleta profunda de inmersión.",
+          "lectura": "El ministro neerlandés le había dado más de 90% a una ley que al día siguiente tropezó con 14 republicanos y con una pelea ajena, la de la ley de vigilancia. Con la Comisión de Reglas citada para el lunes 14 y un Congreso que termina el 3 de enero, es probable que la suerte de ASML en China dependa menos de La Haya o de Beijing que del calendario de una Cámara a la que le quedan tres semanas.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "ASML",
+          "dato": "197 votos contra 224",
+          "objetivo": "Litografía",
+          "fuente": {
+            "nombre": "The Hill, vía Yahoo News",
+            "url": "https://www.yahoo.com/news/politics/articles/house-fails-advance-rule-ndaa-205325405.html"
+          },
+          "anterior": {
+            "titulo": "Países Bajos rechaza la oferta de EE.UU. para suavizar el freno a ASML",
+            "fecha": "2026-12-04",
+            "hecho": "El viernes 4, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, le dijo a Bloomberg que la posición de su gobierno \"sigue absolutamente igual\" y que quieren \"el MATCH Act fuera de la mesa\", después de que legisladores de EE.UU. ofrecieran que las máquinas de ASML ya instaladas en China reciban servicio con licencia estadounidense, en lugar de quedar prohibido; la restricción a la venta de máquinas nuevas se mantendría. El proyecto, que endurece los controles a la exportación de equipos para fabricar chips a China, se acercó a su aprobación cuando un legislador clave aceptó sumarlo a la ley anual de defensa, y Sjoerdsma dijo que La Haya buscará cómo bloquear su aplicación si se aprueba. JPMorgan estima que, si se aprueba tal como está, los ingresos de ASML en 2028 quedarían cerca de 10% por debajo de lo proyectado.",
+            "lectura": "La concesión estadounidense apuntaba al servicio técnico, el punto más sensible para ASML, y Países Bajos la rechazó porque lo que discute es quién fija los controles sobre sus propias exportaciones. Con el proyecto atado a la ley de defensa, es probable que la disputa se resuelva en el Congreso de EE.UU. antes que en La Haya, y un aliado podría terminar cumpliendo una regla que votaron otros.",
+            "fuente": {
+              "nombre": "Bloomberg, vía Yahoo Finance",
+              "url": "https://finance.yahoo.com/economy/policy/articles/dutch-reject-u-tweaks-asml-162839258.html"
+            }
+          },
+          "actualizado": "2026-12-11T01:36",
+          "ultimoMomento": true
+        },
+        {
           "n": 16,
           "titulo": "La UE presenta DiversifyEU y arranca por imanes e inversores",
           "lugar": "Bruselas / Beijing",
@@ -234,43 +272,6 @@
             "nombre": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet"
           }
-        },
-        {
-          "n": 5,
-          "titulo": "Países Bajos da más de 90% a la ley de EE.UU. que frena a ASML",
-          "lugar": "La Haya / Washington",
-          "lugarMapa": "La Haya",
-          "lat": 52.08,
-          "lon": 4.3,
-          "etiqueta": "arriba",
-          "arco": {
-            "lat": 38.9,
-            "lon": -77.04,
-            "nombre": "Washington"
-          },
-          "fecha": "2026-12-09",
-          "hecho": "El miércoles 9, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, dijo en Washington, después de reunirse con senadores y representantes de los dos partidos, que la probabilidad de que el Congreso de EE.UU. apruebe el MATCH Act es de \"más de 90 por ciento\", y que si la ley pasa contra la voluntad de su país el gabinete hará todo lo que esté a su alcance (NOS). El texto final de la ley anual de defensa, que la Comisión de Servicios Armados del Senado publicó el martes 8 y que la Comisión de Reglas de la Cámara de Representantes tenía en agenda el miércoles 9, incluye en su sección 10323 todas las máquinas de litografía ultravioleta profunda de inmersión, exige licencia para dar servicio a los equipos ya instalados en fábricas de los países bajo control y fija 150 días desde la promulgación para certificar si cada país aliado armonizó sus controles; si no lo hizo, el Departamento de Comercio extiende la jurisdicción de EE.UU. a los equipos producidos en ese país. JPMorgan estima que la ley le restaría a ASML cerca de 10% de sus ingresos de 2028 (NL Times).",
-          "lectura": "La concesión estadounidense apuntaba al servicio técnico, el punto más sensible para ASML, y Países Bajos la rechazó porque lo que discute es quién fija los controles sobre sus propias exportaciones. Con el proyecto atado a la ley de defensa, es probable que la disputa se resuelva en el Congreso de EE.UU. antes que en La Haya, y un aliado podría terminar cumpliendo una regla que votaron otros.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "ASML",
-          "dato": "150 días",
-          "objetivo": "Litografía",
-          "fuente": {
-            "nombre": "Comisión de Servicios Armados del Senado de EE.UU.",
-            "url": "https://www.armed-services.senate.gov/imo/media/doc/fy27_ndaa_text.pdf"
-          },
-          "anterior": {
-            "titulo": "Países Bajos rechaza la oferta de EE.UU. para suavizar el freno a ASML",
-            "fecha": "2026-12-04",
-            "hecho": "El viernes 4, Sjoerd Sjoerdsma, ministro de Comercio Exterior de Países Bajos, le dijo a Bloomberg que la posición de su gobierno \"sigue absolutamente igual\" y que quieren \"el MATCH Act fuera de la mesa\", después de que legisladores de EE.UU. ofrecieran que las máquinas de ASML ya instaladas en China reciban servicio con licencia estadounidense, en lugar de quedar prohibido; la restricción a la venta de máquinas nuevas se mantendría. El proyecto, que endurece los controles a la exportación de equipos para fabricar chips a China, se acercó a su aprobación cuando un legislador clave aceptó sumarlo a la ley anual de defensa, y Sjoerdsma dijo que La Haya buscará cómo bloquear su aplicación si se aprueba. JPMorgan estima que, si se aprueba tal como está, los ingresos de ASML en 2028 quedarían cerca de 10% por debajo de lo proyectado.",
-            "lectura": "La concesión estadounidense apuntaba al servicio técnico, el punto más sensible para ASML, y Países Bajos la rechazó porque lo que discute es quién fija los controles sobre sus propias exportaciones. Con el proyecto atado a la ley de defensa, es probable que la disputa se resuelva en el Congreso de EE.UU. antes que en La Haya, y un aliado podría terminar cumpliendo una regla que votaron otros.",
-            "fuente": {
-              "nombre": "Bloomberg, vía Yahoo Finance",
-              "url": "https://finance.yahoo.com/economy/policy/articles/dutch-reject-u-tweaks-asml-162839258.html"
-            }
-          },
-          "actualizado": "2026-12-10T08:46"
         },
         {
           "n": 6,
