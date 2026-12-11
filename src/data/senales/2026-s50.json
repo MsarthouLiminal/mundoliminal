@@ -452,6 +452,34 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 18,
+          "titulo": "Putin acepta dos treguas de fin de año en Ucrania y Kiev las apoya",
+          "lugar": "Moscú / Kiev",
+          "lugarMapa": "Moscú",
+          "lat": 55.75,
+          "lon": 37.62,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 50.45,
+            "lon": 30.52,
+            "nombre": "Kiev"
+          },
+          "fecha": "2026-12-11",
+          "hecho": "El viernes 11, el presidente Donald Trump dijo, después de una llamada con Vladimir Putin, que Rusia aceptó dos treguas en la guerra con Ucrania, del 31 de diciembre al 2 de enero y del 6 al 8 de enero, y que las dos partes evalúan otra del 24 al 26 de diciembre; Yuri Ushakov, asesor de política exterior del Kremlin, lo confirmó y dijo que la propuesta fue de Putin. Volodímir Zelenski dijo, después de hablar con Trump, que Ucrania apoya la tregua propuesta, que los detalles se van a definir \"lo antes posible\" y que \"nos gustaría mucho no tener que volver a la guerra después de esta tregua\"; el mismo viernes, Ucrania atribuyó a Rusia un coche bomba en el centro de Kiev. Trump anunció además un intercambio de 3.404 prisioneros, que Steve Witkoff, su enviado, llamó el más grande de la guerra y que, según Ushakov, será el 15 y 16 de diciembre, la mitad de cada lado (AP).",
+          "lectura": "La tregua llega con fechas, un intercambio de 3.404 prisioneros y tres voces: Trump la anunció, el Kremlin dice que la propuso Putin y Zelenski la apoya con los detalles todavía por definir. Son seis días de pausa en dos tramos, anunciados el mismo día de un coche bomba en Kiev, y es probable que su valor se mida menos en esos días que en lo que cada parte haga el 9 de enero.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Ucrania",
+          "dato": "3.404 prisioneros",
+          "objetivo": "Guerra en Ucrania",
+          "fuente": {
+            "nombre": "Reuters, vía GMA News",
+            "url": "https://www.gmanetwork.com/news/topstories/world/1012394/russia-s-putin-agrees-to-a-holiday-ceasefire-in-ukraine/story/"
+          },
+          "actualizado": "2026-12-11T19:28",
+          "ultimoMomento": true
+        },
+        {
           "n": 10,
           "titulo": "Israel: la Knéset aprueba el gobierno de Eisenkot por 58 votos a 50",
           "lugar": "Israel",
@@ -481,8 +509,7 @@
               "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
             }
           },
-          "actualizado": "2026-12-10T19:14",
-          "ultimoMomento": true
+          "actualizado": "2026-12-10T19:14"
         },
         {
           "n": 11,
@@ -507,7 +534,8 @@
           "fuente": {
             "nombre": "Diario Las Américas",
             "url": "https://www.diariolasamericas.com/eeuu/trump-asegura-que-cuba-sera-libre-muy-pronto-y-apunta-marco-rubio-una-mision-clave-n5406288"
-          }
+          },
+          "rotada": "2026-12-11T19:28"
         }
       ],
       "tambienTitulo": "Focos en observación",
