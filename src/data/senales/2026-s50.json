@@ -11,6 +11,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 20,
+          "titulo": "EE.UU. abre una investigación 232 sobre las baterías importadas",
+          "lugar": "Washington",
+          "lugarMapa": "Washington",
+          "lat": 38.89,
+          "lon": -77.03,
+          "etiqueta": "der",
+          "fecha": "2026-12-11",
+          "hecho": "El viernes 11, el Departamento de Comercio de EE.UU. anunció una investigación de seguridad nacional, bajo la sección 232, sobre las importaciones de baterías, sistemas de almacenamiento de energía y sus componentes, entre ellos ánodos, cátodos, electrolitos, celdas e inversores; una investigación de ese tipo puede servir de base para aranceles más altos. Comercio pidió opinión pública sobre si otros países podrían usar como arma su control del suministro y sobre el efecto de los precios deprimidos por \"prácticas comerciales desleales\" del exterior y \"sobreproducción patrocinada por el Estado\". Según un informe del Carnegie Endowment de agosto que cita Reuters, las empresas chinas producen alrededor de 80% de las baterías del mundo y entre 60% y 90% de los materiales refinados para baterías.",
+          "lectura": "La sección 232 llega ahora a la batería terminada y a sus partes, del ánodo al inversor, el tramo de la cadena donde las empresas chinas hacen alrededor de 80% de la producción mundial. De la investigación al arancel falta un trecho, pero es probable que el efecto se sienta antes aguas arriba: quien vende el material refinado va a tener que saber en qué batería termina y con qué recargo entra a EE.UU.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Baterías 232",
+          "dato": "80% de las baterías",
+          "objetivo": "Importación de baterías",
+          "fuente": {
+            "nombre": "Reuters, vía CP24",
+            "url": "https://www.cp24.com/news/world/2026/12/11/us-opens-tariff-probes-into-imported-batteries-storage-systems/"
+          },
+          "actualizado": "2026-12-12T07:45"
+        },
+        {
           "n": 17,
           "titulo": "Reuters: la reserva de minerales de Trump sigue sin compradores",
           "lugar": "Washington",
@@ -52,7 +74,8 @@
             "nombre": "Gobierno de Canadá, vía Newswire",
             "url": "https://www.newswire.ca/news-releases/canada-secures-35-new-partnerships-to-unlock-15-7-billion-in-critical-minerals-projects-surpassing-more-than-100-deals-under-the-critical-minerals-resilience-and-production-alliance-817407027.html"
           },
-          "actualizado": "2026-12-10T08:46"
+          "actualizado": "2026-12-10T08:46",
+          "rotada": "2026-12-12T07:45"
         },
         {
           "n": 14,
@@ -179,6 +202,39 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 3,
+          "titulo": "Irán vetará hasta 24 meses en Ormuz a buques que toquen Israel",
+          "lugar": "Golfo Pérsico / Estrecho de Ormuz",
+          "lugarMapa": "Isla de Qeshm",
+          "lat": 26.85,
+          "lon": 55.9,
+          "etiqueta": "der",
+          "fecha": "2026-12-11",
+          "hecho": "El viernes 11, un petrolero que salía del Golfo fue alcanzado por un proyectil no identificado a 15 millas náuticas al noreste de Khasab, Omán, en la entrada del estrecho de Ormuz, con la tripulación a salvo y sin daño ambiental, según la oficina británica de operaciones de comercio marítimo, UKMTO (Reuters, vía The Jerusalem Post). El mismo viernes, los medios informaron que la Autoridad del Estrecho del Golfo Pérsico de Irán anunció en X que todo buque que haga escala en un puerto israelí a partir del 1 de enero de 2027 no podrá cruzar el estrecho por hasta 24 meses, además de la prohibición ya vigente a los buques vinculados a Israel por origen, destino, propiedad o fletamento; el organismo no explicó cómo va a identificarlos ni cómo aplicará la medida, y EE.UU. e Israel no habían respondido al momento de la publicación. El martes 8, Arabia Saudita y el Consejo de Cooperación del Golfo habían respaldado a Qatar tras el ataque al metanero Umm Salal.",
+          "lectura": "Irán pasó de cerrar el estrecho a reglamentarlo: un organismo propio, una fecha de inicio y una sanción de hasta 24 meses que alcanza a cualquier bandera por el solo hecho de tocar un puerto israelí. Con un petrolero alcanzado el mismo viernes y sin mecanismo de control a la vista, es probable que la medida pese primero en las rutas que cada naviera planifique para 2027, antes que en el agua.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Ormuz",
+          "dato": "24 meses",
+          "objetivo": "Estrecho",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+          },
+          "anterior": {
+            "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
+            "fecha": "2026-12-06",
+            "hecho": "En la noche del domingo 6, el ejército de Irán dijo que su defensa antiaérea derribó con guerra electrónica un dron estadounidense MQM-170 al sur de la isla de Qeshm, cerca del estrecho de Ormuz, y que \"se hundió en el mar\", mientras la Guardia Revolucionaria había dicho ese mismo domingo que su armada capturó un dron de EE.UU. en la misma zona y lo hizo aterrizar intacto (agencia Mehr, vía The Express Tribune). El ejército y la Guardia Revolucionaria informaron además por la televisión estatal que dos petroleros se incendiaron al chocar con minas en rutas no autorizadas, sin nombrar los buques y sin confirmación independiente (AFP, vía GMA News). La nota no registra respuesta de EE.UU. sobre el dron.",
+            "lectura": "Por segunda vez en tres días, Irán cuenta lo que pasó con un aparato estadounidense en dos versiones que se contradicen, y esta vez las dos salen de sus propias fuerzas armadas: el ejército dice que lo derribó y la Guardia Revolucionaria, que lo capturó entero. Con petroleros que arden según Teherán y sin un nombre que alguien más confirme, es probable que en Ormuz los comunicados pesen tanto como lo que pasa en el agua.",
+            "fuente": {
+              "nombre": "The Express Tribune, con Mehr",
+              "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
+            }
+          },
+          "actualizado": "2026-12-12T07:45",
+          "ultimoMomento": true
+        },
+        {
           "n": 5,
           "titulo": "EE.UU.: la Cámara frena la ley de defensa que lleva el freno a ASML",
           "lugar": "La Haya / Washington",
@@ -213,8 +269,7 @@
               "url": "https://finance.yahoo.com/economy/policy/articles/dutch-reject-u-tweaks-asml-162839258.html"
             }
           },
-          "actualizado": "2026-12-11T01:36",
-          "ultimoMomento": true
+          "actualizado": "2026-12-11T01:36"
         },
         {
           "n": 16,
@@ -242,38 +297,6 @@
             "url": "https://www.gmanetwork.com/news/money/economy/1012173/eu-to-target-magnets-inverters-as-first-step-to-cut-reliance-on-china/story/"
           },
           "actualizado": "2026-12-10T08:46"
-        },
-        {
-          "n": 3,
-          "titulo": "Arabia Saudita y el Consejo del Golfo respaldan a Qatar ante Irán",
-          "lugar": "Golfo Pérsico / Estrecho de Ormuz",
-          "lugarMapa": "Isla de Qeshm",
-          "lat": 26.85,
-          "lon": 55.9,
-          "etiqueta": "der",
-          "fecha": "2026-12-08",
-          "hecho": "El martes 8, la cancillería de Arabia Saudita dijo que el reino rechaza \"totalmente\" la \"continua agresión\" de Irán contra los países vecinos, y Jassim Al-Budaiwi, secretario general del Consejo de Cooperación del Golfo, dijo que un ataque a un país del bloque es un ataque a todos y le pidió al Consejo de Seguridad de la ONU \"pasos serios\" para frenar los ataques iraníes. El mismo día, Qatar había condenado como \"acto hostil\" y \"grave escalada\" el ataque al metanero Umm Salal, de la naviera qatarí Nakilat, dañado por un \"objeto no identificado\" cuando cruzaba el Golfo y sin tripulantes heridos, y se había reservado \"el derecho de tomar todas las medidas necesarias\". El mismo martes, la Armada de Irán dijo que un buque se incendió al chocar con una mina en una zona restringida al este del estrecho y que Ormuz no reabrirá hasta que se cumplan las demandas de Teherán, entre ellas el fin del bloqueo de EE.UU. y el alivio de sanciones (Al Jazeera, que no identifica el buque); el lunes 7, el ejército y la Guardia Revolucionaria habían dicho que cuatro petroleros se incendiaron al chocar con minas.",
-          "lectura": "El ataque alcanzó a un buque de gas del país que media entre Teherán y Washington, y Doha contestó por escrito con tres fórmulas que no dejan margen: acto hostil, grave escalada y derecho a tomar medidas. Si el mediador pasa a contarse entre los damnificados, es probable que la negociación se resienta antes que el tránsito, y que en el Golfo el gas natural licuado empiece a correr el mismo riesgo que el crudo.",
-          "tendencia": "escala",
-          "intensidad": 3,
-          "corto": "Ormuz",
-          "dato": "cuatro petroleros",
-          "objetivo": "Estrecho",
-          "fuente": {
-            "nombre": "Reuters, vía Arab News",
-            "url": "https://www.arabnews.com/saudi-arabia/saudi-arabia-demands-iran-halt-attacks-as-gulf-condemns-strike-on-qatari-tanker-3015623"
-          },
-          "anterior": {
-            "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
-            "fecha": "2026-12-06",
-            "hecho": "En la noche del domingo 6, el ejército de Irán dijo que su defensa antiaérea derribó con guerra electrónica un dron estadounidense MQM-170 al sur de la isla de Qeshm, cerca del estrecho de Ormuz, y que \"se hundió en el mar\", mientras la Guardia Revolucionaria había dicho ese mismo domingo que su armada capturó un dron de EE.UU. en la misma zona y lo hizo aterrizar intacto (agencia Mehr, vía The Express Tribune). El ejército y la Guardia Revolucionaria informaron además por la televisión estatal que dos petroleros se incendiaron al chocar con minas en rutas no autorizadas, sin nombrar los buques y sin confirmación independiente (AFP, vía GMA News). La nota no registra respuesta de EE.UU. sobre el dron.",
-            "lectura": "Por segunda vez en tres días, Irán cuenta lo que pasó con un aparato estadounidense en dos versiones que se contradicen, y esta vez las dos salen de sus propias fuerzas armadas: el ejército dice que lo derribó y la Guardia Revolucionaria, que lo capturó entero. Con petroleros que arden según Teherán y sin un nombre que alguien más confirme, es probable que en Ormuz los comunicados pesen tanto como lo que pasa en el agua.",
-            "fuente": {
-              "nombre": "The Express Tribune, con Mehr",
-              "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
-            }
-          },
-          "actualizado": "2026-12-08T13:21"
         },
         {
           "n": 4,
@@ -337,6 +360,28 @@
       "nombre": "Infraestructura IA",
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
+        {
+          "n": 21,
+          "titulo": "EE.UU. exigirá licencia mundial para tecnología cuántica y de chips",
+          "lugar": "Washington",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.03,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-11",
+          "hecho": "El viernes 11, la Oficina de Industria y Seguridad (BIS) del Departamento de Comercio de EE.UU. presentó una norma provisional que exige licencia de exportación, hacia cualquier destino y con excepciones acotadas, para cuatro grupos de tecnología: los grandes sistemas de refrigeración por helio (al menos 1.500 W de enfriamiento a 4,5 kelvin), el software de diseño de chips criogénicos, las cavidades resonantes ultraestables y el software y la tecnología para diseñar y fabricar chips con alimentación por la cara posterior (backside power delivery); los chips terminados no quedan alcanzados. La norma rige desde su publicación en el Registro Federal, prevista para el martes 15, las licencias se revisan caso por caso y los comentarios se reciben durante 60 días. BIS la funda en la seguridad nacional y cita una evaluación de inteligencia de marzo de 2026 sobre la ventaja de quien llegue primero a una computadora cuántica capaz de romper el cifrado actual.",
+          "lectura": "El chip terminado queda afuera y el control sube un piso: el software para diseñarlo, la heladera de helio que enfría una computadora cuántica, el espejo que estabiliza un láser. Con licencia exigida para cualquier destino y revisión caso por caso, es probable que la norma pese menos por lo que prohíbe, que es nada, que por la fila que arma: quien quiera construir la próxima generación de máquinas va a necesitar un permiso de Washington.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Licencias BIS",
+          "dato": "1.500 W",
+          "objetivo": "Tecnología cuántica y de chips",
+          "fuente": {
+            "nombre": "CASRAI",
+            "url": "https://casrai.org/news/bis-worldwide-license-quantum-helium-cryo-ecad-backside-power-controls-2026"
+          },
+          "actualizado": "2026-12-12T07:45"
+        },
         {
           "n": 12,
           "titulo": "Nvidia dice que seguirá siendo dueña de los sistemas en nubes chicas",
@@ -403,7 +448,8 @@
           "fuente": {
             "nombre": "Connecticut Public",
             "url": "https://www.ctpublic.org/news/2026-12-04/data-center-moratorium-cromwell-ct"
-          }
+          },
+          "rotada": "2026-12-12T07:45"
         },
         {
           "n": 9,
@@ -451,6 +497,29 @@
       "nombre": "Conflictos",
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
+        {
+          "n": 19,
+          "titulo": "Colombia: segundo muerto por el dron que cayó cerca del presidente",
+          "lugar": "Pasto, Colombia",
+          "lugarMapa": "Pasto",
+          "lat": 1.21,
+          "lon": -77.28,
+          "etiqueta": "izq",
+          "fecha": "2026-12-11",
+          "hecho": "El viernes 11 murió Hugo Francisco Riascos Gálvez, de 85 años, fundador del trío Los Caminantes y segunda víctima del dron con explosivos que el miércoles 9 impactó una vivienda del barrio El Bosque, en Pasto, Nariño, durante la visita del presidente de Colombia, Abelardo de la Espriella; su hija, Miriam Patricia Riascos Villota, de 62 años, había muerto en el lugar. De la Espriella dijo que el ataque iba dirigido contra él y lo atribuyó, sin presentar pruebas públicas, al Bloque Occidental Jacobo Arenas, disidencia de las FARC; el jueves 10 se anunciaron cuatro capturas, entre las que no figura alias Caregato, señalado como cabecilla del frente Franco Benavides. El mismo viernes, El Tiempo informó que Mauricio Gaona, embajador de Colombia ante la ONU, pidió en el Consejo de Seguridad una regulación global del uso de drones contra civiles y contó 729 incidentes con drones en el país desde abril de 2024, con 61 muertos.",
+          "lectura": "El dron no alcanzó al presidente y mató a un músico de 85 años y a su hija en su casa de Pasto: con 729 incidentes contados desde abril de 2024, el arma que Colombia ya conocía llegó, según el gobierno, hasta la agenda presidencial. Bogotá llevó el caso al Consejo de Seguridad, y es probable que la respuesta se juegue menos en Nueva York que en Nariño, donde las cuatro capturas todavía no incluyen al señalado como cabecilla.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Colombia",
+          "dato": "729 incidentes",
+          "objetivo": "Presidente de Colombia",
+          "fuente": {
+            "nombre": "Infobae",
+            "url": "https://infobae.com/colombia/2026/12/11/murio-la-segunda-victima-del-atentado-con-dron-contra-el-presidente-en-pasto"
+          },
+          "actualizado": "2026-12-12T07:45",
+          "ultimoMomento": true
+        },
         {
           "n": 18,
           "titulo": "Putin acepta dos treguas de fin de año en Ucrania y Kiev las apoya",
@@ -509,7 +578,8 @@
               "url": "https://www.thenationalnews.com/news/mena/2026/12/07/what-happens-now-that-eisenkot-says-he-formed-an-israeli-government/"
             }
           },
-          "actualizado": "2026-12-10T19:14"
+          "actualizado": "2026-12-10T19:14",
+          "rotada": "2026-12-12T07:45"
         },
         {
           "n": 11,
