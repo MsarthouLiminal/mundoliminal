@@ -226,23 +226,23 @@
       "senales": [
         {
           "n": 3,
-          "titulo": "Irán dice que tres petroleros chocaron con minas en Ormuz",
+          "titulo": "Irán eleva a cinco los petroleros con minas en Ormuz; EE.UU. lo niega",
           "lugar": "Golfo Pérsico / Estrecho de Ormuz",
           "lugarMapa": "Isla de Qeshm",
           "lat": 26.85,
           "lon": 55.9,
           "etiqueta": "der",
           "fecha": "2026-12-13",
-          "hecho": "El domingo 13, la marina de la Guardia Revolucionaria de Irán dijo que tres petroleros chocaron con minas navales y se incendiaron en el estrecho de Ormuz desde la noche del sábado 12, uno en la parte oriental y dos al norte de la isla Ghannam, frente a la península omaní de Musandam, mientras usaban rutas que Irán considera no autorizadas y pese a la escolta de aeronaves militares de EE.UU.; dijo además que EE.UU. perdió otro dron MQ-9 durante la noche y advirtió que actuará contra los buques que ignoren sus instrucciones. La nota de Reuters no trae nombres de los buques, datos de las tripulaciones, respuesta de EE.UU. ni confirmación independiente. El viernes 11, la Autoridad del Estrecho del Golfo Pérsico de Irán había anunciado que todo buque que haga escala en un puerto israelí desde el 1 de enero de 2027 no podrá cruzar el estrecho por hasta 24 meses, y un petrolero fue alcanzado por un proyectil a 15 millas náuticas de Khasab, Omán, según la oficina británica UKMTO.",
-          "lectura": "Irán presenta las minas como la sanción de su propio reglamento: los tres petroleros, dice la Guardia Revolucionaria, iban por rutas que Teherán no autoriza, y la escolta aérea de EE.UU. no los cubrió. Sin nombres de buques ni confirmación independiente, el parte vale por ahora como advertencia, y es probable que pese primero en las navieras que todavía dudan entre cruzar con escolta de Washington o con permiso de Teherán.",
+          "hecho": "El domingo 13, la marina de la Guardia Revolucionaria de Irán subió su cuenta de tres a cinco petroleros que, según sus comunicados, chocaron con minas navales y se incendiaron en el estrecho de Ormuz: uno en la parte oriental y dos al norte de la isla Ghannam, frente a la península omaní de Musandam, en el primer parte, y otro al norte de la isla de Qeshm y uno más en la parte oriental en el segundo (Reuters), en rutas que Irán considera no autorizadas y pese a la escolta aérea de EE.UU.; dijo además que EE.UU. perdió otro dron MQ-9. El mismo domingo, el Comando Central de EE.UU. respondió en X que \"NINGÚN buque chocó jamás con minas marinas mientras transitaba por las vías de tráfico internacionalmente reconocidas del estrecho de Ormuz\" y que sus fuerzas limpiaron de minas las rutas principales del estrecho a comienzos de este año. Reuters no pudo verificar los partes iraníes de forma independiente y ninguna de las notas trae nombres de buques; el viernes 11, la Autoridad del Estrecho del Golfo Pérsico de Irán había anunciado que todo buque que haga escala en un puerto israelí desde el 1 de enero de 2027 no podrá cruzar el estrecho por hasta 24 meses.",
+          "lectura": "El parte iraní creció de tres a cinco petroleros en un día y recibió la respuesta que el anterior no tuvo: el Comando Central dice que ningún buque chocó jamás con una mina en las vías reconocidas del estrecho. Sin nombres de buques ni verificación independiente, quedan dos versiones enfrentadas, y es probable que las navieras tengan que decidir con la duda puesta antes de que alguien la despeje.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "tres petroleros",
+          "dato": "cinco petroleros",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "Reuters, vía The Jerusalem Post",
-            "url": "https://www.jpost.com/middle-east/article-917989"
+            "nombre": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/13/iran-strait-of-hormuz-tankers-mine-strikes.html"
           },
           "anterior": {
             "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
@@ -254,7 +254,8 @@
               "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
             }
           },
-          "actualizado": "2026-12-13T08:22"
+          "actualizado": "2026-12-13T19:13",
+          "ultimoMomento": true
         },
         {
           "n": 5,
