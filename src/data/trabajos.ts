@@ -313,6 +313,18 @@ export const AGENDA: Evento[] = [
     organiza: 'TEDxParqueRodó',
     acceso: 'publico',
   },
+  {
+    fecha: '2026-12-15',
+    hora: '15:00',
+    ciudad: 'Montevideo',
+    lugar: 'Auditorio Reynaldo Gargano, Colonia 1206',
+    titulo: 'De diplomacia e historia, de Héctor Gros Espiell',
+    formato: 'Moderación',
+    detalle:
+      'Presentación de la reedición del libro, con motivo del centenario del nacimiento de Héctor Gros Espiell. Abre Mario Lubetkin, ministro de Relaciones Exteriores. Diálogo sobre la obra con la profesora Mónica Nieves y el embajador Juan José Arteaga. Cierra Luis Alberto Lacalle Herrera, expresidente de la República.',
+    organiza: 'Ministerio de Relaciones Exteriores y Fundación de Cultura Universitaria',
+    acceso: 'invitacion',
+  },
   // La charla para el directorio de UTE (Parque UTE-Antel, Minas) se pasó a 2027,
   // todavía sin fecha. Vuelve a la agenda cuando la haya.
 ];
