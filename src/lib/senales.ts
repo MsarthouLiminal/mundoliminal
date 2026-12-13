@@ -95,12 +95,12 @@ const archivos = import.meta.glob<Edicion>('../data/senales/*.json', {
 });
 
 /**
- * El orden de los ejes en toda la web: Infraestructura IA, Conflictos,
- * Minerales críticos y Chokepoints. No depende del orden del JSON: se aplica
+ * El orden de los ejes en toda la web: Conflictos (el de mayor exposición),
+ * Infraestructura IA, Minerales críticos y Chokepoints. No depende del orden del JSON: se aplica
  * acá, al cargar cada edición, así que vale para la portada, /senales, las
  * ediciones archivadas y la sala. Un eje que no esté en la lista va al final.
  */
-export const ORDEN_EJES = ['ia', 'con', 'min', 'cho'];
+export const ORDEN_EJES = ['con', 'ia', 'min', 'cho'];
 const lugarDelEje = (id: string) => {
   const i = ORDEN_EJES.indexOf(id);
   return i < 0 ? ORDEN_EJES.length : i;

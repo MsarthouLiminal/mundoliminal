@@ -36,7 +36,7 @@ const dia = (d: Date) => fechaCorta(new Intl.DateTimeFormat('en-CA', { timeZone:
 const diaLargo = (d: Date) => formatPubDate(new Date(`${new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Montevideo' }).format(d)}T12:00:00Z`));
 
 const mas = [
-  { href: '/senales/', titulo: 'Señales de esta semana', texto: 'El monitor: IA, conflictos, minerales y chokepoints, con fuente y fecha.' },
+  { href: '/senales/', titulo: 'Señales de esta semana', texto: 'El monitor: conflictos, IA, minerales y chokepoints, con fuente y fecha.' },
   { href: video?.url ?? 'https://www.youtube.com/@trimaxmediaok', titulo: 'El último video', texto: video?.title ?? 'En YouTube.', fuera: true },
   { href: podcast?.url ?? 'https://open.spotify.com/show/5iy7NKRkKbcOZxLzld1nNX', titulo: 'El podcast', texto: podcast?.title ?? 'En Spotify.', fuera: true },
   { href: '/talks/', titulo: 'Charlas para empresas', texto: 'LIMINAL Talks: geopolítica, tecnología y economía para quienes deciden.' },
