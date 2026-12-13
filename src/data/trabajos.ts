@@ -67,12 +67,24 @@ export const MARCAS: Marca[] = [
   { nombre: 'Hormetal' },
   { nombre: 'Burocracia Creativa' },
   { nombre: 'Sudamericano de Pickleball' },
+  { nombre: 'TEDxParqueRodó' },
   { nombre: 'BMI' },
   { nombre: 'Segura Bank' },
   { nombre: 'Club del Inversor' },
 ];
 
 export const CASOS: Caso[] = [
+  {
+    cliente: 'TEDxParqueRodó',
+    etiqueta: "Vamo' Arriba",
+    formato: 'Presentación analítica',
+    fecha: '12 dic 2026',
+    lugar: 'FADU, Montevideo',
+    texto:
+      'Charla "El oficio no se jubila" en la nueva edición de TEDx en Montevideo: qué sigue valiendo del oficio frente a la inteligencia artificial, y lo que la máquina no hace. Saber a quién llamar, decidir qué dejar afuera, estar ahí.',
+    foto: '/images/talks/tedx-parque-rodo.jpg',
+    fotoAlt: 'Martín Sarthou habla en el escenario de TEDxParqueRodó, frente a la pantalla con la lámina "Lo que la máquina no hace: saber a quién llamar, decidir qué dejar afuera, estar ahí".',
+  },
   {
     cliente: 'Sudamericano de Pickleball',
     etiqueta: 'Forum del 1.er Sudamericano',
@@ -290,20 +302,6 @@ export const AGENDA: Evento[] = [
       'Forum del 1.er Sudamericano de Pickleball. Cómo se construye el relato de un deporte y qué hace que una historia llegue a los medios, con el pickleball como caso: un deporte que recién se está desarrollando en Uruguay.',
     organiza: 'Sudamericano de Pickleball',
     acceso: 'invitacion',
-  },
-  {
-    fecha: '2026-12-03',
-    hora: '20:00',
-    ciudad: 'Montevideo',
-    lugar: 'Ciudad Vieja',
-    titulo: 'La playlist del poder',
-    formato: 'Charla',
-    detalle: 'Una noche de política internacional contada con anécdotas y cruzada con la música y la cultura pop.',
-    organiza: 'Viti, Bar de Vinos',
-    produccion: 'Jorgelina Sánchez-Cores',
-    acceso: 'reserva',
-    reservas: '+598 97 660 878',
-    enlace: { href: 'https://www.instagram.com/vitibardevinos/', texto: 'Viti en Instagram' },
   },
   {
     fecha: '2026-12-12',
