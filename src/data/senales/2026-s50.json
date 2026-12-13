@@ -11,6 +11,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 22,
+          "titulo": "Perú: el Senado aprueba cerrar el Reinfo minero el 31 de diciembre",
+          "lugar": "Lima, Perú",
+          "lugarMapa": "Lima",
+          "lat": -12.05,
+          "lon": -77.04,
+          "etiqueta": "izq",
+          "fecha": "2026-12-12",
+          "hecho": "El sábado 12, el pleno del Senado de Perú aprobó por 40 votos a favor, 13 en contra y 2 abstenciones la Ley de la Pequeña Minería y Minería Artesanal (Ley MAPE), que la Cámara de Diputados había votado el 4 de diciembre y que fija el cierre definitivo del Registro Integral de Formalización Minera (Reinfo) el 31 de diciembre de 2026. El texto abre para 2027 un período de adecuación \"temporal, excepcional, improrrogable y de acceso cerrado\", prohíbe reincorporar a los excluidos del registro, pone al Ministerio de Energía y Minas como rector y fiscalizador y amplía la responsabilidad ambiental de los titulares de concesiones que compren mineral extraído por terceros sin contrato vigente. La nota oficial no dice cuándo se promulga ni cuántos mineros siguen inscriptos; desde el jueves 10, mineros artesanales de Apurímac bloqueaban la carretera Interoceánica para pedir que el Senado archivara el cierre (La Razón).",
+          "lectura": "El Senado le puso fecha de cierre al Reinfo y dejó para 2027 una única puerta, improrrogable y sin nuevos ingresos, con el Ministerio de Energía y Minas como fiscalizador. Con una carretera cortada en Apurímac desde el jueves y sin dato oficial de cuántos mineros siguen inscriptos, es probable que la ley se pruebe menos en su texto que en la capacidad del Estado para hacerla valer donde el mineral ya se está sacando.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Perú Reinfo",
+          "dato": "40 votos a favor",
+          "objetivo": "Registro de formalización minera",
+          "fuente": {
+            "nombre": "El Peruano",
+            "url": "https://elperuano.pe/noticia/310885-senado-aprueba-ley-mape-y-reafirma-el-cierre-definitivo-del-reinfo-al-31-de-diciembre-de-este-ano"
+          },
+          "actualizado": "2026-12-13T08:22"
+        },
+        {
           "n": 20,
           "titulo": "EE.UU. abre una investigación 232 sobre las baterías importadas",
           "lugar": "Washington",
@@ -52,7 +74,8 @@
             "nombre": "Reuters, vía Investing.com",
             "url": "https://www.investing.com/news/stock-market-news/the-private-company-at-the-center-of-trumps-strategic-minerals-plan-5078841"
           },
-          "actualizado": "2026-12-11T07:29"
+          "actualizado": "2026-12-11T07:29",
+          "rotada": "2026-12-13T08:22"
         },
         {
           "n": 15,
@@ -203,23 +226,23 @@
       "senales": [
         {
           "n": 3,
-          "titulo": "Irán vetará hasta 24 meses en Ormuz a buques que toquen Israel",
+          "titulo": "Irán dice que tres petroleros chocaron con minas en Ormuz",
           "lugar": "Golfo Pérsico / Estrecho de Ormuz",
           "lugarMapa": "Isla de Qeshm",
           "lat": 26.85,
           "lon": 55.9,
           "etiqueta": "der",
-          "fecha": "2026-12-11",
-          "hecho": "El viernes 11, un petrolero que salía del Golfo fue alcanzado por un proyectil no identificado a 15 millas náuticas al noreste de Khasab, Omán, en la entrada del estrecho de Ormuz, con la tripulación a salvo y sin daño ambiental, según la oficina británica de operaciones de comercio marítimo, UKMTO (Reuters, vía The Jerusalem Post). El mismo viernes, los medios informaron que la Autoridad del Estrecho del Golfo Pérsico de Irán anunció en X que todo buque que haga escala en un puerto israelí a partir del 1 de enero de 2027 no podrá cruzar el estrecho por hasta 24 meses, además de la prohibición ya vigente a los buques vinculados a Israel por origen, destino, propiedad o fletamento; el organismo no explicó cómo va a identificarlos ni cómo aplicará la medida, y EE.UU. e Israel no habían respondido al momento de la publicación. El martes 8, Arabia Saudita y el Consejo de Cooperación del Golfo habían respaldado a Qatar tras el ataque al metanero Umm Salal.",
-          "lectura": "Irán pasó de cerrar el estrecho a reglamentarlo: un organismo propio, una fecha de inicio y una sanción de hasta 24 meses que alcanza a cualquier bandera por el solo hecho de tocar un puerto israelí. Con un petrolero alcanzado el mismo viernes y sin mecanismo de control a la vista, es probable que la medida pese primero en las rutas que cada naviera planifique para 2027, antes que en el agua.",
+          "fecha": "2026-12-13",
+          "hecho": "El domingo 13, la marina de la Guardia Revolucionaria de Irán dijo que tres petroleros chocaron con minas navales y se incendiaron en el estrecho de Ormuz desde la noche del sábado 12, uno en la parte oriental y dos al norte de la isla Ghannam, frente a la península omaní de Musandam, mientras usaban rutas que Irán considera no autorizadas y pese a la escolta de aeronaves militares de EE.UU.; dijo además que EE.UU. perdió otro dron MQ-9 durante la noche y advirtió que actuará contra los buques que ignoren sus instrucciones. La nota de Reuters no trae nombres de los buques, datos de las tripulaciones, respuesta de EE.UU. ni confirmación independiente. El viernes 11, la Autoridad del Estrecho del Golfo Pérsico de Irán había anunciado que todo buque que haga escala en un puerto israelí desde el 1 de enero de 2027 no podrá cruzar el estrecho por hasta 24 meses, y un petrolero fue alcanzado por un proyectil a 15 millas náuticas de Khasab, Omán, según la oficina británica UKMTO.",
+          "lectura": "Irán presenta las minas como la sanción de su propio reglamento: los tres petroleros, dice la Guardia Revolucionaria, iban por rutas que Teherán no autoriza, y la escolta aérea de EE.UU. no los cubrió. Sin nombres de buques ni confirmación independiente, el parte vale por ahora como advertencia, y es probable que pese primero en las navieras que todavía dudan entre cruzar con escolta de Washington o con permiso de Teherán.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "24 meses",
+          "dato": "tres petroleros",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/11/irans-24-month-hormuz-ban-on-ships-visiting-israeli-ports-what-we-know"
+            "nombre": "Reuters, vía The Jerusalem Post",
+            "url": "https://www.jpost.com/middle-east/article-917989"
           },
           "anterior": {
             "titulo": "Ormuz: Irán dice que bajó un dron de EE.UU. y da dos versiones",
@@ -231,8 +254,7 @@
               "url": "https://tribune.com.pk/story/2644332/iranian-army-says-it-downed-us-drone-near-strait-of-hormuz"
             }
           },
-          "actualizado": "2026-12-12T07:45",
-          "ultimoMomento": true
+          "actualizado": "2026-12-13T08:22"
         },
         {
           "n": 5,
@@ -498,6 +520,33 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 23,
+          "titulo": "Yemen: los hutíes reivindican ataques a Yeda y al oleoducto saudita",
+          "lugar": "Saada, Yemen / Yeda, Arabia Saudita",
+          "lugarMapa": "Saada",
+          "lat": 16.94,
+          "lon": 43.76,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 21.49,
+            "lon": 39.19,
+            "nombre": "Yeda"
+          },
+          "fecha": "2026-12-12",
+          "hecho": "El sábado 12, el vocero militar de los hutíes dijo que el grupo hizo cinco operaciones contra blancos de Arabia Saudita, entre ellos el puerto de Yeda, una estación de bombeo del oleoducto Este-Oeste, una planta de gas que abastece a Riad y el distrito financiero de la capital, con impactos \"directos\" e incendios en algunos puntos; las afirmaciones no se pudieron verificar de forma independiente y Arabia Saudita no las comentó, aunque la coalición que encabeza dijo que interceptó misiles balísticos y drones lanzados hacia Riad. El anuncio llegó un día después del bombardeo a una cárcel de Saada, que los hutíes atribuyen a la coalición y que, según el vocero de su Ministerio de Salud, dejó 57 muertos y 27 heridos. El mismo sábado, las autoridades de Adén informaron cuatro muertos y tres heridos en un ataque hutí con drones contra la sede de la guardia costera; los combates siguen a la caída, en julio, de una tregua de cuatro años.",
+          "lectura": "Los hutíes pusieron en su lista el puerto de Yeda y el oleoducto Este-Oeste, y nada de eso está verificado: Riad calla y su coalición solo dice haber interceptado misiles y drones lanzados hacia la capital. Con 57 muertos en una cárcel de Saada según el propio grupo, es probable que la guerra que volvió en julio se mida desde ahora menos en el frente yemení que en los blancos que cada parte está dispuesta a nombrar.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Yemen",
+          "dato": "cinco operaciones",
+          "objetivo": "Puerto y oleoducto sauditas",
+          "fuente": {
+            "nombre": "AFP y Reuters, vía The News International",
+            "url": "https://www.thenews.pk/story/1454076-houthis-claim-attacks-on-jeddah-port-saudi-oil-pipeline-as-yemen-violence-flares"
+          },
+          "actualizado": "2026-12-13T08:22"
+        },
+        {
           "n": 19,
           "titulo": "Colombia: segundo muerto por el dron que cayó cerca del presidente",
           "lugar": "Pasto, Colombia",
@@ -517,8 +566,7 @@
             "nombre": "Infobae",
             "url": "https://infobae.com/colombia/2026/12/11/murio-la-segunda-victima-del-atentado-con-dron-contra-el-presidente-en-pasto"
           },
-          "actualizado": "2026-12-12T07:45",
-          "ultimoMomento": true
+          "actualizado": "2026-12-12T07:45"
         },
         {
           "n": 18,
@@ -546,7 +594,7 @@
             "url": "https://www.gmanetwork.com/news/topstories/world/1012394/russia-s-putin-agrees-to-a-holiday-ceasefire-in-ukraine/story/"
           },
           "actualizado": "2026-12-11T19:28",
-          "ultimoMomento": true
+          "rotada": "2026-12-13T08:22"
         },
         {
           "n": 10,
