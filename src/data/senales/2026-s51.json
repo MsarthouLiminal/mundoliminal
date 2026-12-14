@@ -219,6 +219,33 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 15,
+          "titulo": "Rio Tinto suma USD 4.000 millones al cobre y crece en Los Azules",
+          "lugar": "Los Azules, San Juan, Argentina",
+          "lugarMapa": "San Juan",
+          "lat": -31.1,
+          "lon": -70.22,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 51.51,
+            "lon": -0.13,
+            "nombre": "Londres"
+          },
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, Rio Tinto anunció que invertirá USD 4.000 millones adicionales para acelerar su producción de cobre, con parte de los cerca de USD 12.000 millones que libera con ventas de activos y otros acuerdos, entre ellos los de sus activos de energía en Australia Occidental y Canadá y la venta propuesta de 60% de su negocio de boratos, según Reuters. La minera acordó además duplicar, aproximadamente, su participación en McEwen Copper, dueña del proyecto de cobre Los Azules, en San Juan, Argentina, que todavía busca su financiamiento completo (CNBC). Su meta es producir 1 millón de toneladas de cobre por año en 2030.",
+          "lectura": "Rio Tinto saca caja de sus activos de energía y de sus boratos para ponerla en cobre, y en el mismo anuncio agranda su lugar en un proyecto argentino todavía sin financiamiento completo. Con la meta de un millón de toneladas en 2030, es probable que San Juan pese más en los planes de la minera que en su caja de hoy, y la prueba va a ser cuánto de esos USD 4.000 millones llega a la Argentina.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Los Azules",
+          "dato": "USD 4.000 millones",
+          "objetivo": "Proyecto de cobre",
+          "fuente": {
+            "nombre": "Reuters, vía AOL",
+            "url": "https://www.aol.com/articles/rio-tinto-announces-plans-unlock-061435000.html"
+          },
+          "actualizado": "2026-12-14T13:10"
+        },
+        {
           "n": 9,
           "titulo": "Según Reuters, China aprobó el primer galio para EE.UU. desde 2023",
           "lugar": "Beijing / Washington",
@@ -263,7 +290,8 @@
           "fuente": {
             "nombre": "Times Brasil (licenciatario de CNBC)",
             "url": "https://timesbrasil.com.br/empresas-e-negocios/minerio-e-siderurgia/fundo-minerais-criticos-bndes-vale-400-milhoes/"
-          }
+          },
+          "rotada": "2026-12-14T13:10"
         }
       ],
       "tambienTitulo": "También en el radar",
