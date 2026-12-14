@@ -1,0 +1,461 @@
+{
+  "id": "2026-s51",
+  "semana": 51,
+  "fechaEdicion": "2026-12-14",
+  "corteDatos": "2026-12-14",
+  "ejes": [
+    {
+      "id": "con",
+      "slug": "conflictos",
+      "nombre": "Conflictos",
+      "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
+      "senales": [
+        {
+          "n": 1,
+          "titulo": "Irán dice que atacó una base de EE.UU. en Kuwait, sin confirmar",
+          "lugar": "Ali Al Salem, Kuwait",
+          "lugarMapa": "Kuwait",
+          "lat": 29.35,
+          "lon": 47.52,
+          "etiqueta": "der",
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, la Guardia Revolucionaria de Irán dijo, según la agencia estatal IRNA, que atacó un centro de comunicaciones de la base aérea Ali Al Salem, en Kuwait, que según Irán guía drones militares de Estados Unidos, en respuesta a un ataque aéreo estadounidense \"fallido\" contra una torre de telecomunicaciones en la isla iraní de Hengam la noche del domingo. El ejército de Kuwait dijo que sus defensas respondían a \"ataques de drones hostiles\" y que las explosiones eran de las intercepciones; no se informaron víctimas ni hubo una respuesta de EE.UU. en la nota. A fines de noviembre, otro ataque con drones contra Kuwait, que Italia y Kuwait atribuyeron a Irán, mató a dos italianos.",
+          "lectura": "Irán eligió un blanco fuera del estrecho, una base de un vecino que aloja operaciones estadounidenses, y lo presentó como respuesta a un ataque que Washington no confirmó. Con Kuwait hablando de drones hostiles sin nombrar al autor, es probable que el Golfo empiece a medir la guerra por las bases que alojan a EE.UU. antes que por los petroleros que cruzan Ormuz.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Kuwait",
+          "objetivo": "Base aérea",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Colombia: drones con explosivos matan a seis militares en Ábrego",
+          "lugar": "Ábrego, Norte de Santander, Colombia",
+          "lugarMapa": "Ábrego",
+          "lat": 8.08,
+          "lon": -73.22,
+          "etiqueta": "izq",
+          "fecha": "2026-12-13",
+          "hecho": "El domingo 13, un ataque con drones cargados de explosivos mató a al menos seis militares e hirió a cuatro en Ábrego, Norte de Santander, en el Catatumbo, según la Segunda División del Ejército, que no atribuyó el ataque; en la zona operan y se disputan el control el ELN y el Frente 33 de las disidencias de las FARC. La noche del sábado 12, un ataque con explosivos contra un puesto de la Policía en Ipiales, Nariño, dejó seis heridos, según la Alcaldía de Ipiales.",
+          "lectura": "Cuatro días después del dron de Pasto, el mismo tipo de arma mató a seis militares en el Catatumbo, y el Ejército no le puso autor. Con dos grupos armados disputando la zona y ninguna atribución oficial, es probable que el dron con explosivos ya funcione como arma corriente del conflicto colombiano, y que cada ataque sin autor complique la respuesta del Estado tanto como el daño.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Catatumbo",
+          "dato": "seis militares",
+          "objetivo": "Ejército",
+          "fuente": {
+            "nombre": "El Heraldo (EFE)",
+            "url": "https://www.elheraldo.co/colombia/2026/12/13/seis-militares-muertos-y-cuatro-heridos-en-un-ataque-con-drones-en-abrego-norte-de-santander/"
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Serbia: 14 muertos en una fábrica de explosivos; no descartan sabotaje",
+          "lugar": "Barič, Serbia",
+          "lugarMapa": "Belgrado",
+          "lat": 44.65,
+          "lon": 20.27,
+          "etiqueta": "izq",
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, Aleksandar Cupic, presidente en funciones de Serbia, anunció más seguridad en las instalaciones militares y de la industria de defensa, después de la explosión en la planta Prva Iskra, que fabricaba TNT y otros explosivos, y que dejó al menos 14 muertos, 1.727 heridos según Zlatibor Loncar, ministro de Salud, y unos 6.000 desplazados de Barič. La explosión se registró como un sismo de magnitud 2,8, su causa sigue en investigación y Cupic dijo que no se descarta ninguna.",
+          "lectura": "Una explosión que se registró como un sismo de magnitud 2,8, en una planta de TNT cerca de Belgrado, obliga a un gobierno en funciones a tratar un accidente industrial como un posible ataque. Si la investigación encuentra sabotaje, es probable que el caso se sume a los ataques híbridos en Europa; si no lo encuentra, el problema pasa a ser cómo se custodia una fábrica de explosivos al lado de la capital.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Barič",
+          "dato": "14 muertos",
+          "objetivo": "Fábrica de explosivos",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast"
+          }
+        },
+        {
+          "n": 4,
+          "titulo": "Líbano: Hezbolá bloquea el Banco Central tras frenar al gabinete",
+          "lugar": "Beirut, Líbano",
+          "lugarMapa": "Beirut",
+          "lat": 33.89,
+          "lon": 35.5,
+          "etiqueta": "izq",
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, en hora pico, simpatizantes de Hezbolá cortaron con barricadas metálicas y contenedores la entrada del Banco Central del Líbano, en Beirut occidental, y calles cerca del Ministerio del Interior, en casi dos semanas de protestas contra la decisión del gobierno de llevar a un tribunal superior un caso de contrabando de armas; convocaron otra protesta para el martes 15 frente al Ministerio de Justicia. El jueves 10, el gabinete no había podido reunirse porque los manifestantes rodearon la sede del gobierno, y las autoridades detuvieron a decenas de personas en dos semanas por atacar a las fuerzas de seguridad.",
+          "lectura": "Hezbolá pasó de rodear la sede del gobierno a cerrar la puerta del Banco Central, y la protesta ya apunta a las instituciones que hacen funcionar el Estado. Con el gobierno respondiendo con detenciones y una nueva convocatoria frente al Ministerio de Justicia, es probable que la disputa por las armas del grupo se libre durante semanas en las calles de Beirut antes de llegar a una mesa.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Beirut",
+          "objetivo": "Banco Central",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank"
+          }
+        },
+        {
+          "n": 5,
+          "titulo": "Sudán: Burhan rechaza la tregua de 90 días que pidió Rubio",
+          "lugar": "Omdurmán, Sudán",
+          "lugarMapa": "Omdurmán",
+          "lat": 15.64,
+          "lon": 32.48,
+          "etiqueta": "der",
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, en Omdurmán, Abdel Fattah al Burhan, jefe del ejército de Sudán, rechazó las propuestas de alto el fuego impuestas desde afuera salvo que las Fuerzas de Apoyo Rápido (FAR) se concentren antes en zonas designadas y entreguen las armas; si no, dijo, el ejército seguirá peleando para recuperar Kordofán y Darfur. Respondía a Marco Rubio, secretario de Estado de EE.UU., que el miércoles 9 pidió un alto el fuego humanitario inmediato de 90 días y llamó al conflicto una guerra por delegación alimentada por potencias externas.",
+          "lectura": "Rubio pidió 90 días de tregua para una guerra que describe alimentada desde afuera, y Burhan contestó con la condición que la vuelve improbable: que el enemigo entregue las armas antes de negociar. Con el ejército hablando de recuperar Kordofán y Darfur, es probable que la próxima fase se decida en el terreno y que la ayuda humanitaria siga esperando.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Sudán",
+          "dato": "90 días",
+          "objetivo": "Alto el fuego",
+          "fuente": {
+            "nombre": "Sudan Tribune",
+            "url": "https://sudantribune.com/article/322211"
+          }
+        }
+      ],
+      "tambienTitulo": "Focos en observación",
+      "tambien": [
+        {
+          "etiqueta": "Ucrania, 12 dic",
+          "texto": "Moscú confirmó las treguas del 31 de diciembre al 2 de enero y del 6 al 8 de enero, y el intercambio de 3.404 prisioneros quedó fijado en forma tentativa para el 15 y el 16 de diciembre."
+        },
+        {
+          "etiqueta": "Pakistán, 11 dic",
+          "texto": "Mohsin Naqvi, ministro del Interior de Pakistán, le presentó a EE.UU. una lista de 25 grupos armados que, según Islamabad, operan desde Afganistán."
+        },
+        {
+          "etiqueta": "Arabia Saudita, 10 dic",
+          "texto": "Mohammed bin Salman, príncipe heredero, canceló su viaje al G20 de Miami después del ataque hutí a la Kingdom Tower, en Riad."
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "slug": "ia",
+      "nombre": "Infraestructura IA",
+      "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
+      "senales": [
+        {
+          "n": 6,
+          "titulo": "Baidu habría entrenado su IA con chips Nvidia B300 vetados para China",
+          "lugar": "China",
+          "lugarMapa": "Beijing",
+          "lat": 39.9,
+          "lon": 116.41,
+          "etiqueta": "der",
+          "fecha": "2026-12-13",
+          "hecho": "El domingo 13, Tom's Hardware informó que publicaciones borradas de GitHub de un desarrollador de PaddlePaddle, la plataforma de IA de Baidu, mencionaban 768 nodos de un hardware llamado \"B30Z\", unas 6.144 GPU, con rasgos que según el medio solo tienen los chips B300 y GB300 de Nvidia, cuya venta a China prohíbe EE.UU.; serían unas tres veces las 2.048 H800 que DeepSeek usó para entrenar su modelo V3. No se sabe dónde están esas GPU, alquilar servidores en el extranjero no es necesariamente ilegal, y la nota no trae respuesta de Baidu ni de Nvidia.",
+          "lectura": "La evidencia es una línea de código borrada y una etiqueta de hardware: poco para una acusación y bastante para que Washington mire dónde está el cómputo, además de adónde viajan los chips. Si esas GPU están en servidores alquilados fuera de China, es probable que la próxima discusión de controles apunte al alquiler de cómputo en el extranjero, que la propia nota describe como no necesariamente ilegal.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Baidu B30Z",
+          "dato": "6.144 GPU",
+          "objetivo": "Control de exportación",
+          "fuente": {
+            "nombre": "Tom's Hardware",
+            "url": "https://tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
+          }
+        },
+        {
+          "n": 7,
+          "titulo": "Según Infobae, Pampa y Kaszek preparan un data center en la Patagonia",
+          "lugar": "Cuenca neuquina, Argentina",
+          "lugarMapa": "Neuquén",
+          "lat": -38.95,
+          "lon": -68.06,
+          "etiqueta": "izq",
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, Infobae informó, con fuentes que no identificó, que Pampa Energía, de Marcelo Mindlin, y el fondo Kaszek preparan un data center para IA en la cuenca neuquina, cerca de Vaca Muerta, con terrenos propios, 800 MW de potencia eléctrica disponible y una inversión que rondaría los USD 10.000 millones, y que pediría entrar al Régimen de Incentivo para Grandes Inversiones (RIGI). Las empresas no hicieron comentarios; según el diario, el anuncio se formalizaría el lunes 14, y en octubre el Boletín Oficial publicó la constitución de Pampa AI S.A.U.",
+          "lectura": "Pampa ofrece lo que hoy escasea en el negocio de los data centers, potencia eléctrica disponible, y lo hace con terrenos propios cerca de Vaca Muerta y el pedido de entrar al RIGI. Si el anuncio se formaliza, es probable que la discusión argentina pase rápido de cuántos dólares entran a quién paga la red y cuánto de esos 800 MW queda para otros usuarios.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Pampa IA",
+          "dato": "800 MW",
+          "objetivo": "Data center",
+          "fuente": {
+            "nombre": "Infobae",
+            "url": "https://www.infobae.com/economia/2026/12/10/pampa-energia-construira-un-data-center-para-ia-en-la-patagonia-la-inversion-rondaria-los-usd-10000-millones/"
+          }
+        },
+        {
+          "n": 8,
+          "titulo": "Texas deja afuera 18 proyectos de data centers por 11.237 MW",
+          "lugar": "Texas, EE.UU.",
+          "lugarMapa": "Austin",
+          "lat": 30.27,
+          "lon": -97.74,
+          "etiqueta": "izq",
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, el Consejo de Confiabilidad Eléctrica de Texas (ERCOT), operador de la red del estado, publicó los resultados de la auditoría que ordenó el gobernador Greg Abbott sobre su primer estudio conjunto de grandes consumos (Batch Zero): de 252 proyectos propuestos, 234 cumplieron los criterios y 18 quedaron descalificados, con una demanda máxima de 11.237 MW.",
+          "lectura": "La red de Texas dejó de aceptar la palabra de los desarrolladores: 18 proyectos con 11.237 MW de demanda máxima quedaron afuera porque no pasaron los criterios de una auditoría. Es probable que otras redes saturadas copien el filtro, y que para un data center la conexión empiece a costar tanto en papeles como en megavatios.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "ERCOT",
+          "dato": "11.237 MW",
+          "objetivo": "Red eléctrica",
+          "fuente": {
+            "nombre": "Quartz",
+            "url": "https://qz.com/texas-grid-disqualifies-18-ai-data-center-projects-121126"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "10 dic",
+          "texto": "Nscale frenó la obra del Monarch Compute Campus, en Virginia Occidental, que iba a darle a Anthropic cerca de un tercio de su capacidad inicial de 1,38 GW, hasta cerrar su financiamiento."
+        },
+        {
+          "etiqueta": "11 dic",
+          "texto": "Nueva Gales del Sur (Australia) obliga a los data centers a asegurar su propia energía renovable y pagar las mejoras de red que necesiten."
+        }
+      ]
+    },
+    {
+      "id": "min",
+      "slug": "minerales",
+      "nombre": "Minerales críticos",
+      "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
+      "senales": [
+        {
+          "n": 9,
+          "titulo": "Según Reuters, China aprobó el primer galio para EE.UU. desde 2023",
+          "lugar": "Beijing / Washington",
+          "lugarMapa": "Beijing",
+          "lat": 39.9,
+          "lon": 116.41,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 38.89,
+            "lon": -77.03,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-12-08",
+          "hecho": "El martes 8, Reuters informó, con tres fuentes que no identificó, que China aprobó el primer envío de galio a Estados Unidos desde 2023, de menos de una tonelada según dos de ellas; el Ministerio de Comercio chino, que emite las licencias de exportación, no respondió. China extendió hasta el 27 de enero de 2027 la suspensión de su veda a la exportación de galio, germanio y antimonio a Estados Unidos, y produce alrededor de 99% del galio primario del mundo, según el Servicio Geológico de Estados Unidos (USGS).",
+          "lectura": "Menos de una tonelada alcanza para mostrar que la licencia existe y que cada envío sigue dependiendo de una firma del Ministerio de Comercio chino. Con la suspensión de la veda atada al 27 de enero y casi todo el galio primario del mundo en China, es probable que Beijing lo administre como una llave de paso, y el primer embarque podría valer más como mensaje que como carga.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Galio",
+          "dato": "menos de una tonelada",
+          "objetivo": "Licencias de exportación",
+          "fuente": {
+            "nombre": "Reuters, vía ThePrint",
+            "url": "https://theprint.in/world/exclusive-china-approves-first-us-gallium-shipment-since-2023-sources-say/3120657/"
+          }
+        },
+        {
+          "n": 10,
+          "titulo": "Brasil junta R$ 400 millones para un fondo de minerales críticos",
+          "lugar": "Brasil",
+          "lugarMapa": "Río de Janeiro",
+          "lat": -22.91,
+          "lon": -43.17,
+          "etiqueta": "der",
+          "fecha": "2026-12-07",
+          "hecho": "El lunes 7 se anunció el primer cierre, por R$ 400 millones en compromisos, de un fondo de minerales críticos de Brasil que apunta a R$ 1.000 millones; el Banco Nacional de Desarrollo Económico y Social (BNDES) y Vale son inversores ancla, con hasta R$ 250 millones cada uno y un tope de 25% del total comprometido. Lo gestionan Régia Capital, BB Asset y Ore Investments, y va a invertir en litio, níquel, cobre, grafito, niobio, uranio y tierras raras, además de fosfato y potasio.",
+          "lectura": "El BNDES y Vale pueden poner hasta R$ 250 millones cada uno, pero el tope de 25% los obliga a sumar otros inversores antes de llegar a la meta. Con R$ 400 millones repartidos entre siete minerales y dos insumos de fertilizantes, es probable que el fondo alcance para proyectos chicos y medianos antes que para una mina, y la prueba va a ser cuánto capital privado se suma hasta los R$ 1.000 millones.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "Fondo Brasil",
+          "dato": "R$ 400 millones",
+          "objetivo": "Minerales críticos",
+          "fuente": {
+            "nombre": "Times Brasil (licenciatario de CNBC)",
+            "url": "https://timesbrasil.com.br/empresas-e-negocios/minerio-e-siderurgia/fundo-minerais-criticos-bndes-vale-400-milhoes/"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "14 dic",
+          "texto": "Las exportaciones de tierras raras de China subieron 47,4% en valor entre enero y noviembre, a USD 660,9 millones, con 8,5% menos volumen, según la Aduana china."
+        },
+        {
+          "etiqueta": "13 dic",
+          "texto": "Brasil designó en noviembre 27 minerales críticos y estratégicos en tres niveles de prioridad y busca inversores internacionales."
+        }
+      ]
+    },
+    {
+      "id": "cho",
+      "slug": "chokepoints",
+      "nombre": "Chokepoints",
+      "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
+      "senales": [
+        {
+          "n": 11,
+          "titulo": "Lula se reúne con Canadá y México en el G20, con el Mercosur en crisis",
+          "lugar": "Doral, Florida, EE.UU.",
+          "lugarMapa": "Doral",
+          "lat": 25.82,
+          "lon": -80.35,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -15.79,
+            "lon": -47.88,
+            "nombre": "Brasilia"
+          },
+          "fecha": "2026-12-14",
+          "hecho": "Entre el lunes 14 y el martes 15, en la cumbre del G20 en Doral, Florida, Luiz Inácio Lula da Silva, presidente de Brasil, tiene previstas una reunión con Xi Jinping, presidente de China, y otra, de a tres, con Mark Carney, primer ministro de Canadá, y Claudia Sheinbaum, presidenta de México, sobre comercio, defensa, minerales críticos y narcotráfico. El 4 de diciembre, en la cumbre del Mercosur en Montevideo, Lula dijo que se había cruzado \"una línea roja\", acusó a Argentina y Uruguay de buscar acuerdos comerciales por separado y, según Al Jazeera, anunció horas después que Brasil dejará de negociar acuerdos en conjunto con sus socios; Reuters informó que Brasil y Canadá podrían avanzar en un acuerdo fuera del bloque, y Carney dijo que a Canadá le interesan las dos opciones.",
+          "lectura": "Diez días después de acusar a Uruguay y a Argentina de buscar acuerdos por su cuenta, Lula se sienta en Florida con Canadá, el país con el que el Mercosur negociaba como bloque. Si Brasil y Canadá avanzan por separado, es probable que la regla de negociar en conjunto quede en los papeles, y que Uruguay consiga la libertad que pedía al precio de negociar sin el peso del bloque.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Mercosur",
+          "objetivo": "Negociación en bloque",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
+          }
+        },
+        {
+          "n": 12,
+          "titulo": "La UE acuerda su paquete 22 de sanciones contra Rusia",
+          "lugar": "Bruselas, Bélgica",
+          "lugarMapa": "Bruselas",
+          "lat": 50.85,
+          "lon": 4.35,
+          "etiqueta": "izq",
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, los países de la Unión Europea llegaron a un acuerdo político sobre el paquete 22 de sanciones contra Rusia, que activa una prohibición de visados para combatientes rusos e impide que atletas y funcionarios culturales representen al Estado ruso en la UE; la adopción formal se espera en la semana, según diplomáticos citados por Reuters. Según la agenda del Consejo que publicó Agence Europe el 11 de diciembre, el paquete suma 71 buques de la flota en la sombra, lleva las sanciones sectoriales a 36 meses en lugar de seis y veta las transacciones con criptoactivos.",
+          "lectura": "Más que por las visas de combatientes, el paquete pesa por la flota en la sombra: 71 buques más y sanciones sectoriales que pasarían a durar 36 meses en lugar de seis. Si la adopción formal confirma ese plazo, es probable que Bruselas haya sacado las sanciones de la renovación semestral, y que los dueños de esos barcos pierdan la apuesta de esperar a que se venzan.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Paquete 22",
+          "dato": "71 buques",
+          "objetivo": "Flota en la sombra",
+          "fuente": {
+            "nombre": "Reuters, vía ThePrint",
+            "url": "https://theprint.in/world/eu-countries-politically-agree-on-22nd-package-of-russia-sanctions-diplomats-say/3126003/"
+          }
+        },
+        {
+          "n": 13,
+          "titulo": "Reino Unido atribuye al FSB ruso un ciberataque a su sector energético",
+          "lugar": "Londres, Reino Unido",
+          "lugarMapa": "Londres",
+          "lat": 51.51,
+          "lon": -0.13,
+          "etiqueta": "izq",
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, el gobierno británico dijo que el Centro 16 del Servicio Federal de Seguridad de Rusia (FSB) \"casi con certeza\" hizo en junio un ciberataque ofensivo contra un blanco del sector energético del Reino Unido, el primero conocido de ese tipo de un Estado ruso contra el país, con un impacto limitado y sin riesgo para el suministro, y sancionó a esa unidad; según la declaración, el mismo centro probablemente estuvo detrás del ciberataque de diciembre de 2025 contra el sistema energético polaco. Andy Burnham, primer ministro, dijo que \"la agresión rusa no se detiene en las fronteras de Ucrania\", antes de viajar a la cumbre del G20, a la que Vladimir Putin fue invitado por videollamada.",
+          "lectura": "Londres tardó seis meses en ponerle nombre a un ataque que no cortó la luz, y eligió hacerlo el día en que su primer ministro viaja a una cumbre a la que Putin está invitado por video. Con el mismo centro señalado por el ataque a la red polaca, es probable que Europa empiece a tratar estos casos como una campaña sobre su energía, y que la respuesta siga siendo una sanción más que una represalia.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "FSB Centro 16",
+          "objetivo": "Sector energético",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
+          }
+        },
+        {
+          "n": 14,
+          "titulo": "Trump dice que extenderá la tregua con China, sin decir hasta cuándo",
+          "lugar": "Washington / Beijing",
+          "lugarMapa": "Washington",
+          "lat": 38.89,
+          "lon": -77.03,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-10",
+          "hecho": "El jueves 10, Donald Trump, presidente de Estados Unidos, dijo que extenderá la tregua comercial con China, que vence el 10 de enero: \"We'll extend it, yeah, we'll do better. They're going to buy a lot more soybeans and other things\". No dijo por cuánto tiempo; la tregua abarca aranceles, minerales críticos y chips de IA, y Trump se va a reunir con Xi Jinping, presidente de China, en la cumbre del G20 en Florida, el lunes 14 y el martes 15. La embajada china en Washington no respondió de inmediato.",
+          "lectura": "Trump anunció la prórroga antes que Beijing y la explicó con un solo producto, la soja, aunque la tregua que se prorroga cubre aranceles, minerales críticos y chips. Sin plazo, sin texto y sin respuesta china, es probable que el detalle se negocie en Florida, y que las compras agrícolas sean la moneda con la que China pague el resto.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Tregua",
+          "dato": "10 de enero",
+          "objetivo": "Aranceles",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "12 dic",
+          "texto": "Canadá e India cerraron la negociación de un acuerdo de asociación económica que eliminaría o reduciría barreras en más de 95% de su comercio."
+        },
+        {
+          "etiqueta": "10 dic",
+          "texto": "Bolivia bajó el diésel a Bs 17,83 por litro y seguían seis bloqueos en Santa Cruz."
+        }
+      ]
+    }
+  ],
+  "focos": [
+    {
+      "nombre": "Golfo y mar Rojo",
+      "lugarMapa": "Riad",
+      "lat": 24.71,
+      "lon": 46.68,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Sudán",
+      "lugarMapa": "El Obeid, Sudán",
+      "lat": 13.18,
+      "lon": 30.22,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Este del Congo",
+      "lugarMapa": "Uvira",
+      "lat": -3.4,
+      "lon": 29.14,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Líbano",
+      "lugarMapa": "Sur del Líbano",
+      "lat": 33.27,
+      "lon": 35.2,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Colombia",
+      "lugarMapa": "Pasto",
+      "lat": 1.21,
+      "lon": -77.28,
+      "etiqueta": "izq",
+      "eje": "con"
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-14",
+      "texto": "14 dic",
+      "eje": "Chokepoints",
+      "detalle": "Cumbre del G20 en Doral, Florida, hasta el martes 15, con la cena de Trump y Xi Jinping y las reuniones de Lula con Xi, Carney y Sheinbaum."
+    },
+    {
+      "fecha": "2026-12-15",
+      "texto": "15 dic",
+      "eje": "Infraestructura IA",
+      "detalle": "La norma de BIS sobre tecnología cuántica y de chips se publica en el Registro Federal y empieza a regir."
+    },
+    {
+      "fecha": "2026-12-15",
+      "texto": "15 dic",
+      "eje": "Conflictos",
+      "detalle": "Intercambio de 3.404 prisioneros entre Rusia y Ucrania el 15 y el 16, en fecha tentativa según Yuri Ushakov, asesor de Vladimir Putin; en Beirut, Hezbolá convoca frente al Ministerio de Justicia."
+    },
+    {
+      "fecha": "2026-12-17",
+      "texto": "17 dic",
+      "eje": "Infraestructura IA",
+      "detalle": "La comisión de servicios públicos de Texas revisa los resultados de la auditoría de ERCOT que dejó afuera 18 proyectos."
+    }
+  ]
+}
