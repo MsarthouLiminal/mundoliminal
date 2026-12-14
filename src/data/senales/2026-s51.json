@@ -11,6 +11,34 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 16,
+          "titulo": "Rusia anuncia tres treguas de 48 horas en Ucrania; Kiev se suma",
+          "lugar": "Moscú / Kiev",
+          "lugarMapa": "Kiev",
+          "lat": 50.45,
+          "lon": 30.52,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 55.75,
+            "lon": 37.62,
+            "nombre": "Moscú"
+          },
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, el Ministerio de Defensa de Rusia anunció tres treguas de 48 horas en Ucrania, del 24 al 26 de diciembre, del 31 de diciembre al 2 de enero y del 6 al 8 de enero, en las que dijo que cesarán el fuego de artillería y los ataques con misiles, aviación y drones en todo el territorio ucraniano; pidió a Kiev que haga lo mismo y advirtió que sus fuerzas responderán si no lo hace. Esa noche, Volodímir Zelenski, presidente de Ucrania, dijo que su país está dispuesto a cumplir por su parte y que espera cerrar los detalles militares con Washington en los próximos días (Anadolu). En la apertura del G20 en Doral, donde Vladimir Putin habló por videoconferencia y Zelenski no fue invitado, Donald Trump, presidente de Estados Unidos, había dicho que las dos partes acordaron un \"alto el fuego completo\" el 24, 25 y 26 (ABC News).",
+          "lectura": "Moscú convirtió un pedido de Trump en un calendario propio: tres pausas de 48 horas, anunciadas por su Ministerio de Defensa y con la advertencia de responder si Kiev no acompaña. Con Putin en la pantalla del G20 y Zelenski fuera de la sala, es probable que la tregua de Navidad se mida menos por los disparos que evite que por quién queda señalado cuando alguien la rompa.",
+          "tendencia": "afloja",
+          "intensidad": 3,
+          "corto": "Ucrania",
+          "dato": "tres treguas de 48 horas",
+          "objetivo": "Frente de guerra",
+          "fuente": {
+            "nombre": "AP, vía PBS News",
+            "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
+          },
+          "actualizado": "2026-12-14T19:14",
+          "ultimoMomento": true
+        },
+        {
           "n": 1,
           "titulo": "Irán dice que atacó una base de EE.UU. en Kuwait, sin confirmar",
           "lugar": "Ali Al Salem, Kuwait",
@@ -111,7 +139,8 @@
           "fuente": {
             "nombre": "Sudan Tribune",
             "url": "https://sudantribune.com/article/322211"
-          }
+          },
+          "rotada": "2026-12-14T19:14"
         }
       ],
       "tambienTitulo": "Focos en observación",
