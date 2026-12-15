@@ -11,6 +11,38 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 1,
+          "titulo": "Irán dice que atacó una base de EE.UU. en Kuwait; Washington lo niega",
+          "lugar": "Ali Al Salem, Kuwait",
+          "lugarMapa": "Kuwait",
+          "lat": 29.35,
+          "lon": 47.52,
+          "etiqueta": "der",
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, un funcionario de Estados Unidos dijo que todos los intentos de ataque con drones iraníes contra fuerzas estadounidenses en Kuwait fueron interceptados y que \"todas las afirmaciones iraníes son falsas\"; el capitán Tim Hawkins, vocero del Comando Central, dijo lo mismo con su nombre (The Daily Wire). Horas antes, la Guardia Revolucionaria de Irán había dicho que atacó un centro de comunicaciones de la base aérea Ali Al Salem, que según Irán guía drones militares de EE.UU., en respuesta a un ataque estadounidense contra una torre de comunicaciones en la isla iraní de Hengam, que Washington no confirmó. El ejército de Kuwait dijo que respondía a \"ataques de drones hostiles\" y su cancillería condenó una \"violación flagrante\" de su soberanía; no se informaron víctimas ni daños.",
+          "lectura": "Irán eligió un blanco fuera del estrecho, una base de un vecino que aloja operaciones estadounidenses, y lo presentó como respuesta a un ataque que Washington no confirmó. Con el Comando Central diciendo que interceptó todo y Kuwait condenando una violación de su soberanía, es probable que el Golfo empiece a medir la guerra por las bases que alojan a EE.UU. antes que por los petroleros que cruzan Ormuz.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Kuwait",
+          "objetivo": "Base aérea",
+          "fuente": {
+            "nombre": "Stars and Stripes",
+            "url": "https://www.stripes.com/theaters/middle_east/2026-12-14/iran-trump-veto-ndaa-drone-attack-kuwait-23755321.html"
+          },
+          "anterior": {
+            "titulo": "Irán dice que atacó una base de EE.UU. en Kuwait, sin confirmar",
+            "fecha": "2026-12-14",
+            "hecho": "El lunes 14, la Guardia Revolucionaria de Irán dijo, según la agencia estatal IRNA, que atacó un centro de comunicaciones de la base aérea Ali Al Salem, en Kuwait, que según Irán guía drones militares de Estados Unidos, en respuesta a un ataque aéreo estadounidense \"fallido\" contra una torre de telecomunicaciones en la isla iraní de Hengam la noche del domingo. El ejército de Kuwait dijo que sus defensas respondían a \"ataques de drones hostiles\" y que las explosiones eran de las intercepciones; no se informaron víctimas ni hubo una respuesta de EE.UU. en la nota. A fines de noviembre, otro ataque con drones contra Kuwait, que Italia y Kuwait atribuyeron a Irán, mató a dos italianos.",
+            "lectura": "Irán eligió un blanco fuera del estrecho, una base de un vecino que aloja operaciones estadounidenses, y lo presentó como respuesta a un ataque que Washington no confirmó. Con Kuwait hablando de drones hostiles sin nombrar al autor, es probable que el Golfo empiece a medir la guerra por las bases que alojan a EE.UU. antes que por los petroleros que cruzan Ormuz.",
+            "fuente": {
+              "nombre": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
+            }
+          },
+          "actualizado": "2026-12-14T22:27",
+          "ultimoMomento": true
+        },
+        {
           "n": 16,
           "titulo": "Rusia anuncia tres treguas de 48 horas en Ucrania; Kiev se suma",
           "lugar": "Moscú / Kiev",
@@ -37,26 +69,6 @@
           },
           "actualizado": "2026-12-14T19:14",
           "ultimoMomento": true
-        },
-        {
-          "n": 1,
-          "titulo": "Irán dice que atacó una base de EE.UU. en Kuwait, sin confirmar",
-          "lugar": "Ali Al Salem, Kuwait",
-          "lugarMapa": "Kuwait",
-          "lat": 29.35,
-          "lon": 47.52,
-          "etiqueta": "der",
-          "fecha": "2026-12-14",
-          "hecho": "El lunes 14, la Guardia Revolucionaria de Irán dijo, según la agencia estatal IRNA, que atacó un centro de comunicaciones de la base aérea Ali Al Salem, en Kuwait, que según Irán guía drones militares de Estados Unidos, en respuesta a un ataque aéreo estadounidense \"fallido\" contra una torre de telecomunicaciones en la isla iraní de Hengam la noche del domingo. El ejército de Kuwait dijo que sus defensas respondían a \"ataques de drones hostiles\" y que las explosiones eran de las intercepciones; no se informaron víctimas ni hubo una respuesta de EE.UU. en la nota. A fines de noviembre, otro ataque con drones contra Kuwait, que Italia y Kuwait atribuyeron a Irán, mató a dos italianos.",
-          "lectura": "Irán eligió un blanco fuera del estrecho, una base de un vecino que aloja operaciones estadounidenses, y lo presentó como respuesta a un ataque que Washington no confirmó. Con Kuwait hablando de drones hostiles sin nombrar al autor, es probable que el Golfo empiece a medir la guerra por las bases que alojan a EE.UU. antes que por los petroleros que cruzan Ormuz.",
-          "tendencia": "escala",
-          "intensidad": 3,
-          "corto": "Kuwait",
-          "objetivo": "Base aérea",
-          "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
-          }
         },
         {
           "n": 2,
