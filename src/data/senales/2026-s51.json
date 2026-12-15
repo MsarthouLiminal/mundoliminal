@@ -383,7 +383,7 @@
       "senales": [
         {
           "n": 11,
-          "titulo": "Lula se reúne con Canadá y México en el G20, con el Mercosur en crisis",
+          "titulo": "Canadá anuncia negociación directa con Brasil, fuera del Mercosur",
           "lugar": "Doral, Florida, EE.UU.",
           "lugarMapa": "Doral",
           "lat": 25.82,
@@ -394,17 +394,29 @@
             "lon": -47.88,
             "nombre": "Brasilia"
           },
-          "fecha": "2026-12-14",
-          "hecho": "Entre el lunes 14 y el martes 15, en la cumbre del G20 en Doral, Florida, Luiz Inácio Lula da Silva, presidente de Brasil, tiene previstas una reunión con Xi Jinping, presidente de China, y otra, de a tres, con Mark Carney, primer ministro de Canadá, y Claudia Sheinbaum, presidenta de México, sobre comercio, defensa, minerales críticos y narcotráfico. El 4 de diciembre, en la cumbre del Mercosur en Montevideo, Lula dijo que se había cruzado \"una línea roja\", acusó a Argentina y Uruguay de buscar acuerdos comerciales por separado y, según Al Jazeera, anunció horas después que Brasil dejará de negociar acuerdos en conjunto con sus socios; Reuters informó que Brasil y Canadá podrían avanzar en un acuerdo fuera del bloque, y Carney dijo que a Canadá le interesan las dos opciones.",
-          "lectura": "Diez días después de acusar a Uruguay y a Argentina de buscar acuerdos por su cuenta, Lula se sienta en Florida con Canadá, el país con el que el Mercosur negociaba como bloque. Si Brasil y Canadá avanzan por separado, es probable que la regla de negociar en conjunto quede en los papeles, y que Uruguay consiga la libertad que pedía al precio de negociar sin el peso del bloque.",
+          "fecha": "2026-12-15",
+          "hecho": "El martes 15, en la cumbre del G20 en Doral, Florida, Mark Carney, primer ministro de Canadá, dijo que su país inicia negociaciones con Brasil para un acuerdo de libre comercio, que con Luiz Inácio Lula da Silva, presidente de Brasil, acordó acelerarlas y que el Mercosur, con el que Canadá había relanzado las tratativas en octubre de 2025, \"se está moviendo un poco demasiado lento\"; las notas no informan plazos ni si la negociación con el bloque queda suspendida. Después, Lula, Carney y Claudia Sheinbaum, presidenta de México, anunciaron un grupo trilateral sobre comercio, minerales críticos y crimen organizado, entre otros temas, con reuniones anuales de los líderes desde 2027 (EFE). El 4 de diciembre, en la cumbre del Mercosur en Montevideo, Lula había acusado a Argentina y Uruguay de buscar acuerdos comerciales por separado y, según Al Jazeera, anunció que Brasil dejaría de negociar acuerdos en conjunto con sus socios.",
+          "lectura": "Once días después de que Lula acusara a Uruguay y a Argentina de buscar acuerdos por su cuenta, Canadá, el país con el que el Mercosur negociaba como bloque, anunció que negocia un tratado directo con Brasil. Con Carney diciendo que el bloque va lento, es probable que la regla de negociar en conjunto quede en los papeles, y que Uruguay consiga la libertad que pedía al precio de negociar sin el peso del bloque.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Mercosur",
           "objetivo": "Negociación en bloque",
           "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
-          }
+            "nombre": "The Canadian Press, vía BNN Bloomberg",
+            "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/15/canada-brazil-pursuing-a-trade-deal-separate-from-continental-bloc-carney-says/"
+          },
+          "anterior": {
+            "titulo": "Lula se reúne con Canadá y México en el G20, con el Mercosur en crisis",
+            "fecha": "2026-12-14",
+            "hecho": "Entre el lunes 14 y el martes 15, en la cumbre del G20 en Doral, Florida, Luiz Inácio Lula da Silva, presidente de Brasil, tiene previstas una reunión con Xi Jinping, presidente de China, y otra, de a tres, con Mark Carney, primer ministro de Canadá, y Claudia Sheinbaum, presidenta de México, sobre comercio, defensa, minerales críticos y narcotráfico. El 4 de diciembre, en la cumbre del Mercosur en Montevideo, Lula dijo que se había cruzado \"una línea roja\", acusó a Argentina y Uruguay de buscar acuerdos comerciales por separado y, según Al Jazeera, anunció horas después que Brasil dejará de negociar acuerdos en conjunto con sus socios; Reuters informó que Brasil y Canadá podrían avanzar en un acuerdo fuera del bloque, y Carney dijo que a Canadá le interesan las dos opciones.",
+            "lectura": "Diez días después de acusar a Uruguay y a Argentina de buscar acuerdos por su cuenta, Lula se sienta en Florida con Canadá, el país con el que el Mercosur negociaba como bloque. Si Brasil y Canadá avanzan por separado, es probable que la regla de negociar en conjunto quede en los papeles, y que Uruguay consiga la libertad que pedía al precio de negociar sin el peso del bloque.",
+            "fuente": {
+              "nombre": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
+            }
+          },
+          "actualizado": "2026-12-15T14:46",
+          "ultimoMomento": true
         },
         {
           "n": 12,
