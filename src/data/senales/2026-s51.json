@@ -178,6 +178,33 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 17,
+          "titulo": "Según Reuters, Nvidia frena envíos a China de chips permitidos",
+          "lugar": "Santa Clara, EE.UU. / China",
+          "lugarMapa": "Santa Clara",
+          "lat": 37.35,
+          "lon": -121.95,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-15",
+          "hecho": "El martes 15, Reuters informó, con dos fuentes que no identificó, que Nvidia les avisó a sus clientes chinos que suspende los envíos de cuatro chips de IA que los controles de exportación de EE.UU. le permiten vender en China, entre ellos el L20, el RTX Pro 5000 y el RTX Pro 6000D; las fuentes no dijeron por qué ni por cuánto tiempo, y Nvidia no respondió de inmediato. La empresa canceló además los envíos previstos para diciembre del RTX Pro 5500, del que ByteDance, Alibaba y Tencent habían pedido más de 3 millones de unidades, con un precio de lista conjunto de más de USD 35.000 millones, según informó Reuters en octubre. Los ingresos de Nvidia por clientes de China y Hong Kong fueron de USD 11.050 millones en el trimestre cerrado el 25 de octubre, y Howard Lutnick, secretario de Comercio de EE.UU., declara el jueves 17 ante la Comisión Bancaria del Senado sobre los controles a los chips de IA.",
+          "lectura": "Nvidia dejó de mandar a China chips que Washington le permite vender, sin dar motivo ni plazo, dos días antes de que el secretario de Comercio declare en el Senado sobre esos controles. Con USD 11.050 millones de ingresos trimestrales en China y Hong Kong, es probable que la pausa se mida primero en la caja de la empresa, y que los compradores chinos empiecen a tratar el permiso de Washington como una condición que ya no alcanza.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Nvidia China",
+          "dato": "USD 11.050 millones",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "Reuters, vía RTÉ",
+            "url": "https://www.rte.ie/news/business/2026/1215/1602957-nvidia-chip-exports/"
+          },
+          "actualizado": "2026-12-15T07:28"
+        },
+        {
           "n": 6,
           "titulo": "Baidu habría entrenado su IA con chips Nvidia B300 vetados para China",
           "lugar": "China",
@@ -238,7 +265,8 @@
           "fuente": {
             "nombre": "Quartz",
             "url": "https://qz.com/texas-grid-disqualifies-18-ai-data-center-projects-121126"
-          }
+          },
+          "rotada": "2026-12-15T07:28"
         }
       ],
       "tambienTitulo": "También en el radar",
