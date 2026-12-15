@@ -68,12 +68,24 @@ export const MARCAS: Marca[] = [
   { nombre: 'Burocracia Creativa' },
   { nombre: 'Sudamericano de Pickleball' },
   { nombre: 'TEDxParqueRodó' },
+  { nombre: 'Ministerio de Relaciones Exteriores' },
   { nombre: 'BMI' },
   { nombre: 'Segura Bank' },
   { nombre: 'Club del Inversor' },
 ];
 
 export const CASOS: Caso[] = [
+  {
+    cliente: 'Ministerio de Relaciones Exteriores',
+    etiqueta: 'Centenario de Héctor Gros Espiell',
+    formato: 'Conversación y conducción',
+    fecha: '15 dic 2026',
+    lugar: 'Auditorio Reynaldo Gargano, Montevideo',
+    texto:
+      'Moderación de la presentación de la reedición de "De diplomacia e historia", el libro de Héctor Gros Espiell, ex canciller de la República, en el centenario de su nacimiento. En la mesa, Mario Lubetkin, ministro de Relaciones Exteriores; la profesora Mónica Nieves; el embajador Juan José Arteaga, y el expresidente Luis Alberto Lacalle Herrera.',
+    foto: '/images/talks/gros-espiell-diplomacia.jpg',
+    fotoAlt: 'La mesa de la presentación de "De diplomacia e historia", de Héctor Gros Espiell, en el Auditorio Reynaldo Gargano, frente al panel del Ministerio de Relaciones Exteriores y la bandera uruguaya.',
+  },
   {
     cliente: 'TEDxParqueRodó',
     etiqueta: "Vamo' Arriba",
