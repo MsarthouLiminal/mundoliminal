@@ -11,6 +11,28 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 18,
+          "titulo": "Haití: mueren tres soldados salvadoreños; la ONU cuenta 297 muertos",
+          "lugar": "Carrefour, Puerto Príncipe, Haití",
+          "lugarMapa": "Puerto Príncipe",
+          "lat": 18.54,
+          "lon": -72.34,
+          "etiqueta": "der",
+          "fecha": "2026-12-15",
+          "hecho": "El martes 15, la Fuerza Armada de El Salvador informó que tres de sus soldados murieron y dos quedaron heridos en un enfrentamiento con pandillas en Haití, sin decir dónde ni cuándo; el gobierno haitiano dijo que las muertes fueron ese martes. El mismo día, Volker Türk, alto comisionado de la ONU para los Derechos Humanos, dijo que la ofensiva contra las pandillas en Carrefour, al oeste de Puerto Príncipe, dejó al menos 297 muertos y 150 heridos entre el 2 y el 10 de diciembre, con más de 16.000 desplazados según la ONU, y pidió una investigación. La operación, que sigue, la llevan adelante la policía haitiana, tropas salvadoreñas y la empresa de seguridad privada Vectus Global, con drones armados y fuego desde helicópteros; Nayib Bukele, presidente de El Salvador, desplegó unos 2.500 militares después de que cuatro efectivos salvadoreños desaparecieran en un ataque el 18 de octubre.",
+          "lectura": "Un ejército latinoamericano pelea en otro país de la región, con drones armados y una empresa privada al lado, y en nueve días la cuenta de la ONU llegó a 297 muertos. Con tres soldados propios caídos y un pedido de investigación sobre la mesa, es probable que Bukele compruebe que su método viaja peor que su fama, y que el costo de la operación empiece a medirse también en San Salvador.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Haití",
+          "dato": "297 muertos",
+          "objetivo": "Ofensiva antipandillas",
+          "fuente": {
+            "nombre": "AP, vía WRAL",
+            "url": "https://www.wral.com/news/ap/80f76-un-rights-chief-denounces-killings-in-anti-gang-offensive-as-thousands-of-haitians-flee/"
+          },
+          "actualizado": "2026-12-16T07:14"
+        },
+        {
           "n": 1,
           "titulo": "Irán dice que atacó una base de EE.UU. en Kuwait; Washington lo niega",
           "lugar": "Ali Al Salem, Kuwait",
@@ -39,8 +61,7 @@
               "url": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase"
             }
           },
-          "actualizado": "2026-12-14T22:27",
-          "ultimoMomento": true
+          "actualizado": "2026-12-14T22:27"
         },
         {
           "n": 16,
@@ -67,8 +88,7 @@
             "nombre": "AP, vía PBS News",
             "url": "https://www.pbs.org/newshour/world/russia-announces-3-holiday-ceasefires-in-ukraine-urges-kyiv-to-reciprocate"
           },
-          "actualizado": "2026-12-14T19:14",
-          "ultimoMomento": true
+          "actualizado": "2026-12-14T19:14"
         },
         {
           "n": 2,
@@ -89,7 +109,8 @@
           "fuente": {
             "nombre": "El Heraldo (EFE)",
             "url": "https://www.elheraldo.co/colombia/2026/12/13/seis-militares-muertos-y-cuatro-heridos-en-un-ataque-con-drones-en-abrego-norte-de-santander/"
-          }
+          },
+          "rotada": "2026-12-16T07:14"
         },
         {
           "n": 3,
@@ -288,6 +309,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 19,
+          "titulo": "Brasil: Minas Gerais mantiene frenados dos proyectos de tierras raras",
+          "lugar": "Poços de Caldas, Minas Gerais, Brasil",
+          "lugarMapa": "Poços de Caldas",
+          "lat": -21.79,
+          "lon": -46.56,
+          "etiqueta": "der",
+          "fecha": "2026-12-15",
+          "hecho": "El martes 15, la Segunda Cámara del Tribunal de Cuentas del Estado de Minas Gerais (TCE-MG) confirmó la suspensión cautelar del trámite de las licencias de instalación de dos proyectos de tierras raras del sur del estado: Colossus, de Viridis, en Poços de Caldas, y Caldeira, de Meteoric, en Caldas, los dos de grupos australianos. El tribunal señaló vacíos en los estudios sobre el impacto acumulado con el pasivo radiactivo de una antigua mina de uranio, la falta de consulta previa a comunidades tradicionales y el fraccionamiento de los proyectos; las licencias previas de diciembre de 2025 siguen válidas, y la secretaría de ambiente del estado tiene cinco días hábiles para frenar los trámites. Viridis dijo que tomará medidas legales y que mantiene su meta de producir en 2028; Meteoric dijo que va a impugnar la decisión y que cuestiona la competencia del tribunal.",
+          "lectura": "El freno a dos proyectos australianos de tierras raras llegó desde un tribunal de cuentas estadual, con un argumento difícil de despachar: los estudios no resolvieron qué pasa al lado del pasivo radiactivo de una vieja mina de uranio. Con las licencias previas en pie y las empresas camino a impugnar, es probable que la meta de 2028 dependa menos de la geología que de cuánto tarden en rehacerse esos estudios y esas consultas.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Tierras raras",
+          "dato": "dos proyectos",
+          "objetivo": "Licencias ambientales",
+          "fuente": {
+            "nombre": "Diário do Comércio",
+            "url": "https://diariodocomercio.com.br/economia/tce-mg-suspensao-projetos-terras-raras-minas-gerais/"
+          },
+          "actualizado": "2026-12-16T07:14"
+        },
+        {
           "n": 15,
           "titulo": "Rio Tinto suma USD 4.000 millones al cobre y crece en Los Azules",
           "lugar": "Los Azules, San Juan, Argentina",
@@ -338,7 +381,8 @@
           "fuente": {
             "nombre": "Reuters, vía ThePrint",
             "url": "https://theprint.in/world/exclusive-china-approves-first-us-gallium-shipment-since-2023-sources-say/3120657/"
-          }
+          },
+          "rotada": "2026-12-16T07:14"
         },
         {
           "n": 10,
@@ -381,6 +425,44 @@
       "nombre": "Chokepoints",
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
+        {
+          "n": 14,
+          "titulo": "Trump y Xi cenan sin anunciar la prórroga; según Xinhua, hubo chips",
+          "lugar": "Washington / Beijing",
+          "lugarMapa": "Washington",
+          "lat": 38.89,
+          "lon": -77.03,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-15",
+          "hecho": "El martes 15, Donald Trump, presidente de Estados Unidos, y Xi Jinping, presidente de China, cenaron en privado en Doral, Florida, al cierre de la cumbre del G20, sin que se anunciara la prórroga de la tregua comercial, que vence el 10 de enero y que Trump había dicho el jueves 10 que iba a extender. Según la versión de la agencia oficial china Xinhua, Trump le dijo a Xi que Estados Unidos está dispuesto a exportar más chips a China y los dos acordaron cooperar en ese sector, sin detalle de productos ni de cambios en los controles de exportación; el texto no menciona la tregua, y la Casa Blanca no respondió de inmediato. Antes de la cena, Jamieson Greer, representante comercial de EE.UU., dijo a Reuters que ve posible una extensión corta, y que el flujo de tierras raras desde China mejoró, pero no en el valor ni al ritmo que Washington espera.",
+          "lectura": "La cena de Doral terminó sin texto sobre la tregua, y la única versión escrita es la china, que habla de chips y no dice nada de la prórroga. Con Greer hablando de una extensión corta y reclamando más tierras raras, es probable que la tregua se renueve en cuotas, y que cada cuota tenga precio: licencias de minerales de un lado, permisos de chips del otro.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Tregua",
+          "dato": "10 de enero",
+          "objetivo": "Aranceles",
+          "fuente": {
+            "nombre": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/16/us-export-more-chips-china.html"
+          },
+          "anterior": {
+            "titulo": "Trump dice que extenderá la tregua con China, sin decir hasta cuándo",
+            "fecha": "2026-12-10",
+            "hecho": "El jueves 10, Donald Trump, presidente de Estados Unidos, dijo que extenderá la tregua comercial con China, que vence el 10 de enero: \"We'll extend it, yeah, we'll do better. They're going to buy a lot more soybeans and other things\". No dijo por cuánto tiempo; la tregua abarca aranceles, minerales críticos y chips de IA, y Trump se va a reunir con Xi Jinping, presidente de China, en la cumbre del G20 en Florida, el lunes 14 y el martes 15. La embajada china en Washington no respondió de inmediato.",
+            "lectura": "Trump anunció la prórroga antes que Beijing y la explicó con un solo producto, la soja, aunque la tregua que se prorroga cubre aranceles, minerales críticos y chips. Sin plazo, sin texto y sin respuesta china, es probable que el detalle se negocie en Florida, y que las compras agrícolas sean la moneda con la que China pague el resto.",
+            "fuente": {
+              "nombre": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
+            }
+          },
+          "actualizado": "2026-12-16T07:14",
+          "ultimoMomento": true
+        },
         {
           "n": 11,
           "titulo": "Canadá anuncia negociación directa con Brasil, fuera del Mercosur",
@@ -457,32 +539,6 @@
           "fuente": {
             "nombre": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
-          }
-        },
-        {
-          "n": 14,
-          "titulo": "Trump dice que extenderá la tregua con China, sin decir hasta cuándo",
-          "lugar": "Washington / Beijing",
-          "lugarMapa": "Washington",
-          "lat": 38.89,
-          "lon": -77.03,
-          "etiqueta": "arriba",
-          "arco": {
-            "lat": 39.9,
-            "lon": 116.41,
-            "nombre": "Beijing"
-          },
-          "fecha": "2026-12-10",
-          "hecho": "El jueves 10, Donald Trump, presidente de Estados Unidos, dijo que extenderá la tregua comercial con China, que vence el 10 de enero: \"We'll extend it, yeah, we'll do better. They're going to buy a lot more soybeans and other things\". No dijo por cuánto tiempo; la tregua abarca aranceles, minerales críticos y chips de IA, y Trump se va a reunir con Xi Jinping, presidente de China, en la cumbre del G20 en Florida, el lunes 14 y el martes 15. La embajada china en Washington no respondió de inmediato.",
-          "lectura": "Trump anunció la prórroga antes que Beijing y la explicó con un solo producto, la soja, aunque la tregua que se prorroga cubre aranceles, minerales críticos y chips. Sin plazo, sin texto y sin respuesta china, es probable que el detalle se negocie en Florida, y que las compras agrícolas sean la moneda con la que China pague el resto.",
-          "tendencia": "afloja",
-          "intensidad": 2,
-          "corto": "Tregua",
-          "dato": "10 de enero",
-          "objetivo": "Aranceles",
-          "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
           }
         }
       ],
