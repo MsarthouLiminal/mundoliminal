@@ -36,6 +36,8 @@ export const ANIO_2026: Encuentro[] = [
     organiza: ['REF Uruguay'],
     ciudad: ['Montevideo', 'Colonia'],
     linea: 'Doce charlas para distintos grupos de empresarios y gerentes de REF Uruguay, con un caso por rubro para cada sala.',
+    foto: '/images/talks/ref-colonia.jpg',
+    fotoAlt: 'Foto de grupo de un foro de REF Uruguay en Colonia, al aire libre, bajo los eucaliptos.',
   },
   {
     titulo: 'Presentación de coyuntura',
