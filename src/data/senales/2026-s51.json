@@ -426,6 +426,29 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 20,
+          "titulo": "Irak: drones alcanzan dos buques tanque frente a Basora, sin autor",
+          "lugar": "Basora, Irak",
+          "lugarMapa": "Basora",
+          "lat": 29.7,
+          "lon": 48.8,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-16",
+          "hecho": "El miércoles 16, la Célula de Medios de Seguridad de Irak informó que drones sin identificar alcanzaron a dos buques tanque que hacían un trasbordo de derivados de petróleo de barco a barco, a unos 7 u 8 kilómetros al oeste del puerto de Basora: uno recibió el impacto en la popa y se incendió, y el otro tuvo daños sin fuego; un tercero, con crudo iraquí, fue atacado a más de 185 kilómetros de los puertos de Basora, según una fuente del Ministerio de Petróleo citada por Reuters. El mismo día, la oficina británica de operaciones de comercio marítimo (UKMTO) informó que un proyectil desconocido alcanzó a un buque tanque a unos 178 kilómetros al este de Ras al Khafji, Arabia Saudita, y le provocó un incendio en la sala de máquinas; las notas no aclaran si es el mismo buque que el tercero. Nadie se atribuyó los ataques, que siguen al del martes 15 contra el buque tanque Pure Point cerca de Basora; el gobierno iraquí habló de una violación grave de su soberanía y de un intento de trabar sus exportaciones de petróleo, y ese mismo martes Mohsen Rezaei, secretario del Consejo Supremo de Seguridad Nacional de Irán, había dicho que las fuerzas armadas tienen orden de romper el bloqueo naval de EE.UU. (Al Jazeera).",
+          "lectura": "Los drones eligieron el trasbordo, el momento en que un buque tanque está quieto y cargado, a pocos kilómetros del puerto por el que Irak saca su petróleo. Sin autor declarado y con Bagdad hablando de un intento de trabar sus exportaciones, es probable que el costo de cargar crudo en Basora suba antes de que alguien firme los ataques, y que la orden iraní de romper el bloqueo vuelva sospechoso cada incendio en el Golfo.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Basora",
+          "dato": "dos buques tanque",
+          "objetivo": "Exportación de crudo",
+          "fuente": {
+            "nombre": "Reuters, vía Arab News",
+            "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714"
+          },
+          "actualizado": "2026-12-16T13:42",
+          "ultimoMomento": true
+        },
+        {
           "n": 14,
           "titulo": "Trump y Xi cenan sin anunciar la prórroga; según Xinhua, hubo chips",
           "lugar": "Washington / Beijing",
@@ -539,7 +562,8 @@
           "fuente": {
             "nombre": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/14/uk-accuses-russia-of-cyberattack-on-energy-sector"
-          }
+          },
+          "rotada": "2026-12-16T13:42"
         }
       ],
       "tambienTitulo": "También en el radar",
