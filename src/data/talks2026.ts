@@ -40,11 +40,14 @@ export const ANIO_2026: Encuentro[] = [
     fotoAlt: 'Foto de grupo de un foro de REF Uruguay en Colonia, al aire libre, bajo los eucaliptos.',
   },
   {
-    titulo: 'Presentación de coyuntura',
-    tipo: 'Charla',
-    organiza: ['Sancor Seguros'],
+    titulo: 'Un mundo en reconfiguración',
+    tipo: 'Conversación',
+    organiza: ['Sancor Seguros', 'Coface'],
     ciudad: 'Montevideo',
-    linea: 'Presentación analítica de la coyuntura para Sancor Seguros.',
+    linea:
+      'Entrevista a Carmen Porteiro, presidenta de la Unión de Exportadores del Uruguay, sobre el desafío de competir en un mundo incierto.',
+    foto: '/images/talks/coface-2026.jpg',
+    fotoAlt: 'Martín Sarthou entrevista a Carmen Porteiro, presidenta de la Unión de Exportadores del Uruguay, en la conferencia "Un mundo en reconfiguración".',
   },
   {
     titulo: 'El estudio de talento de Randstad',
