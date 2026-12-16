@@ -1,0 +1,271 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CabeceraV2 from '../../components/v2/CabeceraV2.astro';
+import ContactoDirecto from '../../components/v2/ContactoDirecto.astro';
+import { ANIO_2026, cifras2026, porMes2026, enumerar } from '../../data/talks2026';
+import { partesFecha } from '../../data/trabajos';
+import '../../styles/v2.css';
+
+const c = cifras2026();
+const meses = porMes2026();
+const chica = (foto: string) => foto.replace(/\.jpg$/, '-720.jpg');
+const lugarDe = (e: (typeof ANIO_2026)[number]) => [e.lugar, e.ciudad].filter(Boolean).join(', ');
+
+const detalleCiudades = `${enumerar(c.ciudades)}${c.enLinea ? `, y ${c.enLinea === 1 ? 'uno' : c.enLinea} en línea` : ''}`;
+---
+
+<BaseLayout
+  title="El 2026 en charlas | Martín Sarthou"
+  tituloSolo
+  description={`Las charlas, conversaciones y moderaciones de Martín Sarthou en 2026: ${c.encuentros} encuentros en ${enumerar(c.ciudades)}, para ${c.organizaciones.length} organizaciones.`}
+>
+  <div class="v2">
+    <CabeceraV2
+      rotulo="LIMINAL Talks"
+      titular="El 2026 en charlas"
+      bajada="Las charlas, conversaciones y moderaciones de este año, en orden: dónde fue cada una y de qué se habló."
+    />
+
+    <section class="cifras" aria-label="El año en cifras">
+      <div class="cifra">
+        <p class="cifra__num">{c.encuentros}</p>
+        <p class="cifra__nombre">encuentros</p>
+        <p class="cifra__detalle">Charlas, conversaciones, conducciones y moderaciones.</p>
+      </div>
+      <div class="cifra">
+        <p class="cifra__num">{c.ciudades.length}</p>
+        <p class="cifra__nombre">ciudades</p>
+        <p class="cifra__detalle">{detalleCiudades}.</p>
+      </div>
+      <div class="cifra">
+        <p class="cifra__num">{c.organizaciones.length}</p>
+        <p class="cifra__nombre">organizaciones</p>
+        <p class="cifra__detalle">Empresas, cámaras, foros e instituciones.</p>
+      </div>
+    </section>
+
+    <section class="v2-sec" aria-labelledby="anio-h">
+      <h2 id="anio-h">Mes por mes</h2>
+      <div class="meses">
+        {meses.map((g) => (
+          <section class="mes" aria-label={g.mes}>
+            <h3 class="mes__nombre">{g.mes}</h3>
+            <ol class="mes__lista">
+              {g.items.map((e) => {
+                const f = partesFecha(e.fecha);
+                return (
+                  <li class:list={['enc', { 'enc--foto': e.foto }]}>
+                    <p class="enc__dia">
+                      <span class="enc__num">{f.num}</span>
+                      <span class="enc__mes">{f.mes}</span>
+                    </p>
+                    <div class="enc__cuerpo">
+                      <p class="enc__tipo">{e.tipo}</p>
+                      <h4>{e.titulo}</h4>
+                      <p class="enc__org">{enumerar(e.organiza)}</p>
+                      <p class="enc__linea">{e.linea}</p>
+                      {lugarDe(e) && <p class="v2-meta">{lugarDe(e)}</p>}
+                    </div>
+                    {e.foto && (
+                      <img
+                        class="enc__foto"
+                        src={e.foto}
+                        srcset={`${chica(e.foto)} 720w, ${e.foto} 1200w`}
+                        sizes="(max-width: 760px) 100vw, 320px"
+                        width="1200"
+                        height="800"
+                        alt={e.fotoAlt ?? `Martín Sarthou en ${e.titulo}`}
+                        loading="lazy"
+                        decoding="async"
+                      />
+                    )}
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        ))}
+      </div>
+    </section>
+
+    <ContactoDirecto
+      titulo="¿Una charla o una conversación para tu empresa en 2027?"
+      texto="Escribime con la fecha, la ciudad, el tamaño y el perfil del público, y lo que tu empresa necesita entender. Te respondo con una propuesta."
+      enlace={{ href: '/talks/', texto: 'Ver los formatos de LIMINAL Talks' }}
+    />
+  </div>
+</BaseLayout>
+
+<style>
+  .cifras {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .cifra {
+    display: grid;
+    align-content: start;
+    gap: var(--space-1);
+    padding: var(--space-6) var(--space-6) var(--space-2) 0;
+    min-width: 0;
+  }
+  .cifra + .cifra {
+    padding-left: var(--space-6);
+    border-left: 1px solid var(--color-teal);
+  }
+  .cifra__num {
+    font-family: var(--font-display-v2);
+    font-weight: 800;
+    font-size: clamp(4.2rem, 11vw, 8rem);
+    line-height: 0.85;
+    color: var(--tinta-fuerte);
+    font-variant-numeric: tabular-nums;
+  }
+  .cifra__nombre {
+    font-family: var(--font-display-v2);
+    font-weight: 800;
+    font-size: clamp(1.4rem, 2.6vw, 1.9rem);
+    line-height: 1;
+    color: var(--tinta-fuerte);
+  }
+  .cifra__detalle {
+    margin-top: var(--space-2);
+    max-width: 30ch;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--tinta-meta);
+  }
+  @media (max-width: 760px) {
+    .cifras {
+      grid-template-columns: minmax(0, 1fr);
+    }
+    .cifra,
+    .cifra + .cifra {
+      padding: var(--space-6) 0;
+      border-left: 0;
+    }
+    .cifra + .cifra {
+      border-top: 1px solid var(--color-teal);
+    }
+  }
+
+  .meses {
+    display: grid;
+    border-top: 1px solid var(--color-teal);
+  }
+  .mes {
+    display: grid;
+    grid-template-columns: 200px minmax(0, 1fr);
+    gap: var(--space-8);
+    padding: var(--space-8) 0;
+    border-bottom: 1px solid var(--color-teal);
+  }
+  .mes__nombre {
+    font-size: clamp(2rem, 3.6vw, 2.8rem);
+    line-height: 0.95;
+  }
+  .mes__nombre::first-letter {
+    text-transform: uppercase;
+  }
+  .mes__lista {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: var(--space-8);
+  }
+  .enc {
+    display: grid;
+    grid-template-columns: 56px minmax(0, 1fr);
+    grid-template-areas: 'dia cuerpo';
+    gap: var(--space-4) var(--space-6);
+    align-items: start;
+  }
+  .enc--foto {
+    grid-template-columns: 56px minmax(0, 1fr) 300px;
+    grid-template-areas: 'dia cuerpo foto';
+  }
+  .enc + .enc {
+    padding-top: var(--space-8);
+    border-top: 1px solid var(--color-teal);
+  }
+  .enc__dia {
+    grid-area: dia;
+    display: grid;
+    justify-items: start;
+    gap: 2px;
+  }
+  .enc__num {
+    font-family: var(--font-display-v2);
+    font-weight: 800;
+    font-size: 2.4rem;
+    line-height: 0.9;
+    color: var(--senal);
+    font-variant-numeric: tabular-nums;
+  }
+  .enc__mes {
+    font-weight: 700;
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--tinta-meta);
+  }
+  .enc__cuerpo {
+    grid-area: cuerpo;
+    display: grid;
+    gap: var(--space-2);
+    min-width: 0;
+  }
+  .enc__tipo {
+    font-weight: 700;
+    font-size: 0.7rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--senal-texto);
+  }
+  .enc h4 {
+    font-size: clamp(1.45rem, 2.4vw, 1.9rem);
+    line-height: 1.02;
+  }
+  .enc__org {
+    font-weight: 500;
+    font-size: 0.88rem;
+    color: var(--tinta-fuerte);
+  }
+  .enc__linea {
+    max-width: 60ch;
+    font-size: 0.95rem;
+    line-height: 1.55;
+  }
+  .enc__foto {
+    grid-area: foto;
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border: 1px solid var(--color-teal);
+  }
+
+  @media (max-width: 960px) {
+    .mes {
+      grid-template-columns: minmax(0, 1fr);
+      gap: var(--space-6);
+    }
+  }
+  @media (max-width: 760px) {
+    .enc,
+    .enc--foto {
+      grid-template-columns: 44px minmax(0, 1fr);
+      grid-template-areas: 'dia cuerpo';
+      column-gap: var(--space-4);
+    }
+    .enc--foto {
+      grid-template-areas:
+        'foto foto'
+        'dia cuerpo';
+    }
+    .enc__num {
+      font-size: 2rem;
+    }
+  }
+</style>
