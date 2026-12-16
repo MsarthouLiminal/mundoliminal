@@ -2,14 +2,15 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CabeceraV2 from '../../components/v2/CabeceraV2.astro';
 import ContactoDirecto from '../../components/v2/ContactoDirecto.astro';
-import { ANIO_2026, cifras2026, porMes2026, enumerar } from '../../data/talks2026';
+import { cifras2026, porMes2026, sinFecha2026, ciudadesDe, enumerar, type Encuentro } from '../../data/talks2026';
 import { partesFecha } from '../../data/trabajos';
 import '../../styles/v2.css';
 
 const c = cifras2026();
 const meses = porMes2026();
+const sueltos = sinFecha2026();
 const chica = (foto: string) => foto.replace(/\.jpg$/, '-720.jpg');
-const lugarDe = (e: (typeof ANIO_2026)[number]) => [e.lugar, e.ciudad].filter(Boolean).join(', ');
+const lugarDe = (e: Encuentro) => [e.lugar, enumerar(ciudadesDe(e))].filter(Boolean).join(', ');
 
 const detalleCiudades = `${enumerar(c.ciudades)}${c.enLinea ? `, y ${c.enLinea === 1 ? 'uno' : c.enLinea} en línea` : ''}`;
 ---
@@ -42,6 +43,44 @@ const detalleCiudades = `${enumerar(c.ciudades)}${c.enLinea ? `, y ${c.enLinea =
         <p class="cifra__nombre">organizaciones</p>
         <p class="cifra__detalle">Empresas, cámaras, foros e instituciones.</p>
       </div>
+    </section>
+
+    <section class="v2-sec" aria-labelledby="largo-h">
+      <h2 id="largo-h">A lo largo del año</h2>
+      <ol class="mes__lista sueltos">
+        {sueltos.map((e) => (
+          <li class:list={['enc', { 'enc--foto': e.foto }]}>
+            <p class="enc__dia">
+              {(e.cantidad ?? 1) > 1 && (
+                <>
+                  <span class="enc__num">{e.cantidad}</span>
+                  <span class="enc__mes">{e.tipo.toLowerCase()}</span>
+                </>
+              )}
+            </p>
+            <div class="enc__cuerpo">
+              <p class="enc__tipo">{e.tipo}</p>
+              <h3>{e.titulo}</h3>
+              <p class="enc__org">{enumerar(e.organiza)}</p>
+              <p class="enc__linea">{e.linea}</p>
+              {lugarDe(e) && <p class="v2-meta">{lugarDe(e)}</p>}
+            </div>
+            {e.foto && (
+              <img
+                class="enc__foto"
+                src={e.foto}
+                srcset={`${chica(e.foto)} 720w, ${e.foto} 1200w`}
+                sizes="(max-width: 760px) 100vw, 320px"
+                width="1200"
+                height="800"
+                alt={e.fotoAlt ?? `Martín Sarthou en ${e.titulo}`}
+                loading="lazy"
+                decoding="async"
+              />
+            )}
+          </li>
+        ))}
+      </ol>
     </section>
 
     <section class="v2-sec" aria-labelledby="anio-h">
@@ -222,6 +261,12 @@ const detalleCiudades = `${enumerar(c.ciudades)}${c.enLinea ? `, y ${c.enLinea =
     text-transform: uppercase;
     color: var(--senal-texto);
   }
+  .sueltos {
+    padding: var(--space-8) 0;
+    border-top: 1px solid var(--color-teal);
+    border-bottom: 1px solid var(--color-teal);
+  }
+  .enc h3,
   .enc h4 {
     font-size: clamp(1.45rem, 2.4vw, 1.9rem);
     line-height: 1.02;

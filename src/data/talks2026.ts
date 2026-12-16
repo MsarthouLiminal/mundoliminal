@@ -1,31 +1,65 @@
 /**
  * El 2026 en charlas: el año de LIMINAL Talks, en orden.
  *
- * Sale de CASOS y AGENDA (src/data/trabajos.ts). Las tres charlas de REF Uruguay
- * van por separado, con la fecha de cada foro. Las cifras de la página se cuentan
- * de esta lista: encuentros, ciudades (sin contar lo que fue en línea) y
- * organizaciones distintas. Si se suma un encuentro, las cifras se actualizan solas.
+ * Sale de CASOS y AGENDA (src/data/trabajos.ts). Las cifras de la página se
+ * cuentan de esta lista: encuentros (cada entrada suma su `cantidad`, o 1),
+ * ciudades (sin contar lo que fue en línea) y organizaciones distintas.
+ * Las entradas sin fecha van en "A lo largo del año"; las fechadas, mes por mes.
+ * Si se suma un encuentro, las cifras se actualizan solas.
  */
 
-export type Tipo = 'Charla' | 'Conversación' | 'Moderación' | 'Conducción' | 'Charla y conversación';
+export type Tipo = 'Charla' | 'Charlas' | 'Conversación' | 'Moderación' | 'Conducción' | 'Charla y conversación';
 
 export interface Encuentro {
-  /** AAAA-MM-DD */
-  fecha: string;
+  /** AAAA-MM-DD. Sin fecha, va en "A lo largo del año". */
+  fecha?: string;
+  /** Cuántos encuentros cuenta esta entrada (las 12 charlas de REF Uruguay). Por defecto, 1. */
+  cantidad?: number;
   titulo: string;
   tipo: Tipo;
   /** Quién organizó. Cada nombre cuenta una vez en la cifra de organizaciones. */
   organiza: string[];
   /** Sala o lugar, si se sabe. */
   lugar?: string;
-  /** Ciudad, o 'En línea'. Sin ciudad, no suma a la cifra. */
-  ciudad?: string;
+  /** Ciudad (o varias), o 'En línea'. Sin ciudad, no suma a la cifra. */
+  ciudad?: string | string[];
   linea: string;
   foto?: string;
   fotoAlt?: string;
 }
 
 export const ANIO_2026: Encuentro[] = [
+  {
+    cantidad: 12,
+    titulo: 'Foros de REF Uruguay',
+    tipo: 'Charlas',
+    organiza: ['REF Uruguay'],
+    ciudad: ['Montevideo', 'Colonia'],
+    linea: 'Doce charlas para distintos grupos de empresarios y gerentes de REF Uruguay, con un caso por rubro para cada sala.',
+  },
+  {
+    titulo: 'Presentación de coyuntura',
+    tipo: 'Charla',
+    organiza: ['Sancor Seguros'],
+    ciudad: 'Montevideo',
+    linea: 'Presentación analítica de la coyuntura para Sancor Seguros.',
+  },
+  {
+    titulo: 'El estudio de talento de Randstad',
+    tipo: 'Moderación',
+    organiza: ['Randstad'],
+    ciudad: 'Montevideo',
+    linea: 'Moderación de la presentación del estudio sobre las empresas que mejor gestionan el talento, con una entrevista en escena.',
+    foto: '/images/talks/randstad.jpg',
+    fotoAlt: 'Martín Sarthou en el escenario de Randstad, durante la presentación del estudio.',
+  },
+  {
+    titulo: 'Evento corporativo de MBRF',
+    tipo: 'Conducción',
+    organiza: ['MBRF'],
+    ciudad: 'Tacuarembó',
+    linea: 'Maestro de ceremonias en un evento de la empresa con público de alto nivel.',
+  },
   {
     fecha: '2026-04-29',
     titulo: 'El mundo en juego: una conversación con BlackRock',
@@ -49,21 +83,6 @@ export const ANIO_2026: Encuentro[] = [
     fotoAlt: 'Pieza de difusión de Leading Sessions: "El nuevo mapa del poder mundial", con Martín Sarthou.',
   },
   {
-    fecha: '2026-06-24',
-    titulo: 'Minerales críticos',
-    tipo: 'Charla',
-    organiza: ['REF Uruguay'],
-    linea: 'Charla para un foro de empresarios y gerentes de REF Uruguay sobre quién controla los minerales que mueven la tecnología y la energía.',
-  },
-  {
-    fecha: '2026-07-16',
-    titulo: 'La Cuenca del Plata cambió de manos',
-    tipo: 'Charla',
-    organiza: ['REF Uruguay'],
-    ciudad: 'Colonia',
-    linea: 'Para un foro de empresarios de Colonia: quién maneja hoy los ríos, los puertos y la logística de la región, y qué cambia para sus negocios.',
-  },
-  {
     fecha: '2026-08-20',
     titulo: 'El ahorro cambió de dirección',
     tipo: 'Charla y conversación',
@@ -74,13 +93,6 @@ export const ANIO_2026: Encuentro[] = [
       'Apertura analítica, "El miedo también decide", y conducción de la conversación sobre el nuevo mapa del ahorro en América Latina.',
     foto: '/images/talks/el-ahorro-cambio-de-direccion.jpg',
     fotoAlt: 'Martín Sarthou durante la apertura "El miedo también decide".',
-  },
-  {
-    fecha: '2026-08-28',
-    titulo: '¿En qué mundo vivimos?',
-    tipo: 'Charla',
-    organiza: ['REF Uruguay'],
-    linea: 'Para gerentes de empresas de retail, logística, salud y servicios: el mundo de este año, con un caso por rubro.',
   },
   {
     fecha: '2026-10-08',
@@ -196,18 +208,37 @@ export const ANIO_2026: Encuentro[] = [
 
 const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'setiembre', 'octubre', 'noviembre', 'diciembre'];
 
-/** Cifras del año, contadas de la lista. */
-export function cifras2026() {
-  const ciudades = [...new Set(ANIO_2026.map((e) => e.ciudad).filter((c): c is string => !!c && c !== 'En línea'))];
-  const enLinea = ANIO_2026.filter((e) => e.ciudad === 'En línea').length;
-  const organizaciones = [...new Set(ANIO_2026.flatMap((e) => e.organiza))];
-  return { encuentros: ANIO_2026.length, ciudades, enLinea, organizaciones };
+/** Las ciudades de una entrada, siempre como lista. */
+export function ciudadesDe(e: Encuentro): string[] {
+  if (!e.ciudad) return [];
+  return Array.isArray(e.ciudad) ? e.ciudad : [e.ciudad];
 }
 
-/** Encuentros agrupados por mes, en orden. */
+/** Cifras del año, contadas de la lista. Ciudades: Montevideo primero, después por cantidad y orden alfabético. */
+export function cifras2026() {
+  const veces = new Map<string, number>();
+  for (const e of ANIO_2026) {
+    for (const c of ciudadesDe(e)) {
+      if (c !== 'En línea') veces.set(c, (veces.get(c) ?? 0) + (e.cantidad ?? 1));
+    }
+  }
+  const ciudades = [...veces.keys()].sort((a, b) => (veces.get(b)! - veces.get(a)!) || a.localeCompare(b, 'es'));
+  const enLinea = ANIO_2026.filter((e) => ciudadesDe(e).includes('En línea')).length;
+  const organizaciones = [...new Set(ANIO_2026.flatMap((e) => e.organiza))];
+  const encuentros = ANIO_2026.reduce((n, e) => n + (e.cantidad ?? 1), 0);
+  return { encuentros, ciudades, enLinea, organizaciones };
+}
+
+/** Los encuentros sin fecha única, en el orden de la lista. */
+export function sinFecha2026() {
+  return ANIO_2026.filter((e) => !e.fecha);
+}
+
+/** Encuentros con fecha, agrupados por mes, en orden. */
 export function porMes2026() {
-  const grupos: { mes: string; items: Encuentro[] }[] = [];
-  for (const e of [...ANIO_2026].sort((a, b) => a.fecha.localeCompare(b.fecha))) {
+  const grupos: { mes: string; items: (Encuentro & { fecha: string })[] }[] = [];
+  const fechados = ANIO_2026.filter((e): e is Encuentro & { fecha: string } => !!e.fecha);
+  for (const e of fechados.sort((a, b) => a.fecha.localeCompare(b.fecha))) {
     const mes = MESES[Number(e.fecha.slice(5, 7)) - 1];
     const ultimo = grupos[grupos.length - 1];
     if (ultimo && ultimo.mes === mes) ultimo.items.push(e);
