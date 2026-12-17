@@ -500,6 +500,29 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 25,
+          "titulo": "Según Reuters, Irán alcanzó al menos ocho buques tanque en 24 horas",
+          "lugar": "Estrecho de Ormuz / golfo de Omán",
+          "lugarMapa": "Ormuz",
+          "lat": 26.4,
+          "lon": 56.4,
+          "etiqueta": "der",
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, fuentes de seguridad marítima dijeron a Reuters que Irán alcanzó al menos ocho buques tanque en Medio Oriente en las 24 horas previas, la mayor cantidad en un solo día desde que empezó la guerra, en febrero; seis de los ocho llevaban crudo, y los funcionarios iraníes no respondieron de inmediato a la consulta de la agencia. Según esas fuentes, con el bloqueo petrolero de EE.UU. a Irán en pie, Irán apunta cada vez más a los buques con los que los productores del Golfo sacan petróleo por el lado omaní del estrecho de Ormuz para trasbordarlo en el golfo de Omán: entre los incidentes hay al menos dos buques tanque dañados frente a Fuyaira, en Emiratos Árabes Unidos, y otro alcanzado por un proyectil desconocido en la madrugada del jueves cuando intentaba cruzar el estrecho, según la oficina británica de operaciones de comercio marítimo (UKMTO). La Armada de la Guardia Revolucionaria había anunciado el miércoles 16 una \"nueva fase\" de gestión y control del tránsito en Ormuz, y el jueves dijo que dos buques tanque se incendiaron al chocar con minas en el este del estrecho, algo que Reuters no pudo verificar; el Comando Central de EE.UU. había dicho el domingo 13 que las rutas principales están libres de minas.",
+          "lectura": "Los ataques que el miércoles no tenían firma ya tienen una cuenta: ocho buques tanque en un día, seis con crudo, y un blanco que se repite, el petróleo que los productores del Golfo sacan por el lado omaní del estrecho. Con la Guardia Revolucionaria anunciando una nueva fase de control, es probable que el desvío por Omán deje de funcionar como salida segura, y que el bloqueo a Irán lo empiecen a pagar también los productores del Golfo.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Ormuz",
+          "dato": "ocho buques tanque",
+          "objetivo": "Estrecho",
+          "fuente": {
+            "nombre": "Reuters, vía Baird Maritime",
+            "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began"
+          },
+          "actualizado": "2026-12-17T19:33",
+          "ultimoMomento": true
+        },
+        {
           "n": 21,
           "titulo": "Un buque tanque se hunde frente a Yibuti tras un ataque, sin autor",
           "lugar": "Frente a Yibuti, Bab el-Mandeb",
@@ -507,19 +530,19 @@
           "lat": 12.0,
           "lon": 43.5,
           "etiqueta": "izq",
-          "fecha": "2026-12-16",
-          "hecho": "El miércoles 16, la oficina británica de operaciones de comercio marítimo (UKMTO) informó que un buque tanque se hundió después de que un proyectil desconocido lo alcanzara a las 13:37 UTC, a 33 millas náuticas (unos 61 kilómetros) al noreste de la costa de Yibuti, en los accesos al estrecho de Bab el-Mandeb, con múltiples víctimas; no identificó el buque. La firma de seguridad marítima Vanguard lo identificó como el Lilac, un buque tanque de bandera de Dominica, propiedad del grupo saudita Bakri según The Maritime Executive, y un velero rescató a 19 de sus 23 tripulantes, con cuatro desaparecidos (AFP). Nadie se atribuyó el ataque: los hutíes de Yemen declararon el 20 de julio un bloqueo marítimo contra Arabia Saudita, y el Centro Conjunto de Información Marítima (JMIC) no registraba ataques corroborados contra buques mercantes en el mar Rojo desde el 24 de agosto.",
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, Yibuti informó que 19 de las 26 personas que iban a bordo del Lilac fueron rescatadas y que hay siete desaparecidos: el buque tanque, de bandera de Dominica, llevaba 23 tripulantes y tres agentes de seguridad, y las primeras versiones hablaban de cuatro desaparecidos. El Lilac se hundió el miércoles 16 después de que un proyectil desconocido lo alcanzara a 33 millas náuticas (unos 61 kilómetros) al noreste de la costa de Yibuti, en los accesos al estrecho de Bab el-Mandeb, según la oficina británica de operaciones de comercio marítimo (UKMTO). Nadie se atribuyó el ataque: fuentes de seguridad marítima dijeron a Reuters que pudieron haber sido los hutíes de Yemen, que no respondieron a la consulta y que el 20 de julio declararon un bloqueo marítimo contra Arabia Saudita, y el Centro Conjunto de Información Marítima (JMIC) no registraba ataques corroborados contra buques mercantes en el mar Rojo desde el 24 de agosto.",
           "lectura": "El mismo día en que los drones alcanzaron buques frente a Basora, un buque tanque se hundió en la otra salida de la península arábiga, frente a Yibuti. Sin autor declarado y con el bloqueo hutí contra Arabia Saudita en pie desde julio, es probable que un solo hundimiento pese más que los casi cuatro meses sin ataques corroborados en el mar Rojo, y que cruzar Bab el-Mandeb vuelva a calcularse como un riesgo de guerra.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Bab el-Mandeb",
-          "dato": "cuatro desaparecidos",
+          "dato": "siete desaparecidos",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "gCaptain",
-            "url": "https://gcaptain.com/tanker-sinks-after-attack-off-djibouti-multiple-casualties-reported/"
+            "nombre": "Reuters, vía KFGO",
+            "url": "https://kfgo.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/"
           },
-          "actualizado": "2026-12-16T19:11",
+          "actualizado": "2026-12-17T19:33",
           "ultimoMomento": true
         },
         {
@@ -542,8 +565,7 @@
             "nombre": "Reuters, vía Arab News",
             "url": "https://www.arabnews.com/middle-east/two-oil-tankers-hit-by-drones-near-iraqs-basra-port-third-targeted-further-offshore-3016714"
           },
-          "actualizado": "2026-12-16T13:42",
-          "ultimoMomento": true
+          "actualizado": "2026-12-16T13:42"
         },
         {
           "n": 14,
@@ -616,7 +638,8 @@
               "url": "https://www.aljazeera.com/news/2026/12/13/why-is-lula-meeting-xi-carney-and-sheinbaum-at-trumps-g20"
             }
           },
-          "actualizado": "2026-12-15T14:46"
+          "actualizado": "2026-12-15T14:46",
+          "rotada": "2026-12-17T19:33"
         },
         {
           "n": 12,
