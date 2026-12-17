@@ -11,6 +11,28 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 22,
+          "titulo": "Golán: fuego israelí mata a cuatro cascos azules; hay tropas uruguayas",
+          "lugar": "Altos del Golán, Siria",
+          "lugarMapa": "Golán",
+          "lat": 33.3,
+          "lon": 35.85,
+          "etiqueta": "der",
+          "fecha": "2026-12-16",
+          "hecho": "El miércoles 16, un proyectil de artillería del ejército de Israel alcanzó una posición de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF) en el Golán, en el sur de Siria, y mató a cuatro cascos azules de Nepal; otros diez quedaron heridos, según la ONU. El ejército israelí dijo que fue un impacto involuntario y que lo va a investigar, y Gadi Eisenkot, primer ministro de Israel desde hace menos de una semana, expresó su pesar y le ordenó al ejército una investigación; Siria habló de una violación flagrante del derecho internacional (Al Jazeera). El Ejército de Uruguay, que tiene efectivos en la misión, informó que están en buenas condiciones y resguardados en sus bases, a unos 30 kilómetros del lugar (Teledoce), y el Consejo de Seguridad tiene previsto votar este jueves 17 la prórroga del mandato, que vence a fin de año.",
+          "lectura": "Con menos de una semana en el cargo, Eisenkot ya tuvo que lamentar cuatro cascos azules muertos por un proyectil propio y encargarle la investigación a su mismo ejército. Con el mandato de la misión a votación al día siguiente y soldados uruguayos a unos 30 kilómetros del impacto, es probable que la prórroga salga igual, y que para Uruguay el costo de estar ahí deje de ser una discusión abstracta.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Golán",
+          "dato": "cuatro cascos azules",
+          "objetivo": "Misión de la ONU",
+          "fuente": {
+            "nombre": "Noticias ONU",
+            "url": "https://news.un.org/en/story/2026/12/1169017"
+          },
+          "actualizado": "2026-12-17T07:16"
+        },
+        {
           "n": 18,
           "titulo": "Haití: mueren tres soldados salvadoreños; la ONU cuenta 297 muertos",
           "lugar": "Carrefour, Puerto Príncipe, Haití",
@@ -131,7 +153,8 @@
           "fuente": {
             "nombre": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast"
-          }
+          },
+          "rotada": "2026-12-17T07:16"
         },
         {
           "n": 4,
@@ -199,6 +222,28 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 23,
+          "titulo": "Cuatro estados de EE.UU. piden a un juez frenar la IA de alto riesgo",
+          "lugar": "Rhode Island, EE.UU.",
+          "lugarMapa": "Providence",
+          "lat": 41.82,
+          "lon": -71.41,
+          "etiqueta": "der",
+          "fecha": "2026-12-16",
+          "hecho": "El miércoles 16, los fiscales generales de Rhode Island, Kentucky, Nuevo México y Nuevo Hampshire demandaron ante un tribunal federal de Rhode Island a OpenAI, Anthropic, Google, Meta, SpaceX y a las chinas Alibaba, DeepSeek, Moonshot y Z.ai, y pidieron una medida cautelar para frenar el entrenamiento y el lanzamiento de nueva IA de alto riesgo hasta que un verificador independiente la declare razonablemente segura. Piden además monitores aprobados por el tribunal y pagados por las empresas, la publicación de los incidentes de seguridad, responsabilidad objetiva por los daños y que al menos 10% del poder de cómputo se destine a investigación en seguridad (AP); la demanda no reclama multas ni alcanza a la IA que no sea de alto riesgo. Anthropic dijo que no comparte los planteos de la demanda y que la evaluación independiente de los modelos más avanzados debería exigirse por ley; la mayoría de las demandadas no respondió.",
+          "lectura": "Cuatro estados fueron a pedirle a un juez lo que hoy ninguna ley les exige a las empresas: que alguien de afuera revise la IA de alto riesgo antes de que se entrene y se lance. Como la demanda no reclama multas y sí monitores, incidentes publicados y 10% del cómputo para seguridad, es probable que su efecto se mida menos en el fallo que en lo que las empresas tengan que mostrar para defenderse.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "IA en juicio",
+          "dato": "10%",
+          "objetivo": "Desarrolladoras de IA",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards"
+          },
+          "actualizado": "2026-12-17T07:16"
+        },
+        {
           "n": 17,
           "titulo": "Según Reuters, Nvidia frena envíos a China de chips permitidos",
           "lugar": "Santa Clara, EE.UU. / China",
@@ -265,7 +310,8 @@
           "fuente": {
             "nombre": "Infobae",
             "url": "https://www.infobae.com/economia/2026/12/10/pampa-energia-construira-un-data-center-para-ia-en-la-patagonia-la-inversion-rondaria-los-usd-10000-millones/"
-          }
+          },
+          "rotada": "2026-12-17T07:16"
         },
         {
           "n": 8,
@@ -308,6 +354,33 @@
       "nombre": "Minerales críticos",
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
+        {
+          "n": 24,
+          "titulo": "Según CNN Brasil, Lula evalúa trabar las tierras raras hacia EE.UU.",
+          "lugar": "Brasilia / Washington",
+          "lugarMapa": "Brasilia",
+          "lat": -15.79,
+          "lon": -47.88,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 38.89,
+            "lon": -77.03,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-12-16",
+          "hecho": "El miércoles 16, CNN Brasil informó que el gobierno de Luiz Inácio Lula da Silva, presidente de Brasil, evalúa trabar la exportación de minerales críticos, incluidas las tierras raras, con destino a Estados Unidos, negando licencias o cobrando un impuesto a esos envíos, y subir un tributo que alcanza a las grandes tecnológicas, en respuesta a los aranceles de Donald Trump; la Presidencia no respondió de inmediato a la consulta de Reuters. Según el medio, la ley 15.506 de minerales críticos, sancionada en setiembre, permite esas restricciones, y un blanco posible es Serra Verde, la única minera con tierras raras en operación en Brasil, que la estadounidense USA Rare Earth compró por USD 2.800 millones. No hay medida adoptada: un grupo de trabajo creado el martes 15, que coordina el Ministerio de Desarrollo, Industria y Comercio (MDIC), va a armar una lista que pasará por audiencia pública, y la prioridad del gobierno es que las empresas estadounidenses afectadas presionen en Washington para revertir aranceles de 25%, más 12,5% adicional.",
+          "lectura": "Brasil pone sobre la mesa la licencia de exportación de sus tierras raras como respuesta a un arancel, y el blanco posible es una minera que una empresa estadounidense compró por USD 2.800 millones. Sin medida adoptada y con audiencia pública por delante, es probable que la amenaza valga más mientras no se ejecute, y que sus primeros destinatarios sean las empresas que pueden presionar en Washington antes que la Casa Blanca.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Brasil EE.UU.",
+          "dato": "USD 2.800 millones",
+          "objetivo": "Licencias de exportación",
+          "fuente": {
+            "nombre": "CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/economia/money/macroeconomia/brasil-avalia-retaliacao-aos-eua-com-big-techs-e-minerais-criticos/"
+          },
+          "actualizado": "2026-12-17T07:16"
+        },
         {
           "n": 19,
           "titulo": "Brasil: Minas Gerais mantiene frenados dos proyectos de tierras raras",
@@ -355,7 +428,8 @@
             "nombre": "Reuters, vía AOL",
             "url": "https://www.aol.com/articles/rio-tinto-announces-plans-unlock-061435000.html"
           },
-          "actualizado": "2026-12-14T13:10"
+          "actualizado": "2026-12-14T13:10",
+          "rotada": "2026-12-17T07:16"
         },
         {
           "n": 9,
@@ -506,8 +580,7 @@
               "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
             }
           },
-          "actualizado": "2026-12-16T07:14",
-          "ultimoMomento": true
+          "actualizado": "2026-12-16T07:14"
         },
         {
           "n": 11,
