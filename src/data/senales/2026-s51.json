@@ -18,9 +18,9 @@
           "lat": 33.3,
           "lon": 35.85,
           "etiqueta": "der",
-          "fecha": "2026-12-16",
-          "hecho": "El miércoles 16, un proyectil de artillería del ejército de Israel alcanzó una posición de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF) en el Golán, en el sur de Siria, y mató a cuatro cascos azules de Nepal; otros diez quedaron heridos, según la ONU. El ejército israelí dijo que fue un impacto involuntario y que lo va a investigar, y Gadi Eisenkot, primer ministro de Israel desde hace menos de una semana, expresó su pesar y le ordenó al ejército una investigación; Siria habló de una violación flagrante del derecho internacional (Al Jazeera). El Ejército de Uruguay, que tiene efectivos en la misión, informó que están en buenas condiciones y resguardados en sus bases, a unos 30 kilómetros del lugar (Teledoce), y el Consejo de Seguridad tiene previsto votar este jueves 17 la prórroga del mandato, que vence a fin de año.",
-          "lectura": "Con menos de una semana en el cargo, Eisenkot ya tuvo que lamentar cuatro cascos azules muertos por un proyectil propio y encargarle la investigación a su mismo ejército. Con el mandato de la misión a votación al día siguiente y soldados uruguayos a unos 30 kilómetros del impacto, es probable que la prórroga salga igual, y que para Uruguay el costo de estar ahí deje de ser una discusión abstracta.",
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, el Consejo de Seguridad prorrogó por seis meses, hasta el 30 de junio de 2027, el mandato de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF) en el Golán, por unanimidad y con un texto de Estados Unidos y Rusia (The National), un día después de que un proyectil de artillería del ejército de Israel alcanzara una posición de la misión en el sur de Siria y matara a cuatro cascos azules de Nepal; los heridos son 11, según la ONU, que el miércoles había informado diez. En la sesión, Danny Danon, embajador de Israel, dijo que su gobierno lamenta profundamente lo ocurrido, después de que Gadi Eisenkot, primer ministro de Israel desde hace menos de una semana, expresara su pesar y le ordenara al ejército una investigación; Nepal pidió una investigación independiente y Siria, en nombre de 75 países y organizaciones, reclamó que se cumpla el acuerdo de separación de 1974 (Al Jazeera). El Ejército de Uruguay, que tiene efectivos en la misión, informó el miércoles 16 que están en buenas condiciones y resguardados en sus bases, a unos 30 kilómetros del lugar (Teledoce).",
+          "lectura": "Con menos de una semana en el cargo, Eisenkot ya tuvo que lamentar cuatro cascos azules muertos por un proyectil propio y encargarle la investigación a su mismo ejército. El Consejo de Seguridad prorrogó la misión por unanimidad al día siguiente, con soldados uruguayos a unos 30 kilómetros del impacto, y es probable que para Uruguay el costo de estar ahí deje de ser una discusión abstracta justo cuando quedarse acaba de renovarse por seis meses.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Golán",
@@ -28,9 +28,10 @@
           "objetivo": "Misión de la ONU",
           "fuente": {
             "nombre": "Noticias ONU",
-            "url": "https://news.un.org/en/story/2026/12/1169017"
+            "url": "https://news.un.org/en/story/2026/12/1169019"
           },
-          "actualizado": "2026-12-17T07:16"
+          "actualizado": "2026-12-17T22:26",
+          "ultimoMomento": true
         },
         {
           "n": 18,
