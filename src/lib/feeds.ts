@@ -35,6 +35,14 @@ const ES_EPISODIO = /\|\s*(?:T\d+|E\d+)\b/i;
 
 const YOUTUBE_FEED =
   'https://www.youtube.com/feeds/videos.xml?playlist_id=PLQSbB4OqWGEF-G3RJ4gk0ejlNxTyV06FJ';
+// El canal de Trimax Live, donde se estrena cada episodio. Un estreno llega al
+// feed del canal antes que a la playlist, así que se leen los dos. Del canal
+// solo cuentan los episodios de LIMINAL: el canal tiene otros programas.
+const YOUTUBE_CANAL =
+  'https://www.youtube.com/feeds/videos.xml?channel_id=UCTeOn-GRwnb0df7BB1EU4mQ';
+const ES_LIMINAL = /\|\s*LIMINAL\s*\|/i;
+/** Un estreno programado puede aparecer en el feed antes de salir: se muestra desde 6 horas antes. */
+const MARGEN_ESTRENO_MS = 6 * 60 * 60 * 1000;
 const SUBSTACK_FEED = 'https://mundoliminal.substack.com/feed';
 const SPOTIFY_FEED = 'https://anchor.fm/s/10c8b6fc0/podcast/rss';
 
@@ -189,12 +197,22 @@ export async function getSpotifyLatest(): Promise<LatestItem | null> {
 
 export async function getYouTubeLatestList(limit = 5): Promise<LatestItem[]> {
   try {
-    const xml = await fetchXml(YOUTUBE_FEED);
-    const parsed = parser.parse(xml);
-    const entries = asArray(parsed?.feed?.entry);
-    const filtered = entries.filter((e: any) =>
-      typeof e?.title === 'string' && ES_EPISODIO.test(e.title),
+    const [lista, canal] = await Promise.allSettled([fetchXml(YOUTUBE_FEED), fetchXml(YOUTUBE_CANAL)]);
+    if (lista.status === 'rejected' && canal.status === 'rejected') throw lista.reason;
+    const entradas = (r: PromiseSettledResult<string>) =>
+      r.status === 'fulfilled' ? asArray(parser.parse(r.value)?.feed?.entry) : [];
+    const deLista = entradas(lista).filter((e: any) => typeof e?.title === 'string' && ES_EPISODIO.test(e.title));
+    const deCanal = entradas(canal).filter(
+      (e: any) => typeof e?.title === 'string' && ES_EPISODIO.test(e.title) && ES_LIMINAL.test(e.title),
     );
+    const limite = Date.now() + MARGEN_ESTRENO_MS;
+    const vistos = new Set<string>();
+    const filtered = [...deLista, ...deCanal].filter((e: any) => {
+      const id = String(e?.['yt:videoId'] ?? e?.id ?? e?.title);
+      if (vistos.has(id)) return false;
+      vistos.add(id);
+      return (safeDate(e?.published)?.getTime() ?? 0) <= limite;
+    });
     if (filtered.length === 0) return [];
     filtered.sort((a: any, b: any) => {
       const da = safeDate(a.published)?.getTime() ?? 0;

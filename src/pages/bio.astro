@@ -8,6 +8,10 @@
  * Lee el feed de Substack en el build: el sitio se reconstruye cada 6 horas y
  * con cada publicación; "Publicar LIMINAL" lo fuerza al instante.
  * No se indexa: es una página de paso, no un contenido propio.
+ *
+ * Durante la semana de estreno de un episodio (7 días desde que sale en YouTube),
+ * el video va primero, con el reproductor, y la columna queda debajo. Pasada la
+ * semana, vuelve a mandar la columna (lo resuelve el build, cada 6 horas).
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import SuscribirSubstack from '../components/SuscribirSubstack.astro';
@@ -35,9 +39,15 @@ const dia = (d: Date) => fechaCorta(new Intl.DateTimeFormat('en-CA', { timeZone:
 /** Día en Montevideo, largo ("2 de diciembre de 2026"). */
 const diaLargo = (d: Date) => formatPubDate(new Date(`${new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Montevideo' }).format(d)}T12:00:00Z`));
 
+/** Semana de estreno: el episodio nuevo va arriba de todo. */
+const SEMANA_MS = 7 * 24 * 60 * 60 * 1000;
+const videoId = video ? new URL(video.url).searchParams.get('v') : null;
+const videoArriba = !!(video && videoId && Date.now() - video.pubDate.getTime() < SEMANA_MS);
+const TituloColumna = videoArriba ? 'h2' : 'h1';
+
 const mas = [
   { href: '/senales/', titulo: 'Señales de esta semana', texto: 'El monitor: conflictos, IA, minerales y chokepoints, con fuente y fecha.' },
-  { href: video?.url ?? 'https://www.youtube.com/@trimaxmediaok', titulo: 'El último video', texto: video?.title ?? 'En YouTube.', fuera: true },
+  ...(videoArriba ? [] : [{ href: video?.url ?? 'https://www.youtube.com/@trimaxmediaok', titulo: 'El último video', texto: video?.title ?? 'En YouTube.', fuera: true }]),
   { href: podcast?.url ?? 'https://open.spotify.com/show/5iy7NKRkKbcOZxLzld1nNX', titulo: 'El podcast', texto: podcast?.title ?? 'En Spotify.', fuera: true },
   { href: '/talks/', titulo: 'Charlas para empresas', texto: 'LIMINAL Talks: geopolítica, tecnología y economía para quienes deciden.' },
   { href: '/sobre-martin/', titulo: 'Sobre Martín Sarthou', texto: 'Periodista y Director de LIMINAL.' },
@@ -50,9 +60,26 @@ const mas = [
   noindex
 >
   <div class="bio">
+    {videoArriba && video && (
+      <section class="bio__video" aria-labelledby="bio-video">
+        <p class="bio__kick">LIMINAL / Nuevo episodio en YouTube</p>
+        <h1 id="bio-video" class="bio__titulo">{video.title}</h1>
+        <div class="video__marco">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${videoId}?rel=0`}
+            title={video.title}
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <a class="video__boton" href={video.url} target="_blank" rel="noopener">Verlo en YouTube <span aria-hidden="true">→</span></a>
+      </section>
+    )}
+
     <section class="bio__columna" aria-labelledby="bio-h">
       <p class="bio__kick">LIMINAL / Columna en Substack</p>
-      <h1 id="bio-h">La columna completa</h1>
+      <TituloColumna id="bio-h" class="bio__titulo">La columna completa</TituloColumna>
 
       {ultima ? (
         <a class="ultima" href={ultima.url} target="_blank" rel="noopener">
@@ -146,9 +173,46 @@ const mas = [
     padding-bottom: var(--space-3);
     border-bottom: 3px solid var(--tinta-fuerte);
   }
-  .bio__columna {
+  /* El título de cada bloque principal (video y columna) tiene el mismo tamaño, sea h1 o h2. */
+  .bio .bio__titulo {
+    font-size: clamp(2.2rem, 8vw, 3.2rem);
+    line-height: 0.95;
+    padding-bottom: 0;
+    border-bottom: 0;
+  }
+  .bio__columna,
+  .bio__video {
     display: grid;
     gap: var(--space-4);
+  }
+  .video__marco {
+    position: relative;
+    aspect-ratio: 16 / 9;
+    background: var(--color-selva);
+    border: 1px solid var(--color-teal);
+  }
+  .video__marco iframe {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+  .video__boton {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 16px 20px;
+    background: var(--boton);
+    color: var(--sobre-boton);
+    font-weight: 700;
+    font-size: 0.95rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    text-decoration: none;
+  }
+  .video__boton:hover {
+    background: var(--boton-hover);
   }
   .bio__kick {
     font-weight: 700;
