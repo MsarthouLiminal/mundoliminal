@@ -223,6 +223,33 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 17,
+          "titulo": "Lutnick anuncia una norma para apagar los chips que lleguen a China",
+          "lugar": "Washington, EE.UU. / China",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, Howard Lutnick, secretario de Comercio de EE.UU., dijo ante la Comisión Bancaria del Senado que su departamento prepara una norma, que saldría \"en las próximas dos semanas\", para obligar a los fabricantes a poner software de verificación de ubicación en sus chips y a apagarlos si llegan a China; la norma no está publicada, y Business Insider recoge otra cita de la misma audiencia: \"durante el próximo mes\". La Chip Security Act, el proyecto que pondría esa exigencia en una ley, fue sumada a la ley de defensa (NDAA), que está trabada, y Nvidia había anunciado hace poco que les exigirá a ciertos clientes de fuera de EE.UU. usar tecnología que verifique la identidad y la ubicación de sus chips. La audiencia fue dos días después de que Reuters informara, con dos fuentes que no identificó, que Nvidia suspendió los envíos a China de cuatro chips de IA que los controles de exportación le permiten vender; los ingresos de la empresa por clientes de China y Hong Kong fueron de USD 11.050 millones en el trimestre cerrado el 25 de octubre.",
+          "lectura": "Washington pasó de decidir qué chips se pueden vender a querer saber dónde está cada uno, y apagarlo si aparece en China: el control deja la aduana y se muda al propio chip. Con la norma todavía sin publicar y Nvidia frenando envíos que tenía permitidos, es probable que los compradores chinos lean las dos cosas juntas, y que el permiso de Washington pese menos que la duda sobre quién conserva el interruptor.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Rastreo chips",
+          "dato": "USD 11.050 millones",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "Reuters, vía WTBX",
+            "url": "https://wtbx.com/2026/12/17/lutnick-says-chip-tracking-requirement-in-the-works/"
+          },
+          "actualizado": "2026-12-18T07:13"
+        },
+        {
           "n": 23,
           "titulo": "Cuatro estados de EE.UU. piden a un juez frenar la IA de alto riesgo",
           "lugar": "Rhode Island, EE.UU.",
@@ -243,33 +270,6 @@
             "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards"
           },
           "actualizado": "2026-12-17T07:16"
-        },
-        {
-          "n": 17,
-          "titulo": "Según Reuters, Nvidia frena envíos a China de chips permitidos",
-          "lugar": "Santa Clara, EE.UU. / China",
-          "lugarMapa": "Santa Clara",
-          "lat": 37.35,
-          "lon": -121.95,
-          "etiqueta": "izq",
-          "arco": {
-            "lat": 39.9,
-            "lon": 116.41,
-            "nombre": "Beijing"
-          },
-          "fecha": "2026-12-15",
-          "hecho": "El martes 15, Reuters informó, con dos fuentes que no identificó, que Nvidia les avisó a sus clientes chinos que suspende los envíos de cuatro chips de IA que los controles de exportación de EE.UU. le permiten vender en China, entre ellos el L20, el RTX Pro 5000 y el RTX Pro 6000D; las fuentes no dijeron por qué ni por cuánto tiempo, y Nvidia no respondió de inmediato. La empresa canceló además los envíos previstos para diciembre del RTX Pro 5500, del que ByteDance, Alibaba y Tencent habían pedido más de 3 millones de unidades, con un precio de lista conjunto de más de USD 35.000 millones, según informó Reuters en octubre. Los ingresos de Nvidia por clientes de China y Hong Kong fueron de USD 11.050 millones en el trimestre cerrado el 25 de octubre, y Howard Lutnick, secretario de Comercio de EE.UU., declara el jueves 17 ante la Comisión Bancaria del Senado sobre los controles a los chips de IA.",
-          "lectura": "Nvidia dejó de mandar a China chips que Washington le permite vender, sin dar motivo ni plazo, dos días antes de que el secretario de Comercio declare en el Senado sobre esos controles. Con USD 11.050 millones de ingresos trimestrales en China y Hong Kong, es probable que la pausa se mida primero en la caja de la empresa, y que los compradores chinos empiecen a tratar el permiso de Washington como una condición que ya no alcanza.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Nvidia China",
-          "dato": "USD 11.050 millones",
-          "objetivo": "Chips de IA",
-          "fuente": {
-            "nombre": "Reuters, vía RTÉ",
-            "url": "https://www.rte.ie/news/business/2026/1215/1602957-nvidia-chip-exports/"
-          },
-          "actualizado": "2026-12-15T07:28"
         },
         {
           "n": 6,
@@ -356,6 +356,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 26,
+          "titulo": "Congo ordena anular una licitación en la mina de cobre Kamoa-Kakula",
+          "lugar": "Kolwezi, R. D. del Congo",
+          "lugarMapa": "Kolwezi",
+          "lat": -10.71,
+          "lon": 25.47,
+          "etiqueta": "der",
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17 se conoció que la autoridad que regula la subcontratación privada en la República Democrática del Congo (ARSP) le ordenó a Kamoa Copper, en una carta del miércoles 16 que vio Reuters, anular la licitación de minería a cielo abierto del complejo de cobre Kamoa-Kakula y suspender toda adjudicación, por indicios serios de que algunos oferentes usaron empresas pantalla para eludir la exigencia de mayoría de capital congoleño; la empresa puede abrir una licitación nueva que cumpla la ley, y la orden no frena la operación de la mina (Business Tech Africa). Es la segunda en una semana: el 10 de diciembre la ARSP le había ordenado terminar los contratos con 213 subcontratistas que consideró inelegibles, y el 4 le ordenó lo mismo, con 21 contratistas, a Tenke Fungurume, que controla la china CMOC. Kamoa-Kakula es de Ivanhoe Mines y de la china Zijin Mining, con 39,6% cada una, y del Estado congoleño, con 20%; Ivanhoe, que en noviembre bajó su previsión de producción para 2027 a entre 300.000 y 350.000 toneladas de cobre, dijo que sus operaciones cumplen las normas y que va a trabajar con el regulador.",
+          "lectura": "Sin frenar la mina, el regulador congoleño fue a los contratos, que es por donde se reparte la plata de una operación con dos socios extranjeros y 20% del Estado. Con 213 subcontratistas objetados, una licitación anulada y la misma orden para la mina que controla CMOC, es probable que el cobre del Congo se encarezca primero en los papeles, y que la previsión de Ivanhoe para 2027 sume otro riesgo.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Kamoa-Kakula",
+          "dato": "213 subcontratistas",
+          "objetivo": "Mina de cobre",
+          "fuente": {
+            "nombre": "Ecofin Agency",
+            "url": "https://www.ecofinagency.com/news/1812-61973-who-gets-the-billions-mining-companies-spend-in-dr-congo"
+          },
+          "actualizado": "2026-12-18T07:13"
+        },
+        {
           "n": 24,
           "titulo": "Según CNN Brasil, Lula evalúa trabar las tierras raras hacia EE.UU.",
           "lugar": "Brasilia / Washington",
@@ -402,7 +424,8 @@
             "nombre": "Diário do Comércio",
             "url": "https://diariodocomercio.com.br/economia/tce-mg-suspensao-projetos-terras-raras-minas-gerais/"
           },
-          "actualizado": "2026-12-16T07:14"
+          "actualizado": "2026-12-16T07:14",
+          "rotada": "2026-12-18T07:13"
         },
         {
           "n": 15,
