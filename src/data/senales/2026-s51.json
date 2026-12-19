@@ -18,8 +18,8 @@
           "lat": 33.3,
           "lon": 35.85,
           "etiqueta": "der",
-          "fecha": "2026-12-17",
-          "hecho": "El jueves 17, el Consejo de Seguridad prorrogó por seis meses, hasta el 30 de junio de 2027, el mandato de la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF) en el Golán, por unanimidad y con un texto de Estados Unidos y Rusia (The National), un día después de que un proyectil de artillería del ejército de Israel alcanzara una posición de la misión en el sur de Siria y matara a cuatro cascos azules de Nepal; los heridos son 11, según la ONU, que el miércoles había informado diez. En la sesión, Danny Danon, embajador de Israel, dijo que su gobierno lamenta profundamente lo ocurrido, después de que Gadi Eisenkot, primer ministro de Israel desde hace menos de una semana, expresara su pesar y le ordenara al ejército una investigación; Nepal pidió una investigación independiente y Siria, en nombre de 75 países y organizaciones, reclamó que se cumpla el acuerdo de separación de 1974 (Al Jazeera). El Ejército de Uruguay, que tiene efectivos en la misión, informó el miércoles 16 que están en buenas condiciones y resguardados en sus bases, a unos 30 kilómetros del lugar (Teledoce).",
+          "fecha": "2026-12-18",
+          "hecho": "El viernes 18, Shisir Khanal, canciller de Nepal, salió hacia Israel y Siria en un viaje que dura hasta el miércoles 23, para reunirse con funcionarios de los dos países, visitar la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF) y ver a los cascos azules heridos; la cancillería nepalí dijo que no debe haber impunidad por los ataques a cascos azules, y ese día hubo una protesta frente a la embajada de Israel en Katmandú (The Times of Israel). El jueves 17, el ejército de Israel había informado que, según su investigación preliminar, un error humano hizo que el proyectil de artillería que el miércoles 16 mató a cuatro cascos azules de Nepal e hirió a 11 sobrepasara su blanco en el monte Hermón, y que suspendió el fuego de artillería y de morteros en los frentes de Siria y del Líbano hasta terminar esa investigación, que Gadi Eisenkot, primer ministro de Israel desde hace menos de una semana, le había ordenado al expresar su pesar; el mismo jueves, el Consejo de Seguridad prorrogó por unanimidad y por seis meses, hasta el 30 de junio de 2027, el mandato de la misión. El Ejército de Uruguay, que tiene efectivos en la misión, informó el miércoles 16 que están en buenas condiciones y resguardados en sus bases, a unos 30 kilómetros del lugar (Teledoce).",
           "lectura": "Con menos de una semana en el cargo, Eisenkot ya tuvo que lamentar cuatro cascos azules muertos por un proyectil propio y encargarle la investigación a su mismo ejército. El Consejo de Seguridad prorrogó la misión por unanimidad al día siguiente, con soldados uruguayos a unos 30 kilómetros del impacto, y es probable que para Uruguay el costo de estar ahí deje de ser una discusión abstracta justo cuando quedarse acaba de renovarse por seis meses.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -27,11 +27,10 @@
           "dato": "cuatro cascos azules",
           "objetivo": "Misión de la ONU",
           "fuente": {
-            "nombre": "Noticias ONU",
-            "url": "https://news.un.org/en/story/2026/12/1169019"
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far"
           },
-          "actualizado": "2026-12-17T22:26",
-          "ultimoMomento": true
+          "actualizado": "2026-12-19T07:15"
         },
         {
           "n": 18,
@@ -223,6 +222,33 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 27,
+          "titulo": "EE.UU. suma 47 empresas a su lista negra por desvío de chips de IA",
+          "lugar": "Washington, EE.UU. / Yakarta, Indonesia",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": -6.2,
+            "lon": 106.85,
+            "nombre": "Yakarta"
+          },
+          "fecha": "2026-12-18",
+          "hecho": "El viernes 18, la Oficina de Industria y Seguridad (BIS) del Departamento de Comercio de EE.UU. sumó 47 empresas a su Lista de Entidades, entre ellas Megaspeed International Indonesia y las firmas de nube Aolani Cloud, ZData Computility y ZData Cloud Technology, con operaciones en Malasia y Singapur, por un \"riesgo significativo\" de que participen en el desvío de equipos de cómputo avanzado hacia usos y usuarios finales vetados, según el aviso del Registro Federal; algunas de las 47 están en China. La medida, que impone licencias adicionales para venderles y limita casi todas las excepciones, salió un día después de que el senador Chris Van Hollen le reprochara a Howard Lutnick, secretario de Comercio, que en 2026 se hubieran sumado solo siete empresas a la lista, contra 494 en 2024. Megaspeed International, con sede en Singapur y centros de datos en el sudeste asiático, está en la lista desde fines de noviembre y es investigada en EE.UU. por el desvío de chips de Nvidia a China; la nota no trae respuesta de Megaspeed ni de Nvidia.",
+          "lectura": "Un día después de que un senador le contara las siete empresas sumadas en todo el año, Comercio agregó 47 de una vez, y entre los nombres que se conocen hay operadores de nube de Indonesia, Malasia y Singapur. Con la norma de rastreo todavía sin publicar, es probable que la lista negra funcione como el control disponible mientras tanto, y que alquilar cómputo en el sudeste asiático empiece a exigir los mismos papeles que exportar un chip.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Lista negra",
+          "dato": "47 empresas",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "CNBC",
+            "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+          },
+          "actualizado": "2026-12-19T07:15"
+        },
+        {
           "n": 17,
           "titulo": "Lutnick anuncia una norma para apagar los chips que lleguen a China",
           "lugar": "Washington, EE.UU. / China",
@@ -290,7 +316,8 @@
           "fuente": {
             "nombre": "Tom's Hardware",
             "url": "https://tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3"
-          }
+          },
+          "rotada": "2026-12-19T07:15"
         },
         {
           "n": 7,
@@ -356,6 +383,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 28,
+          "titulo": "La china Norinco pasa a controlar un proyecto de platino en Zimbabue",
+          "lugar": "Zimbabue",
+          "lugarMapa": "Harare",
+          "lat": -17.83,
+          "lon": 31.05,
+          "etiqueta": "der",
+          "fecha": "2026-12-18",
+          "hecho": "El viernes 18 se conoció, por un aviso oficial del gobierno de Zimbabue que informó Reuters, que China North Industries Corp (Norinco), grupo estatal chino de defensa, pasó a controlar Global Platinum Resources, un proyecto de platino en ese país: la minera estatal Zimbabwe Mining Development Corporation (ZMDC) vendió su 20% y esa parte quedó en manos de Norin Mining Rexco, la filial de Norinco que ya tenía 50%. El Ministerio de Finanzas de Zimbabue eximió a la ZMDC del impuesto a las ganancias de capital por esa venta, y las notas no informan el precio. La empresa conjunta existe desde 2004 y sigue en etapa de estudio de factibilidad, sin mina en construcción; Zimbabue tiene algunas de las mayores reservas de metales del grupo del platino del mundo.",
+          "lectura": "Un grupo estatal chino de defensa queda al mando de un proyecto de platino que en más de veinte años no pasó del estudio de factibilidad, y el Estado zimbabuense, que vende su parte, exime del impuesto a su propia minera. Sin mina y sin precio informado, es probable que la operación valga menos por el metal que por el orden que deja: un solo socio que decide, en un país con algunas de las mayores reservas del mundo.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "Platino Zim",
+          "dato": "20%",
+          "objetivo": "Proyecto de platino",
+          "fuente": {
+            "nombre": "Finimize",
+            "url": "https://finimize.com/content/chinas-norinco-takes-over-a-zimbabwe-platinum-project"
+          },
+          "actualizado": "2026-12-19T07:15"
+        },
+        {
           "n": 26,
           "titulo": "Congo ordena anular una licitación en la mina de cobre Kamoa-Kakula",
           "lugar": "Kolwezi, R. D. del Congo",
@@ -402,7 +451,8 @@
             "nombre": "CNN Brasil",
             "url": "https://www.cnnbrasil.com.br/blogs/daniel-rittner/economia/money/macroeconomia/brasil-avalia-retaliacao-aos-eua-com-big-techs-e-minerais-criticos/"
           },
-          "actualizado": "2026-12-17T07:16"
+          "actualizado": "2026-12-17T07:16",
+          "rotada": "2026-12-19T07:15"
         },
         {
           "n": 19,
@@ -525,26 +575,25 @@
       "senales": [
         {
           "n": 25,
-          "titulo": "Según Reuters, Irán alcanzó al menos ocho buques tanque en 24 horas",
+          "titulo": "Ormuz: el seguro de guerra sube a 7% del valor del buque",
           "lugar": "Estrecho de Ormuz / golfo de Omán",
           "lugarMapa": "Ormuz",
           "lat": 26.4,
           "lon": 56.4,
           "etiqueta": "der",
-          "fecha": "2026-12-17",
-          "hecho": "El jueves 17, fuentes de seguridad marítima dijeron a Reuters que Irán alcanzó al menos ocho buques tanque en Medio Oriente en las 24 horas previas, la mayor cantidad en un solo día desde que empezó la guerra, en febrero; seis de los ocho llevaban crudo, y los funcionarios iraníes no respondieron de inmediato a la consulta de la agencia. Según esas fuentes, con el bloqueo petrolero de EE.UU. a Irán en pie, Irán apunta cada vez más a los buques con los que los productores del Golfo sacan petróleo por el lado omaní del estrecho de Ormuz para trasbordarlo en el golfo de Omán: entre los incidentes hay al menos dos buques tanque dañados frente a Fuyaira, en Emiratos Árabes Unidos, y otro alcanzado por un proyectil desconocido en la madrugada del jueves cuando intentaba cruzar el estrecho, según la oficina británica de operaciones de comercio marítimo (UKMTO). La Armada de la Guardia Revolucionaria había anunciado el miércoles 16 una \"nueva fase\" de gestión y control del tránsito en Ormuz, y el jueves dijo que dos buques tanque se incendiaron al chocar con minas en el este del estrecho, algo que Reuters no pudo verificar; el Comando Central de EE.UU. había dicho el domingo 13 que las rutas principales están libres de minas.",
-          "lectura": "Los ataques que el miércoles no tenían firma ya tienen una cuenta: ocho buques tanque en un día, seis con crudo, y un blanco que se repite, el petróleo que los productores del Golfo sacan por el lado omaní del estrecho. Con la Guardia Revolucionaria anunciando una nueva fase de control, es probable que el desvío por Omán deje de funcionar como salida segura, y que el bloqueo a Irán lo empiecen a pagar también los productores del Golfo.",
+          "fecha": "2026-12-18",
+          "hecho": "El viernes 18, Bloomberg informó que la prima de riesgo de guerra para cruzar el estrecho de Ormuz subió a cerca de 7% del valor del buque, desde alrededor de 5% en las últimas semanas, según David Smith, de la corredora de seguros McGill and Partners: asegurar un buque tanque de USD 100 millones cuesta unos USD 7 millones, y Smith dijo que sigue habiendo capacidad para cubrir esos viajes. El mismo día, el resumen semanal de la oficina británica de operaciones de comercio marítimo (UKMTO) contó 174 tránsitos corroborados por el estrecho en los siete días al 16 de diciembre, cerca de 80% por debajo del nivel previo a la guerra, y la consultora Orbital Risk Intelligence, que atribuye los ataques a Irán, contó 15 buques alcanzados entre el 12 y el 18 y consideró muy probable otro ataque a un buque en trasbordo de crudo frente a Fuyaira o a los fondeaderos omaníes en los siete días siguientes (gCaptain). El jueves 17, fuentes de seguridad marítima habían dicho a Reuters que Irán alcanzó al menos ocho buques tanque en 24 horas, la mayor cantidad en un solo día desde que empezó la guerra, en febrero, y que apunta cada vez más a los buques con los que los productores del Golfo sacan petróleo por el lado omaní del estrecho.",
+          "lectura": "El mercado ya le puso precio a la nueva fase: cruzar Ormuz cuesta en seguro cerca de 7% del valor del buque, y los corredores dicen que la cobertura no falta. Con los tránsitos 80% por debajo de antes de la guerra y otro ataque que una consultora da por muy probable, es probable que el estrecho siga abierto para quien pueda pagarlo, y que la cuenta se traslade al precio de cada cargamento antes que a las aseguradoras.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "ocho buques tanque",
+          "dato": "7% del valor del buque",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "Reuters, vía Baird Maritime",
-            "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/iran-launches-biggest-24-hour-wave-of-tanker-strikes-since-war-began"
+            "nombre": "Bloomberg, vía Transport Topics",
+            "url": "https://www.ttnews.com/articles/hormuz-war-insurance-costs"
           },
-          "actualizado": "2026-12-17T19:33",
-          "ultimoMomento": true
+          "actualizado": "2026-12-19T07:15"
         },
         {
           "n": 21,
@@ -566,8 +615,7 @@
             "nombre": "Reuters, vía KFGO",
             "url": "https://kfgo.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/"
           },
-          "actualizado": "2026-12-17T19:33",
-          "ultimoMomento": true
+          "actualizado": "2026-12-17T19:33"
         },
         {
           "n": 20,
