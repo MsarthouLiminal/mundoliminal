@@ -19,7 +19,7 @@
           "lon": 35.5,
           "etiqueta": "izq",
           "fecha": "2026-12-20",
-          "hecho": "El domingo 20, decenas de miles de simpatizantes de Hezbolá se concentraron en el centro de Beirut, cerca de la sede del gobierno, en la mayor movilización desde que el 1 de diciembre el gabinete llevó a un tribunal superior el caso de media tonelada de explosivos incautados, y cuando se retiraban, disparos en el barrio de Kola mataron al menos a una persona, la primera muerte desde que empezaron las protestas; el ejército dijo que detuvo al tirador, sin identificarlo. Naim Qassem, secretario general de Hezbolá, dijo por pantalla que el movimiento no tiene \"límites ni techo\" y pidió expulsar a Michel Issa, embajador de Estados Unidos; Nawaf Salam, primer ministro, dijo que no busca la confrontación, que acepta dialogar dentro de las instituciones y que el gobierno no va a retroceder. Las cifras no coinciden: una fuente de seguridad citada por AFP habló de 75.000 asistentes en una nota (Al Jazeera) y de 150.000 en otra, y los heridos por los disparos son tres según fuentes de seguridad (Reuters) y 23 según la Cruz Roja libanesa (Al Jazeera); el lunes 14, los manifestantes habían bloqueado la entrada del Banco Central.",
+          "hecho": "El domingo 20, decenas de miles de simpatizantes de Hezbolá se concentraron en el centro de Beirut, cerca de la sede del gobierno, en la mayor movilización desde que el 1 de diciembre el gabinete llevó a un tribunal superior el caso de media tonelada de explosivos incautados, y cuando se retiraban, disparos en el barrio de Kola mataron al menos a una persona, la primera muerte desde que empezaron las protestas; el ejército dijo que detuvo al tirador, sin identificarlo, y Hezbolá acusó a \"bandas terroristas traicioneras\", pagadas desde el exterior, de abrir fuego (AFP). Naim Qassem, secretario general de Hezbolá, dijo por pantalla que el movimiento no tiene \"límites ni techo\" y pidió expulsar a Michel Issa, embajador de Estados Unidos; Nawaf Salam, primer ministro, dijo que no busca la confrontación, que acepta dialogar dentro de las instituciones y que el gobierno no va a retroceder, y Joseph Aoun, presidente del Líbano, respondió que nunca actuó por instrucciones de ningún país extranjero y que solo el Estado decide sobre la guerra y la paz (Al Jazeera). Las cifras no coinciden: una fuente de seguridad citada por AFP habló de unos 200.000 asistentes, y el resumen de Al Jazeera, de 75.000, y los heridos por los disparos son tres según fuentes de seguridad (Reuters) y 23 según la Cruz Roja libanesa (Al Jazeera); el lunes 14, los manifestantes habían bloqueado la entrada del Banco Central.",
           "lectura": "Hezbolá llevó la protesta de las barricadas a una plaza frente a la sede del gobierno, y su jefe sumó un pedido que mira hacia afuera: expulsar al embajador de Estados Unidos. Con el primer muerto de las protestas y un primer ministro que ofrece diálogo sin ceder en sus decisiones, es probable que la disputa por las armas del grupo dependa menos de una mesa que de lo que pase en la calle la próxima vez que alguien dispare.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -39,7 +39,7 @@
               "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank"
             }
           },
-          "actualizado": "2026-12-20T13:11",
+          "actualizado": "2026-12-20T19:11",
           "ultimoMomento": true
         },
         {
@@ -234,6 +234,33 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 17,
+          "titulo": "El Senado de EE.UU. vota rastrear los chips de IA; falta la Cámara",
+          "lugar": "Washington, EE.UU. / China",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-20",
+          "hecho": "En la madrugada del domingo 20, el Senado de EE.UU. aprobó sin objeciones un paquete de controles a la exportación de chips de IA (el proyecto S.6088) y lo mandó a la Cámara de Representantes, que sesiona el lunes 21 y lo tiene entre los proyectos a tratar; si la Cámara lo aprueba, pasa a la firma de Donald Trump, presidente de EE.UU., y las notas no dicen qué posición tiene la Casa Blanca. El paquete reúne tres proyectos: la Chip Security Act, que obliga a que los chips avanzados que se exportan lleven tecnología de verificación de ubicación; la AI Overwatch Act, que endurece las restricciones para vender chips avanzados de IA a China y a otros países, y la MATCH Act, que apunta a que los aliados tampoco les vendan equipos para fabricar chips; también sube las multas civiles por violar los controles, sin que la nota diga a cuánto (The Next Web). Los senadores lo votaron aparte porque la ley de defensa (NDAA), a la que iba atado, no salió; el jueves 17, Howard Lutnick, secretario de Comercio, había dicho ante la Comisión Bancaria del Senado que su departamento prepara una norma con la misma exigencia de ubicación, que saldría \"en las próximas dos semanas\" y todavía no está publicada.",
+          "lectura": "El rastreo de los chips ya tiene dos caminos: la norma que prometió Lutnick y un proyecto que el Senado aprobó sin que nadie objetara, tres días después de reprocharle lo poco que había controlado. Con la Cámara citada para el lunes y la posición de Trump sin conocerse, es probable que la norma y la ley corran en paralelo, y que para un fabricante vender afuera pase a incluir saber dónde termina cada chip.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Rastreo chips",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "AP, vía ABC News",
+            "url": "https://abcnews.com/Technology/wireStory/congress-rushes-tighten-ai-export-controls-aftermath-nvidia-139077299"
+          },
+          "actualizado": "2026-12-20T19:11",
+          "ultimoMomento": true
+        },
+        {
           "n": 29,
           "titulo": "Nueva York: Hochul veta dos leyes de IA sobre empleo y redacciones",
           "lugar": "Albany, Nueva York, EE.UU.",
@@ -281,33 +308,6 @@
             "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
           },
           "actualizado": "2026-12-19T07:15"
-        },
-        {
-          "n": 17,
-          "titulo": "Lutnick anuncia una norma para apagar los chips que lleguen a China",
-          "lugar": "Washington, EE.UU. / China",
-          "lugarMapa": "Washington",
-          "lat": 38.9,
-          "lon": -77.04,
-          "etiqueta": "arriba",
-          "arco": {
-            "lat": 39.9,
-            "lon": 116.41,
-            "nombre": "Beijing"
-          },
-          "fecha": "2026-12-17",
-          "hecho": "El jueves 17, Howard Lutnick, secretario de Comercio de EE.UU., dijo ante la Comisión Bancaria del Senado que su departamento prepara una norma, que saldría \"en las próximas dos semanas\", para obligar a los fabricantes a poner software de verificación de ubicación en sus chips y a apagarlos si llegan a China; la norma no está publicada, y Business Insider recoge otra cita de la misma audiencia: \"durante el próximo mes\". La Chip Security Act, el proyecto que pondría esa exigencia en una ley, fue sumada a la ley de defensa (NDAA), que está trabada, y Nvidia había anunciado hace poco que les exigirá a ciertos clientes de fuera de EE.UU. usar tecnología que verifique la identidad y la ubicación de sus chips. La audiencia fue dos días después de que Reuters informara, con dos fuentes que no identificó, que Nvidia suspendió los envíos a China de cuatro chips de IA que los controles de exportación le permiten vender; los ingresos de la empresa por clientes de China y Hong Kong fueron de USD 11.050 millones en el trimestre cerrado el 25 de octubre.",
-          "lectura": "Washington pasó de decidir qué chips se pueden vender a querer saber dónde está cada uno, y apagarlo si aparece en China: el control deja la aduana y se muda al propio chip. Con la norma todavía sin publicar y Nvidia frenando envíos que tenía permitidos, es probable que los compradores chinos lean las dos cosas juntas, y que el permiso de Washington pese menos que la duda sobre quién conserva el interruptor.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Rastreo chips",
-          "dato": "USD 11.050 millones",
-          "objetivo": "Chips de IA",
-          "fuente": {
-            "nombre": "Reuters, vía WTBX",
-            "url": "https://wtbx.com/2026/12/17/lutnick-says-chip-tracking-requirement-in-the-works/"
-          },
-          "actualizado": "2026-12-18T07:13"
         },
         {
           "n": 23,
