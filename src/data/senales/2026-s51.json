@@ -11,6 +11,38 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 4,
+          "titulo": "Líbano: un muerto a tiros tras la mayor marcha de Hezbolá en Beirut",
+          "lugar": "Beirut, Líbano",
+          "lugarMapa": "Beirut",
+          "lat": 33.89,
+          "lon": 35.5,
+          "etiqueta": "izq",
+          "fecha": "2026-12-20",
+          "hecho": "El domingo 20, decenas de miles de simpatizantes de Hezbolá se concentraron en el centro de Beirut, cerca de la sede del gobierno, en la mayor movilización desde que el 1 de diciembre el gabinete llevó a un tribunal superior el caso de media tonelada de explosivos incautados, y cuando se retiraban, disparos en el barrio de Kola mataron al menos a una persona, la primera muerte desde que empezaron las protestas; el ejército dijo que detuvo al tirador, sin identificarlo. Naim Qassem, secretario general de Hezbolá, dijo por pantalla que el movimiento no tiene \"límites ni techo\" y pidió expulsar a Michel Issa, embajador de Estados Unidos; Nawaf Salam, primer ministro, dijo que no busca la confrontación, que acepta dialogar dentro de las instituciones y que el gobierno no va a retroceder. Las cifras no coinciden: una fuente de seguridad citada por AFP habló de 75.000 asistentes en una nota (Al Jazeera) y de 150.000 en otra, y los heridos por los disparos son tres según fuentes de seguridad (Reuters) y 23 según la Cruz Roja libanesa (Al Jazeera); el lunes 14, los manifestantes habían bloqueado la entrada del Banco Central.",
+          "lectura": "Hezbolá llevó la protesta de las barricadas a una plaza frente a la sede del gobierno, y su jefe sumó un pedido que mira hacia afuera: expulsar al embajador de Estados Unidos. Con el primer muerto de las protestas y un primer ministro que ofrece diálogo sin ceder en sus decisiones, es probable que la disputa por las armas del grupo dependa menos de una mesa que de lo que pase en la calle la próxima vez que alguien dispare.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Beirut",
+          "objetivo": "Sede del gobierno",
+          "fuente": {
+            "nombre": "AFP, vía France 24",
+            "url": "https://www.france24.com/en/middle-east/20261220-hezbollah-steps-up-beirut-protests-with-rally-near-lebanese-pm-s-office"
+          },
+          "anterior": {
+            "titulo": "Líbano: Hezbolá bloquea el Banco Central tras frenar al gabinete",
+            "fecha": "2026-12-14",
+            "hecho": "El lunes 14, en hora pico, simpatizantes de Hezbolá cortaron con barricadas metálicas y contenedores la entrada del Banco Central del Líbano, en Beirut occidental, y calles cerca del Ministerio del Interior, en casi dos semanas de protestas contra la decisión del gobierno de llevar a un tribunal superior un caso de contrabando de armas; convocaron otra protesta para el martes 15 frente al Ministerio de Justicia. El jueves 10, el gabinete no había podido reunirse porque los manifestantes rodearon la sede del gobierno, y las autoridades detuvieron a decenas de personas en dos semanas por atacar a las fuerzas de seguridad.",
+            "lectura": "Hezbolá pasó de rodear la sede del gobierno a cerrar la puerta del Banco Central, y la protesta ya apunta a las instituciones que hacen funcionar el Estado. Con el gobierno respondiendo con detenciones y una nueva convocatoria frente al Ministerio de Justicia, es probable que la disputa por las armas del grupo se libre durante semanas en las calles de Beirut antes de llegar a una mesa.",
+            "fuente": {
+              "nombre": "Al Jazeera",
+              "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank"
+            }
+          },
+          "actualizado": "2026-12-20T13:11",
+          "ultimoMomento": true
+        },
+        {
           "n": 22,
           "titulo": "Golán: fuego israelí mata a cuatro cascos azules; hay tropas uruguayas",
           "lugar": "Altos del Golán, Siria",
@@ -155,26 +187,6 @@
             "url": "https://www.aljazeera.com/news/2026/12/14/serbia-bolsters-security-at-military-facilities-following-deadly-blast"
           },
           "rotada": "2026-12-17T07:16"
-        },
-        {
-          "n": 4,
-          "titulo": "Líbano: Hezbolá bloquea el Banco Central tras frenar al gabinete",
-          "lugar": "Beirut, Líbano",
-          "lugarMapa": "Beirut",
-          "lat": 33.89,
-          "lon": 35.5,
-          "etiqueta": "izq",
-          "fecha": "2026-12-14",
-          "hecho": "El lunes 14, en hora pico, simpatizantes de Hezbolá cortaron con barricadas metálicas y contenedores la entrada del Banco Central del Líbano, en Beirut occidental, y calles cerca del Ministerio del Interior, en casi dos semanas de protestas contra la decisión del gobierno de llevar a un tribunal superior un caso de contrabando de armas; convocaron otra protesta para el martes 15 frente al Ministerio de Justicia. El jueves 10, el gabinete no había podido reunirse porque los manifestantes rodearon la sede del gobierno, y las autoridades detuvieron a decenas de personas en dos semanas por atacar a las fuerzas de seguridad.",
-          "lectura": "Hezbolá pasó de rodear la sede del gobierno a cerrar la puerta del Banco Central, y la protesta ya apunta a las instituciones que hacen funcionar el Estado. Con el gobierno respondiendo con detenciones y una nueva convocatoria frente al Ministerio de Justicia, es probable que la disputa por las armas del grupo se libre durante semanas en las calles de Beirut antes de llegar a una mesa.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Beirut",
-          "objetivo": "Banco Central",
-          "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/14/pro-hezbollah-protesters-block-roads-near-lebanons-central-bank"
-          }
         },
         {
           "n": 5,
