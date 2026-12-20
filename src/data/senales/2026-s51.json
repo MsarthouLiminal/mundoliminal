@@ -18,8 +18,8 @@
           "lat": 33.3,
           "lon": 35.85,
           "etiqueta": "der",
-          "fecha": "2026-12-18",
-          "hecho": "El viernes 18, Shisir Khanal, canciller de Nepal, salió hacia Israel y Siria en un viaje que dura hasta el miércoles 23, para reunirse con funcionarios de los dos países, visitar la Fuerza de las Naciones Unidas de Observación de la Separación (UNDOF) y ver a los cascos azules heridos; la cancillería nepalí dijo que no debe haber impunidad por los ataques a cascos azules, y ese día hubo una protesta frente a la embajada de Israel en Katmandú (The Times of Israel). El jueves 17, el ejército de Israel había informado que, según su investigación preliminar, un error humano hizo que el proyectil de artillería que el miércoles 16 mató a cuatro cascos azules de Nepal e hirió a 11 sobrepasara su blanco en el monte Hermón, y que suspendió el fuego de artillería y de morteros en los frentes de Siria y del Líbano hasta terminar esa investigación, que Gadi Eisenkot, primer ministro de Israel desde hace menos de una semana, le había ordenado al expresar su pesar; el mismo jueves, el Consejo de Seguridad prorrogó por unanimidad y por seis meses, hasta el 30 de junio de 2027, el mandato de la misión. El Ejército de Uruguay, que tiene efectivos en la misión, informó el miércoles 16 que están en buenas condiciones y resguardados en sus bases, a unos 30 kilómetros del lugar (Teledoce).",
+          "fecha": "2026-12-19",
+          "hecho": "El sábado 19, en Damasco, Shisir Khanal, canciller de Nepal, y Asaad al Shaibani, canciller de Siria, pidieron una investigación independiente dirigida por la ONU sobre el proyectil israelí que el miércoles 16 mató a cuatro cascos azules de Nepal e hirió a 11 en el monte Hermón; Al Shaibani rechazó la explicación del error y acusó a las fuerzas israelíes de impedir que la Defensa Civil siria revisara el lugar, y Khanal sigue viaje a Israel. El viernes 18, el Consejo de Seguridad había condenado el ataque y pedido a la ONU una investigación rápida, con los países que aportan tropas informados de sus avances y resultados; el jueves 17, el ejército de Israel había atribuido el disparo a un error humano, según la investigación preliminar que le ordenó Gadi Eisenkot, primer ministro de Israel, y había suspendido el fuego de artillería y de morteros en los frentes de Siria y del Líbano, y el mismo día el Consejo prorrogó por unanimidad y por seis meses, hasta el 30 de junio de 2027, el mandato de la misión (UNDOF). El Ejército de Uruguay, que tiene efectivos en la misión, informó el miércoles 16 que están en buenas condiciones y resguardados en sus bases, a unos 30 kilómetros del lugar (Teledoce).",
           "lectura": "Con menos de una semana en el cargo, Eisenkot ya tuvo que lamentar cuatro cascos azules muertos por un proyectil propio y encargarle la investigación a su mismo ejército. El Consejo de Seguridad prorrogó la misión por unanimidad al día siguiente, con soldados uruguayos a unos 30 kilómetros del impacto, y es probable que para Uruguay el costo de estar ahí deje de ser una discusión abstracta justo cuando quedarse acaba de renovarse por seis meses.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -28,9 +28,9 @@
           "objetivo": "Misión de la ONU",
           "fuente": {
             "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far"
+            "url": "https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers"
           },
-          "actualizado": "2026-12-19T07:15"
+          "actualizado": "2026-12-20T07:17"
         },
         {
           "n": 18,
@@ -222,6 +222,28 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 29,
+          "titulo": "Nueva York: Hochul veta dos leyes de IA sobre empleo y redacciones",
+          "lugar": "Albany, Nueva York, EE.UU.",
+          "lugarMapa": "Albany",
+          "lat": 42.65,
+          "lon": -73.76,
+          "etiqueta": "der",
+          "fecha": "2026-12-20",
+          "hecho": "El domingo 20 se conoció, por Bloomberg Law, que Kathy Hochul, gobernadora de Nueva York, vetó dos proyectos sobre inteligencia artificial aprobados por la legislatura estatal: el A9581, que obligaba a las empresas que cotizan en bolsa y a los empleadores de más de 50 personas a informar cada año, antes del 1 de marzo, al Departamento de Trabajo del estado qué efecto tuvieron sus herramientas de IA sobre su personal, y el S8451, que regulaba el uso de IA generativa en los medios de noticias y les prohibía desplazar a periodistas con esa tecnología. Las notas no traen la fecha de los vetos ni sus fundamentos. Hochul tiene hasta el miércoles 23 para firmar, vetar o enmendar la ley que frena por un año los data centers nuevos de más de 20 MW, un umbral que la gobernadora busca subir a 50 MW (New York Focus).",
+          "lectura": "Hochul devolvió sin firma dos cosas que su legislatura había votado: que las empresas cuenten qué hace la IA con sus empleos y que los medios no cambien periodistas por software. Con dos vetos y la ley de los data centers venciendo el miércoles, es probable que en Nueva York las reglas de la IA se definan en el despacho de la gobernadora, y que la distancia entre 20 y 50 MW sea la próxima prueba.",
+          "tendencia": "afloja",
+          "intensidad": 1,
+          "corto": "Vetos de IA",
+          "dato": "20 MW",
+          "objetivo": "Leyes estatales de IA",
+          "fuente": {
+            "nombre": "Bloomberg Law",
+            "url": "https://news.bloomberglaw.com/daily-labor-report/hochul-vetoes-ai-job-impact-reporting-mandate-for-ny-employers"
+          },
+          "actualizado": "2026-12-20T07:17"
+        },
+        {
           "n": 27,
           "titulo": "EE.UU. suma 47 empresas a su lista negra por desvío de chips de IA",
           "lugar": "Washington, EE.UU. / Yakarta, Indonesia",
@@ -295,7 +317,8 @@
             "nombre": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards"
           },
-          "actualizado": "2026-12-17T07:16"
+          "actualizado": "2026-12-17T07:16",
+          "rotada": "2026-12-20T07:17"
         },
         {
           "n": 6,
@@ -383,6 +406,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 30,
+          "titulo": "Chile paraliza 10 días Los Bronces, la mina de cobre de Anglo American",
+          "lugar": "Los Bronces, Región Metropolitana, Chile",
+          "lugarMapa": "Los Bronces",
+          "lat": -33.15,
+          "lon": -70.28,
+          "etiqueta": "izq",
+          "fecha": "2026-12-19",
+          "hecho": "El sábado 19, la Superintendencia del Medio Ambiente (SMA) de Chile ordenó, con autorización del Segundo Tribunal Ambiental, paralizar por 10 días corridos la mina de cobre Los Bronces, de Anglo American, cerca de Santiago, después de una nueva descarga al estero San Francisco, afluente del río Mapocho; la SMA había pedido 30 días (Pauta), y las autoridades declararon además una alerta sanitaria preventiva en la Región Metropolitana. Anglo American dijo que cumple de inmediato, y Felipe Rau, gerente general de Los Bronces, reconoció que la paralización no contiene la descarga, que la empresa todavía no logró frenar (La Tercera). La SMA ya le había formulado tres cargos, uno gravísimo, con multas posibles de hasta USD 13,8 millones y la clausura o la revocación del permiso ambiental, y la fiscalía abrió una investigación penal; las descargas obligaron a suspender la captación de plantas de agua potable de la capital, y la mina produjo 164.600 toneladas de cobre en 2025.",
+          "lectura": "El regulador chileno frenó una mina que produjo más de 160.000 toneladas de cobre el año pasado por lo que le hizo al agua de Santiago, y el tribunal le dio 10 días de los 30 que pedía. Como la propia empresa admite que parar la mina no detiene la descarga, es probable que el plazo quede corto, y que en Chile el permiso para sacar cobre empiece a discutirse río abajo, donde se capta el agua de la capital.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Los Bronces",
+          "dato": "164.600 toneladas",
+          "objetivo": "Mina de cobre",
+          "fuente": {
+            "nombre": "Reuters, vía KELO",
+            "url": "https://kelo.com/2026/12/19/chile-orders-suspension-of-anglo-americans-los-bronces-copper-mine-over-environmental-damage/"
+          },
+          "actualizado": "2026-12-20T07:17"
+        },
+        {
           "n": 28,
           "titulo": "La china Norinco pasa a controlar un proyecto de platino en Zimbabue",
           "lugar": "Zimbabue",
@@ -424,7 +469,8 @@
             "nombre": "Ecofin Agency",
             "url": "https://www.ecofinagency.com/news/1812-61973-who-gets-the-billions-mining-companies-spend-in-dr-congo"
           },
-          "actualizado": "2026-12-18T07:13"
+          "actualizado": "2026-12-18T07:13",
+          "rotada": "2026-12-20T07:17"
         },
         {
           "n": 24,
@@ -574,6 +620,32 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 31,
+          "titulo": "Coalición saudita: un dron hutí atacó una planta de gas en Yeda",
+          "lugar": "Yeda, Arabia Saudita / Ras Isa, Yemen",
+          "lugarMapa": "Yeda",
+          "lat": 21.49,
+          "lon": 39.19,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 15.13,
+            "lon": 42.6,
+            "nombre": "Ras Isa"
+          },
+          "fecha": "2026-12-20",
+          "hecho": "El domingo 20, Turki al Malki, vocero de la coalición que encabeza Arabia Saudita en Yemen, dijo que un dron lanzado por los hutíes atacó la planta de gas licuado de petróleo de la empresa Khazeen en Yeda, ciudad saudita sobre el mar Rojo, y que esos ataques tendrán una \"respuesta firme\"; las notas no informan daños ni víctimas, ni traen una versión de los hutíes. Horas antes, el sábado 19, los hutíes habían llamado a evacuar todos los puertos sauditas de la costa del mar Rojo, después de que la coalición dijera que actuó contra tres buques a los que acusa de contrabandear suministros al puerto de Ras Isa, una entrada clave de combustible a la zona de Yemen que controla el grupo. El viernes 18, Arabia Saudita había informado que un ataque hutí contra una estación de distribución eléctrica en la provincia de Jazan provocó un incendio y un corte breve de luz.",
+          "lectura": "Los hutíes avisaron que iban por los puertos sauditas del mar Rojo y, horas después, la coalición ya denunciaba un dron sobre una planta de gas en Yeda. Sin daños informados y con la coalición prometiendo una respuesta firme, es probable que el intercambio siga la misma cuenta, un golpe en la costa saudita por cada golpe a Ras Isa, y que el combustible, el de los hutíes y el de los sauditas, sea el blanco que eligieron los dos.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Yeda",
+          "objetivo": "Planta de gas licuado",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/20/saudi-led-coalition-says-houthi-drone-hits-jeddah-gas-facility"
+          },
+          "actualizado": "2026-12-20T07:17"
+        },
+        {
           "n": 25,
           "titulo": "Ormuz: el seguro de guerra sube a 7% del valor del buque",
           "lugar": "Estrecho de Ormuz / golfo de Omán",
@@ -674,7 +746,8 @@
               "url": "https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china"
             }
           },
-          "actualizado": "2026-12-16T07:14"
+          "actualizado": "2026-12-16T07:14",
+          "rotada": "2026-12-20T07:17"
         },
         {
           "n": 11,
