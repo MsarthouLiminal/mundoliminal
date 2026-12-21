@@ -126,6 +126,29 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 16,
+          "titulo": "El Congreso de EE.UU. aprueba 331 a 0 la ley que limita chips a China",
+          "lugar": "Washington, EE.UU.",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "izq",
+          "fecha": "2026-12-21",
+          "hecho": "El lunes 21, la Cámara de Representantes de Estados Unidos aprobó por 331 votos a 0 y le envió a Donald Trump, presidente de Estados Unidos, el paquete de controles de exportación de chips (Export Controls Modernization Act), que el Senado había aprobado por unanimidad la madrugada del domingo 20. La ley le da al Congreso poder sobre la exportación de chips avanzados de IA (Reuters), exige rastrear su ubicación para frenar el desvío y les impide a las empresas chinas comprar a terceros los equipos de fabricación que no pueden comprar en forma directa. Trump no dijo si la firmará; China había anticipado \"medidas resueltas\" contra el proyecto (BBC).",
+          "lectura": "El Congreso votó 331 a 0 una ley que le da poder propio sobre la exportación de chips avanzados, y lo hizo sin saber si Trump la va a firmar. Con una votación sin un solo voto en contra, es probable que la firma pese menos que el número, y que quien quiera venderle chips avanzados a China tenga que contar desde ahora también con el Capitolio.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Ley de chips",
+          "dato": "331 votos a 0",
+          "objetivo": "Exportación de chips",
+          "fuente": {
+            "nombre": "NBC News",
+            "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+          },
+          "actualizado": "2026-12-21T19:10",
+          "ultimoMomento": true
+        },
+        {
           "n": 14,
           "titulo": "Singapur nombra un inspector para investigar a Megaspeed por chips",
           "lugar": "Singapur",
@@ -213,7 +236,8 @@
           "fuente": {
             "nombre": "Micron, vía TechPowerUp",
             "url": "https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory"
-          }
+          },
+          "rotada": "2026-12-21T19:10"
         }
       ],
       "tambienTitulo": "También en el radar",
