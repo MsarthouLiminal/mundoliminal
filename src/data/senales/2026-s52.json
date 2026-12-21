@@ -11,6 +11,28 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 13,
+          "titulo": "Un muerto en el puerto saudita de Jazan; Riad culpa a los hutíes",
+          "lugar": "Jazan, Arabia Saudita",
+          "lugarMapa": "Jazan",
+          "lat": 16.89,
+          "lon": 42.55,
+          "etiqueta": "izq",
+          "fecha": "2026-12-21",
+          "hecho": "El lunes 21, una fuente del Ministerio de Energía de Arabia Saudita, citada por la agencia oficial SPA, informó que un \"proyectil hostil\" alcanzó parte del muelle del Puerto de la Ciudad de Jazan para Industrias Básicas y Transformadoras, en el sur del país, con un muerto, un trabajador filipino, y dos heridos. Turki al Malki, vocero de la coalición que encabeza Arabia Saudita en Yemen, atribuyó el ataque a los hutíes y dijo que tendrá respuesta; las notas no traen una reivindicación hutí, y difieren sobre si el ataque fue el domingo 20 o la madrugada del lunes 21. El ministerio dijo que un incendio limitado fue controlado sin afectar las operaciones (The National).",
+          "lectura": "El ataque a Jazan dejó un muerto y dos heridos en un muelle industrial que, según el propio ministerio, siguió operando, y la coalición ya le puso autor y prometió respuesta sin que los hutíes hayan dicho nada. Es probable que esa respuesta llegue antes que cualquier reivindicación, y que el dato que Riad quiere instalar sea el de un puerto que recibe el golpe y sigue trabajando.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Jazan",
+          "dato": "un muerto",
+          "objetivo": "Puerto industrial",
+          "fuente": {
+            "nombre": "Arab News",
+            "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
+          },
+          "actualizado": "2026-12-21T13:52"
+        },
+        {
           "n": 1,
           "titulo": "La CPI publica órdenes de arresto contra dos militares venezolanos",
           "lugar": "La Haya, Países Bajos / Caracas, Venezuela",
@@ -34,7 +56,8 @@
           "fuente": {
             "nombre": "Al Jazeera",
             "url": "https://aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes"
-          }
+          },
+          "rotada": "2026-12-21T13:52"
         },
         {
           "n": 2,
@@ -103,6 +126,27 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 14,
+          "titulo": "Singapur nombra un inspector para investigar a Megaspeed por chips",
+          "lugar": "Singapur",
+          "lugarMapa": "Singapur",
+          "lat": 1.35,
+          "lon": 103.82,
+          "etiqueta": "der",
+          "fecha": "2026-12-20",
+          "hecho": "El domingo 20, Indranee Rajah, segunda ministra de Finanzas de Singapur, designó a Nicky Tan Ng Kuang como inspector de Megaspeed International y otras tres empresas, bajo la sección 231 de la ley de sociedades, según el comunicado que el ministerio publicó el lunes 21. El ministerio cita las denuncias de movimiento ilícito de semiconductores avanzados, surgidas en la prensa y en audiencias del Congreso de EE.UU., y el aumento sustancial de ingresos y activos que Megaspeed declaró en sus estados contables de 2025, presentados el 1 de diciembre. La policía y la aduana de Singapur investigan a la empresa desde febrero de 2025 por posibles declaraciones falsas en la compra de servidores.",
+          "lectura": "Singapur investigaba a Megaspeed desde febrero de 2025 por la vía penal, y ahora le suma un inspector que puede revisar los negocios, las cuentas y la gestión de cuatro empresas. Es probable que el gobierno busque mostrar que el control lo ejerce por su cuenta, con las denuncias del Congreso de EE.UU. ya sobre la mesa, y que para las firmas de cómputo de la isla el balance anual pase a ser un documento que también lee el regulador.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Megaspeed",
+          "objetivo": "Desvío de chips",
+          "fuente": {
+            "nombre": "Ministerio de Finanzas de Singapur",
+            "url": "https://www.mof.gov.sg/news-resources/newsroom/appointment-of-inspector-to-investigate-megaspeed-international-pte--ltd--and-3-other-companies/"
+          },
+          "actualizado": "2026-12-21T13:52"
+        },
+        {
           "n": 4,
           "titulo": "Google pone en marcha su data center de Canelones",
           "lugar": "Canelones, Uruguay",
@@ -147,7 +191,8 @@
           "fuente": {
             "nombre": "Jornal do Comércio",
             "url": "https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html"
-          }
+          },
+          "rotada": "2026-12-21T13:52"
         },
         {
           "n": 6,
@@ -190,6 +235,28 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 15,
+          "titulo": "Anglo American confirma el freno de Los Bronces y no mide el costo",
+          "lugar": "Los Bronces, Región Metropolitana, Chile",
+          "lugarMapa": "Los Bronces",
+          "lat": -33.15,
+          "lon": -70.28,
+          "etiqueta": "izq",
+          "fecha": "2026-12-21",
+          "hecho": "El lunes 21, Anglo American confirmó en un aviso al mercado que el sábado 19 suspendió por 10 días las operaciones de la mina de cobre Los Bronces, en Chile, por orden de la Superintendencia del Medio Ambiente, tras una nueva descarga de la planta de cátodos a un río cercano, y que evaluará \"a su debido tiempo\" el efecto en producción y costos. El mismo día, Jorge Quiroz, ministro de Hacienda de Chile, estimó que la paralización restará entre 0,2 y 0,3 puntos a la actividad y advirtió que puede durar más, porque los mayores deshielos ocurren en enero (BioBioChile).",
+          "lectura": "Anglo American le avisó al mercado que la mina está parada y que todavía no sabe cuánto le cuesta, y la primera cifra la puso el ministro de Hacienda: entre 0,2 y 0,3 puntos de actividad. Es probable que los 10 días queden cortos si el deshielo de enero hace lo que Quiroz anticipa, y que la cuenta de Los Bronces se lea en los números de la economía chilena antes que en el balance de la minera.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Los Bronces",
+          "dato": "10 días",
+          "objetivo": "Mina de cobre",
+          "fuente": {
+            "nombre": "Anglo American (aviso SENS)",
+            "url": "https://www.listcorp.com/jse/agl/anglo-american-plc/news/anglo-american-update-re-los-bronces-3454818.html"
+          },
+          "actualizado": "2026-12-21T13:52"
+        },
+        {
           "n": 7,
           "titulo": "Zimbabue mantiene el veto a exportar concentrado de litio desde enero",
           "lugar": "Harare, Zimbabue",
@@ -208,7 +275,8 @@
           "fuente": {
             "nombre": "The Northern Miner",
             "url": "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559/"
-          }
+          },
+          "rotada": "2026-12-21T13:52"
         },
         {
           "n": 8,
@@ -251,6 +319,33 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 12,
+          "titulo": "Tres buques alcanzados desde el domingo entre Ormuz y Omán",
+          "lugar": "Estrecho de Ormuz / Sohar, Omán",
+          "lugarMapa": "Estrecho de Ormuz",
+          "lat": 26.4,
+          "lon": 56.4,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 24.35,
+            "lon": 56.71,
+            "nombre": "Sohar"
+          },
+          "fecha": "2026-12-21",
+          "hecho": "El lunes 21, la oficina británica de operaciones de comercio marítimo (UKMTO) informó que un buque tanque fue alcanzado por un proyectil desconocido a unas 8 millas náuticas al norte de Sohar, Omán, a las 9:55 UTC, con la tripulación a salvo y los daños todavía sin evaluar. Es el tercer buque alcanzado desde la noche del domingo 20, cuando un granelero y otro buque tanque recibieron proyectiles dentro del estrecho de Ormuz, en dos incidentes separados, con incendios a bordo y sin víctimas informadas (Reuters). Los avisos no nombran a los buques ni atribuyen los ataques.",
+          "lectura": "Los tres avisos de UKMTO llegaron sin nombre de buque y sin autor, y el último cayó frente a Sohar, sobre la costa omaní y fuera del estrecho. Es probable que el riesgo se extienda del paso de Ormuz a los puertos de Omán, y que cada aviso sin atribución le deje al asegurador la tarea de ponerle precio a un ataque que nadie firma.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Ormuz",
+          "dato": "tercer buque",
+          "objetivo": "Estrecho",
+          "fuente": {
+            "nombre": "Gulf News",
+            "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+          },
+          "actualizado": "2026-12-21T13:52"
+        },
+        {
           "n": 9,
           "titulo": "UE-Mercosur: la carne llenó la mitad de la cuota, sin daño según la UE",
           "lugar": "Bruselas, Bélgica / Mercosur",
@@ -274,7 +369,8 @@
           "fuente": {
             "nombre": "Consejo de la UE (informe de la Comisión Europea)",
             "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/es/pdf"
-          }
+          },
+          "rotada": "2026-12-21T13:52"
         },
         {
           "n": 10,
