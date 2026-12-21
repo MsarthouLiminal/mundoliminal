@@ -1,0 +1,419 @@
+{
+  "id": "2026-s52",
+  "semana": 52,
+  "fechaEdicion": "2026-12-21",
+  "corteDatos": "2026-12-19",
+  "ejes": [
+    {
+      "id": "con",
+      "slug": "conflictos",
+      "nombre": "Conflictos",
+      "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
+      "senales": [
+        {
+          "n": 1,
+          "titulo": "La CPI publica órdenes de arresto contra dos militares venezolanos",
+          "lugar": "La Haya, Países Bajos / Caracas, Venezuela",
+          "lugarMapa": "Caracas",
+          "lat": 10.49,
+          "lon": -66.88,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 52.08,
+            "lon": 4.3,
+            "nombre": "La Haya"
+          },
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, la Corte Penal Internacional hizo públicas dos órdenes de arresto por crímenes de lesa humanidad, dictadas en octubre de 2025, contra Alexander Granko Arteaga, jefe de una unidad de operaciones de la contrainteligencia militar de Venezuela, e Iván Hernández Dala, exjefe de ese servicio y hoy al frente de la telefónica estatal; citan más de 40 casos de tortura y, en al menos 13, violación. Mame Mandiaye Niang, fiscal interino de la Corte, le pidió a Caracas que los entregue; Venezuela anunció en julio su retiro de la Corte, que tarda un año en tener efecto, y la Corte depende de los Estados parte para ejecutar las órdenes. Las autoridades venezolanas no respondieron.",
+          "lectura": "La Corte Penal Internacional publicó sus primeras órdenes sobre Venezuela con el retiro del país ya anunciado y con uno de los acusados al frente de la telefónica estatal. Es probable que Caracas no los entregue, pero desde ahora cualquiera de los Estados parte de la Corte puede detenerlos si pisan su territorio, y eso les achica el mapa a dos funcionarios en actividad.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "CPI Venezuela",
+          "dato": "más de 40 casos",
+          "objetivo": "Contrainteligencia",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://aljazeera.com/news/2026/12/17/icc-issues-arrest-warrants-for-two-venezuelan-officials-over-alleged-crimes"
+          }
+        },
+        {
+          "n": 2,
+          "titulo": "Trump amenaza con sacar tropas de Corea del Sur sin acuerdo comercial",
+          "lugar": "Palm Beach, EE.UU. / Seúl, Corea del Sur",
+          "lugarMapa": "Seúl",
+          "lat": 37.57,
+          "lon": 126.98,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 26.71,
+            "lon": -80.04,
+            "nombre": "Palm Beach"
+          },
+          "fecha": "2026-12-18",
+          "hecho": "El viernes 18, en Mar-a-Lago y al recibir a Lee Jae Myung, presidente de Corea del Sur, Donald Trump, presidente de Estados Unidos, dijo que retirará las tropas estadounidenses si no hay acuerdo sobre comercio y costos militares: \"Ojalá podamos arreglar algo. Y si no podemos, nos vamos a tener que ir\". Habló de un déficit comercial de USD 90.000 millones; en Corea del Sur hay unos 28.500 soldados estadounidenses (Trump dijo 45.000). Lee respondió que su país va hacia un gasto de defensa de 3,5% del PIB; no hubo orden ni plazo, y el acuerdo vigente de costos militares rige hasta 2030.",
+          "lectura": "Trump puso en la misma mesa a unos 28.500 soldados y un déficit comercial de USD 90.000 millones, y Lee Jae Myung, presidente de Corea del Sur, contestó con la promesa de llevar el gasto de defensa a 3,5% del PIB. Es probable que la amenaza quede sin orden firmada, y que alcance igual para que Seúl lleve a la mesa comercial lo que antes discutía en el acuerdo de costos militares.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "Corea Sur",
+          "dato": "28.500 soldados",
+          "objetivo": "Tropas de EE.UU.",
+          "fuente": {
+            "nombre": "The Korea Times",
+            "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached"
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Irak toma Jurf al Sájar y pone a Kataib Hezbolá bajo su mando",
+          "lugar": "Jurf al Sájar, Babil, Irak",
+          "lugarMapa": "Jurf al Sájar",
+          "lat": 32.87,
+          "lon": 44.16,
+          "etiqueta": "izq",
+          "fecha": "2026-12-18",
+          "hecho": "El viernes 18, Ali al Zaidi, primer ministro de Irak, visitó Jurf al Sájar, unos 60 kilómetros al sur de Bagdad, en la primera visita de un jefe de gobierno iraquí desde 2014, y dijo que \"ya no hay lugar para facciones independientes\": las brigadas 45, 46 y 47 de Kataib Hezbolá quedan bajo su mando dentro de las Fuerzas de Movilización Popular. Según Miqdad Miri, vocero del Ministerio del Interior, la Policía Federal, el Ministerio de Defensa y esas fuerzas tienen el control de la ciudad; más de 300 combatientes se presentaron en un centro de registro en Muthanna, y parte de los miembros del grupo se queda en la localidad.",
+          "lectura": "Ali al Zaidi, primer ministro de Irak, entró a Jurf al Sájar sin combates informados, y el precio fue que las brigadas 45, 46 y 47 sigan existiendo, ahora bajo su mando, y que parte de sus miembros se quede en la ciudad. Es probable que el gobierno lo presente como desarme y que Kataib Hezbolá lo viva como una mudanza con escolta policial.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Jurf Sájar",
+          "dato": "más de 300 combatientes",
+          "objetivo": "Bastión de milicia",
+          "fuente": {
+            "nombre": "The National",
+            "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/"
+          }
+        }
+      ],
+      "tambienTitulo": "Focos en observación",
+      "tambien": [
+        {
+          "etiqueta": "Ucrania, 17 dic",
+          "texto": "Dmitri Peskov, vocero del Kremlin, dijo que las treguas de 48 horas del 24 de diciembre al 8 de enero incluyen el mar Negro, siempre que Ucrania no ataque allí."
+        },
+        {
+          "etiqueta": "Sudán, 15 dic",
+          "texto": "El Comité Internacional de Rescate puso a Sudán primero en su lista de emergencias para 2027, por cuarto año; Haití quedó séptimo."
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "slug": "ia",
+      "nombre": "Infraestructura IA",
+      "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
+      "senales": [
+        {
+          "n": 4,
+          "titulo": "Google pone en marcha su data center de Canelones",
+          "lugar": "Canelones, Uruguay",
+          "lugarMapa": "Canelones",
+          "lat": -34.79,
+          "lon": -55.96,
+          "etiqueta": "der",
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, Google anunció que su centro de datos del Parque de las Ciencias, en Canelones, empezó a operar; es el segundo de la empresa en América Latina, después del de Quilicura, en Chile, y su construcción empezó en 2024. Según Eduardo López, presidente de Google Cloud para América Latina, se enfría con un sistema por aire combinado con un circuito cerrado de agua, diseñado tras un análisis de la cuenca local, y toma energía de la red nacional, con una conexión que Google financió y construyó junto con UTE. La empresa anunció USD 400.000 para un fondo comunitario y no informó el costo final de la obra.",
+          "lectura": "El data center de Canelones llega con la respuesta al agua puesta en el diseño (aire y circuito cerrado) y con la conexión eléctrica financiada junto con UTE. Es probable que el gobierno lo muestre como vidriera para atraer más centros de datos, y que la próxima discusión en Uruguay pase por cuánta potencia de la red se reserva para ellos y quién paga cada conexión.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Google UY",
+          "dato": "USD 400.000",
+          "objetivo": "Data center",
+          "fuente": {
+            "nombre": "Google",
+            "url": "https://blog.google/intl/es-419/actualizaciones-de-producto/en-la-nube/centro-de-datos-en-canelones-uruguay-operacional/"
+          }
+        },
+        {
+          "n": 5,
+          "titulo": "Brasil acelera su ley de IA y Chile propone una más flexible",
+          "lugar": "Brasilia, Brasil / Santiago, Chile",
+          "lugarMapa": "Brasilia",
+          "lat": -15.79,
+          "lon": -47.88,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -33.45,
+            "lon": -70.67,
+            "nombre": "Santiago"
+          },
+          "fecha": "2026-12-16",
+          "hecho": "El miércoles 16, la Cámara de Diputados de Brasil aprobó por 298 votos contra 154 la urgencia del proyecto de ley 2338/2023, el marco legal de la inteligencia artificial, lo que le permite ir directo al plenario sin pasar por la comisión especial; el fondo no se votó. El lunes 14, el gobierno de José Antonio Kast, presidente de Chile, había presentado en el Senado una indicación al proyecto de ley de IA para cambiar su enfoque preventivo, inspirado en la UE, por un marco flexible al estilo de EE.UU.; Ximena Lincolao, ministra de Ciencia, dijo que el mal uso se castigaría después, con pruebas concretas de daño o riesgo.",
+          "lectura": "En la misma semana, Brasil apuró su marco legal de IA sin texto final a la vista y Chile propuso cambiar las reglas previas por sanciones después del daño comprobado. Es probable que las empresas que trabajan en los dos mercados terminen con dos manuales distintos para el mismo sistema, y que el texto que Brasil vote a las apuradas pese más en la región que la propuesta chilena.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "Ley IA Sur",
+          "dato": "298 votos",
+          "objetivo": "Regulación de IA",
+          "fuente": {
+            "nombre": "Jornal do Comércio",
+            "url": "https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html"
+          }
+        },
+        {
+          "n": 6,
+          "titulo": "Micron invierte USD 25.000 millones en memoria para IA en Nueva York",
+          "lugar": "Marcy, Nueva York, EE.UU.",
+          "lugarMapa": "Marcy",
+          "lat": 43.17,
+          "lon": -75.29,
+          "etiqueta": "izq",
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, Micron anunció una inversión de USD 25.000 millones en Marcy, Nueva York, para su primera planta de empaquetado avanzado de memoria de gran ancho de banda (HBM, la que usan los chips de IA) en Estados Unidos, con unos 18.000 empleos a pleno, 3.000 de ellos directos. Tendrá USD 1.200 millones en créditos fiscales del estado de Nueva York y Micron espera acceder al crédito federal de 35% a la inversión en manufactura avanzada; la línea piloto funcionaría desde 2028 en la planta de Wolfspeed, que recibe acuerdos por USD 600 millones, incluida una compra de acciones de USD 200 millones, y trabajará con Micron en carburo de silicio y nitruro de galio.",
+          "lectura": "Micron trae a Estados Unidos su primera planta de empaquetado de memoria para IA, y la apoya en USD 1.200 millones de créditos fiscales de Nueva York y en un crédito federal de 35% que todavía espera obtener. Con la línea piloto prevista para 2028, es probable que el anuncio pese antes en la carrera por los subsidios que en la oferta de memoria disponible.",
+          "tendencia": "escala",
+          "intensidad": 1,
+          "corto": "Micron HBM",
+          "dato": "USD 25.000 millones",
+          "objetivo": "Planta de memoria",
+          "fuente": {
+            "nombre": "Micron, vía TechPowerUp",
+            "url": "https://www.techpowerup.com/355908/micron-to-invest-usd-25-billion-in-marcy-new-york-for-its-first-u-s-advanced-packaging-site-for-high-bandwidth-memory"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "16 dic",
+          "texto": "Luisiana aprobó por 4 a 1 siete plantas a gas por unos 5,3 GW y USD 16.000 millones de Entergy para el campus de data centers de Meta en Richland."
+        },
+        {
+          "etiqueta": "17 dic",
+          "texto": "Howard Lutnick, secretario de Comercio de EE.UU., anunció para las próximas dos semanas una norma que obligaría a rastrear la ubicación de los chips; sigue sin publicarse."
+        }
+      ]
+    },
+    {
+      "id": "min",
+      "slug": "minerales",
+      "nombre": "Minerales críticos",
+      "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
+      "senales": [
+        {
+          "n": 7,
+          "titulo": "Zimbabue mantiene el veto a exportar concentrado de litio desde enero",
+          "lugar": "Harare, Zimbabue",
+          "lugarMapa": "Harare",
+          "lat": -17.83,
+          "lon": 31.05,
+          "etiqueta": "der",
+          "fecha": "2026-12-15",
+          "hecho": "El martes 15, en Harare, Polite Kambamura, ministro de Minas de Zimbabue, dijo que \"la prohibición sigue vigente\": la exportación de concentrado de litio queda vetada desde el 1 de enero, y un comité de gabinete evaluará cuánto avanzaron las mineras en convertirlo en sulfato de litio dentro del país, después de que pidieran unos nueve meses más. Mthuli Ncube, ministro de Finanzas, planea gravar desde enero las exportaciones según el valor del sulfato que se podría haber producido; Sinomine (Bikita) y Yahua (Kamativi), ambas chinas, todavía construyen sus plantas, y entre abril y setiembre el país exportó 33.807 toneladas de sulfato, según Reuters.",
+          "lectura": "Zimbabue usa el calendario como palanca: desde el 1 de enero el litio sale procesado como sulfato o no sale, y dos de las mineras chinas que lo explotan todavía no terminaron sus plantas. Es probable que el comité de gabinete conceda algún margen, y que el precio de ese margen sea el impuesto que el ministro de Finanzas ya tiene preparado.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Litio Zim",
+          "dato": "33.807 toneladas",
+          "objetivo": "Concentrado de litio",
+          "fuente": {
+            "nombre": "The Northern Miner",
+            "url": "https://www.northernminer.com/news/zimbabwe-weighs-delay-to-lithium-export-ban/1003903559/"
+          }
+        },
+        {
+          "n": 8,
+          "titulo": "Codelco descarta cerrar Chuquicamata y estudia estirar el rajo a 2038",
+          "lugar": "Chuquicamata, Calama, Chile",
+          "lugarMapa": "Chuquicamata",
+          "lat": -22.29,
+          "lon": -68.9,
+          "etiqueta": "izq",
+          "fecha": "2026-12-16",
+          "hecho": "El miércoles 16, Lindor Quiroga, vicepresidente de Operaciones Norte de Codelco, dijo ante la Comisión de Minería y Energía de la Cámara de Diputados de Chile que la empresa \"no contempla el cierre de la División Chuquicamata\" y que evalúa dos fases nuevas del rajo, que llevarían la operación a cielo abierto de 2029 a 2038. La mina subterránea procesa 70.000 toneladas diarias, la mitad de las 140.000 proyectadas, según el comunicado de Codelco.",
+          "lectura": "La mina subterránea que iba a reemplazar al rajo de Chuquicamata procesa la mitad de lo previsto, y la salida que estudia Codelco es volver a cavar a cielo abierto hasta 2038. Es probable que Chile sostenga así su producción de cobre por unos años más, con una apuesta que alarga la vida de la mina sin explicar todavía por qué la de abajo no llegó.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "Chuquicamata",
+          "dato": "70.000 toneladas diarias",
+          "objetivo": "Mina de cobre",
+          "fuente": {
+            "nombre": "Codelco",
+            "url": "https://www.codelco.com/prensa/2026/codelco-descarta-cierre-de-division-chuquicamata-y-reafirma-compromiso"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "18 dic",
+          "texto": "Sprott Physical Uranium Trust y Yellow Cake negocian unirse en un vehículo de unos USD 10.000 millones en uranio físico; la oferta firme vence el 15 de enero."
+        },
+        {
+          "etiqueta": "18 dic",
+          "texto": "Implats compra el 50% de Sibanye-Stillwater en la mina de platino Mimosa, en Zimbabue, por USD 220 millones y queda con el 100%."
+        }
+      ]
+    },
+    {
+      "id": "cho",
+      "slug": "chokepoints",
+      "nombre": "Chokepoints",
+      "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
+      "senales": [
+        {
+          "n": 9,
+          "titulo": "UE-Mercosur: la carne llenó la mitad de la cuota, sin daño según la UE",
+          "lugar": "Bruselas, Bélgica / Mercosur",
+          "lugarMapa": "Bruselas",
+          "lat": 50.85,
+          "lon": 4.35,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": -34.9,
+            "lon": -56.16,
+            "nombre": "Montevideo"
+          },
+          "fecha": "2026-12-14",
+          "hecho": "El lunes 14, la Comisión Europea le envió al Consejo de la UE su primer informe sobre las salvaguardias agrícolas del acuerdo con el Mercosur, que rige en forma provisional desde el 1 de mayo: entre el 1 de mayo y el 26 de octubre entraron unas 3.038 toneladas de carne vacuna fresca contra una cuota de 6.050, y 2.323 de congelada contra 4.950. La Comisión concluyó que no hay señales de que esas importaciones causen o amenacen un daño grave a los productores europeos; solo el arroz y los derivados del almidón llenaron sus cuotas.",
+          "lectura": "El primer informe de la Comisión les contesta a los agricultores europeos con sus propios números: la carne del Mercosur cubrió cerca de la mitad del cupo fresco y la Comisión no encontró daño. Con la salvaguardia sin motivo para activarse, es probable que el límite para los exportadores del Mercosur en 2027 esté más en su capacidad de colocar carne en Europa que en la política de Bruselas.",
+          "tendencia": "afloja",
+          "intensidad": 1,
+          "corto": "Carne UE",
+          "dato": "3.038 toneladas",
+          "objetivo": "Cuota de carne",
+          "fuente": {
+            "nombre": "Consejo de la UE (informe de la Comisión Europea)",
+            "url": "https://data.consilium.europa.eu/doc/document/ST-17282-2026-INIT/es/pdf"
+          }
+        },
+        {
+          "n": 10,
+          "titulo": "La UE firma con India un acuerdo que libera 96% de sus exportaciones",
+          "lugar": "Bruselas, Bélgica / Nueva Delhi, India",
+          "lugarMapa": "Bruselas",
+          "lat": 50.85,
+          "lon": 4.35,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 28.61,
+            "lon": 77.21,
+            "nombre": "Nueva Delhi"
+          },
+          "fecha": "2026-12-16",
+          "hecho": "El miércoles 16, en Bruselas, la Unión Europea e India firmaron su acuerdo de libre comercio, en una reunión de Ursula von der Leyen, presidenta de la Comisión Europea, António Costa, presidente del Consejo Europeo, y Narendra Modi, primer ministro de India: libera más de 96% de las exportaciones de la UE a India y más de 99% de las de India a la UE, en una zona de unos 2.000 millones de personas. El próximo paso es el consentimiento del Parlamento Europeo. El acuerdo de la UE con el Mercosur, firmado en Asunción el 17 de enero, rige en forma provisional desde el 1 de mayo.",
+          "lectura": "En el mismo año, la UE puso en aplicación provisional el acuerdo con el Mercosur y firmó el de India, que arma una zona de unos 2.000 millones de personas y libera más de 96% de sus exportaciones hacia ese país. Es probable que, desde ahora, el Mercosur negocie en Bruselas sabiendo que ya no es el único socio grande con un acuerdo nuevo en la agenda europea.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "UE-India",
+          "dato": "96%",
+          "objetivo": "Acuerdo comercial",
+          "fuente": {
+            "nombre": "Comisión Europea, vía Lovguiden",
+            "url": "https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-12-16-eu-and-india-sign-free-trade-agreement-covering-two-billion-people"
+          }
+        },
+        {
+          "n": 11,
+          "titulo": "El Congreso de EE.UU. aprueba vetar los autos chinos por 15 años",
+          "lugar": "Washington, EE.UU.",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2026-12-17",
+          "hecho": "El jueves 17, la Cámara de Representantes aprobó y le envió a Donald Trump, presidente de Estados Unidos, una ley que prohíbe importar, fabricar y vender vehículos y cierto software y hardware automotor vinculados a China, Rusia, Irán y Corea del Norte durante al menos 15 años; el Senado la había aprobado la noche del miércoles. Amplía una norma de enero de 2025 que cubría a China y Rusia. Bernie Moreno, senador republicano, dijo que Trump planea firmarla y que esperan hacer una ceremonia el lunes 21; en setiembre, Trump había dicho que estaba abierto a que las automotrices chinas fabricaran en EE.UU.",
+          "lectura": "En setiembre, Trump se mostró abierto a que las automotrices chinas fabriquen en Estados Unidos, y en diciembre el Congreso le manda una ley que lo prohíbe por al menos 15 años, con un senador que anuncia la firma. Es probable que el veto quede afuera de cualquier canje con Beijing antes de que venza la tregua del 10 de enero, porque desarmarlo ya exigiría otra ley.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Autos China",
+          "dato": "15 años",
+          "objetivo": "Mercado automotor",
+          "fuente": {
+            "nombre": "AP, vía Anchorage Daily News",
+            "url": "https://www.adn.com/business-economy/2026/12/17/in-a-boon-for-us-automakers-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years/"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "17 dic",
+          "texto": "Chris Wright, secretario de Energía de EE.UU., dijo que las conversaciones para mandar crudo a refinar a China están en una etapa temprana; fletar un buque de unos 2 millones de barriles cuesta cerca de USD 30 millones."
+        },
+        {
+          "etiqueta": "15 dic",
+          "texto": "La coalición que encabeza Arabia Saudita dijo que interceptó seis drones hutíes, tres de ellos hacia Riad."
+        }
+      ]
+    }
+  ],
+  "focos": [
+    {
+      "nombre": "Golfo y mar Rojo",
+      "lugarMapa": "Riad",
+      "lat": 24.71,
+      "lon": 46.68,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Sudán",
+      "lugarMapa": "Jartum, Sudán",
+      "lat": 15.5,
+      "lon": 32.56,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Haití",
+      "lugarMapa": "Puerto Príncipe",
+      "lat": 18.54,
+      "lon": -72.34,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Líbano",
+      "lugarMapa": "Beirut",
+      "lat": 33.89,
+      "lon": 35.5,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Ucrania y mar Negro",
+      "lugarMapa": "Odesa",
+      "lat": 46.48,
+      "lon": 30.73,
+      "etiqueta": "arriba",
+      "eje": "con"
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-21",
+      "texto": "21 dic",
+      "eje": "Chokepoints",
+      "detalle": "Posible firma de la ley que veta los autos chinos en EE.UU. por al menos 15 años, según el senador Bernie Moreno."
+    },
+    {
+      "fecha": "2026-12-24",
+      "texto": "24 dic",
+      "eje": "Conflictos",
+      "detalle": "Empieza la primera tregua de 48 horas en Ucrania, hasta el 26; según el Kremlin, incluye el mar Negro si Ucrania no ataca allí."
+    },
+    {
+      "fecha": "2026-12-31",
+      "texto": "31 dic",
+      "eje": "Infraestructura IA",
+      "detalle": "Vence el plazo de dos semanas que dio Howard Lutnick para la norma que obliga a rastrear la ubicación de los chips."
+    },
+    {
+      "fecha": "2027-01-01",
+      "texto": "1 ene",
+      "eje": "Minerales críticos",
+      "detalle": "Entra en vigor el veto de Zimbabue a exportar concentrado de litio, salvo que el comité de gabinete lo corra."
+    },
+    {
+      "fecha": "2027-01-10",
+      "texto": "10 ene",
+      "eje": "Chokepoints",
+      "detalle": "Vence la tregua comercial entre EE.UU. y China, con el veto a los autos chinos ya en la mesa."
+    }
+  ]
+}
