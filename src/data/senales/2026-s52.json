@@ -11,6 +11,29 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 17,
+          "titulo": "Un dron mata a tres iraníes en Irak; Irán acusa a EE.UU., que calla",
+          "lugar": "Dhi Qar, Irak",
+          "lugarMapa": "Dhi Qar",
+          "lat": 31.05,
+          "lon": 46.26,
+          "etiqueta": "der",
+          "fecha": "2026-12-21",
+          "hecho": "El lunes 21, un dron atacó un auto en la ruta que une Basora con Bagdad, en la provincia de Dhi Qar, en el sur de Irak, y mató a tres iraníes y un iraquí; según funcionarios iraquíes citados por AP, eran tres asesores vinculados a la Guardia Revolucionaria de Irán y un comandante de la milicia Kataib Hezbolá. Estados Unidos no se adjudicó el ataque y su Comando Central no hizo comentarios; el martes 22, la Cancillería de Irán lo llamó \"ataque terrorista de criminales estadounidenses\", y la oficina de Ali al Zaidi, primer ministro de Irak, lo condenó como un \"ataque criminal que violó la soberanía iraquí\", sin nombrar a un autor. Es el primer ataque contra milicias proiraníes o personal iraní en Irak en meses, después de que Estados Unidos completó el retiro de sus tropas del país.",
+          "lectura": "Con las tropas de Estados Unidos ya fuera de Irak, un dron mató en una ruta del sur a tres iraníes y, según funcionarios iraquíes, a un comandante de Kataib Hezbolá, y Washington no dijo una palabra. Es probable que el costo lo pague Bagdad por los dos lados: condenó el ataque sin nombrar al autor, y eso le alcanza poco a Teherán, que ya le puso nombre, y menos a una milicia que acaba de perder a un jefe.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Dron en Irak",
+          "dato": "tres iraníes",
+          "objetivo": "Vehículo en ruta",
+          "fuente": {
+            "nombre": "AP, vía Arab News",
+            "url": "https://www.arabnews.com/middle-east/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi-3017316"
+          },
+          "actualizado": "2026-12-22T13:13",
+          "ultimoMomento": true
+        },
+        {
           "n": 13,
           "titulo": "Los hutíes reivindican el ataque a Jazan y Riad promete respuesta",
           "lugar": "Jazan, Arabia Saudita",
@@ -84,7 +107,8 @@
           "fuente": {
             "nombre": "The Korea Times",
             "url": "https://www.koreatimes.co.kr/southkorea/politics/20261219/trump-threatens-to-pull-us-troops-from-south-korea-if-no-trade-deal-is-reached"
-          }
+          },
+          "rotada": "2026-12-22T13:13"
         },
         {
           "n": 3,
@@ -345,30 +369,31 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Tres buques alcanzados desde el domingo entre Ormuz y Omán",
-          "lugar": "Estrecho de Ormuz / Sohar, Omán",
+          "titulo": "Alcanzan un buque de GNL frente a Emiratos, fuera de Ormuz",
+          "lugar": "Khor Fakkan, Emiratos Árabes Unidos / Estrecho de Ormuz",
           "lugarMapa": "Estrecho de Ormuz",
           "lat": 26.4,
           "lon": 56.4,
           "etiqueta": "der",
           "arco": {
-            "lat": 24.35,
-            "lon": 56.71,
-            "nombre": "Sohar"
+            "lat": 25.34,
+            "lon": 56.36,
+            "nombre": "Khor Fakkan"
           },
-          "fecha": "2026-12-21",
-          "hecho": "El lunes 21, la oficina británica de operaciones de comercio marítimo (UKMTO) informó que un buque tanque fue alcanzado por un proyectil desconocido a unas 8 millas náuticas al norte de Sohar, Omán, a las 9:55 UTC, con la tripulación a salvo y los daños todavía sin evaluar. Es el tercer buque alcanzado desde la noche del domingo 20, cuando un granelero y otro buque tanque recibieron proyectiles dentro del estrecho de Ormuz, en dos incidentes separados, con incendios a bordo y sin víctimas informadas (Reuters). Los avisos no nombran a los buques ni atribuyen los ataques.",
-          "lectura": "Los tres avisos de UKMTO llegaron sin nombre de buque y sin autor, y el último cayó frente a Sohar, sobre la costa omaní y fuera del estrecho. Es probable que el riesgo se extienda del paso de Ormuz a los puertos de Omán, y que cada aviso sin atribución le deje al asegurador la tarea de ponerle precio a un ataque que nadie firma.",
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, la oficina británica de operaciones de comercio marítimo (UKMTO) informó que un buque de gas natural licuado fue alcanzado por un proyectil desconocido a 7 millas náuticas al sudeste de Khor Fakkan, en la costa de Emiratos Árabes Unidos sobre el golfo de Omán, con un incendio que fue apagado y la tripulación a salvo; un segundo aviso informó de un buque de carga alcanzado en la misma zona, también sin víctimas (ABC News). El lunes 21, otro buque tanque había recibido dos proyectiles a 32 millas náuticas de Al Faw, Irak. Con los dos buques alcanzados dentro del estrecho de Ormuz la noche del domingo 20 y el de Sohar, Omán, del lunes 21, son al menos seis buques en tres días, y ningún aviso atribuye los ataques.",
+          "lectura": "Los avisos de UKMTO ya suman al menos seis buques en tres días y siguen sin autor, y los últimos cayeron frente a Al Faw, al fondo del Golfo, y frente a Khor Fakkan, fuera de él. Con un buque de gas natural licuado entre los alcanzados, es probable que el asegurador deje de ponerle precio al paso de Ormuz y empiece a ponérselo a la región entera, incluida la costa emiratí sobre el golfo de Omán.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ormuz",
-          "dato": "tercer buque",
+          "dato": "seis buques",
           "objetivo": "Estrecho",
           "fuente": {
-            "nombre": "Gulf News",
-            "url": "https://gulfnews.com/uae/middle-east-war-houthis-attack-saudi-port-as-two-ships-hit-in-strait-of-hormuz-1.500790905"
+            "nombre": "Reuters, vía Arab News",
+            "url": "https://www.arabnews.pk/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3010726"
           },
-          "actualizado": "2026-12-21T13:52"
+          "actualizado": "2026-12-22T13:13",
+          "ultimoMomento": true
         },
         {
           "n": 9,
