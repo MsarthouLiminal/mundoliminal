@@ -12,15 +12,15 @@
       "senales": [
         {
           "n": 13,
-          "titulo": "Un muerto en el puerto saudita de Jazan; Riad culpa a los hutíes",
+          "titulo": "Los hutíes reivindican el ataque a Jazan y Riad promete respuesta",
           "lugar": "Jazan, Arabia Saudita",
           "lugarMapa": "Jazan",
           "lat": 16.89,
           "lon": 42.55,
           "etiqueta": "izq",
           "fecha": "2026-12-21",
-          "hecho": "El lunes 21, una fuente del Ministerio de Energía de Arabia Saudita, citada por la agencia oficial SPA, informó que un \"proyectil hostil\" alcanzó parte del muelle del Puerto de la Ciudad de Jazan para Industrias Básicas y Transformadoras, en el sur del país, con un muerto, un trabajador filipino, y dos heridos. Turki al Malki, vocero de la coalición que encabeza Arabia Saudita en Yemen, atribuyó el ataque a los hutíes y dijo que tendrá respuesta; las notas no traen una reivindicación hutí, y difieren sobre si el ataque fue el domingo 20 o la madrugada del lunes 21. El ministerio dijo que un incendio limitado fue controlado sin afectar las operaciones (The National).",
-          "lectura": "El ataque a Jazan dejó un muerto y dos heridos en un muelle industrial que, según el propio ministerio, siguió operando, y la coalición ya le puso autor y prometió respuesta sin que los hutíes hayan dicho nada. Es probable que esa respuesta llegue antes que cualquier reivindicación, y que el dato que Riad quiere instalar sea el de un puerto que recibe el golpe y sigue trabajando.",
+          "hecho": "El lunes 21, Turki al Malki, vocero de la coalición que encabeza Arabia Saudita en Yemen, atribuyó a los hutíes el ataque del domingo 20 al muelle del Puerto de la Ciudad de Jazan para Industrias Básicas y Transformadoras, en el sur del país, y dijo que tendrá respuesta. Según una fuente del Ministerio de Energía saudita citada por la agencia oficial SPA, un \"proyectil hostil\" dejó un muerto, un trabajador filipino, y dos heridos, y un incendio limitado fue controlado sin afectar las operaciones (The National). Los hutíes lo habían reivindicado el mismo domingo: Yahya Saree, su vocero militar, anunció tres operaciones, contra el puerto de Jazan, contra una empresa de gas y el puerto de Yeda y contra una estación de bombeo del oleoducto Este-Oeste, en respuesta a los bombardeos de la coalición sobre el puerto yemení de Ras Isa (Anadolu).",
+          "lectura": "Los hutíes firmaron el ataque a Jazan el mismo domingo y lo presentaron como respuesta a los bombardeos sobre Ras Isa, y la coalición contestó el lunes con la promesa de otra respuesta. Con cada golpe anunciado como réplica del anterior, es probable que el próximo caiga otra vez sobre un puerto, y que el muelle de Jazan, que según Riad siguió operando, se parezca cada vez menos a una excepción.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Jazan",
@@ -30,7 +30,8 @@
             "nombre": "Arab News",
             "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
           },
-          "actualizado": "2026-12-21T13:52"
+          "actualizado": "2026-12-22T07:11",
+          "ultimoMomento": true
         },
         {
           "n": 1,
