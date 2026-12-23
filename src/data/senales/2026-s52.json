@@ -372,30 +372,30 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Atacan otros dos petroleros en Irak, que manda un enviado a Irán",
-          "lugar": "Basora, Irak / Khor Fakkan, Emiratos Árabes Unidos",
+          "titulo": "Atacan tres petroleros en Basora; Irak dice que sigue exportando",
+          "lugar": "Basora, Irak / Doha, Qatar",
           "lugarMapa": "Basora",
           "lat": 29.6,
           "lon": 48.8,
           "etiqueta": "izq",
           "arco": {
-            "lat": 25.34,
-            "lon": 56.36,
-            "nombre": "Khor Fakkan"
+            "lat": 25.29,
+            "lon": 51.53,
+            "nombre": "Doha"
           },
           "fecha": "2026-12-23",
-          "hecho": "El miércoles 23, drones atacaron a dos petroleros en menos de dos horas en aguas iraquíes frente a Basora, según la oficina de medios militares de Irak, que informó daños menores en el primero y no dio detalles del segundo; hasta el martes 22 ya sumaban al menos siete petroleros atacados en la zona desde la semana pasada (The National). El martes a la noche, Ali al Zaidi, primer ministro de Irak, le había ordenado a Hadi al Amiri, secretario general de la Organización Badr, viajar a Irán para aclarar las causas, y a otro comité, decir en 24 horas quién está detrás; Bagdad no acusa a ningún país. Ese mismo martes, un proyectil desconocido alcanzó a un buque de gas natural licuado frente a Khor Fakkan, en Emiratos Árabes Unidos (Reuters).",
-          "lectura": "Irak eligió mandar a Hadi al Amiri a Irán antes de tener el informe sobre los autores, y esa secuencia informa más que el comunicado, que no nombra a ningún país. Es probable que Bagdad busque un arreglo con Teherán sin acusarlo en público, y que los petroleros de Basora comprueben, mientras tanto, que una delegación tarda bastante más en llegar que un dron.",
+          "hecho": "El miércoles 23, drones atacaron a tres petroleros en aguas iraquíes frente a Basora, y el tercero se incendió, según fuentes de seguridad y del puerto (Arab News). Un funcionario de seguridad le dijo a Al Jazeera que Irak no pudo exportar petróleo ese día, y Salim al Rikabi, vocero del Ministerio de Petróleo, lo desmintió: \"No hay ninguna detención en la exportación de petróleo\" (Shafaq News); el Consejo Provincial de Basora dijo que los ataques no salieron de territorio iraquí, y Ali al Zaidi, primer ministro, ya le había ordenado a Hadi al Amiri, secretario general de la Organización Badr, viajar a Irán para aclarar las causas, sin acusar a ese país. El mismo miércoles, Qatar acusó a Irán (The Peninsula) de atacar en el Golfo al buque de gas natural licuado Al Shamal, alcanzado el martes 22 por un objeto no identificado, según Nakilat, su copropietaria.",
+          "lectura": "Irak tuvo en un día tres petroleros atacados y dos versiones sobre su crudo: para un funcionario de seguridad no salió, para el Ministerio de Petróleo nunca dejó de salir. Es probable que Bagdad sostenga la segunda mientras pueda y que siga sin acusar a Teherán, y el contraste lo pone Qatar, que por un solo buque acusó a Irán con todas las letras mientras Irak, con tres en un día, sigue en la etapa de mandar a preguntar.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Basora",
-          "dato": "siete petroleros",
+          "dato": "tres petroleros",
           "objetivo": "Petroleros",
           "fuente": {
-            "nombre": "964media",
-            "url": "https://en.964media.com/57687/"
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
           },
-          "actualizado": "2026-12-23T13:15",
+          "actualizado": "2026-12-23T19:19",
           "ultimoMomento": true
         },
         {
