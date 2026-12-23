@@ -35,25 +35,30 @@
         },
         {
           "n": 13,
-          "titulo": "Los hutíes reivindican el ataque a Jazan y Riad promete respuesta",
-          "lugar": "Jazan, Arabia Saudita",
-          "lugarMapa": "Jazan",
-          "lat": 16.89,
-          "lon": 42.55,
+          "titulo": "Un ataque mata a 19 en Saná, según los hutíes, y nadie lo asume",
+          "lugar": "Saná, Yemen / Jazan, Arabia Saudita",
+          "lugarMapa": "Saná",
+          "lat": 15.45,
+          "lon": 44.21,
           "etiqueta": "izq",
-          "fecha": "2026-12-21",
-          "hecho": "El lunes 21, Turki al Malki, vocero de la coalición que encabeza Arabia Saudita en Yemen, atribuyó a los hutíes el ataque del domingo 20 al muelle del Puerto de la Ciudad de Jazan para Industrias Básicas y Transformadoras, en el sur del país, y dijo que tendrá respuesta. Según una fuente del Ministerio de Energía saudita citada por la agencia oficial SPA, un \"proyectil hostil\" dejó un muerto, un trabajador filipino, y dos heridos, y un incendio limitado fue controlado sin afectar las operaciones (The National). Los hutíes lo habían reivindicado el mismo domingo: Yahya Saree, su vocero militar, anunció tres operaciones, contra el puerto de Jazan, contra una empresa de gas y el puerto de Yeda y contra una estación de bombeo del oleoducto Este-Oeste, en respuesta a los bombardeos de la coalición sobre el puerto yemení de Ras Isa (Anadolu).",
-          "lectura": "Los hutíes firmaron el ataque a Jazan el mismo domingo y lo presentaron como respuesta a los bombardeos sobre Ras Isa, y la coalición contestó el lunes con la promesa de otra respuesta. Con cada golpe anunciado como réplica del anterior, es probable que el próximo caiga otra vez sobre un puerto, y que el muelle de Jazan, que según Riad siguió operando, se parezca cada vez menos a una excepción.",
+          "arco": {
+            "lat": 16.89,
+            "lon": 42.55,
+            "nombre": "Jazan"
+          },
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, un ataque al campamento Ahfad Bilal, que aloja a familias pobres en las afueras de Saná, mató a 19 civiles, 12 de ellos niños, según un vocero hutí (The Guardian); el Ministerio de Salud de los hutíes había informado al menos 17 muertos. Los hutíes culpan a Arabia Saudita, y Majed al Nuzaily, vocero militar del gobierno yemení respaldado por Riad, dice que fue un misil balístico hutí lanzado desde Dhamar; Reuters no pudo verificar el origen y Arabia Saudita no respondió a su consulta. Yahya Saree, vocero militar hutí, anunció en respuesta tres operaciones, contra la planta de gas de Uthmaniyah, Aramco en Riad y el puerto de Jazan.",
+          "lectura": "El ataque de Saná tiene una cifra de muertos que da una de las partes, dos autores posibles según quién hable y ninguna verificación independiente, y aun así ya tuvo tres represalias anunciadas. Es probable que la investigación, si llega, encuentre la cuenta de réplicas demasiado avanzada para cambiarla, porque los hutíes salieron a cobrarse el ataque el mismo día en que todavía corregían el número de víctimas.",
           "tendencia": "escala",
           "intensidad": 2,
-          "corto": "Jazan",
-          "dato": "un muerto",
-          "objetivo": "Puerto industrial",
+          "corto": "Saná",
+          "dato": "19 civiles",
+          "objetivo": "Campamento civil",
           "fuente": {
-            "nombre": "Arab News",
-            "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
+            "nombre": "Reuters, vía WHBL",
+            "url": "https://whbl.com/2026/12/22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame/"
           },
-          "actualizado": "2026-12-22T07:11"
+          "actualizado": "2026-12-23T13:15"
         },
         {
           "n": 1,
@@ -367,30 +372,30 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Alcanzan un buque de GNL frente a Emiratos, fuera de Ormuz",
-          "lugar": "Khor Fakkan, Emiratos Árabes Unidos / Estrecho de Ormuz",
-          "lugarMapa": "Estrecho de Ormuz",
-          "lat": 26.4,
-          "lon": 56.4,
-          "etiqueta": "der",
+          "titulo": "Atacan otros dos petroleros en Irak, que manda un enviado a Irán",
+          "lugar": "Basora, Irak / Khor Fakkan, Emiratos Árabes Unidos",
+          "lugarMapa": "Basora",
+          "lat": 29.6,
+          "lon": 48.8,
+          "etiqueta": "izq",
           "arco": {
             "lat": 25.34,
             "lon": 56.36,
             "nombre": "Khor Fakkan"
           },
-          "fecha": "2026-12-22",
-          "hecho": "El martes 22, la oficina británica de operaciones de comercio marítimo (UKMTO) informó que un buque de gas natural licuado fue alcanzado por un proyectil desconocido a 7 millas náuticas al sudeste de Khor Fakkan, en la costa de Emiratos Árabes Unidos sobre el golfo de Omán, con un incendio que fue apagado y la tripulación a salvo; un segundo aviso informó de un buque de carga alcanzado en la misma zona, también sin víctimas (ABC News). El lunes 21, otro buque tanque había recibido dos proyectiles a 32 millas náuticas de Al Faw, Irak. Con los dos buques alcanzados dentro del estrecho de Ormuz la noche del domingo 20 y el de Sohar, Omán, del lunes 21, son al menos seis buques en tres días, y ningún aviso atribuye los ataques.",
-          "lectura": "Los avisos de UKMTO ya suman al menos seis buques en tres días y siguen sin autor, y los últimos cayeron frente a Al Faw, al fondo del Golfo, y frente a Khor Fakkan, fuera de él. Con un buque de gas natural licuado entre los alcanzados, es probable que el asegurador deje de ponerle precio al paso de Ormuz y empiece a ponérselo a la región entera, incluida la costa emiratí sobre el golfo de Omán.",
+          "fecha": "2026-12-23",
+          "hecho": "El miércoles 23, drones atacaron a dos petroleros en menos de dos horas en aguas iraquíes frente a Basora, según la oficina de medios militares de Irak, que informó daños menores en el primero y no dio detalles del segundo; hasta el martes 22 ya sumaban al menos siete petroleros atacados en la zona desde la semana pasada (The National). El martes a la noche, Ali al Zaidi, primer ministro de Irak, le había ordenado a Hadi al Amiri, secretario general de la Organización Badr, viajar a Irán para aclarar las causas, y a otro comité, decir en 24 horas quién está detrás; Bagdad no acusa a ningún país. Ese mismo martes, un proyectil desconocido alcanzó a un buque de gas natural licuado frente a Khor Fakkan, en Emiratos Árabes Unidos (Reuters).",
+          "lectura": "Irak eligió mandar a Hadi al Amiri a Irán antes de tener el informe sobre los autores, y esa secuencia informa más que el comunicado, que no nombra a ningún país. Es probable que Bagdad busque un arreglo con Teherán sin acusarlo en público, y que los petroleros de Basora comprueben, mientras tanto, que una delegación tarda bastante más en llegar que un dron.",
           "tendencia": "escala",
           "intensidad": 2,
-          "corto": "Ormuz",
-          "dato": "seis buques",
-          "objetivo": "Estrecho",
+          "corto": "Basora",
+          "dato": "siete petroleros",
+          "objetivo": "Petroleros",
           "fuente": {
-            "nombre": "Reuters, vía Arab News",
-            "url": "https://www.arabnews.pk/middle-east/lng-tanker-struck-by-unknown-projectile-off-uaes-khor-fakkan-ukmto-says-3010726"
+            "nombre": "964media",
+            "url": "https://en.964media.com/57687/"
           },
-          "actualizado": "2026-12-22T13:13",
+          "actualizado": "2026-12-23T13:15",
           "ultimoMomento": true
         },
         {
