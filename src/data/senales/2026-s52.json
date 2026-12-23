@@ -12,25 +12,25 @@
       "senales": [
         {
           "n": 17,
-          "titulo": "Un dron mata a tres iraníes en Irak; Irán acusa a EE.UU., que calla",
+          "titulo": "Irán promete una respuesta \"dura\" a EE.UU. por el dron en Irak",
           "lugar": "Dhi Qar, Irak",
           "lugarMapa": "Dhi Qar",
           "lat": 31.05,
           "lon": 46.26,
           "etiqueta": "der",
-          "fecha": "2026-12-21",
-          "hecho": "El lunes 21, un dron atacó un auto en la ruta que une Basora con Bagdad, en la provincia de Dhi Qar, en el sur de Irak, y mató a tres iraníes y un iraquí; según funcionarios iraquíes citados por AP, eran tres asesores vinculados a la Guardia Revolucionaria de Irán y un comandante de la milicia Kataib Hezbolá. Estados Unidos no se adjudicó el ataque y su Comando Central no hizo comentarios; el martes 22, la Cancillería de Irán lo llamó \"ataque terrorista de criminales estadounidenses\", y la oficina de Ali al Zaidi, primer ministro de Irak, lo condenó como un \"ataque criminal que violó la soberanía iraquí\", sin nombrar a un autor. Es el primer ataque contra milicias proiraníes o personal iraní en Irak en meses, después de que Estados Unidos completó el retiro de sus tropas del país.",
-          "lectura": "Con las tropas de Estados Unidos ya fuera de Irak, un dron mató en una ruta del sur a tres iraníes y, según funcionarios iraquíes, a un comandante de Kataib Hezbolá, y Washington no dijo una palabra. Es probable que el costo lo pague Bagdad por los dos lados: condenó el ataque sin nombrar al autor, y eso le alcanza poco a Teherán, que ya le puso nombre, y menos a una milicia que acaba de perder a un jefe.",
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, la Guardia Revolucionaria de Irán afirmó que Estados Unidos, al que llamó \"agresor\", recibirá \"una respuesta decisiva y dura\" por el dron que el lunes 21 mató a tres iraníes y un iraquí en una ruta de Dhi Qar, en el sur de Irak, y la milicia Kataib Hezbolá atribuyó el ataque al \"enemigo sionista-estadounidense\". Estados Unidos sigue sin adjudicárselo y su Comando Central no hizo comentarios (AP), aunque un alto funcionario estadounidense le dijo a Axios que lo ejecutaron fuerzas de su país (citado por Rudaw). El mismo martes, la Guardia dijo que atacó con misiles una batería Patriot en una base de Kuwait y lo presentó como respuesta a un intento fallido de Estados Unidos de atacar bases iraníes en Jask, sin vincularlo con el dron de Irak.",
+          "lectura": "La Guardia Revolucionaria le prometió a Estados Unidos una respuesta \"decisiva y dura\" por el dron de Dhi Qar, y el mismo día explicó su ataque a una base de Kuwait con otro motivo, el de Jask. Es probable que Teherán quiera conservar esa cuenta abierta, con la represalia anunciada y todavía sin fecha, mientras Washington calla en público y deja que hable un funcionario sin nombre.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Dron en Irak",
           "dato": "tres iraníes",
           "objetivo": "Vehículo en ruta",
           "fuente": {
-            "nombre": "AP, vía Arab News",
-            "url": "https://www.arabnews.com/middle-east/iran-blames-us-for-a-rare-drone-strike-in-iraq-that-killed-3-iranians-and-an-iraqi-3017316"
+            "nombre": "Iran International",
+            "url": "https://www.iranintl.com/en/202612221255"
           },
-          "actualizado": "2026-12-22T13:13",
+          "actualizado": "2026-12-23T07:15",
           "ultimoMomento": true
         },
         {
@@ -53,8 +53,7 @@
             "nombre": "Arab News",
             "url": "https://www.arabnews.com/saudi-arabia/one-dead-two-injured-in-houthi-attack-on-jazan-port-3017215"
           },
-          "actualizado": "2026-12-22T07:11",
-          "ultimoMomento": true
+          "actualizado": "2026-12-22T07:11"
         },
         {
           "n": 1,
@@ -152,26 +151,25 @@
       "senales": [
         {
           "n": 16,
-          "titulo": "El Congreso de EE.UU. aprueba 331 a 0 la ley que limita chips a China",
+          "titulo": "Trump responde \"ya veremos\" a la ley de chips aprobada 331 a 0",
           "lugar": "Washington, EE.UU.",
           "lugarMapa": "Washington",
           "lat": 38.9,
           "lon": -77.04,
           "etiqueta": "izq",
-          "fecha": "2026-12-21",
-          "hecho": "El lunes 21, la Cámara de Representantes de Estados Unidos aprobó por 331 votos a 0 y le envió a Donald Trump, presidente de Estados Unidos, el paquete de controles de exportación de chips (Export Controls Modernization Act), que el Senado había aprobado por unanimidad la madrugada del domingo 20. La ley le da al Congreso poder sobre la exportación de chips avanzados de IA (Reuters), exige rastrear su ubicación para frenar el desvío y les impide a las empresas chinas comprar a terceros los equipos de fabricación que no pueden comprar en forma directa. Trump no dijo si la firmará; China había anticipado \"medidas resueltas\" contra el proyecto (BBC).",
-          "lectura": "El Congreso votó 331 a 0 una ley que le da poder propio sobre la exportación de chips avanzados, y lo hizo sin saber si Trump la va a firmar. Con una votación sin un solo voto en contra, es probable que la firma pese menos que el número, y que quien quiera venderle chips avanzados a China tenga que contar desde ahora también con el Capitolio.",
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, Donald Trump, presidente de Estados Unidos, respondió \"Ya veremos, la estoy mirando\" cuando le preguntaron si va a firmar el paquete de controles de exportación de chips (Export Controls Modernization Act), que la Cámara de Representantes aprobó el lunes 21 por 331 votos a 0 y el Senado, por unanimidad, el domingo 20; a The Wall Street Journal le dijo que la ley podría hacer bajar \"muy sustancialmente\" las acciones de las empresas de chips. La ley le prohíbe al Departamento de Comercio dar licencias para exportar los chips más avanzados a empresas en China, exige rastrear los chips de data centers de IA enviados al exterior y apunta al alquiler de chips en la nube por parte de empresas chinas. El miércoles 23, Reuters informó, con dos fuentes, que China evalúa responder con controles más amplios a la exportación de tierras raras, incluida una posible prohibición total, sin que la agencia pudiera determinar si hay una decisión tomada.",
+          "lectura": "Una ley votada 331 a 0 recibió de Trump un \"ya veremos\" y una advertencia sobre lo que puede costarles en la bolsa a las empresas de chips. Es probable que la demora tenga un precio propio: mientras la Casa Blanca mira el texto, Beijing, según Reuters, ya evalúa cobrarse en tierras raras, y la ley acumula costos posibles antes de tener firma.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ley de chips",
           "dato": "331 votos a 0",
           "objetivo": "Exportación de chips",
           "fuente": {
-            "nombre": "NBC News",
-            "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847"
+            "nombre": "ABC News",
+            "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
           },
-          "actualizado": "2026-12-21T19:10",
-          "ultimoMomento": true
+          "actualizado": "2026-12-23T07:15"
         },
         {
           "n": 14,
@@ -285,25 +283,25 @@
       "senales": [
         {
           "n": 15,
-          "titulo": "Anglo American confirma el freno de Los Bronces y no mide el costo",
+          "titulo": "Los Bronces: la SMA desmiente a Anglo American y denuncia otra vez",
           "lugar": "Los Bronces, Región Metropolitana, Chile",
           "lugarMapa": "Los Bronces",
           "lat": -33.15,
           "lon": -70.28,
           "etiqueta": "izq",
-          "fecha": "2026-12-21",
-          "hecho": "El lunes 21, Anglo American confirmó en un aviso al mercado que el sábado 19 suspendió por 10 días las operaciones de la mina de cobre Los Bronces, en Chile, por orden de la Superintendencia del Medio Ambiente, tras una nueva descarga de la planta de cátodos a un río cercano, y que evaluará \"a su debido tiempo\" el efecto en producción y costos. El mismo día, Jorge Quiroz, ministro de Hacienda de Chile, estimó que la paralización restará entre 0,2 y 0,3 puntos a la actividad y advirtió que puede durar más, porque los mayores deshielos ocurren en enero (BioBioChile).",
-          "lectura": "Anglo American le avisó al mercado que la mina está parada y que todavía no sabe cuánto le cuesta, y la primera cifra la puso el ministro de Hacienda: entre 0,2 y 0,3 puntos de actividad. Es probable que los 10 días queden cortos si el deshielo de enero hace lo que Quiroz anticipa, y que la cuenta de Los Bronces se lea en los números de la economía chilena antes que en el balance de la minera.",
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, Emanuel Ibarra, superintendente del Medio Ambiente de Chile, dijo ante la Comisión de Medio Ambiente del Senado que Anglo American \"entregó información incorrecta\" sobre el fin de las descargas de la mina de cobre Los Bronces al estero San Francisco, afluente del Mapocho: la empresa informó que las había detenido el domingo 20 a las 23:51 y el lunes 21 a la mañana seguían a 10 litros por segundo, lo que motivó una tercera denuncia ante el Ministerio Público. El mismo día, Duncan Wanblad, CEO global de la minera, llegó a Chile y pidió disculpas, y la Fiscalía Metropolitana Oriente lo citó a declarar como imputado el miércoles 23 a las 9:00 (según Mega, citado por El Desconcierto). La mina está suspendida por 10 días desde el sábado 19, por orden de la Superintendencia.",
+          "lectura": "El regulador chileno dijo en el Senado que la minera le informó mal cuándo paró la descarga, y el mismo día el CEO global llegó a pedir disculpas con una citación como imputado para la mañana siguiente. Es probable que, con tres denuncias ante el Ministerio Público, a Anglo American le pese menos el caudal de la descarga que el valor de su palabra frente a la Superintendencia que ordenó parar la mina.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Los Bronces",
-          "dato": "10 días",
+          "dato": "10 litros por segundo",
           "objetivo": "Mina de cobre",
           "fuente": {
-            "nombre": "Anglo American (aviso SENS)",
-            "url": "https://www.listcorp.com/jse/agl/anglo-american-plc/news/anglo-american-update-re-los-bronces-3454818.html"
+            "nombre": "El Mostrador",
+            "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/"
           },
-          "actualizado": "2026-12-21T13:52"
+          "actualizado": "2026-12-23T07:15"
         },
         {
           "n": 7,
