@@ -371,6 +371,34 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 18,
+          "titulo": "EE.UU. anuncia seis meses más de tregua comercial con China",
+          "lugar": "Washington, EE.UU. / Beijing, China",
+          "lugarMapa": "Beijing",
+          "lat": 39.9,
+          "lon": 116.41,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 38.9,
+            "lon": -77.04,
+            "nombre": "Washington"
+          },
+          "fecha": "2026-12-23",
+          "hecho": "El miércoles 23, Scott Bessent, secretario del Tesoro de Estados Unidos, y Jamieson Greer, representante comercial, anunciaron en un comunicado conjunto que la tregua comercial con China, que vencía el 10 de enero, se extiende seis meses, hasta el 10 de julio de 2027. El jueves 17, el Ministerio de Comercio de China había hablado de concretar otra prórroga, sin dar fecha (Sohu), y China todavía no confirmó la extensión (Al Jazeera). Los últimos avisos oficiales publicados conservan el plazo anterior: rigen hasta el 10 de enero la suspensión china de los controles a la exportación de tierras raras, baterías de litio y grafito (Benchmark) y la pausa estadounidense de la regla que extiende las restricciones a las afiliadas de empresas sancionadas (Skadden).",
+          "lectura": "La tregua se estira hasta el 10 de julio de 2027 en un comunicado con dos firmas, las dos de Washington, mientras los avisos que suspenden los controles chinos a las tierras raras y la regla estadounidense de afiliadas todavía dicen 10 de enero. Es probable que cada gobierno espere el papel del otro antes de publicar el suyo, y que las empresas pasen las fiestas con una tregua de seis meses y garantías que vencen en enero.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Tregua China",
+          "dato": "seis meses",
+          "objetivo": "Tregua comercial",
+          "fuente": {
+            "nombre": "Yahoo Finance",
+            "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+          },
+          "actualizado": "2026-12-23T22:13",
+          "ultimoMomento": true
+        },
+        {
           "n": 12,
           "titulo": "Atacan tres petroleros en Basora; Irak dice que sigue exportando",
           "lugar": "Basora, Irak / Doha, Qatar",
@@ -449,7 +477,8 @@
           "fuente": {
             "nombre": "Comisión Europea, vía Lovguiden",
             "url": "https://www.lovguiden.dk/en/det-offentlige/europa-kommissionen-press-corner/2026-12-16-eu-and-india-sign-free-trade-agreement-covering-two-billion-people"
-          }
+          },
+          "rotada": "2026-12-23T22:13"
         },
         {
           "n": 11,
@@ -466,7 +495,7 @@
           },
           "fecha": "2026-12-17",
           "hecho": "El jueves 17, la Cámara de Representantes aprobó y le envió a Donald Trump, presidente de Estados Unidos, una ley que prohíbe importar, fabricar y vender vehículos y cierto software y hardware automotor vinculados a China, Rusia, Irán y Corea del Norte durante al menos 15 años; el Senado la había aprobado la noche del miércoles. Amplía una norma de enero de 2025 que cubría a China y Rusia. Bernie Moreno, senador republicano, dijo que Trump planea firmarla y que esperan hacer una ceremonia el lunes 21; en setiembre, Trump había dicho que estaba abierto a que las automotrices chinas fabricaran en EE.UU.",
-          "lectura": "En setiembre, Trump se mostró abierto a que las automotrices chinas fabriquen en Estados Unidos, y en diciembre el Congreso le manda una ley que lo prohíbe por al menos 15 años, con un senador que anuncia la firma. Es probable que el veto quede afuera de cualquier canje con Beijing antes de que venza la tregua del 10 de enero, porque desarmarlo ya exigiría otra ley.",
+          "lectura": "En setiembre, Trump se mostró abierto a que las automotrices chinas fabriquen en Estados Unidos, y en diciembre el Congreso le manda una ley que lo prohíbe por al menos 15 años, con un senador que anuncia la firma. Es probable que el veto quede afuera de cualquier canje con Beijing antes de que venza la tregua, porque desarmarlo ya exigiría otra ley.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Autos China",
@@ -475,6 +504,16 @@
           "fuente": {
             "nombre": "AP, vía Anchorage Daily News",
             "url": "https://www.adn.com/business-economy/2026/12/17/in-a-boon-for-us-automakers-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years/"
+          },
+          "actualizado": "2026-12-23T22:13",
+          "anterior": {
+            "fecha": "2026-12-17",
+            "hecho": "El jueves 17, la Cámara de Representantes aprobó y le envió a Donald Trump, presidente de Estados Unidos, una ley que prohíbe importar, fabricar y vender vehículos y cierto software y hardware automotor vinculados a China, Rusia, Irán y Corea del Norte durante al menos 15 años; el Senado la había aprobado la noche del miércoles. Amplía una norma de enero de 2025 que cubría a China y Rusia. Bernie Moreno, senador republicano, dijo que Trump planea firmarla y que esperan hacer una ceremonia el lunes 21; en setiembre, Trump había dicho que estaba abierto a que las automotrices chinas fabricaran en EE.UU.",
+            "lectura": "En setiembre, Trump se mostró abierto a que las automotrices chinas fabriquen en Estados Unidos, y en diciembre el Congreso le manda una ley que lo prohíbe por al menos 15 años, con un senador que anuncia la firma. Es probable que el veto quede afuera de cualquier canje con Beijing antes de que venza la tregua del 10 de enero, porque desarmarlo ya exigiría otra ley.",
+            "fuente": {
+              "nombre": "AP, vía Anchorage Daily News",
+              "url": "https://www.adn.com/business-economy/2026/12/17/in-a-boon-for-us-automakers-congress-votes-to-ban-chinese-vehicles-for-at-least-15-years/"
+            }
           }
         }
       ],
@@ -562,7 +601,7 @@
       "fecha": "2027-01-10",
       "texto": "10 ene",
       "eje": "Chokepoints",
-      "detalle": "Vence la tregua comercial entre EE.UU. y China, con el veto a los autos chinos ya en la mesa."
+      "detalle": "Vencen, según los últimos avisos publicados, la suspensión china de los controles a tierras raras y la pausa de EE.UU. a su regla de afiliadas; la tregua, según Washington, ya corre hasta el 10 de julio."
     }
   ]
 }
