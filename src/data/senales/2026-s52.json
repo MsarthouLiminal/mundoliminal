@@ -11,6 +11,28 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 19,
+          "titulo": "Empieza la tregua de 48 horas entre Rusia y Ucrania",
+          "lugar": "Kiev, Ucrania",
+          "lugarMapa": "Kiev",
+          "lat": 50.45,
+          "lon": 30.52,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-23",
+          "hecho": "El miércoles 23, a las 23:01 de Kiev (18:01 de Montevideo), entró en vigor la primera de tres treguas de 48 horas entre Rusia y Ucrania mediadas por Estados Unidos, y hasta la mañana del jueves 24 la Fuerza Aérea ucraniana no había registrado nuevos lanzamientos rusos. En las casi 24 horas previas, ataques rusos mataron al menos a 20 personas en Ucrania (Al Jazeera), y los gobernadores de Rostov y Briansk, en Rusia, informaron dos muertos por drones en la noche, sin precisar la hora (The Moscow Times). El control quedó a cargo del Comando Europeo de Estados Unidos, con representantes de la inteligencia militar de los dos países e informes varias veces por día, según David Arakhamia, negociador ucraniano (The Kyiv Independent).",
+          "lectura": "La tregua empezó después de un día con al menos 20 muertos en Ucrania, y el control quedó en un mando de Estados Unidos que sienta en la misma mesa a la inteligencia militar de los dos países. Es probable que los informes, varias veces por día, sirvan sobre todo para discutir quién la rompió primero, en una guerra que ya tiene fecha para las próximas dos pausas y ninguna para la paz.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Tregua Kiev",
+          "dato": "48 horas",
+          "objetivo": "Alto el fuego",
+          "fuente": {
+            "nombre": "Kyiv Post",
+            "url": "https://www.kyivpost.com/post/93815"
+          },
+          "actualizado": "2026-12-24T07:41"
+        },
+        {
           "n": 17,
           "titulo": "Irán promete una respuesta \"dura\" a EE.UU. por el dron en Irak",
           "lugar": "Dhi Qar, Irak",
@@ -30,8 +52,7 @@
             "nombre": "Iran International",
             "url": "https://www.iranintl.com/en/202612221255"
           },
-          "actualizado": "2026-12-23T07:15",
-          "ultimoMomento": true
+          "actualizado": "2026-12-23T07:15"
         },
         {
           "n": 13,
@@ -133,7 +154,8 @@
           "fuente": {
             "nombre": "The National",
             "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/"
-          }
+          },
+          "rotada": "2026-12-24T07:41"
         }
       ],
       "tambienTitulo": "Focos en observación",
@@ -156,25 +178,25 @@
       "senales": [
         {
           "n": 16,
-          "titulo": "Trump responde \"ya veremos\" a la ley de chips aprobada 331 a 0",
+          "titulo": "Trump dice que la ley de chips traería una \"guerra comercial\"",
           "lugar": "Washington, EE.UU.",
           "lugarMapa": "Washington",
           "lat": 38.9,
           "lon": -77.04,
           "etiqueta": "izq",
-          "fecha": "2026-12-22",
-          "hecho": "El martes 22, Donald Trump, presidente de Estados Unidos, respondió \"Ya veremos, la estoy mirando\" cuando le preguntaron si va a firmar el paquete de controles de exportación de chips (Export Controls Modernization Act), que la Cámara de Representantes aprobó el lunes 21 por 331 votos a 0 y el Senado, por unanimidad, el domingo 20; a The Wall Street Journal le dijo que la ley podría hacer bajar \"muy sustancialmente\" las acciones de las empresas de chips. La ley le prohíbe al Departamento de Comercio dar licencias para exportar los chips más avanzados a empresas en China, exige rastrear los chips de data centers de IA enviados al exterior y apunta al alquiler de chips en la nube por parte de empresas chinas. El miércoles 23, Reuters informó, con dos fuentes, que China evalúa responder con controles más amplios a la exportación de tierras raras, incluida una posible prohibición total, sin que la agencia pudiera determinar si hay una decisión tomada.",
-          "lectura": "Una ley votada 331 a 0 recibió de Trump un \"ya veremos\" y una advertencia sobre lo que puede costarles en la bolsa a las empresas de chips. Es probable que la demora tenga un precio propio: mientras la Casa Blanca mira el texto, Beijing, según Reuters, ya evalúa cobrarse en tierras raras, y la ley acumula costos posibles antes de tener firma.",
+          "fecha": "2026-12-23",
+          "hecho": "El miércoles 23, Donald Trump, presidente de Estados Unidos, le escribió a The Wall Street Journal que el paquete de controles de exportación de chips (Export Controls Modernization Act) \"probablemente cause una guerra comercial a gran escala, y algo peor\"; el martes 22, en una entrevista con ese diario, había pedido restringir solo los chips más avanzados de Nvidia: \"véndanles todo lo demás\" (The Korea Times). La ley, que el Senado aprobó por unanimidad y la Cámara de Representantes por 331 votos a 0, prohíbe dar licencias para exportar los chips más avanzados a empresas en China (IntelliNews); Trump tiene plazo hasta el 1 de enero para firmarla o vetarla y, si no hace nada, entra en vigor sin su firma (The Korea Times). El Ministerio de Comercio de China amenazó el martes 22 con contramedidas, y el miércoles 23 Reuters informó que Beijing evalúa controles más amplios a la exportación de tierras raras, incluida una posible prohibición total, sin confirmar que haya una decisión.",
+          "lectura": "Trump le puso nombre al costo que le ve a la ley de chips, una guerra comercial, y también a la salida que prefiere: venderle a China todo menos los chips de punta. Es probable que estire la decisión hasta cerca del 1 de enero, porque vetarla lo enfrenta a una Cámara que votó 331 a 0 y firmarla pone a prueba la tregua con China que su propio gobierno acaba de extender.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ley de chips",
           "dato": "331 votos a 0",
           "objetivo": "Exportación de chips",
           "fuente": {
-            "nombre": "ABC News",
-            "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170"
+            "nombre": "Los Angeles Times, vía Yahoo",
+            "url": "https://www.yahoo.com/news/politics/articles/trump-signals-growing-willingness-veto-220328903.html"
           },
-          "actualizado": "2026-12-23T07:15"
+          "actualizado": "2026-12-24T07:41"
         },
         {
           "n": 14,
@@ -288,25 +310,25 @@
       "senales": [
         {
           "n": 15,
-          "titulo": "Los Bronces: la SMA desmiente a Anglo American y denuncia otra vez",
+          "titulo": "Chile clausura Los Bronces sin plazo y el CEO declara como imputado",
           "lugar": "Los Bronces, Región Metropolitana, Chile",
           "lugarMapa": "Los Bronces",
           "lat": -33.15,
           "lon": -70.28,
           "etiqueta": "izq",
-          "fecha": "2026-12-22",
-          "hecho": "El martes 22, Emanuel Ibarra, superintendente del Medio Ambiente de Chile, dijo ante la Comisión de Medio Ambiente del Senado que Anglo American \"entregó información incorrecta\" sobre el fin de las descargas de la mina de cobre Los Bronces al estero San Francisco, afluente del Mapocho: la empresa informó que las había detenido el domingo 20 a las 23:51 y el lunes 21 a la mañana seguían a 10 litros por segundo, lo que motivó una tercera denuncia ante el Ministerio Público. El mismo día, Duncan Wanblad, CEO global de la minera, llegó a Chile y pidió disculpas, y la Fiscalía Metropolitana Oriente lo citó a declarar como imputado el miércoles 23 a las 9:00 (según Mega, citado por El Desconcierto). La mina está suspendida por 10 días desde el sábado 19, por orden de la Superintendencia.",
-          "lectura": "El regulador chileno dijo en el Senado que la minera le informó mal cuándo paró la descarga, y el mismo día el CEO global llegó a pedir disculpas con una citación como imputado para la mañana siguiente. Es probable que, con tres denuncias ante el Ministerio Público, a Anglo American le pese menos el caudal de la descarga que el valor de su palabra frente a la Superintendencia que ordenó parar la mina.",
+          "fecha": "2026-12-23",
+          "hecho": "El miércoles 23, Daniel Mas, ministro de Minería de Chile, anunció la clausura provisoria de Los Bronces, la mina de cobre de Anglo American, por orden del Servicio Nacional de Geología y Minería: la empresa no cumplió cuatro exigencias de seguridad que vencieron a la medianoche del martes 22, y la medida no tiene plazo fijo, a diferencia de la paralización ambiental de 10 días que rige desde el sábado 19. \"Hemos perdido la confianza en la compañía\", dijo Mas a Tele13 Radio. El mismo día, Duncan Wanblad, CEO global de la minera, declaró como imputado durante más de cuatro horas (Forbes Chile) ante la Fiscalía Metropolitana Oriente, que investiga tres derrames y tomará declaración a más imputados (BioBioChile).",
+          "lectura": "Anglo American tuvo hasta la medianoche del martes para cumplir, y el miércoles sumó una clausura sin fecha de salida y un CEO global declarando como imputado. Es probable que las bombas y las cañerías se arreglen antes que la relación con el gobierno, porque las cuatro exigencias de seguridad figuran en una lista y la confianza que Daniel Mas, ministro de Minería, dio por perdida no figura en ninguna.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Los Bronces",
-          "dato": "10 litros por segundo",
+          "dato": "cuatro exigencias",
           "objetivo": "Mina de cobre",
           "fuente": {
             "nombre": "El Mostrador",
-            "url": "https://www.elmostrador.cl/noticias/pais/2026/12/22/sma-desmiente-a-anglo-american-por-derrames-en-los-bronces-y-presenta-tercera-denuncia-a-fiscalia/"
+            "url": "https://www.elmostrador.cl/noticias/pais/2026/12/23/se-acabo-el-plazo-gobierno-anuncia-clausura-de-los-bronces-por-incumplimientos-de-anglo-american/"
           },
-          "actualizado": "2026-12-23T07:15"
+          "actualizado": "2026-12-24T07:41"
         },
         {
           "n": 7,
@@ -372,8 +394,8 @@
       "senales": [
         {
           "n": 18,
-          "titulo": "EE.UU. anuncia seis meses más de tregua comercial con China",
-          "lugar": "Washington, EE.UU. / Beijing, China",
+          "titulo": "China confirma la tregua comercial con EE.UU. hasta el 10 de julio",
+          "lugar": "Beijing, China / Washington, EE.UU.",
           "lugarMapa": "Beijing",
           "lat": 39.9,
           "lon": 116.41,
@@ -383,19 +405,19 @@
             "lon": -77.04,
             "nombre": "Washington"
           },
-          "fecha": "2026-12-23",
-          "hecho": "El miércoles 23, Scott Bessent, secretario del Tesoro de Estados Unidos, y Jamieson Greer, representante comercial, anunciaron en un comunicado conjunto que la tregua comercial con China, que vencía el 10 de enero, se extiende seis meses, hasta el 10 de julio de 2027. El jueves 17, el Ministerio de Comercio de China había hablado de concretar otra prórroga, sin dar fecha (Sohu), y China todavía no confirmó la extensión (Al Jazeera). Los últimos avisos oficiales publicados conservan el plazo anterior: rigen hasta el 10 de enero la suspensión china de los controles a la exportación de tierras raras, baterías de litio y grafito (Benchmark) y la pausa estadounidense de la regla que extiende las restricciones a las afiliadas de empresas sancionadas (Skadden).",
-          "lectura": "La tregua se estira hasta el 10 de julio de 2027 en un comunicado con dos firmas, las dos de Washington, mientras los avisos que suspenden los controles chinos a las tierras raras y la regla estadounidense de afiliadas todavía dicen 10 de enero. Es probable que cada gobierno espere el papel del otro antes de publicar el suyo, y que las empresas pasen las fiestas con una tregua de seis meses y garantías que vencen en enero.",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, el Ministerio de Comercio de China confirmó que la tregua comercial con Estados Unidos se extiende seis meses, del 10 de enero al 10 de julio de 2027, un día después del anuncio de Scott Bessent, secretario del Tesoro de Estados Unidos, y Jamieson Greer, representante comercial. El ministerio dijo que cada gobierno publicará los avisos que ponen en práctica la extensión según sus procedimientos internos, sin dar fecha. Los últimos avisos publicados conservan el plazo anterior: rigen hasta el 10 de enero la suspensión china de los controles a la exportación de tierras raras, baterías de litio y grafito (Benchmark) y la pausa estadounidense de la regla que extiende las restricciones a las afiliadas de empresas sancionadas (Skadden).",
+          "lectura": "La tregua se estira hasta el 10 de julio de 2027 con la palabra de Washington y, un día después, la de Beijing, mientras los avisos que suspenden los controles chinos a las tierras raras y la regla estadounidense de afiliadas todavía dicen 10 de enero. Es probable que cada gobierno espere el papel del otro antes de publicar el suyo, y que las empresas pasen las fiestas con una tregua de seis meses y garantías que vencen en enero.",
           "tendencia": "afloja",
           "intensidad": 2,
           "corto": "Tregua China",
           "dato": "seis meses",
           "objetivo": "Tregua comercial",
           "fuente": {
-            "nombre": "Yahoo Finance",
-            "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html"
+            "nombre": "CNA, agencia de Taiwán, en chino",
+            "url": "https://www.cna.com.tw/news/acn/202612240142.aspx"
           },
-          "actualizado": "2026-12-23T22:13",
+          "actualizado": "2026-12-24T07:41",
           "ultimoMomento": true
         },
         {
@@ -580,10 +602,10 @@
       "detalle": "Posible firma de la ley que veta los autos chinos en EE.UU. por al menos 15 años, según el senador Bernie Moreno."
     },
     {
-      "fecha": "2026-12-24",
-      "texto": "24 dic",
+      "fecha": "2026-12-23",
+      "texto": "23 dic",
       "eje": "Conflictos",
-      "detalle": "Empieza la primera tregua de 48 horas en Ucrania, hasta el 26; según el Kremlin, incluye el mar Negro si Ucrania no ataca allí."
+      "detalle": "Empieza la primera tregua de 48 horas en Ucrania, hasta el 25, hora de Montevideo; según el Kremlin, incluye el mar Negro si Ucrania no ataca allí."
     },
     {
       "fecha": "2026-12-31",
@@ -601,7 +623,7 @@
       "fecha": "2027-01-10",
       "texto": "10 ene",
       "eje": "Chokepoints",
-      "detalle": "Vencen, según los últimos avisos publicados, la suspensión china de los controles a tierras raras y la pausa de EE.UU. a su regla de afiliadas; la tregua, según Washington, ya corre hasta el 10 de julio."
+      "detalle": "Vencen, según los últimos avisos publicados, la suspensión china de los controles a tierras raras y la pausa de EE.UU. a su regla de afiliadas; la tregua, confirmada por los dos gobiernos, ya corre hasta el 10 de julio."
     }
   ]
 }
