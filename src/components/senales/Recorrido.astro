@@ -12,6 +12,7 @@
 import '../../styles/recorrido.css';
 import Escena from './recorrido/Escena.astro';
 import Pulso from './recorrido/Pulso.astro';
+import CuerpoSenal from './recorrido/CuerpoSenal.astro';
 import {
   type Edicion,
   fechaCorta,
@@ -100,36 +101,7 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
                   </div>
                 )}
                 <h3>{s.titulo}</h3>
-                <p class="senal__meta"><span>{s.lugar}</span><time datetime={s.fecha}>{fechaCorta(s.fecha)}</time></p>
-                {(s.dato || s.objetivo) && (
-                  <dl class="claves">
-                    {s.dato && <div><dt>Dato</dt><dd>{s.dato}</dd></div>}
-                    {s.objetivo && <div><dt>Objetivo</dt><dd>{s.objetivo}</dd></div>}
-                  </dl>
-                )}
-                <h4 class="rot">El hecho</h4>
-                <p>{s.hecho}</p>
-                <h4 class="rot">La lectura</h4>
-                <p class="la-lectura">{s.lectura}</p>
-                <p class="fuente">
-                  Fuente: <a href={s.fuente.url} target="_blank" rel="noopener">{s.fuente.nombre}</a>, {fechaCorta(s.fecha)}
-                </p>
-                {s.analisis && (
-                  <p class="fuente">
-                    Análisis LIMINAL: <a href={s.analisis.url} target="_blank" rel="noopener">{s.analisis.titulo}</a>
-                  </p>
-                )}
-                {s.anterior && (
-                  <details class="anterior">
-                    <summary>Versión del lunes {fechaCorta(edicion.fechaEdicion)}</summary>
-                    {s.anterior.titulo && <p><strong>{s.anterior.titulo}</strong></p>}
-                    <p>{s.anterior.hecho}</p>
-                    <p>{s.anterior.lectura}</p>
-                    <p class="fuente">
-                      <a href={s.anterior.fuente.url} target="_blank" rel="noopener">{s.anterior.fuente.nombre}, {fechaCorta(s.anterior.fecha)}</a>
-                    </p>
-                  </details>
-                )}
+                <CuerpoSenal s={s} fechaEdicion={edicion.fechaEdicion} />
               </article>
             ))}
 
@@ -146,6 +118,32 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
                     <li><span class="etq">{t.etiqueta}</span><span>{t.texto}</span></li>
                   ))}
                 </ul>
+              </section>
+            )}
+
+            {/* Las que bajaron porque entró una más nueva en su eje: plegadas, con su texto entero. */}
+            {eje.antes.length > 0 && (
+              <section class="paso paso--antes" id={`antes-${eje.id}`} data-tipo="antes" data-eje={eje.id}>
+                <h3>Antes en la semana</h3>
+                <div class="antes">
+                  {eje.antes.map((s) => (
+                    <details class="antes__senal" id={`senal-${s.n}`}>
+                      <summary>
+                        <span class="antes__num">{dos(s.n)}</span>
+                        <span class="antes__titulo">{s.titulo}</span>
+                        <time class="antes__fecha" datetime={s.fecha}>{fechaCorta(s.fecha)}</time>
+                      </summary>
+                      <div class="antes__cuerpo">
+                        <p class={`antes__marcas t-${s.tendencia}`}>
+                          <span class="tend"><i class={`ico ico--${s.tendencia}`}></i>{TEND[s.tendencia]}</span>
+                          <span>Intensidad {INTENSIDAD[s.intensidad].toLowerCase()}</span>
+                          {s.actualizado && <span class="um">Actualizado el {fechaHora(s.actualizado)}</span>}
+                        </p>
+                        <CuerpoSenal s={s} fechaEdicion={edicion.fechaEdicion} />
+                      </div>
+                    </details>
+                  ))}
+                </div>
               </section>
             )}
           </>

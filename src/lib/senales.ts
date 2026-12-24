@@ -41,6 +41,12 @@ export interface Senal {
   /** Señal agregada a mitad de semana, antes de la edición siguiente. */
   ultimoMomento?: boolean;
   /**
+   * Cuándo bajó a "Antes en la semana" porque entró una más nueva en su eje:
+   * "2026-12-23T22:13" (hora de Montevideo). La señal queda entera en el JSON;
+   * al cargar la edición pasa de `senales` a `antes`.
+   */
+  rotada?: string;
+  /**
    * La versión publicada el lunes, cuando una actualización cambió el texto.
    * Se carga la primera vez que se actualiza la señal y no se vuelve a pisar:
    * siempre guarda lo que salió en la edición. Se muestra plegada bajo la señal.
@@ -64,8 +70,13 @@ export interface Eje {
    * De la más reciente a la más antigua (por fecha del hecho). El sitio
    * las ordena igual por código, pero el JSON también se escribe así;
    * los ítems de "También en el radar" siguen la misma regla.
+   *
+   * En el JSON van todas juntas. Ya cargada la edición, acá quedan solo las
+   * activas: son las que cuentan en la síntesis, el globo, la portada y la sala.
    */
   senales: Senal[];
+  /** "Antes en la semana": las que tienen `rotada`. No se escribe en el JSON, se arma al cargar. */
+  antes: Senal[];
   tambienTitulo: string;
   tambien: { etiqueta: string; texto: string }[];
 }
@@ -89,7 +100,10 @@ export interface Edicion {
   agenda: { fecha?: string; texto: string; eje: string; detalle: string }[];
 }
 
-const archivos = import.meta.glob<Edicion>('../data/senales/*.json', {
+/** La edición como está en el archivo: sin separar las rotadas. */
+type EdicionArchivo = Omit<Edicion, 'ejes'> & { ejes: Omit<Eje, 'antes'>[] };
+
+const archivos = import.meta.glob<EdicionArchivo>('../data/senales/*.json', {
   eager: true,
   import: 'default',
 });
@@ -109,19 +123,25 @@ const lugarDelEje = (id: string) => {
 /**
  * Los ejes en el orden de la web y, dentro de cada uno, primero las señales con
  * "Último momento" vigente y después de la más reciente a la más antigua
- * (empates en orden de archivo).
+ * (empates en orden de archivo). Las que tienen `rotada` salen de la lista y van a
+ * `antes`, de la última que bajó a la primera.
  */
-function ordenarSenales(e: Edicion): Edicion {
+function ordenarSenales(e: EdicionArchivo): Edicion {
   return {
     ...e,
     ejes: [...e.ejes]
       .sort((a, b) => lugarDelEje(a.id) - lugarDelEje(b.id))
       .map((eje) => ({
         ...eje,
-        senales: [...eje.senales].sort(
-          (a, b) =>
-            Number(umVigente(b)) - Number(umVigente(a)) || b.fecha.localeCompare(a.fecha),
-        ),
+        senales: eje.senales
+          .filter((s) => !s.rotada)
+          .sort(
+            (a, b) =>
+              Number(umVigente(b)) - Number(umVigente(a)) || b.fecha.localeCompare(a.fecha),
+          ),
+        antes: eje.senales
+          .filter((s) => s.rotada)
+          .sort((a, b) => b.rotada!.localeCompare(a.rotada!) || b.fecha.localeCompare(a.fecha)),
       })),
   };
 }
@@ -139,8 +159,14 @@ export function edicionVigente(): Edicion {
   return todas[0];
 }
 
+/** Las señales activas de la edición. */
 export function contarSenales(e: Edicion): number {
   return e.ejes.reduce((n, eje) => n + eje.senales.length, 0);
+}
+
+/** Todas las publicadas en la semana: las activas y las de "Antes en la semana". */
+export function contarPublicadas(e: Edicion): number {
+  return e.ejes.reduce((n, eje) => n + eje.senales.length + eje.antes.length, 0);
 }
 
 /* ---------- Fechas (siempre en UTC para que no corra el día) ---------- */
@@ -221,7 +247,7 @@ export function umVigente(s: Senal, ahora = Date.now()): boolean {
 
 /** La actualización más reciente de la edición, si hubo alguna. */
 export function ultimaActualizacion(e: Edicion): string | null {
-  const marcas = e.ejes.flatMap((eje) => eje.senales.map((s) => s.actualizado).filter(Boolean)) as string[];
+  const marcas = e.ejes.flatMap((eje) => [...eje.senales, ...eje.antes].map((s) => s.actualizado).filter(Boolean)) as string[];
   return marcas.length ? marcas.sort().at(-1)! : null;
 }
 

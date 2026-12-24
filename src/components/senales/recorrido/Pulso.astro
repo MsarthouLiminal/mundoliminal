@@ -19,6 +19,7 @@ interface Props {
 
 const { edicion, base = '', idTitular, archivada = false } = Astro.props;
 const total = contarSenales(edicion);
+const hayAntes = edicion.ejes.some((e) => e.antes.length > 0);
 const general = cuenta(edicion.ejes.flatMap((e) => e.senales));
 const semanas = historial(edicion);
 const ORDEN = ['escala', 'estable', 'afloja'] as const;
@@ -64,4 +65,4 @@ const ejes = edicion.ejes.map((eje) => {
     </a>
   ))}
 </div>
-<p class="pulso__nota">{notaHistorial(semanas.length, archivada)} Tocá un eje para ir a sus señales.</p>
+<p class="pulso__nota">{notaHistorial(semanas.length, archivada)}{hayAntes && ' Se cuentan las señales activas, sin las de "Antes en la semana".'} Tocá un eje para ir a sus señales.</p>

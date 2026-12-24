@@ -354,6 +354,31 @@ html:has(.rec--recorrido) { scroll-behavior: smooth; }
 .rec .radar .etq { font: 700 var(--fs-chico)/1.5 var(--texto); color: var(--tinta-fuerte); font-variant-numeric: tabular-nums; }
 .rec .paso--radar h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
 
+/* Antes en la semana: las que bajaron de su eje, una línea cada una y el texto entero al abrirla */
+.rec .paso--antes h3 { font-size: clamp(1.5rem, 2.6vw, 2rem); }
+.rec .antes { border-bottom: 1px solid var(--regla); }
+.rec .antes__senal { border-top: 1px solid var(--regla); scroll-margin-top: calc(var(--escena-h) + 10px); }
+.rec .antes__senal summary {
+  display: grid;
+  grid-template-columns: 2.2em minmax(0, 1fr) auto 12px;
+  align-items: baseline;
+  gap: 12px;
+  padding-block: 14px;
+  cursor: pointer;
+  list-style: none;
+}
+.rec .antes__senal summary::-webkit-details-marker { display: none; }
+.rec .antes__senal summary::after { content: '+'; font: 700 1rem/1 var(--texto); color: var(--meta); text-align: right; }
+.rec .antes__senal[open] summary::after { content: '\2212'; }
+.rec .antes__num { font: 700 var(--fs-chico)/1.4 var(--texto); font-variant-numeric: tabular-nums; color: var(--meta); }
+.rec .antes__titulo { font-weight: 500; line-height: 1.35; color: var(--tinta); }
+.rec .antes__senal summary:hover .antes__titulo, .rec .antes__senal[open] .antes__titulo { color: var(--tinta-fuerte); }
+.rec .antes__fecha { font-size: var(--fs-chico); color: var(--meta); white-space: nowrap; }
+.rec .antes__cuerpo { padding-block: 4px 28px; }
+.rec .antes__cuerpo > * + * { margin-top: 16px; }
+.rec .antes__cuerpo .rot + p { margin-top: 8px; }
+.rec .antes__marcas { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 16px; font-size: var(--fs-chico); color: var(--tinta); }
+
 /* ---------- Qué observar ---------- */
 .rec .observar { padding-block: 56px 8px; border-top: 1px solid var(--regla); }
 .rec .observar h2 { font-size: var(--fs-h2); }

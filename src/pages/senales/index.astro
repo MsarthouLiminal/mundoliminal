@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import Recorrido from '../../components/senales/Recorrido.astro';
-import { ediciones, edicionVigente, contarSenales, delFecha } from '../../lib/senales';
+import { ediciones, edicionVigente, contarPublicadas, delFecha } from '../../lib/senales';
 
 const vigente = edicionVigente();
 const archivo = ediciones();
@@ -84,7 +84,7 @@ const archivo = ediciones();
               <span class="archivo__sep" aria-hidden="true">·</span>
               <span class="archivo__fecha">{delFecha(e.fechaEdicion)}</span>
               <span class="archivo__sep archivo__sep--n" aria-hidden="true">·</span>
-              <span class="archivo__n">{contarSenales(e)} señales</span>
+              <span class="archivo__n">{contarPublicadas(e)} señales</span>
             </a>
           </li>
         ))}

@@ -29,7 +29,7 @@ interface Datos {
   focos: { nombre: string; lat: number; lon: number }[];
 }
 interface Vista {
-  tipo: 'inicio' | 'eje' | 'radar' | 'focos' | 'senal';
+  tipo: 'inicio' | 'eje' | 'radar' | 'focos' | 'antes' | 'senal';
   eje?: string;
   n?: number;
 }
@@ -76,6 +76,13 @@ const centro = (puntos: [number, number, number?][]): [number, number] => {
   return hypot(s[0], s[1], s[2]) < 0.05 ? [puntos[0][0], puntos[0][1]] : aLatLon(s);
 };
 const dos = (n: number) => String(n).padStart(2, '0');
+/** El elemento al que apunta el enlace (#senal-10). Si es una señal plegada en "Antes en la semana", la abre. */
+const destinoDelEnlace = (): HTMLElement | null => {
+  if (location.hash.length < 2) return null;
+  const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+  if (el instanceof HTMLDetailsElement) el.open = true;
+  return el;
+};
 
 function hayWebGL(): boolean {
   try {
@@ -253,13 +260,13 @@ function montar(raiz: HTMLElement) {
       apuntar(lat, lon, 1.15);
       meta = nombreEje;
       nombre = 'Focos en observación';
-    } else if ((tipo === 'eje' || tipo === 'radar' || tipo === 'focos') && delEje.length) {
+    } else if ((tipo === 'eje' || tipo === 'radar' || tipo === 'focos' || tipo === 'antes') && delEje.length) {
       SEN.forEach((x) => (x.eje === eje ? punto(x, 0.055, 1) : punto(x, 0.025, 0.3)));
       delEje.forEach((x) => chip(x, 'chip', dos(x.n)));
       const [lat, lon] = centro(delEje.map((x) => [x.lat, x.lon]));
       apuntar(lat, lon, 1);
       meta = tipo === 'eje' ? 'Eje' : nombreEje;
-      nombre = tipo === 'eje' ? nombreEje : 'También en el radar';
+      nombre = tipo === 'eje' ? nombreEje : tipo === 'antes' ? 'Antes en la semana' : 'También en el radar';
     } else {
       SEN.forEach((s) => punto(s, 0.045, 1));
       girar = true;
@@ -362,8 +369,9 @@ function montar(raiz: HTMLElement) {
     raiz.classList.add('rec--activo');
     /* Si se llega con un enlace a una señal (#senal-16), en celular el globo fijo
        la taparía: ya medido su alto, se vuelve a ubicar la señal debajo. */
-    const destino = location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+    const destino = destinoDelEnlace();
     if (destino && raiz.contains(destino)) destino.scrollIntoView({ block: 'start', behavior: 'instant' });
+    window.addEventListener('hashchange', destinoDelEnlace);
     observar();
     if (activo < 0) activar(0);
     let espera = 0;

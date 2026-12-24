@@ -1,0 +1,46 @@
+---
+/**
+ * El cuerpo de una señal: lugar, claves, hecho, lectura, fuente y versión del
+ * lunes. Lo usan las señales activas y las de "Antes en la semana", para que
+ * las dos digan lo mismo con el mismo orden.
+ */
+import { type Senal, fechaCorta } from '../../../lib/senales';
+
+interface Props {
+  s: Senal;
+  fechaEdicion: string;
+}
+
+const { s, fechaEdicion } = Astro.props;
+---
+
+<p class="senal__meta"><span>{s.lugar}</span><time datetime={s.fecha}>{fechaCorta(s.fecha)}</time></p>
+{(s.dato || s.objetivo) && (
+  <dl class="claves">
+    {s.dato && <div><dt>Dato</dt><dd>{s.dato}</dd></div>}
+    {s.objetivo && <div><dt>Objetivo</dt><dd>{s.objetivo}</dd></div>}
+  </dl>
+)}
+<h4 class="rot">El hecho</h4>
+<p>{s.hecho}</p>
+<h4 class="rot">La lectura</h4>
+<p class="la-lectura">{s.lectura}</p>
+<p class="fuente">
+  Fuente: <a href={s.fuente.url} target="_blank" rel="noopener">{s.fuente.nombre}</a>, {fechaCorta(s.fecha)}
+</p>
+{s.analisis && (
+  <p class="fuente">
+    Análisis LIMINAL: <a href={s.analisis.url} target="_blank" rel="noopener">{s.analisis.titulo}</a>
+  </p>
+)}
+{s.anterior && (
+  <details class="anterior">
+    <summary>Versión del lunes {fechaCorta(fechaEdicion)}</summary>
+    {s.anterior.titulo && <p><strong>{s.anterior.titulo}</strong></p>}
+    <p>{s.anterior.hecho}</p>
+    <p>{s.anterior.lectura}</p>
+    <p class="fuente">
+      <a href={s.anterior.fuente.url} target="_blank" rel="noopener">{s.anterior.fuente.nombre}, {fechaCorta(s.anterior.fecha)}</a>
+    </p>
+  </details>
+)}
