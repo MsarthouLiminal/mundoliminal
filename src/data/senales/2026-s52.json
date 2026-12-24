@@ -12,25 +12,25 @@
       "senales": [
         {
           "n": 19,
-          "titulo": "Empieza la tregua de 48 horas entre Rusia y Ucrania",
+          "titulo": "Rusia y Ucrania se acusan de violar la tregua en su primer día",
           "lugar": "Kiev, Ucrania",
           "lugarMapa": "Kiev",
           "lat": 50.45,
           "lon": 30.52,
           "etiqueta": "arriba",
-          "fecha": "2026-12-23",
-          "hecho": "El miércoles 23, a las 23:01 de Kiev (18:01 de Montevideo), entró en vigor la primera de tres treguas de 48 horas entre Rusia y Ucrania mediadas por Estados Unidos, y hasta la mañana del jueves 24 la Fuerza Aérea ucraniana no había registrado nuevos lanzamientos rusos. En las casi 24 horas previas, ataques rusos mataron al menos a 20 personas en Ucrania (Al Jazeera), y los gobernadores de Rostov y Briansk, en Rusia, informaron dos muertos por drones en la noche, sin precisar la hora (The Moscow Times). El control quedó a cargo del Comando Europeo de Estados Unidos, con representantes de la inteligencia militar de los dos países e informes varias veces por día, según David Arakhamia, negociador ucraniano (The Kyiv Independent).",
-          "lectura": "La tregua empezó después de un día con al menos 20 muertos en Ucrania, y el control quedó en un mando de Estados Unidos que sienta en la misma mesa a la inteligencia militar de los dos países. Es probable que los informes, varias veces por día, sirvan sobre todo para discutir quién la rompió primero, en una guerra que ya tiene fecha para las próximas dos pausas y ninguna para la paz.",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, primer día de la tregua de 48 horas mediada por Estados Unidos, Rusia y Ucrania se acusaron de violarla: el Ministerio de Defensa ruso denunció 346 infracciones ucranianas, y Volodímir Zelenski, presidente de Ucrania, informó muertos y heridos en la línea de contacto. Los dos describieron un frente más tranquilo, y ninguno reportó ataques aéreos de largo alcance desde el inicio, aunque Oleksandr Honcharenko, jefe de la administración militar de Kramatorsk, dijo que un ataque ruso a infraestructura crítica dejó la ciudad sin luz (The Kyiv Independent). Zelenski propuso unir las tres treguas pactadas en una sola hasta el 7 de enero, y Dmitri Peskov, vocero del Kremlin, dijo que por ahora no se habló de una prórroga (Al Jazeera).",
+          "lectura": "Moscú contó 346 infracciones y Kiev puso sobre la mesa el apagón de Kramatorsk, y aun así los dos describen un frente más tranquilo. Es probable que la pausa aguante mientras los ataques de largo alcance sigan en suspenso, y que la discusión pase a la prórroga: Volodímir Zelenski, presidente de Ucrania, pide dos semanas seguidas de silencio, y el Kremlin contesta que de eso todavía no se habló.",
           "tendencia": "afloja",
           "intensidad": 2,
           "corto": "Tregua Kiev",
-          "dato": "48 horas",
+          "dato": "346 infracciones",
           "objetivo": "Alto el fuego",
           "fuente": {
-            "nombre": "Kyiv Post",
-            "url": "https://www.kyivpost.com/post/93815"
+            "nombre": "ABC News",
+            "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
           },
-          "actualizado": "2026-12-24T07:41"
+          "actualizado": "2026-12-24T13:20"
         },
         {
           "n": 17,
@@ -310,25 +310,25 @@
       "senales": [
         {
           "n": 15,
-          "titulo": "Chile clausura Los Bronces sin plazo y el CEO declara como imputado",
+          "titulo": "Los Bronces seguirá parada 15 días hábiles, con prórroga posible",
           "lugar": "Los Bronces, Región Metropolitana, Chile",
           "lugarMapa": "Los Bronces",
           "lat": -33.15,
           "lon": -70.28,
           "etiqueta": "izq",
-          "fecha": "2026-12-23",
-          "hecho": "El miércoles 23, Daniel Mas, ministro de Minería de Chile, anunció la clausura provisoria de Los Bronces, la mina de cobre de Anglo American, por orden del Servicio Nacional de Geología y Minería: la empresa no cumplió cuatro exigencias de seguridad que vencieron a la medianoche del martes 22, y la medida no tiene plazo fijo, a diferencia de la paralización ambiental de 10 días que rige desde el sábado 19. \"Hemos perdido la confianza en la compañía\", dijo Mas a Tele13 Radio. El mismo día, Duncan Wanblad, CEO global de la minera, declaró como imputado durante más de cuatro horas (Forbes Chile) ante la Fiscalía Metropolitana Oriente, que investiga tres derrames y tomará declaración a más imputados (BioBioChile).",
-          "lectura": "Anglo American tuvo hasta la medianoche del martes para cumplir, y el miércoles sumó una clausura sin fecha de salida y un CEO global declarando como imputado. Es probable que las bombas y las cañerías se arreglen antes que la relación con el gobierno, porque las cuatro exigencias de seguridad figuran en una lista y la confianza que Daniel Mas, ministro de Minería, dio por perdida no figura en ninguna.",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, Anglo American confirmó que Los Bronces, su mina de cobre en Chile, seguirá parada 15 días hábiles desde ese día, un plazo que puede alargarse o acortarse con el acuerdo de las autoridades, después de que el Servicio Nacional de Geología y Minería ordenara clausurarla el miércoles 23 porque la empresa no cumplió cuatro exigencias de seguridad; una quinta vence el 18 de enero. Daniel Mas, ministro de Minería, había dicho el miércoles que el gobierno perdió la confianza en la compañía (El Mostrador). Duncan Wanblad, CEO global de la minera, que ese mismo día declaró como imputado ante la fiscalía, dijo que no reanudarán las operaciones hasta eliminar el riesgo de nuevos vertidos (Diario Financiero).",
+          "lectura": "Anglo American tuvo hasta la medianoche del martes para cumplir, y llega a Navidad con 15 días hábiles de parada, prorrogables, y un CEO global que declaró como imputado. Es probable que las bombas y las cañerías se arreglen antes que la relación con el gobierno, porque las cuatro exigencias de seguridad figuran en una lista y la confianza que Daniel Mas, ministro de Minería, dio por perdida no figura en ninguna.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Los Bronces",
-          "dato": "cuatro exigencias",
+          "dato": "15 días hábiles",
           "objetivo": "Mina de cobre",
           "fuente": {
-            "nombre": "El Mostrador",
-            "url": "https://www.elmostrador.cl/noticias/pais/2026/12/23/se-acabo-el-plazo-gobierno-anuncia-clausura-de-los-bronces-por-incumplimientos-de-anglo-american/"
+            "nombre": "BioBioChile",
+            "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/anglo-american-confirma-suspension-de-las-operaciones-de-los-bronces-por-15-dias-habiles.shtml"
           },
-          "actualizado": "2026-12-24T07:41"
+          "actualizado": "2026-12-24T13:20"
         },
         {
           "n": 7,
@@ -393,6 +393,34 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 12,
+          "titulo": "Atacan otro petrolero frente a Basora, el cuarto en dos días",
+          "lugar": "Basora, Irak / Doha, Qatar",
+          "lugarMapa": "Basora",
+          "lat": 29.6,
+          "lon": 48.8,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 25.29,
+            "lon": 51.53,
+            "nombre": "Doha"
+          },
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, un petrolero fue atacado en aguas iraquíes frente a Basora, el cuarto en dos días, según una fuente de seguridad (964 Media); el Consejo Provincial de Basora dijo que el comité de investigación confirmó que los ataques no salieron de territorio iraquí, sin precisar de dónde. Según Kpler, el miércoles no partió de Basora ningún buque con crudo, lo que no prueba por sí solo que se haya frenado el bombeo, y para el jueves estimaba cuatro salidas (Al Jazeera, en árabe), mientras Salim al Rikabi, vocero del Ministerio de Petróleo, sostiene que la exportación sigue (Shafaq News). Irak no acusó a ningún país; Qatar sí acusó a Irán por el ataque del martes 22 al buque de gas natural licuado Al Shamal en el Golfo (The Peninsula).",
+          "lectura": "Irak suma cuatro petroleros atacados en dos días y una exportación que su Ministerio de Petróleo da por normal, aunque Kpler no registró ninguna salida de crudo el miércoles. Es probable que Bagdad siga sin nombrar a Teherán mientras pueda, porque el comité de investigación, según el Consejo Provincial de Basora, ya le entregó la mitad cómoda de la respuesta: de dónde no salieron los ataques.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Basora",
+          "dato": "cuarto en dos días",
+          "objetivo": "Petroleros",
+          "fuente": {
+            "nombre": "The New Arab",
+            "url": "https://www.newarab.com/news/new-basra-tanker-strike-iraq-finds-attacks-came-abroad"
+          },
+          "actualizado": "2026-12-24T13:20",
+          "ultimoMomento": true
+        },
+        {
           "n": 18,
           "titulo": "China confirma la tregua comercial con EE.UU. hasta el 10 de julio",
           "lugar": "Beijing, China / Washington, EE.UU.",
@@ -418,34 +446,6 @@
             "url": "https://www.cna.com.tw/news/acn/202612240142.aspx"
           },
           "actualizado": "2026-12-24T07:41",
-          "ultimoMomento": true
-        },
-        {
-          "n": 12,
-          "titulo": "Atacan tres petroleros en Basora; Irak dice que sigue exportando",
-          "lugar": "Basora, Irak / Doha, Qatar",
-          "lugarMapa": "Basora",
-          "lat": 29.6,
-          "lon": 48.8,
-          "etiqueta": "izq",
-          "arco": {
-            "lat": 25.29,
-            "lon": 51.53,
-            "nombre": "Doha"
-          },
-          "fecha": "2026-12-23",
-          "hecho": "El miércoles 23, drones atacaron a tres petroleros en aguas iraquíes frente a Basora, y el tercero se incendió, según fuentes de seguridad y del puerto (Arab News). Un funcionario de seguridad le dijo a Al Jazeera que Irak no pudo exportar petróleo ese día, y Salim al Rikabi, vocero del Ministerio de Petróleo, lo desmintió: \"No hay ninguna detención en la exportación de petróleo\" (Shafaq News); el Consejo Provincial de Basora dijo que los ataques no salieron de territorio iraquí, y Ali al Zaidi, primer ministro, ya le había ordenado a Hadi al Amiri, secretario general de la Organización Badr, viajar a Irán para aclarar las causas, sin acusar a ese país. El mismo miércoles, Qatar acusó a Irán (The Peninsula) de atacar en el Golfo al buque de gas natural licuado Al Shamal, alcanzado el martes 22 por un objeto no identificado, según Nakilat, su copropietaria.",
-          "lectura": "Irak tuvo en un día tres petroleros atacados y dos versiones sobre su crudo: para un funcionario de seguridad no salió, para el Ministerio de Petróleo nunca dejó de salir. Es probable que Bagdad sostenga la segunda mientras pueda y que siga sin acusar a Teherán, y el contraste lo pone Qatar, que por un solo buque acusó a Irán con todas las letras mientras Irak, con tres en un día, sigue en la etapa de mandar a preguntar.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Basora",
-          "dato": "tres petroleros",
-          "objetivo": "Petroleros",
-          "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/23/drone-attacks-target-three-oil-tankers-near-basra-iraq-halts-oil-exports"
-          },
-          "actualizado": "2026-12-23T19:19",
           "ultimoMomento": true
         },
         {
@@ -602,10 +602,10 @@
       "detalle": "Posible firma de la ley que veta los autos chinos en EE.UU. por al menos 15 años, según el senador Bernie Moreno."
     },
     {
-      "fecha": "2026-12-23",
-      "texto": "23 dic",
+      "fecha": "2026-12-25",
+      "texto": "25 dic",
       "eje": "Conflictos",
-      "detalle": "Empieza la primera tregua de 48 horas en Ucrania, hasta el 25, hora de Montevideo; según el Kremlin, incluye el mar Negro si Ucrania no ataca allí."
+      "detalle": "Termina la primera tregua de 48 horas en Ucrania."
     },
     {
       "fecha": "2026-12-31",
