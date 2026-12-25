@@ -310,25 +310,25 @@
       "senales": [
         {
           "n": 15,
-          "titulo": "Los Bronces seguirá parada 15 días hábiles, con prórroga posible",
+          "titulo": "Chile anuncia querella contra Anglo por Ley de Seguridad del Estado",
           "lugar": "Los Bronces, Región Metropolitana, Chile",
           "lugarMapa": "Los Bronces",
           "lat": -33.15,
           "lon": -70.28,
           "etiqueta": "izq",
           "fecha": "2026-12-24",
-          "hecho": "El jueves 24, Anglo American confirmó que Los Bronces, su mina de cobre en Chile, seguirá parada 15 días hábiles desde ese día, un plazo que puede alargarse o acortarse con el acuerdo de las autoridades, después de que el Servicio Nacional de Geología y Minería ordenara clausurarla el miércoles 23 porque la empresa no cumplió cuatro exigencias de seguridad; una quinta vence el 18 de enero. Daniel Mas, ministro de Minería, había dicho el miércoles que el gobierno perdió la confianza en la compañía (El Mostrador). Duncan Wanblad, CEO global de la minera, que ese mismo día declaró como imputado ante la fiscalía, dijo que no reanudarán las operaciones hasta eliminar el riesgo de nuevos vertidos (Diario Financiero).",
-          "lectura": "Anglo American tuvo hasta la medianoche del martes para cumplir, y llega a Navidad con 15 días hábiles de parada, prorrogables, y un CEO global que declaró como imputado. Es probable que las bombas y las cañerías se arreglen antes que la relación con el gobierno, porque las cuatro exigencias de seguridad figuran en una lista y la confianza que Daniel Mas, ministro de Minería, dio por perdida no figura en ninguna.",
+          "hecho": "El jueves 24, Daniel Mas, ministro de Minería de Chile, anunció una querella del gobierno contra Anglo American por la Ley de Seguridad del Estado, por la contaminación del agua que atribuye a su mina de cobre Los Bronces; el Consejo de Defensa del Estado ya se había querellado contra dos gerentes y había demandado la reparación del daño ambiental (La Tercera). Ese mismo día la empresa confirmó que la mina seguirá parada 15 días hábiles, prorrogables, después de que el Servicio Nacional de Geología y Minería ordenara clausurarla el miércoles 23 por incumplir cuatro exigencias de seguridad (BioBioChile); Anglo American rechaza haber actuado con culpa o dolo, en respuesta a la demanda del Consejo (T13). May Chomali, ministra de Salud, pidió no comercializar las lechugas regadas con esas aguas en la cuenca del Mapocho, porque una de 12 muestras dio cobre por encima de lo esperado, y aclaró que el riesgo de consumirlas es \"insignificante\" (El Mostrador).",
+          "lectura": "El gobierno de Chile le sumó la Ley de Seguridad del Estado a un caso que ya tenía clausura, demanda ambiental y querella contra dos gerentes, y lo anunció el mismo día en que la empresa le puso plazo a la parada. Es probable que Anglo American cumpla las cuatro exigencias de seguridad bastante antes de salir de los tribunales, porque los 15 días hábiles corren para la mina y las querellas no traen fecha de reapertura.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Los Bronces",
           "dato": "15 días hábiles",
           "objetivo": "Mina de cobre",
           "fuente": {
-            "nombre": "BioBioChile",
-            "url": "https://www.biobiochile.cl/noticias/nacional/region-metropolitana/2026/12/24/anglo-american-confirma-suspension-de-las-operaciones-de-los-bronces-por-15-dias-habiles.shtml"
+            "nombre": "Diario Financiero",
+            "url": "https://www.df.cl/economia-y-politica/pais/gobierno-se-querella-por-ley-de-seguridad-del-estado-contra-anglo-american"
           },
-          "actualizado": "2026-12-24T13:20"
+          "actualizado": "2026-12-24T22:12"
         },
         {
           "n": 7,
