@@ -178,25 +178,25 @@
       "senales": [
         {
           "n": 16,
-          "titulo": "Trump dice que la ley de chips traería una \"guerra comercial\"",
+          "titulo": "Trump dice que firmará la ley de chips, pese a sus reparos",
           "lugar": "Washington, EE.UU.",
           "lugarMapa": "Washington",
           "lat": 38.9,
           "lon": -77.04,
           "etiqueta": "izq",
-          "fecha": "2026-12-23",
-          "hecho": "El miércoles 23, Donald Trump, presidente de Estados Unidos, le escribió a The Wall Street Journal que el paquete de controles de exportación de chips (Export Controls Modernization Act) \"probablemente cause una guerra comercial a gran escala, y algo peor\"; el martes 22, en una entrevista con ese diario, había pedido restringir solo los chips más avanzados de Nvidia: \"véndanles todo lo demás\" (The Korea Times). La ley, que el Senado aprobó por unanimidad y la Cámara de Representantes por 331 votos a 0, prohíbe dar licencias para exportar los chips más avanzados a empresas en China (IntelliNews); Trump tiene plazo hasta el 1 de enero para firmarla o vetarla y, si no hace nada, entra en vigor sin su firma (The Korea Times). El Ministerio de Comercio de China amenazó el martes 22 con contramedidas, y el miércoles 23 Reuters informó que Beijing evalúa controles más amplios a la exportación de tierras raras, incluida una posible prohibición total, sin confirmar que haya una decisión.",
-          "lectura": "Trump le puso nombre al costo que le ve a la ley de chips, una guerra comercial, y también a la salida que prefiere: venderle a China todo menos los chips de punta. Es probable que estire la decisión hasta cerca del 1 de enero, porque vetarla lo enfrenta a una Cámara que votó 331 a 0 y firmarla pone a prueba la tregua con China que su propio gobierno acaba de extender.",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, Donald Trump, presidente de Estados Unidos, le dijo a NBC News que firmará la ley que endurece los controles a la exportación de chips (Export Controls Modernization Act) \"pronto, cuando me la manden\", y descartó el veto; un día antes le había escrito a The Wall Street Journal que probablemente causaría \"una guerra comercial a gran escala, y algo peor\". La ley, que el Senado aprobó por unanimidad y la Cámara de Representantes por 331 votos a 0, obliga a negar las licencias para vender los chips más potentes a compradores en China; Trump tiene plazo hasta el 1 de enero y, si no actúa, se convertiría en ley sin su firma (FinanceFeeds). Guo Jiakun, vocero del Ministerio de Relaciones Exteriores de China, advirtió que Beijing tomará \"contramedidas firmes\" si Washington no da marcha atrás (Free Malaysia Today, con AFP), y el miércoles 23 Reuters informó que evalúa controles más amplios a la exportación de tierras raras, incluida una posible prohibición total, sin una decisión confirmada.",
+          "lectura": "Trump pasó en un día de advertir que la ley de chips podía causar una guerra comercial a prometer que la firma, con una Cámara que votó 331 a 0 y poco margen para sostener un veto. Es probable que Beijing espere la firma para elegir su contramedida, con las tierras raras a mano, y que la tregua extendida hasta el 10 de julio tenga su primera prueba mucho antes de julio.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ley de chips",
           "dato": "331 votos a 0",
           "objetivo": "Exportación de chips",
           "fuente": {
-            "nombre": "Los Angeles Times, vía Yahoo",
-            "url": "https://www.yahoo.com/news/politics/articles/trump-signals-growing-willingness-veto-220328903.html"
+            "nombre": "NBC News, vía AOL",
+            "url": "https://www.aol.com/articles/trump-sign-sweeping-export-controls-173830000.html"
           },
-          "actualizado": "2026-12-24T07:41"
+          "actualizado": "2026-12-24T22:11"
         },
         {
           "n": 14,
