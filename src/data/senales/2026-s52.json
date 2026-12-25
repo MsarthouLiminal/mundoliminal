@@ -418,30 +418,25 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Atacan otro petrolero frente a Basora, el cuarto en dos días",
-          "lugar": "Basora, Irak / Doha, Qatar",
+          "titulo": "Irak cifra en más de USD 700 millones los ataques a petroleros",
+          "lugar": "Basora, Irak / Jubail, Arabia Saudita",
           "lugarMapa": "Basora",
           "lat": 29.6,
           "lon": 48.8,
           "etiqueta": "izq",
-          "arco": {
-            "lat": 25.29,
-            "lon": 51.53,
-            "nombre": "Doha"
-          },
-          "fecha": "2026-12-24",
-          "hecho": "El jueves 24, un petrolero fue atacado en aguas iraquíes frente a Basora, el cuarto en dos días, según una fuente de seguridad (964 Media); el Consejo Provincial de Basora dijo que el comité de investigación confirmó que los ataques no salieron de territorio iraquí, sin precisar de dónde. Según Kpler, el miércoles no partió de Basora ningún buque con crudo, lo que no prueba por sí solo que se haya frenado el bombeo, y para el jueves estimaba cuatro salidas (Al Jazeera, en árabe), mientras Salim al Rikabi, vocero del Ministerio de Petróleo, sostiene que la exportación sigue (Shafaq News). Irak no acusó a ningún país; Qatar sí acusó a Irán por el ataque del martes 22 al buque de gas natural licuado Al Shamal en el Golfo (The Peninsula).",
-          "lectura": "Irak suma cuatro petroleros atacados en dos días y una exportación que su Ministerio de Petróleo da por normal, aunque Kpler no registró ninguna salida de crudo el miércoles. Es probable que Bagdad siga sin nombrar a Teherán mientras pueda, porque el comité de investigación, según el Consejo Provincial de Basora, ya le entregó la mitad cómoda de la respuesta: de dónde no salieron los ataques.",
+          "fecha": "2026-12-25",
+          "hecho": "En una entrevista con Dijlah TV del jueves 24, difundida en la madrugada del viernes 25, Haider al Abboudi, vocero del gobierno de Irak, dijo que los ataques a petroleros frente a Basora le costaron al país más de USD 700 millones, sin explicar el cálculo, y que los 13 drones usados llegaron desde fuera del territorio iraquí, sin nombrar a ningún país; también dijo que una delegación viajará a Teherán a plantear que Irak no es parte de la guerra (964 Media, en árabe). El viernes, un proyectil de origen no identificado incendió un petrolero a unas 66 millas náuticas al noreste de Jubail, Arabia Saudita, sin heridos y con el fuego ya apagado, según la agencia británica de seguridad marítima UKMTO (Anadolu). 964 Media cuenta nueve petroleros atacados en siete incidentes cerca de Basora entre el 15 y el 23 de diciembre, más otro el jueves 24, según una fuente de seguridad.",
+          "lectura": "El gobierno de Irak ya les puso precio a los ataques, más de USD 700 millones sin cálculo a la vista, y todavía no les puso autor: dice que los 13 drones llegaron de afuera y se detiene ahí. Es probable que Bagdad llegue a Teherán a aclarar antes que a acusar, porque su delegación, según el vocero, va a decir que Irak no es parte de la guerra, con la factura hecha y el destinatario en blanco.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Basora",
-          "dato": "cuarto en dos días",
+          "dato": "USD 700 millones",
           "objetivo": "Petroleros",
           "fuente": {
-            "nombre": "The New Arab",
-            "url": "https://www.newarab.com/news/new-basra-tanker-strike-iraq-finds-attacks-came-abroad"
+            "nombre": "964 Media",
+            "url": "https://en.964media.com/57770/"
           },
-          "actualizado": "2026-12-24T13:20",
+          "actualizado": "2026-12-25T13:14",
           "ultimoMomento": true
         },
         {
