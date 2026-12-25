@@ -35,25 +35,25 @@
         },
         {
           "n": 19,
-          "titulo": "Rusia y Ucrania se acusan de violar la tregua en su primer día",
+          "titulo": "Termina la tregua de Navidad en Ucrania y no hay prórroga",
           "lugar": "Kiev, Ucrania",
           "lugarMapa": "Kiev",
           "lat": 50.45,
           "lon": 30.52,
           "etiqueta": "arriba",
-          "fecha": "2026-12-24",
-          "hecho": "El jueves 24, primer día de la tregua de 48 horas mediada por Estados Unidos, Rusia y Ucrania se acusaron de violarla: el Ministerio de Defensa ruso denunció 346 infracciones ucranianas, y Volodímir Zelenski, presidente de Ucrania, informó muertos y heridos en la línea de contacto. Los dos describieron un frente más tranquilo, y ninguno reportó ataques aéreos de largo alcance desde el inicio, aunque Oleksandr Honcharenko, jefe de la administración militar de Kramatorsk, dijo que un ataque ruso a infraestructura crítica dejó la ciudad sin luz (The Kyiv Independent). Zelenski propuso unir las tres treguas pactadas en una sola hasta el 7 de enero, y Dmitri Peskov, vocero del Kremlin, dijo que por ahora no se habló de una prórroga (Al Jazeera).",
-          "lectura": "Moscú contó 346 infracciones y Kiev puso sobre la mesa el apagón de Kramatorsk, y aun así los dos describen un frente más tranquilo. Es probable que la pausa aguante mientras los ataques de largo alcance sigan en suspenso, y que la discusión pase a la prórroga: Volodímir Zelenski, presidente de Ucrania, pide dos semanas seguidas de silencio, y el Kremlin contesta que de eso todavía no se habló.",
-          "tendencia": "afloja",
+          "fecha": "2026-12-25",
+          "hecho": "La tregua de Navidad entre Rusia y Ucrania, de 48 horas y mediada por Estados Unidos, terminó el viernes 25 a las 18:01 de Montevideo sin prórroga; quedan otras dos pactadas, y la próxima va del 30 de diciembre al 1 de enero (RBC). Volodímir Zelenski, presidente de Ucrania, había propuesto una tregua sin cortes para todas las fiestas, y Dmitri Peskov, vocero del Kremlin, dijo que Moscú no recibió \"propuestas concretas\" para extenderla; la policía ucraniana informó dos muertos por ataques rusos en la región de Donetsk en Nochebuena (AP, vía PBS). En las primeras 24 horas ninguna de las partes informó ataques importantes de largo alcance, según el Comando Europeo de Estados Unidos, y el Estado Mayor de Ucrania contó 38 ataques rusos el viernes hasta las 22:00 de Kiev, contra 99 a la misma hora del jueves, pero más drones kamikaze, 2.949 contra 2.537 (Glavcom); Rusia denunció 3.556 violaciones ucranianas (Mail.ru).",
+          "lectura": "La tregua terminó a la hora pactada, con Kiev pidiendo un silencio de corrido y el Kremlin contestando que no recibió propuestas concretas. Es probable que los cinco días que faltan hasta la próxima pausa digan más que estas 48 horas, porque los dos mostraron, al menos el primer día, que pueden frenar los ataques de largo alcance cuando hay una fecha acordada, y lo que caiga entre una pausa y la otra va a ser una decisión con horario.",
+          "tendencia": "estable",
           "intensidad": 2,
           "corto": "Tregua Kiev",
-          "dato": "346 infracciones",
+          "dato": "48 horas",
           "objetivo": "Alto el fuego",
           "fuente": {
-            "nombre": "ABC News",
-            "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
+            "nombre": "RBC",
+            "url": "https://www.rbc.ru/politics/26/12/2026/6b2e1f90a5e82139c2705f80"
           },
-          "actualizado": "2026-12-24T13:20"
+          "actualizado": "2026-12-25T19:55"
         },
         {
           "n": 13,
@@ -620,10 +620,10 @@
       "detalle": "Posible firma de la ley que veta los autos chinos en EE.UU. por al menos 15 años, según el senador Bernie Moreno."
     },
     {
-      "fecha": "2026-12-25",
-      "texto": "25 dic",
+      "fecha": "2026-12-30",
+      "texto": "30 dic",
       "eje": "Conflictos",
-      "detalle": "Termina la primera tregua de 48 horas en Ucrania."
+      "detalle": "Empieza a las 18:01 de Montevideo la segunda tregua de 48 horas en Ucrania, por Año Nuevo."
     },
     {
       "fecha": "2026-12-31",
