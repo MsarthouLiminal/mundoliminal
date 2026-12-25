@@ -11,6 +11,29 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 20,
+          "titulo": "Trump decidirá en semanas si lanza una acción militar contra Cuba",
+          "lugar": "La Habana, Cuba",
+          "lugarMapa": "La Habana",
+          "lat": 23.11,
+          "lon": -82.37,
+          "etiqueta": "izq",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, Donald Trump, presidente de Estados Unidos, le dijo a NBC News que en el próximo par de semanas resolverá si hace falta una acción militar contra Cuba, y agregó que la isla está \"un poco temprano en el calendario\"; más tarde dijo que Marco Rubio, secretario de Estado, habla \"mucho\" con Cuba (Al Jazeera). El martes 22, el Comando Sur confirmó entrenamientos en el Caribe, también cerca de la base de Guantánamo (Bloomberg Línea); funcionarios sin nombre dijeron que el Pentágono está enviando a esa zona cientos de infantes de marina y fuerzas de operaciones especiales, sin una decisión final de Trump (The New York Times, vía The San Juan Daily Star), y otros le dijeron a AP que los ejercicios responden a la campaña antidrogas y no a una operación contra Cuba (ABC de Australia). Miguel Díaz-Canel, presidente de Cuba, dijo que quien se equivoque con la isla \"va a entrar en un verdadero infierno\" (EFE, vía BioBioChile).",
+          "lectura": "Trump le puso un plazo corto a la decisión sobre Cuba y, en la misma entrevista, dijo que la isla está un poco temprano en su calendario. Es probable que la amenaza trabaje antes que los infantes de marina, porque Marco Rubio, secretario de Estado, ya habla con La Habana, según el propio Trump, y un plazo que se puede correr cada dos semanas presiona más barato que una operación.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Cuba",
+          "dato": "par de semanas",
+          "objetivo": "Gobierno de Cuba",
+          "fuente": {
+            "nombre": "WLRN, con NBC News",
+            "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+          },
+          "actualizado": "2026-12-25T07:33",
+          "ultimoMomento": true
+        },
+        {
           "n": 19,
           "titulo": "Rusia y Ucrania se acusan de violar la tregua en su primer día",
           "lugar": "Kiev, Ucrania",
@@ -31,28 +54,6 @@
             "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162"
           },
           "actualizado": "2026-12-24T13:20"
-        },
-        {
-          "n": 17,
-          "titulo": "Irán promete una respuesta \"dura\" a EE.UU. por el dron en Irak",
-          "lugar": "Dhi Qar, Irak",
-          "lugarMapa": "Dhi Qar",
-          "lat": 31.05,
-          "lon": 46.26,
-          "etiqueta": "der",
-          "fecha": "2026-12-22",
-          "hecho": "El martes 22, la Guardia Revolucionaria de Irán afirmó que Estados Unidos, al que llamó \"agresor\", recibirá \"una respuesta decisiva y dura\" por el dron que el lunes 21 mató a tres iraníes y un iraquí en una ruta de Dhi Qar, en el sur de Irak, y la milicia Kataib Hezbolá atribuyó el ataque al \"enemigo sionista-estadounidense\". Estados Unidos sigue sin adjudicárselo y su Comando Central no hizo comentarios (AP), aunque un alto funcionario estadounidense le dijo a Axios que lo ejecutaron fuerzas de su país (citado por Rudaw). El mismo martes, la Guardia dijo que atacó con misiles una batería Patriot en una base de Kuwait y lo presentó como respuesta a un intento fallido de Estados Unidos de atacar bases iraníes en Jask, sin vincularlo con el dron de Irak.",
-          "lectura": "La Guardia Revolucionaria le prometió a Estados Unidos una respuesta \"decisiva y dura\" por el dron de Dhi Qar, y el mismo día explicó su ataque a una base de Kuwait con otro motivo, el de Jask. Es probable que Teherán quiera conservar esa cuenta abierta, con la represalia anunciada y todavía sin fecha, mientras Washington calla en público y deja que hable un funcionario sin nombre.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Dron en Irak",
-          "dato": "tres iraníes",
-          "objetivo": "Vehículo en ruta",
-          "fuente": {
-            "nombre": "Iran International",
-            "url": "https://www.iranintl.com/en/202612221255"
-          },
-          "actualizado": "2026-12-23T07:15"
         },
         {
           "n": 13,
@@ -156,6 +157,29 @@
             "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/"
           },
           "rotada": "2026-12-24T07:41"
+        },
+        {
+          "n": 17,
+          "titulo": "Irán promete una respuesta \"dura\" a EE.UU. por el dron en Irak",
+          "lugar": "Dhi Qar, Irak",
+          "lugarMapa": "Dhi Qar",
+          "lat": 31.05,
+          "lon": 46.26,
+          "etiqueta": "der",
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, la Guardia Revolucionaria de Irán afirmó que Estados Unidos, al que llamó \"agresor\", recibirá \"una respuesta decisiva y dura\" por el dron que el lunes 21 mató a tres iraníes y un iraquí en una ruta de Dhi Qar, en el sur de Irak, y la milicia Kataib Hezbolá atribuyó el ataque al \"enemigo sionista-estadounidense\". Estados Unidos sigue sin adjudicárselo y su Comando Central no hizo comentarios (AP), aunque un alto funcionario estadounidense le dijo a Axios que lo ejecutaron fuerzas de su país (citado por Rudaw). El mismo martes, la Guardia dijo que atacó con misiles una batería Patriot en una base de Kuwait y lo presentó como respuesta a un intento fallido de Estados Unidos de atacar bases iraníes en Jask, sin vincularlo con el dron de Irak.",
+          "lectura": "La Guardia Revolucionaria le prometió a Estados Unidos una respuesta \"decisiva y dura\" por el dron de Dhi Qar, y el mismo día explicó su ataque a una base de Kuwait con otro motivo, el de Jask. Es probable que Teherán quiera conservar esa cuenta abierta, con la represalia anunciada y todavía sin fecha, mientras Washington calla en público y deja que hable un funcionario sin nombre.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Dron en Irak",
+          "dato": "tres iraníes",
+          "objetivo": "Vehículo en ruta",
+          "fuente": {
+            "nombre": "Iran International",
+            "url": "https://www.iranintl.com/en/202612221255"
+          },
+          "actualizado": "2026-12-23T07:15",
+          "rotada": "2026-12-25T07:33"
         }
       ],
       "tambienTitulo": "Focos en observación",
@@ -445,8 +469,7 @@
             "nombre": "CNA, agencia de Taiwán, en chino",
             "url": "https://www.cna.com.tw/news/acn/202612240142.aspx"
           },
-          "actualizado": "2026-12-24T07:41",
-          "ultimoMomento": true
+          "actualizado": "2026-12-24T07:41"
         },
         {
           "n": 9,
