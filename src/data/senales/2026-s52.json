@@ -34,6 +34,38 @@
           "ultimoMomento": true
         },
         {
+          "n": 3,
+          "titulo": "Kataib Hezbolá amenaza la embajada de EE.UU. en Bagdad",
+          "lugar": "Bagdad, Irak",
+          "lugarMapa": "Bagdad",
+          "lat": 33.3,
+          "lon": 44.39,
+          "etiqueta": "izq",
+          "fecha": "2026-12-26",
+          "hecho": "El sábado 26, Irak puso a sus fuerzas militares y de seguridad en alerta máxima después de que la milicia Kataib Hezbolá, respaldada por Irán, les dijera a los vecinos de la embajada de Estados Unidos en Bagdad que se alejaran al menos 250 metros desde las 18:00, las 12:00 de Montevideo (Reuters, vía Al-Monitor). El grupo acusa a Ali al Zaidi, primer ministro, de detener a miembros suyos, y les dio tres días a los clientes de un banco que le atribuye para retirar sus fondos y a los empleados de sus empresas para renunciar. Una fuente de seguridad dijo que fuerzas especiales detuvieron a tres dirigentes en Bagdad, con cargos que incluyen ataques contra Kuwait (Asharq Al-Awsat), y otra le dijo a AFP que los arrestos van a seguir hasta detener a toda la conducción (Gulf News).",
+          "lectura": "El viernes 18, Ali al Zaidi, primer ministro de Irak, dijo que ya no había lugar para facciones independientes, y ocho días después una de ellas les marca a los vecinos de una embajada a qué distancia ponerse. Es probable que Kataib Hezbolá insista con el banco y las empresas que le atribuye al primer ministro, porque asustar a sus clientes le cuesta menos que pelear contra un ejército en alerta máxima.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Bagdad",
+          "dato": "250 metros",
+          "objetivo": "Embajada de EE.UU.",
+          "fuente": {
+            "nombre": "Reuters, vía Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/iraq-puts-nationwide-security-forces-highest-alert-after-militia-threat"
+          },
+          "actualizado": "2026-12-26T13:27",
+          "anterior": {
+            "titulo": "Irak toma Jurf al Sájar y pone a Kataib Hezbolá bajo su mando",
+            "fecha": "2026-12-18",
+            "hecho": "El viernes 18, Ali al Zaidi, primer ministro de Irak, visitó Jurf al Sájar, unos 60 kilómetros al sur de Bagdad, en la primera visita de un jefe de gobierno iraquí desde 2014, y dijo que \"ya no hay lugar para facciones independientes\": las brigadas 45, 46 y 47 de Kataib Hezbolá quedan bajo su mando dentro de las Fuerzas de Movilización Popular. Según Miqdad Miri, vocero del Ministerio del Interior, la Policía Federal, el Ministerio de Defensa y esas fuerzas tienen el control de la ciudad; más de 300 combatientes se presentaron en un centro de registro en Muthanna, y parte de los miembros del grupo se queda en la localidad.",
+            "lectura": "Ali al Zaidi, primer ministro de Irak, entró a Jurf al Sájar sin combates informados, y el precio fue que las brigadas 45, 46 y 47 sigan existiendo, ahora bajo su mando, y que parte de sus miembros se quede en la ciudad. Es probable que el gobierno lo presente como desarme y que Kataib Hezbolá lo viva como una mudanza con escolta policial.",
+            "fuente": {
+              "nombre": "The National",
+              "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/"
+            }
+          }
+        },
+        {
           "n": 19,
           "titulo": "Misiles rusos tras la tregua dejan un muerto y 13 heridos en Kiev",
           "lugar": "Kiev, Ucrania",
@@ -54,28 +86,6 @@
             "url": "https://en.interfax.com.ua/news/general/1258183.html"
           },
           "actualizado": "2026-12-26T08:34"
-        },
-        {
-          "n": 20,
-          "titulo": "Trump decidirá en semanas si lanza una acción militar contra Cuba",
-          "lugar": "La Habana, Cuba",
-          "lugarMapa": "La Habana",
-          "lat": 23.11,
-          "lon": -82.37,
-          "etiqueta": "izq",
-          "fecha": "2026-12-24",
-          "hecho": "El jueves 24, Donald Trump, presidente de Estados Unidos, le dijo a NBC News que en el próximo par de semanas resolverá si hace falta una acción militar contra Cuba, y agregó que la isla está \"un poco temprano en el calendario\"; más tarde dijo que Marco Rubio, secretario de Estado, habla \"mucho\" con Cuba (Al Jazeera). El martes 22, el Comando Sur confirmó entrenamientos en el Caribe, también cerca de la base de Guantánamo (Bloomberg Línea); funcionarios sin nombre dijeron que el Pentágono está enviando a esa zona cientos de infantes de marina y fuerzas de operaciones especiales, sin una decisión final de Trump (The New York Times, vía The San Juan Daily Star), y otros le dijeron a AP que los ejercicios responden a la campaña antidrogas y no a una operación contra Cuba (ABC de Australia). Miguel Díaz-Canel, presidente de Cuba, dijo que quien se equivoque con la isla \"va a entrar en un verdadero infierno\" (EFE, vía BioBioChile).",
-          "lectura": "Trump le puso un plazo corto a la decisión sobre Cuba y, en la misma entrevista, dijo que la isla está un poco temprano en su calendario. Es probable que la amenaza trabaje antes que los infantes de marina, porque Marco Rubio, secretario de Estado, ya habla con La Habana, según el propio Trump, y un plazo que se puede correr cada dos semanas presiona más barato que una operación.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Cuba",
-          "dato": "par de semanas",
-          "objetivo": "Gobierno de Cuba",
-          "fuente": {
-            "nombre": "WLRN, con NBC News",
-            "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
-          },
-          "actualizado": "2026-12-25T07:33"
         },
         {
           "n": 1,
@@ -132,28 +142,6 @@
           "rotada": "2026-12-22T13:13"
         },
         {
-          "n": 3,
-          "titulo": "Irak toma Jurf al Sájar y pone a Kataib Hezbolá bajo su mando",
-          "lugar": "Jurf al Sájar, Babil, Irak",
-          "lugarMapa": "Jurf al Sájar",
-          "lat": 32.87,
-          "lon": 44.16,
-          "etiqueta": "izq",
-          "fecha": "2026-12-18",
-          "hecho": "El viernes 18, Ali al Zaidi, primer ministro de Irak, visitó Jurf al Sájar, unos 60 kilómetros al sur de Bagdad, en la primera visita de un jefe de gobierno iraquí desde 2014, y dijo que \"ya no hay lugar para facciones independientes\": las brigadas 45, 46 y 47 de Kataib Hezbolá quedan bajo su mando dentro de las Fuerzas de Movilización Popular. Según Miqdad Miri, vocero del Ministerio del Interior, la Policía Federal, el Ministerio de Defensa y esas fuerzas tienen el control de la ciudad; más de 300 combatientes se presentaron en un centro de registro en Muthanna, y parte de los miembros del grupo se queda en la localidad.",
-          "lectura": "Ali al Zaidi, primer ministro de Irak, entró a Jurf al Sájar sin combates informados, y el precio fue que las brigadas 45, 46 y 47 sigan existiendo, ahora bajo su mando, y que parte de sus miembros se quede en la ciudad. Es probable que el gobierno lo presente como desarme y que Kataib Hezbolá lo viva como una mudanza con escolta policial.",
-          "tendencia": "afloja",
-          "intensidad": 2,
-          "corto": "Jurf Sájar",
-          "dato": "más de 300 combatientes",
-          "objetivo": "Bastión de milicia",
-          "fuente": {
-            "nombre": "The National",
-            "url": "https://www.thenationalnews.com/news/mena/2026/12/18/al-zaidi-arrives-in-jurf-al-sakhar-on-first-visit-by-an-iraqi-pm-since-2014/"
-          },
-          "rotada": "2026-12-24T07:41"
-        },
-        {
           "n": 17,
           "titulo": "Irán promete una respuesta \"dura\" a EE.UU. por el dron en Irak",
           "lugar": "Dhi Qar, Irak",
@@ -203,6 +191,29 @@
           },
           "actualizado": "2026-12-23T13:15",
           "rotada": "2026-12-25T22:29"
+        },
+        {
+          "n": 20,
+          "titulo": "Trump decidirá en semanas si lanza una acción militar contra Cuba",
+          "lugar": "La Habana, Cuba",
+          "lugarMapa": "La Habana",
+          "lat": 23.11,
+          "lon": -82.37,
+          "etiqueta": "izq",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, Donald Trump, presidente de Estados Unidos, le dijo a NBC News que en el próximo par de semanas resolverá si hace falta una acción militar contra Cuba, y agregó que la isla está \"un poco temprano en el calendario\"; más tarde dijo que Marco Rubio, secretario de Estado, habla \"mucho\" con Cuba (Al Jazeera). El martes 22, el Comando Sur confirmó entrenamientos en el Caribe, también cerca de la base de Guantánamo (Bloomberg Línea); funcionarios sin nombre dijeron que el Pentágono está enviando a esa zona cientos de infantes de marina y fuerzas de operaciones especiales, sin una decisión final de Trump (The New York Times, vía The San Juan Daily Star), y otros le dijeron a AP que los ejercicios responden a la campaña antidrogas y no a una operación contra Cuba (ABC de Australia). Miguel Díaz-Canel, presidente de Cuba, dijo que quien se equivoque con la isla \"va a entrar en un verdadero infierno\" (EFE, vía BioBioChile).",
+          "lectura": "Trump le puso un plazo corto a la decisión sobre Cuba y, en la misma entrevista, dijo que la isla está un poco temprano en su calendario. Es probable que la amenaza trabaje antes que los infantes de marina, porque Marco Rubio, secretario de Estado, ya habla con La Habana, según el propio Trump, y un plazo que se puede correr cada dos semanas presiona más barato que una operación.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Cuba",
+          "dato": "par de semanas",
+          "objetivo": "Gobierno de Cuba",
+          "fuente": {
+            "nombre": "WLRN, con NBC News",
+            "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
+          },
+          "actualizado": "2026-12-25T07:33",
+          "rotada": "2026-12-26T13:27"
         }
       ],
       "tambienTitulo": "Focos en observación",
@@ -357,14 +368,14 @@
       "senales": [
         {
           "n": 15,
-          "titulo": "Chile pedirá extender 30 días la paralización de Los Bronces",
+          "titulo": "Chile pide extender 30 días la paralización de Los Bronces",
           "lugar": "Los Bronces, Región Metropolitana, Chile",
           "lugarMapa": "Los Bronces",
           "lat": -33.15,
           "lon": -70.28,
           "etiqueta": "izq",
-          "fecha": "2026-12-25",
-          "hecho": "El viernes 25, José Ignacio Vial, subsecretario del Medio Ambiente de Chile, anunció que el sábado 26 la Superintendencia del Medio Ambiente le pedirá al Segundo Tribunal Ambiental renovar por 30 días la paralización total de Los Bronces, la mina de cobre de Anglo American; el sábado 19 había pedido el mismo plazo y el tribunal autorizó 10 días corridos (El Dínamo y Estado Diario). La mina está además clausurada por orden del Servicio Nacional de Geología y Minería, y la empresa confirmó el jueves 24 una parada de 15 días hábiles, prorrogables (BioBioChile). Daniel Mas, ministro de Minería, dijo que Anglo American \"va a tener que pagar por lo que hizo\" (La Tercera) y que el manganeso en el río Mapocho bajó 98% desde el máximo del 19 de diciembre, aunque sigue por encima del límite para riego (Nuevo Poder).",
+          "fecha": "2026-12-26",
+          "hecho": "El sábado 26, la Superintendencia del Medio Ambiente de Chile le pidió al Segundo Tribunal Ambiental renovar por hasta 30 días corridos la paralización de Los Bronces, la mina de cobre de Anglo American; la medida vigente vence el lunes 28 (The Clinic). Emanuel Ibarra, superintendente del Medio Ambiente, dijo que la empresa \"no ha dado las garantías suficientes\" y que incumplir la medida, una vez ordenada, sería un delito (Cooperativa). La mina está además clausurada por orden del Servicio Nacional de Geología y Minería, y la empresa confirmó el jueves 24 una parada de 15 días hábiles, prorrogables (BioBioChile).",
           "lectura": "El tribunal le dio al gobierno de Chile 10 de los 30 días que pedía para tener parada Los Bronces, y el gobierno vuelve con el mismo número. Es probable que la extensión pese más en el expediente que en la mina, porque Los Bronces ya está clausurada por otra vía, con 15 días hábiles de parada confirmados por la empresa, y lo que queda en disputa es quién firma la reapertura.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -372,10 +383,10 @@
           "dato": "30 días",
           "objetivo": "Mina de cobre",
           "fuente": {
-            "nombre": "La Tercera",
-            "url": "https://www.latercera.com/nacional/noticia/gobierno-solicitara-extender-paralizacion-de-los-bronces-y-ministro-mas-advierte-anglo-va-a-tener-que-pagar-por-lo-que-hizo/"
+            "nombre": "The Clinic",
+            "url": "https://www.theclinic.cl/2026/12/26/sma-solicita-autorizacion-judicial-para-renovar-la-paralizacion-del-proyecto-los-bronces-de-anglo-american"
           },
-          "actualizado": "2026-12-26T08:34"
+          "actualizado": "2026-12-26T13:27"
         },
         {
           "n": 7,
@@ -441,26 +452,25 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Irak cifra en más de USD 700 millones los ataques a petroleros",
-          "lugar": "Basora, Irak / Jubail, Arabia Saudita",
+          "titulo": "Irak lleva a Teherán el reclamo por los ataques a petroleros",
+          "lugar": "Basora, Irak / Teherán, Irán",
           "lugarMapa": "Basora",
           "lat": 29.6,
           "lon": 48.8,
           "etiqueta": "izq",
-          "fecha": "2026-12-25",
-          "hecho": "En una entrevista con Dijlah TV del jueves 24, difundida en la madrugada del viernes 25, Haider al Abboudi, vocero del gobierno de Irak, dijo que los ataques a petroleros frente a Basora le costaron al país más de USD 700 millones, sin explicar el cálculo, y que los 13 drones usados llegaron desde fuera del territorio iraquí, sin nombrar a ningún país; también dijo que una delegación viajará a Teherán a plantear que Irak no es parte de la guerra (964 Media, en árabe). El viernes, un proyectil de origen no identificado incendió un petrolero a unas 66 millas náuticas al noreste de Jubail, Arabia Saudita, sin heridos y con el fuego ya apagado, según la agencia británica de seguridad marítima UKMTO (Anadolu). 964 Media cuenta nueve petroleros atacados en siete incidentes cerca de Basora entre el 15 y el 23 de diciembre, más otro el jueves 24, según una fuente de seguridad.",
-          "lectura": "El gobierno de Irak ya les puso precio a los ataques, más de USD 700 millones sin cálculo a la vista, y todavía no les puso autor: dice que los 13 drones llegaron de afuera y se detiene ahí. Es probable que Bagdad llegue a Teherán a aclarar antes que a acusar, porque su delegación, según el vocero, va a decir que Irak no es parte de la guerra, con la factura hecha y el destinatario en blanco.",
+          "fecha": "2026-12-26",
+          "hecho": "El sábado 26, una delegación iraquí llegó a Teherán para tratar los ataques a petroleros frente a Basora (Shafaq News), que el gobierno de Irak calcula en más de USD 700 millones de pérdidas, sin nombrar en público a un responsable (964 Media). La encabeza Hadi al Amiri, líder de la Organización Badr, respaldada por Irán (Iran International); el viernes 25, el bloque parlamentario de Badr dijo que no hay pérdidas comprobadas para el Tesoro y descartó que Irán esté detrás de los ataques (Asharq Al-Awsat). La agencia iraní Fars informó que Al Amiri acortó la visita por la tensión en Bagdad, y un canal de Badr lo negó (964 Media).",
+          "lectura": "Irak mandó a Teherán, al frente de su delegación, a Hadi al Amiri, líder de una organización respaldada por Irán y con un bloque que ya descartó que Irán esté detrás de los ataques. Es probable que la visita sirva más para bajar la tensión que para encontrar un responsable, porque el gobierno llega con una factura de más de USD 700 millones y el jefe de la delegación lidera el sector que la discute.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Basora",
           "dato": "USD 700 millones",
           "objetivo": "Petroleros",
           "fuente": {
-            "nombre": "964 Media",
-            "url": "https://en.964media.com/57770/"
+            "nombre": "Shafaq News",
+            "url": "https://shafaq.com/en/Iraq/Iraqi-delegation-arrives-in-Tehran-over-tanker-attacks"
           },
-          "actualizado": "2026-12-25T13:14",
-          "ultimoMomento": true
+          "actualizado": "2026-12-26T13:27"
         },
         {
           "n": 18,
@@ -641,6 +651,12 @@
       "texto": "28 dic",
       "eje": "Conflictos",
       "detalle": "El Consejo de Seguridad de la ONU trata de urgencia, a las 17:00 de Montevideo, la tensión entre Sudán y Etiopía."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "28 dic",
+      "eje": "Minerales críticos",
+      "detalle": "Vence la paralización de Los Bronces que autorizó el Segundo Tribunal Ambiental de Chile, salvo que acepte renovarla."
     },
     {
       "fecha": "2026-12-30",
