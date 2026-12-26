@@ -11,6 +11,29 @@
       "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
       "senales": [
         {
+          "n": 21,
+          "titulo": "Sudán dice que un ataque de las RSF entró desde Etiopía",
+          "lugar": "Gallabat, Sudán / Metema, Etiopía",
+          "lugarMapa": "Gallabat",
+          "lat": 12.97,
+          "lon": 36.15,
+          "etiqueta": "der",
+          "fecha": "2026-12-25",
+          "hecho": "El viernes 25, el ejército de Sudán dijo que las Fuerzas de Apoyo Rápido (RSF) cruzaron al amanecer desde Etiopía y atacaron sus posiciones cerca de Gallabat, en el estado de Gedaref; los dos bandos se atribuyen la victoria, y Reuters no pudo verificar los relatos. Un administrador local y dos residentes dijeron que la artillería alcanzó casas y estaciones de servicio en Etiopía, y un residente vio unos 50 civiles heridos en un hospital etíope (Reuters); en la ciudad de Gedaref, un ataque con drones mató a tres personas, según una fuente médica (AFP, vía Al-Monitor). Sudán cerró sin plazo el cruce de Gallabat (Sudan Tribune) y responsabiliza a Etiopía, que no respondió a Reuters; el jueves, Abiy Ahmed, primer ministro etíope, había dicho que desde su territorio no se lanzarían ataques contra Sudán.",
+          "lectura": "Abiy Ahmed, primer ministro de Etiopía, dijo el jueves que desde su territorio no saldrían ataques contra Sudán, y el viernes Sudán denunció uno. Es probable que Jartum use el cierre de Gallabat para presentar su guerra interna como un pleito con el vecino, porque con casas alcanzadas del lado etíope, sin que nadie se haga cargo de los disparos, la frontera ya funciona como un frente más.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Gallabat",
+          "dato": "3 muertos",
+          "objetivo": "Cruce fronterizo",
+          "fuente": {
+            "nombre": "Reuters, vía Al-Monitor",
+            "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
+          },
+          "actualizado": "2026-12-25T22:29",
+          "ultimoMomento": true
+        },
+        {
           "n": 20,
           "titulo": "Trump decidirá en semanas si lanza una acción militar contra Cuba",
           "lugar": "La Habana, Cuba",
@@ -35,52 +58,25 @@
         },
         {
           "n": 19,
-          "titulo": "Termina la tregua de Navidad en Ucrania y no hay prórroga",
+          "titulo": "Rusia ataca Kiev con misiles una hora después de la tregua",
           "lugar": "Kiev, Ucrania",
           "lugarMapa": "Kiev",
           "lat": 50.45,
           "lon": 30.52,
           "etiqueta": "arriba",
           "fecha": "2026-12-25",
-          "hecho": "La tregua de Navidad entre Rusia y Ucrania, de 48 horas y mediada por Estados Unidos, terminó el viernes 25 a las 18:01 de Montevideo sin prórroga; quedan otras dos pactadas, y la próxima va del 30 de diciembre al 1 de enero (RBC). Volodímir Zelenski, presidente de Ucrania, había propuesto una tregua sin cortes para todas las fiestas, y Dmitri Peskov, vocero del Kremlin, dijo que Moscú no recibió \"propuestas concretas\" para extenderla; la policía ucraniana informó dos muertos por ataques rusos en la región de Donetsk en Nochebuena (AP, vía PBS). En las primeras 24 horas ninguna de las partes informó ataques importantes de largo alcance, según el Comando Europeo de Estados Unidos, y el Estado Mayor de Ucrania contó 38 ataques rusos el viernes hasta las 22:00 de Kiev, contra 99 a la misma hora del jueves, pero más drones kamikaze, 2.949 contra 2.537 (Glavcom); Rusia denunció 3.556 violaciones ucranianas (Mail.ru).",
-          "lectura": "La tregua terminó a la hora pactada, con Kiev pidiendo un silencio de corrido y el Kremlin contestando que no recibió propuestas concretas. Es probable que los cinco días que faltan hasta la próxima pausa digan más que estas 48 horas, porque los dos mostraron, al menos el primer día, que pueden frenar los ataques de largo alcance cuando hay una fecha acordada, y lo que caiga entre una pausa y la otra va a ser una decisión con horario.",
-          "tendencia": "estable",
-          "intensidad": 2,
-          "corto": "Tregua Kiev",
-          "dato": "48 horas",
-          "objetivo": "Alto el fuego",
-          "fuente": {
-            "nombre": "RBC",
-            "url": "https://www.rbc.ru/politics/26/12/2026/6b2e1f90a5e82139c2705f80"
-          },
-          "actualizado": "2026-12-25T19:55"
-        },
-        {
-          "n": 13,
-          "titulo": "Un ataque mata a 19 en Saná, según los hutíes, y nadie lo asume",
-          "lugar": "Saná, Yemen / Jazan, Arabia Saudita",
-          "lugarMapa": "Saná",
-          "lat": 15.45,
-          "lon": 44.21,
-          "etiqueta": "izq",
-          "arco": {
-            "lat": 16.89,
-            "lon": 42.55,
-            "nombre": "Jazan"
-          },
-          "fecha": "2026-12-22",
-          "hecho": "El martes 22, un ataque al campamento Ahfad Bilal, que aloja a familias pobres en las afueras de Saná, mató a 19 civiles, 12 de ellos niños, según un vocero hutí (The Guardian); el Ministerio de Salud de los hutíes había informado al menos 17 muertos. Los hutíes culpan a Arabia Saudita, y Majed al Nuzaily, vocero militar del gobierno yemení respaldado por Riad, dice que fue un misil balístico hutí lanzado desde Dhamar; Reuters no pudo verificar el origen y Arabia Saudita no respondió a su consulta. Yahya Saree, vocero militar hutí, anunció en respuesta tres operaciones, contra la planta de gas de Uthmaniyah, Aramco en Riad y el puerto de Jazan.",
-          "lectura": "El ataque de Saná tiene una cifra de muertos que da una de las partes, dos autores posibles según quién hable y ninguna verificación independiente, y aun así ya tuvo tres represalias anunciadas. Es probable que la investigación, si llega, encuentre la cuenta de réplicas demasiado avanzada para cambiarla, porque los hutíes salieron a cobrarse el ataque el mismo día en que todavía corregían el número de víctimas.",
+          "hecho": "Rusia atacó Kiev con misiles balísticos el viernes 25 hacia las 19:05 de Montevideo, alrededor de una hora después de que terminara, sin prórroga, la tregua de Navidad de 48 horas mediada por Estados Unidos (The Kyiv Independent). Vitali Klitschko, alcalde de Kiev, informó un impacto en infraestructura crítica, con cortes de luz y de agua (Investing.com); en un segundo ataque, la misma noche, quedó dañado un edificio de viviendas de cinco pisos en el distrito de Desnianskyi, según datos preliminares de la administración militar de la ciudad, sin información sobre víctimas hasta las 21:44 de Montevideo (Slovo i Dilo). Quedan otras dos treguas pactadas, y la próxima va del 30 de diciembre al 1 de enero (RBC-Ucrania).",
+          "lectura": "La tregua duró lo pactado y los misiles sobre Kiev tardaron alrededor de una hora en volver, con la luz y el agua entre lo primero que se cortó. Es probable que la pausa del 30 de diciembre se cumpla igual, porque tiene fecha y mediador, y que el resto del calendario quede disponible para los ataques: dos días de silencio, varios de guerra y los horarios a la vista de todos.",
           "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Saná",
-          "dato": "19 civiles",
-          "objetivo": "Campamento civil",
+          "intensidad": 3,
+          "corto": "Kiev",
+          "dato": "1 hora",
+          "objetivo": "Capital",
           "fuente": {
-            "nombre": "Reuters, vía WHBL",
-            "url": "https://whbl.com/2026/12/22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame/"
+            "nombre": "The Kyiv Independent",
+            "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
           },
-          "actualizado": "2026-12-23T13:15"
+          "actualizado": "2026-12-25T22:29"
         },
         {
           "n": 1,
@@ -180,6 +176,34 @@
           },
           "actualizado": "2026-12-23T07:15",
           "rotada": "2026-12-25T07:33"
+        },
+        {
+          "n": 13,
+          "titulo": "Un ataque mata a 19 en Saná, según los hutíes, y nadie lo asume",
+          "lugar": "Saná, Yemen / Jazan, Arabia Saudita",
+          "lugarMapa": "Saná",
+          "lat": 15.45,
+          "lon": 44.21,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 16.89,
+            "lon": 42.55,
+            "nombre": "Jazan"
+          },
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, un ataque al campamento Ahfad Bilal, que aloja a familias pobres en las afueras de Saná, mató a 19 civiles, 12 de ellos niños, según un vocero hutí (The Guardian); el Ministerio de Salud de los hutíes había informado al menos 17 muertos. Los hutíes culpan a Arabia Saudita, y Majed al Nuzaily, vocero militar del gobierno yemení respaldado por Riad, dice que fue un misil balístico hutí lanzado desde Dhamar; Reuters no pudo verificar el origen y Arabia Saudita no respondió a su consulta. Yahya Saree, vocero militar hutí, anunció en respuesta tres operaciones, contra la planta de gas de Uthmaniyah, Aramco en Riad y el puerto de Jazan.",
+          "lectura": "El ataque de Saná tiene una cifra de muertos que da una de las partes, dos autores posibles según quién hable y ninguna verificación independiente, y aun así ya tuvo tres represalias anunciadas. Es probable que la investigación, si llega, encuentre la cuenta de réplicas demasiado avanzada para cambiarla, porque los hutíes salieron a cobrarse el ataque el mismo día en que todavía corregían el número de víctimas.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Saná",
+          "dato": "19 civiles",
+          "objetivo": "Campamento civil",
+          "fuente": {
+            "nombre": "Reuters, vía WHBL",
+            "url": "https://whbl.com/2026/12/22/attack-in-sanaa-kills-17-houthis-and-saudi-backed-yemeni-government-trade-blame/"
+          },
+          "actualizado": "2026-12-23T13:15",
+          "rotada": "2026-12-25T22:29"
         }
       ],
       "tambienTitulo": "Focos en observación",
