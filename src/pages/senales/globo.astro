@@ -1,0 +1,41 @@
+---
+/**
+ * /senales/globo: la edición vigente sobre un globo con relieve, con un resumen
+ * que se reproduce solo. Es otra vista de lo que está en /senales (mismos JSON,
+ * mismos textos), pensada para presentar la edición y para charlas. No se indexa.
+ * /senales/globo/#resumen arranca directamente con el resumen.
+ */
+import '../../styles/fonts.css';
+import '../../styles/globo-senales.css';
+import { readdirSync } from 'node:fs';
+import { edicionVigente } from '../../lib/senales';
+
+const teselas = readdirSync(`${process.cwd()}/public/senales-globo/r`)
+  .filter((f) => f.endsWith('.h.webp'))
+  .map((f) => f.replace('.h.webp', ''));
+const e = edicionVigente();
+---
+
+<!doctype html>
+<html lang="es-UY">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://mundoliminal.com/senales/" />
+    <title>{`Señales en el globo, semana ${e.semana} · LIMINAL`}</title>
+    <meta name="robots" content="noindex, follow" />
+    <meta name="theme-color" content="#060d17" />
+    <script is:inline src="/senales-globo/three-r160.min.js" defer></script>
+  </head>
+  <body>
+<canvas id="cv" aria-label="Globo con las señales de la semana"></canvas><div id="marcas"></div>
+<header class="g-cab"><a href="/senales/" aria-label="Volver a Señales"><img src="/senales-globo/logo.png" alt="LIMINAL" /></a><p><a href="/senales/">← Señales</a></p><button id="pc">Pantalla completa</button></header>
+<section id="panel"><div id="cab"><h1 id="tit">Señales</h1><p id="sub">Cargando las señales…</p></div>
+<nav><button id="n-sem">Señales</button><button id="n-hil">Hilos</button><button id="n-age">Lo que viene</button></nav><div id="cuerpo"></div></section>
+<footer id="pie"><button id="play">▶ Resumen</button><div id="sems" role="group" aria-label="Semanas"></div><p id="cred">Barras: señales por semana. Relieve exagerado: Mapzen / AWS Terrain Tiles. Fronteras: Natural Earth.</p></footer>
+<section id="film" hidden><div class="txt" id="ftxt"></div><div id="barras"></div><div id="ctl"><button id="f-a">Anterior</button><button id="f-p">Pausa</button><button id="f-s">Siguiente</button><button id="f-x">Salir</button></div></section>
+<script is:inline type="text/plain" id="teselas" set:html={teselas.join(',')} />
+<script src="../../scripts/globo-senales.js"></script>
+  </body>
+</html>
