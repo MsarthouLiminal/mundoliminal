@@ -1,0 +1,354 @@
+{
+  "id": "2026-s53",
+  "semana": 53,
+  "fechaEdicion": "2026-12-28",
+  "corteDatos": "2026-12-26",
+  "ejes": [
+    {
+      "id": "con",
+      "slug": "conflictos",
+      "nombre": "Conflictos",
+      "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
+      "senales": [
+        {
+          "n": 1,
+          "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
+          "lugar": "La Habana y Guantánamo, Cuba",
+          "lugarMapa": "La Habana",
+          "lat": 23.11,
+          "lon": -82.37,
+          "etiqueta": "izq",
+          "fecha": "2026-12-26",
+          "hecho": "El jueves 24, Donald Trump, presidente de Estados Unidos, dijo a NBC News que en el próximo par de semanas resolverá si hace falta una acción militar contra Cuba; ese día se vio frente a la costa norte de la isla al buque USS Hershel \"Woody\" Williams, con helicópteros en cubierta. El Comando Sur hace ejercicios marítimos y anfibios cerca de Guantánamo, y The Wall Street Journal informó que Washington prepara el envío de varios cientos de infantes de marina a esa base, que ya tiene unos 3.000 militares (Diario Libre). Del lado cubano, el ejército anunció esta semana el despliegue de francotiradores, lanzacohetes y otros especialistas en todos los municipios (La Jornada). No hay una operación anunciada.",
+          "lectura": "Los dos lados se movieron antes de que exista una orden: un buque con helicópteros frente a la costa y francotiradores repartidos por todos los municipios. Es probable que el riesgo más cercano sea un incidente, porque con fuerzas tan próximas un error de lectura puede llegar antes que la decisión que Donald Trump se dio un par de semanas para tomar.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Cuba",
+          "dato": "3.000 militares",
+          "objetivo": "Gobierno de Cuba",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+          },
+          "fija": true
+        },
+        {
+          "n": 2,
+          "titulo": "Finlandia derriba lo que sería un misil crucero ruso",
+          "lugar": "Pihtipudas, Finlandia",
+          "lugarMapa": "Pihtipudas",
+          "lat": 63.55,
+          "lon": 25.6,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-26",
+          "hecho": "El viernes 25, Alexander Stubb, presidente de Finlandia, dijo que el objeto que cazas finlandeses derribaron el miércoles 23 cerca de Pihtipudas, en el centro del país, era \"muy probablemente\" un misil crucero ruso Kh-101 con explosivos, que estuvo unos 35 minutos en su espacio aéreo, y que no hay motivos para pensar en un ataque intencionado. Dmitri Peskov, vocero del Kremlin, dijo que esperarán la investigación. El sábado 26, Antti Häkkänen, ministro de Defensa, dijo que no se puede descartar ningún escenario, después de que un avión militar ruso AN-124 violara el viernes el espacio aéreo finlandés durante unos dos minutos (Infobae). Según Timo Herranen, comandante de la Fuerza Aérea, sería la primera vez desde la Segunda Guerra Mundial que Finlandia dispara contra un blanco hostil en su territorio (Yle).",
+          "lectura": "Finlandia tardó dos días en ponerle nombre al objeto que derribó y, cuando lo hizo, eligió las palabras con cuidado: misil ruso, \"muy probablemente\", y ningún motivo para pensar en un ataque intencionado. Es probable que Helsinki prefiera tratarlo como un desvío de la guerra de Ucrania antes que como un ataque, porque la primera lectura se resuelve con defensa aérea y la segunda obliga a responder.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Finlandia",
+          "dato": "35 minutos",
+          "objetivo": "Espacio aéreo",
+          "fuente": {
+            "nombre": "Yle",
+            "url": "https://yle.fi/a/74-20264001"
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Yemen: se pelea la cumbre que domina Taiz, con un millón atrapados",
+          "lugar": "Taiz, Yemen",
+          "lugarMapa": "Taiz",
+          "lat": 13.58,
+          "lon": 44.02,
+          "etiqueta": "izq",
+          "fecha": "2026-12-26",
+          "hecho": "El sábado 26, un dron hutí mató a siete civiles e hirió a 60 en una escuela de Taiz que alojaba desplazados, según el portavoz militar del gobierno yemení; dos fuentes médicas confirmaron los siete muertos. Los hutíes habían tomado el miércoles 23 a la noche el monte Al Arus, el punto más alto de la gobernación, y el viernes 25 el bando que apoya Arabia Saudita dijo haber recuperado posiciones en la cumbre (Arab News). António Guterres, secretario general de la ONU, advierte que un millón de personas están atrapadas en la ciudad (AFP).",
+          "lectura": "La cumbre de Al Arus cambia de manos según quién emita el parte, y en la ciudad de abajo murieron siete personas que ya habían huido de otra parte. Es probable que Taiz se defina por el desgaste antes que por la altura, porque un cerco con un millón de personas adentro castiga primero a las que no tienen fusil ni parte militar.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Taiz",
+          "dato": "siete civiles",
+          "objetivo": "Ciudad sitiada",
+          "fuente": {
+            "nombre": "Reuters, vía Yahoo",
+            "url": "https://www.yahoo.com/news/articles/seven-killed-strike-school-yemens-131433161.html"
+          }
+        }
+      ],
+      "tambienTitulo": "Focos en observación",
+      "tambien": [
+        {
+          "etiqueta": "Pakistán, 24 dic",
+          "texto": "Una bomba mató al menos a 27 personas en un funeral en el distrito de Khyber, un día después de bombardeos paquistaníes que dejaron 8 civiles muertos en Afganistán, según la ONU."
+        },
+        {
+          "etiqueta": "Bangladesh, 26 dic",
+          "texto": "El partido de Sheikh Hasina, ex primera ministra condenada a muerte en ausencia, anunció que ella intentará volver el lunes 28 por Benapole."
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "slug": "ia",
+      "nombre": "Infraestructura IA",
+      "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
+      "senales": [
+        {
+          "n": 4,
+          "titulo": "Nueva York frena los data centers y fija un aporte de USD 1 M por MW",
+          "lugar": "Albany, Nueva York, EE.UU.",
+          "lugarMapa": "Albany",
+          "lat": 42.65,
+          "lon": -73.75,
+          "etiqueta": "der",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, Kathy Hochul, gobernadora de Nueva York, anunció la firma de una ley que extiende seis meses, hasta fines de 2027, la moratoria a los data centers de 36 MW o más. Cuando se levante, tendrán que hacer dos audiencias públicas, firmar un acuerdo vinculante con la comunidad y aportar al menos USD 1 millón por MW a un fondo local. Los de 20 MW o más deberán cubrir 70% de su energía con renovables para 2040 y pierden la exención estatal del impuesto a las ventas. Parte de los cambios se vota en enero (WRVO).",
+          "lectura": "Nueva York frena los data centers grandes hasta fines de 2027 y, para los que lleguen después, fija un aporte de al menos USD 1 millón por MW a las comunidades. Es probable que la cifra viaje más lejos que la moratoria, porque la pausa vence y un precio por MW entra en cualquier planilla, incluida la de la empresa que compara con Argentina.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Nueva York",
+          "dato": "USD 1 millón por MW",
+          "objetivo": "Data centers",
+          "fuente": {
+            "nombre": "Gobernación de Nueva York",
+            "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
+          }
+        },
+        {
+          "n": 5,
+          "titulo": "Argentina sanciona el Súper RIGI y abre la puerta a los data centers",
+          "lugar": "Buenos Aires, Argentina",
+          "lugarMapa": "Buenos Aires",
+          "lat": -34.6,
+          "lon": -58.4,
+          "etiqueta": "izq",
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, la Cámara de Diputados de Argentina aceptó los cambios del Senado y sancionó la ley del Súper RIGI por 134 votos contra 96 y 5 abstenciones. Fija 15% de impuesto a las Ganancias, contra 25% del RIGI y 35% del régimen general, para inversiones de al menos USD 1.000 millones en industrias nuevas, entre ellas la infraestructura digital. Forbes Argentina cuenta unos USD 40.000 millones en proyectos posibles de data centers, entre ellos Stargate Argentina, de Sur Energy con OpenAI, que en octubre no tenía contrato definitivo, según Bloomberg Línea.",
+          "lectura": "Argentina baja a 15% el impuesto a las Ganancias para quien traiga USD 1.000 millones en infraestructura digital, y la cartera que se anuncia con la ley suma USD 40.000 millones en proyectos posibles. Es probable que el régimen ordene primero los anuncios y después las obras, y que Stargate Argentina, sin contrato definitivo en octubre, mida cuánto vale una rebaja cuando todavía falta la firma.",
+          "tendencia": "afloja",
+          "intensidad": 1,
+          "corto": "Súper RIGI",
+          "dato": "USD 1.000 millones",
+          "objetivo": "Data centers",
+          "fuente": {
+            "nombre": "La Nación",
+            "url": "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "22 dic",
+          "texto": "A PJM, la mayor red eléctrica de EE.UU., le faltaron 16.313 MW en su subasta de capacidad para 2029/2030."
+        },
+        {
+          "etiqueta": "21 dic",
+          "texto": "La Cámara de Diputados de Brasil pasó a febrero la votación de su ley de IA, con la urgencia ya aprobada por 298 votos contra 154."
+        }
+      ]
+    },
+    {
+      "id": "min",
+      "slug": "minerales",
+      "nombre": "Minerales críticos",
+      "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
+      "senales": [
+        {
+          "n": 6,
+          "titulo": "China multa a dos filiales japonesas por exportar galio sin licencia",
+          "lugar": "Beijing, China",
+          "lugarMapa": "Beijing",
+          "lat": 39.9,
+          "lon": 116.4,
+          "etiqueta": "der",
+          "fecha": "2026-12-23",
+          "hecho": "El miércoles 23, el Ministerio de Comercio de China multó con unos 445 millones de yuanes a Shin-Etsu (Changting) Technology y con 73,55 millones a Ganzhou Santoku Rare Earth Industries, filiales de capital japonés, por exportar galio \"en gran cantidad\" sin licencia, y les confiscó las ganancias. La primera es la mayor sanción hecha pública bajo su ley de control de exportaciones de 2020, según The Japan Times. Un vocero dijo que el caso \"solo involucra a empresas individuales\". En noviembre, los envíos chinos de imanes de tierras raras a Japón cayeron 34,5% contra octubre, mientras los dirigidos a Estados Unidos subieron 20,3% (SCMP).",
+          "lectura": "Beijing multa a dos filiales japonesas y asegura que el caso no toca el comercio con Japón, semanas después de que sus imanes hacia ese país cayeran 34,5% y hacia Estados Unidos subieran 20,3%. Es probable que la licencia de exportación funcione como un termostato que Beijing regula país por país, y que hoy Tokio esté del lado frío.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Galio",
+          "dato": "445 millones de yuanes",
+          "objetivo": "Exportación",
+          "fuente": {
+            "nombre": "The Japan Times",
+            "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "24 dic",
+          "texto": "La china Huayou negocia comprar por USD 322 millones a Andrada, socia de SQM en un proyecto de litio en Namibia; tiene hasta el 21 de enero para hacer una oferta firme."
+        },
+        {
+          "etiqueta": "21 dic",
+          "texto": "Indonesia obliga desde el 1 de enero a pasar los contratos de arrabio de níquel por un portal de una exportadora estatal."
+        }
+      ]
+    },
+    {
+      "id": "cho",
+      "slug": "chokepoints",
+      "nombre": "Chokepoints",
+      "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
+      "senales": [
+        {
+          "n": 7,
+          "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
+          "lugar": "Shinas, Omán / Estrecho de Ormuz",
+          "lugarMapa": "Shinas",
+          "lat": 24.75,
+          "lon": 56.55,
+          "etiqueta": "der",
+          "fecha": "2026-12-24",
+          "hecho": "El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos. El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
+          "lectura": "El Al Tarf estaba anclado, y eso suma los fondeaderos de Omán a los lugares donde un barco puede ser blanco sin cruzar Ormuz. Con 41,4% menos de cruces en una semana, es probable que los armadores empiecen a contar la espera como zona de riesgo, y que quedarse lejos del estrecho, que era la opción prudente, también pase a tener precio.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Omán",
+          "dato": "41,4%",
+          "objetivo": "Fondeadero",
+          "fuente": {
+            "nombre": "AFP, vía Arab News",
+            "url": "https://arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
+          }
+        },
+        {
+          "n": 8,
+          "titulo": "Argentina abre el cabotaje y le pone un riesgo al puerto de Montevideo",
+          "lugar": "Puertos argentinos / Montevideo",
+          "lugarMapa": "Rosario",
+          "lat": -32.95,
+          "lon": -60.65,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-22",
+          "hecho": "El martes 22, la Cámara de Diputados de Argentina convirtió en ley, por 137 votos contra 102 y dos abstenciones, el régimen que permite a buques extranjeros llevar carga entre puertos argentinos; quedan reservados la pesca, el remolque de maniobra y, con excepciones, el transporte de hidrocarburos. Alejandro Sciarra Caubarrere, abogado uruguayo especializado en Derecho Marítimo, escribió que algunos contenedores que hoy se transbordan en Montevideo podrían pasar por Buenos Aires, según el costo, la frecuencia y la puntualidad (Altamar News).",
+          "lectura": "Argentina abrió su cabotaje mirando sus propios puertos, y la consecuencia podría desembarcar en Montevideo. Si un contenedor argentino puede hacer la conexión en Buenos Aires con un barco extranjero, es probable que al transbordo uruguayo lo retengan la tarifa y la puntualidad, porque la geografía la tienen los dos.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "Cabotaje AR",
+          "dato": "137 votos contra 102",
+          "objetivo": "Puertos",
+          "fuente": {
+            "nombre": "Infobae",
+            "url": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/"
+          }
+        },
+        {
+          "n": 9,
+          "titulo": "Uruguay factura un récord de carne en la UE, con Brasil suspendido",
+          "lugar": "Montevideo, Uruguay / Bruselas",
+          "lugarMapa": "Montevideo",
+          "lat": -34.9,
+          "lon": -56.17,
+          "etiqueta": "der",
+          "fecha": "2026-12-17",
+          "hecho": "En noviembre, Uruguay exportó 5.743 toneladas de carne vacuna a la Unión Europea y facturó USD 80,5 millones, el mayor monto mensual para ese destino, según datos de Aduanas que procesó la consultora Blasina y Asociados. Pesaron los envíos de la cuota 481 de fin de año, distinta de la del acuerdo con el Mercosur, y la ausencia de Brasil, suspendido desde el 3 de setiembre por el uso de antimicrobianos. El año entero muestra otra cosa: Blasina calcula que las ventas a la UE van a caer 25% en toneladas.",
+          "lectura": "El récord de noviembre se explica más por la cuota 481 de siempre que por el acuerdo nuevo, y llegó en los meses en que Brasil, el mayor competidor, quedó afuera del mercado europeo por una decisión sanitaria. Es probable que Uruguay esté cobrando una renta prestada, la que deja un competidor suspendido, y que su valor real se conozca el día en que Bruselas levante la sanción a Brasil.",
+          "tendencia": "estable",
+          "intensidad": 1,
+          "corto": "Carne UY",
+          "dato": "USD 80,5 millones",
+          "objetivo": "Carne vacuna",
+          "fuente": {
+            "nombre": "Blasina y Asociados",
+            "url": "https://blasinayasociados.com/en-noviembre-la-exportacion-de-carne-a-la-ue-fue-la-mas-alta-en-15-meses-y-por-un-monto-record/"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "24 dic",
+          "texto": "Irán dijo que 11 buques tocaron minas en Ormuz y EE.UU. lo negó; el seguro de riesgo de guerra pasó de 5% a cerca de 7% del valor del buque."
+        },
+        {
+          "etiqueta": "22 dic",
+          "texto": "Londres evalúa vetar el ingreso de Argentina al Acuerdo Transpacífico, de 12 miembros, por sus sanciones vinculadas a Malvinas, según fuentes del gobierno británico."
+        }
+      ]
+    }
+  ],
+  "focos": [
+    {
+      "nombre": "Golfo y mar Rojo",
+      "lugarMapa": "Riad",
+      "lat": 24.71,
+      "lon": 46.68,
+      "etiqueta": "der",
+      "eje": "con"
+    },
+    {
+      "nombre": "Líbano",
+      "lugarMapa": "Beirut",
+      "lat": 33.89,
+      "lon": 35.5,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Sudán y Etiopía",
+      "lugarMapa": "Gallabat",
+      "lat": 12.97,
+      "lon": 36.15,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Pakistán y Afganistán",
+      "lugarMapa": "Khyber",
+      "lat": 33.9,
+      "lon": 71.1,
+      "etiqueta": "arriba",
+      "eje": "con"
+    },
+    {
+      "nombre": "Bangladesh",
+      "lugarMapa": "Benapole",
+      "lat": 23.04,
+      "lon": 88.89,
+      "etiqueta": "der",
+      "eje": "con"
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "2026-12-28",
+      "texto": "28 dic",
+      "eje": "Conflictos",
+      "detalle": "Sheikh Hasina, ex primera ministra de Bangladesh condenada a muerte en ausencia, anunció que intentará volver por el cruce de Benapole."
+    },
+    {
+      "fecha": "2026-12-28",
+      "texto": "28 dic",
+      "eje": "Conflictos",
+      "detalle": "El Consejo de Seguridad de la ONU trata, a las 17:00 de Montevideo, la tensión entre Sudán y Etiopía."
+    },
+    {
+      "fecha": "2026-12-30",
+      "texto": "30 dic",
+      "eje": "Conflictos",
+      "detalle": "Empieza la tregua de Año Nuevo en Ucrania, hasta el 1 de enero."
+    },
+    {
+      "fecha": "2027-01-01",
+      "texto": "1 ene",
+      "eje": "Minerales críticos",
+      "detalle": "Entra en vigor el veto de Zimbabue a exportar concentrado de litio, salvo que el comité de gabinete lo corra."
+    },
+    {
+      "fecha": "2027-01-01",
+      "texto": "1 ene",
+      "eje": "Infraestructura IA",
+      "detalle": "Rigen leyes estatales de inteligencia artificial en Colorado, California, Illinois, Nueva York y Washington."
+    },
+    {
+      "fecha": "2027-01-03",
+      "texto": "3 ene",
+      "eje": "Chokepoints",
+      "detalle": "Empieza la ventana de los 66 cupos de tránsito que subastó el Canal de Panamá."
+    }
+  ]
+}
