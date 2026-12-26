@@ -3,14 +3,13 @@
  * Recorrido: el monitor Señales como lectura guiada.
  *
  * Arriba, la síntesis de la semana y el pulso por eje. Después, una señal por
- * vez (hecho, lectura y fuente) mientras el globo, fijo al costado, gira hacia
- * el lugar de cada una. El color dice una sola cosa: si la señal escala, afloja
+ * vez (hecho, lectura y fuente), con un índice fijo al costado. El globo vive
+ * solo en la portada. El color dice una sola cosa: si la señal escala, afloja
  * o se sostiene. Todo sale del JSON de la edición, así que cada publicación lo
  * actualiza solo. La versión de sala, a pantalla completa, sigue siendo el
  * Big board (/senales/sala).
  */
 import '../../styles/recorrido.css';
-import Escena from './recorrido/Escena.astro';
 import Pulso from './recorrido/Pulso.astro';
 import CuerpoSenal from './recorrido/CuerpoSenal.astro';
 import {
@@ -24,7 +23,7 @@ import {
   umHasta,
   umVigente,
 } from '../../lib/senales';
-import { cuenta, conteoEje, dos, datosGlobo } from '../../lib/recorrido';
+import { cuenta, conteoEje, dos } from '../../lib/recorrido';
 
 interface Props {
   edicion: Edicion;
@@ -39,10 +38,18 @@ const TEND: Record<string, string> = { escala: 'Escala', estable: 'Se sostiene',
 const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && edicion.focos.some((f) => f.eje === ejeId);
 ---
 
-<section class="rec rec--recorrido" data-rec data-modo="recorrido" aria-labelledby="rec-titulo">
+<section class="rec rec--recorrido" aria-labelledby="rec-titulo">
   <div class="rec__in">
     <div class="recorrido">
-      <Escena edicion={edicion} />
+      <aside class="indice" aria-label="Señales de la semana">
+        <a class="indice__globo" href="/">← Ver en el globo</a>
+        {edicion.ejes.filter((e) => e.senales.length).map((eje) => (
+          <div>
+            <p>{eje.nombre}</p>
+            <ul>{eje.senales.map((s) => <li><a href={`#senal-${s.n}`} class={`t-${s.tendencia}`}><i class={`ico ico--${s.tendencia}`}></i>{s.corto ?? s.lugarMapa}</a></li>)}</ul>
+          </div>
+        ))}
+      </aside>
 
       <div class="lectura">
         <header class="cab">
@@ -102,6 +109,7 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
                 )}
                 <h3>{s.titulo}</h3>
                 <CuerpoSenal s={s} fechaEdicion={edicion.fechaEdicion} />
+                {!archivada && <p class="al-globo"><a href={`/#ver-${s.n}`}>Ver {s.corto ?? s.lugarMapa} en el globo →</a></p>}
               </article>
             ))}
 
@@ -167,10 +175,29 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
       </section>
     )}
   </div>
-  <script is:inline type="application/json" data-rec-datos set:html={JSON.stringify(datosGlobo(edicion)).replace(/</g, '\\u003c')} />
 </section>
 
 <script>
-  import '../../scripts/recorrido.ts';
+  // Un enlace a una señal plegada en "Antes en la semana" la abre.
+  const abrir = () => {
+    const el = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (el instanceof HTMLDetailsElement) { el.open = true; el.scrollIntoView(); }
+  };
+  abrir();
+  addEventListener('hashchange', abrir);
   import '../../scripts/ultimo-momento.ts';
 </script>
+
+<style is:global>
+  .rec--recorrido { --fondo:#060d17; --panel:#14233a; --tinta:#d3dae3; --tinta-fuerte:#f2f4f3; --meta:#a3b2c6; --regla:#3a4a60; --escala:#e4ba27; --afloja:#e6e8e5; --estable:#a3b2c6; }
+  .rec--recorrido .recorrido { grid-template-columns: 250px minmax(0, 720px); gap: 0 88px; }
+  .rec--recorrido .indice { position: sticky; top: 0; max-height: 100dvh; overflow-y: auto; padding: 32px 0; display: grid; gap: 20px; align-content: start; }
+  .rec--recorrido .indice__globo { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; background: #e6e8e5; color: #09131f !important; font-weight: 700; text-decoration: none; justify-self: start; }
+  .rec--recorrido .indice p { font-size: .88rem; color: var(--meta); }
+  .rec--recorrido .indice li a { display: flex; align-items: center; gap: 10px; min-height: 36px; text-decoration: none; font-weight: 500; }
+  .rec--recorrido .indice li a:hover { text-decoration: underline; }
+  .rec--recorrido .paso--senal, .rec--recorrido .paso--eje, .rec--recorrido .paso--radar { min-height: 0; }
+  .rec--recorrido .paso { padding-block: clamp(32px, 5vh, 56px); }
+  .rec--recorrido .al-globo a { font-weight: 700; }
+  @media (max-width: 860px) { .rec--recorrido .indice { position: static; max-height: none; padding: 20px 0 0; } .rec--recorrido .indice > div { display: none; } }
+</style>

@@ -2,19 +2,17 @@
 /**
  * Home de mundoliminal.com: una portada.
  *
- * Arriba de todo, el hero de Señales: el globo con las señales de la semana,
- * la síntesis y el pulso por eje. Después, la apertura (la marca y quién está
- * detrás) y la portada en dos columnas: los titulares de la semana y Lo último
- * (columna, video y podcast). En el celular, Lo último va primero. El monitor
- * completo, con hecho, lectura y fuente, vive en /senales.
+ * Arriba de todo, el globo con las señales de la semana (PortadaGlobo): la
+ * persona elige entre recorrerlas, seguir un hilo o ver lo que viene. Después,
+ * la marca y quién está detrás, y lo último (columna, video y podcast). Las
+ * señales en texto, sin globo, viven en /senales.
  */
 import BaseLayout from '../layouts/BaseLayout.astro';
 import HeroHome from '../components/home/HeroHome.astro';
 import LoUltimo from '../components/home/LoUltimo.astro';
 import Manifesto from '../components/home/Manifesto.astro';
 import CommercialBlock from '../components/home/CommercialBlock.astro';
-import SenalesHero from '../components/senales/SenalesHero.astro';
-import SenalesPortada from '../components/senales/SenalesPortada.astro';
+import PortadaGlobo from '../components/senales/PortadaGlobo.astro';
 import { edicionVigente } from '../lib/senales';
 import {
   getYouTubeLatest,
@@ -36,33 +34,15 @@ const edicion = edicionVigente();
   title="LIMINAL"
   description="Monitor semanal de conflictos, infraestructura de la IA, minerales críticos y chokepoints, con fuente y fecha. Análisis de Martín Sarthou desde Montevideo."
 >
-  <SenalesHero edicion={edicion} />
+  <PortadaGlobo edicion={edicion} />
 
   <HeroHome />
 
   <div class="portada">
-    <div class="portada__senales">
-      <SenalesPortada edicion={edicion} />
-    </div>
     <div class="portada__ultimo">
       <LoUltimo columna={sbLista[0] ?? null} columnasAnteriores={sbLista.slice(1, 3)} video={yt} podcast={sp} />
     </div>
   </div>
-
-  {edicion.agenda.length > 0 && (
-    <section class="observar" aria-labelledby="observar-h">
-      <h2 id="observar-h">Qué observar</h2>
-      <ol>
-        {edicion.agenda.map((a) => (
-          <li>
-            <span class="observar__eje">{a.eje.replace(/\s*·\s*/g, ' y ')}</span>
-            {a.fecha ? <time datetime={a.fecha}>{a.texto}</time> : <time>{a.texto}</time>}
-            <p>{a.detalle}</p>
-          </li>
-        ))}
-      </ol>
-    </section>
-  )}
 
   <Manifesto />
 
@@ -176,3 +156,4 @@ const edicion = edicionVigente();
     }
   }
 </style>
+<style is:global>main:has(#pg){padding-top:0!important}main .apertura{padding-top:var(--space-12)}@media(min-width:900px){.portada__ultimo .lu__lista{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:start}.portada__ultimo .lu__item{border:0!important}}</style>
