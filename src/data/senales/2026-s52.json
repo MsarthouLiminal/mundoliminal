@@ -12,26 +12,48 @@
       "senales": [
         {
           "n": 21,
-          "titulo": "Sudán dice que un ataque de las RSF entró desde Etiopía",
+          "titulo": "Sudán habla de \"declaración de guerra\" y Etiopía rechaza la acusación",
           "lugar": "Gallabat, Sudán / Metema, Etiopía",
           "lugarMapa": "Gallabat",
           "lat": 12.97,
           "lon": 36.15,
           "etiqueta": "der",
-          "fecha": "2026-12-25",
-          "hecho": "El viernes 25, el ejército de Sudán dijo que las Fuerzas de Apoyo Rápido (RSF) cruzaron al amanecer desde Etiopía y atacaron sus posiciones cerca de Gallabat, en el estado de Gedaref; los dos bandos se atribuyen la victoria, y Reuters no pudo verificar los relatos. Un administrador local y dos residentes dijeron que la artillería alcanzó casas y estaciones de servicio en Etiopía, y un residente vio unos 50 civiles heridos en un hospital etíope (Reuters); en la ciudad de Gedaref, un ataque con drones mató a tres personas, según una fuente médica (AFP, vía Al-Monitor). Sudán cerró sin plazo el cruce de Gallabat (Sudan Tribune) y responsabiliza a Etiopía, que no respondió a Reuters; el jueves, Abiy Ahmed, primer ministro etíope, había dicho que desde su territorio no se lanzarían ataques contra Sudán.",
-          "lectura": "Abiy Ahmed, primer ministro de Etiopía, dijo el jueves que desde su territorio no saldrían ataques contra Sudán, y el viernes Sudán denunció uno. Es probable que Jartum use el cierre de Gallabat para presentar su guerra interna como un pleito con el vecino, porque con casas alcanzadas del lado etíope, sin que nadie se haga cargo de los disparos, la frontera ya funciona como un frente más.",
+          "fecha": "2026-12-26",
+          "hecho": "Mohieldin Salem, ministro de Relaciones Exteriores de Sudán, le dijo a Al Jazeera que la agresión etíope \"por medio de milicias terroristas\" es \"una declaración de guerra\". El sábado 26, el Ministerio de Relaciones Exteriores de Etiopía rechazó \"categóricamente\" que se le atribuyan las acciones de las Fuerzas de Apoyo Rápido (RSF), pidió un alto el fuego inmediato y le exigió al ejército sudanés que expulse a los grupos armados que actúan contra Etiopía (Dawan Africa y Capital Ethiopia). Las RSF tomaron por poco tiempo el cruce de Gallabat antes de que el ejército lo recuperara, según la corresponsal Hiba Morgan (Al Jazeera); el viernes 25, un ataque con drones dejó tres muertos en la ciudad de Gedaref, según una fuente médica (AFP, vía Al-Monitor), y el Consejo de Seguridad de la ONU se reúne el lunes 28, a pedido de Sudán (Anadolu, vía Malay Mail).",
+          "lectura": "Sudán denunció a Etiopía ante la ONU el jueves, un día antes del ataque en Gallabat, y ahora habla de declaración de guerra. Es probable que el lunes el Consejo de Seguridad escuche más sobre la frontera que sobre la guerra interna, porque un gobierno vecino tiene un embajador a quien reclamarle y las RSF, no.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Gallabat",
           "dato": "3 muertos",
           "objetivo": "Cruce fronterizo",
           "fuente": {
-            "nombre": "Reuters, vía Al-Monitor",
-            "url": "https://www.al-monitor.com/originals/2026/12/sudans-military-and-rival-rsf-battle-near-ethiopian-border"
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border"
           },
-          "actualizado": "2026-12-25T22:29",
+          "actualizado": "2026-12-26T08:34",
           "ultimoMomento": true
+        },
+        {
+          "n": 19,
+          "titulo": "Misiles rusos tras la tregua dejan un muerto y 13 heridos en Kiev",
+          "lugar": "Kiev, Ucrania",
+          "lugarMapa": "Kiev",
+          "lat": 50.45,
+          "lon": 30.52,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-26",
+          "hecho": "El sábado 26, la policía de Kiev informó un muerto, un hombre de 52 años, y 13 heridos por los misiles balísticos que Rusia lanzó desde alrededor de una hora después del fin de la tregua de Navidad de 48 horas mediada por Estados Unidos; Vitali Klitschko, alcalde de Kiev, cuenta 14 heridos, siete de ellos graves (Interfax-Ucrania y Ukrinform). La margen izquierda y parte de la derecha quedaron con problemas de agua, y la empresa eléctrica DTEK les devolvió la luz a 265.000 hogares, con cortes de emergencia en toda la ciudad (Ukrinform). El Ministerio de Defensa de Rusia dijo que alcanzó la central térmica CHP-4 y la acusó de abastecer a las fuerzas ucranianas (Kyiv Post); la próxima tregua pactada va del 30 de diciembre al 1 de enero (The Kyiv Independent).",
+          "lectura": "La tregua duró lo pactado y los misiles sobre Kiev tardaron alrededor de una hora en volver, con la luz y el agua entre lo primero que se cortó. Es probable que la pausa del 30 de diciembre se cumpla igual, porque tiene fecha y mediador, y que el resto del calendario quede disponible para los ataques: dos días de silencio, varios de guerra y los horarios a la vista de todos.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Kiev",
+          "dato": "13 heridos",
+          "objetivo": "Capital",
+          "fuente": {
+            "nombre": "Interfax-Ucrania",
+            "url": "https://en.interfax.com.ua/news/general/1258183.html"
+          },
+          "actualizado": "2026-12-26T08:34"
         },
         {
           "n": 20,
@@ -53,30 +75,7 @@
             "nombre": "WLRN, con NBC News",
             "url": "https://www.wlrn.org/americas/2026-12-24/president-trump-tells-nbc-news-he-will-review-cuba-military-action-within-weeks"
           },
-          "actualizado": "2026-12-25T07:33",
-          "ultimoMomento": true
-        },
-        {
-          "n": 19,
-          "titulo": "Rusia ataca Kiev con misiles una hora después de la tregua",
-          "lugar": "Kiev, Ucrania",
-          "lugarMapa": "Kiev",
-          "lat": 50.45,
-          "lon": 30.52,
-          "etiqueta": "arriba",
-          "fecha": "2026-12-25",
-          "hecho": "Rusia atacó Kiev con misiles balísticos el viernes 25 hacia las 19:05 de Montevideo, alrededor de una hora después de que terminara, sin prórroga, la tregua de Navidad de 48 horas mediada por Estados Unidos (The Kyiv Independent). Vitali Klitschko, alcalde de Kiev, informó un impacto en infraestructura crítica, con cortes de luz y de agua (Investing.com); en un segundo ataque, la misma noche, quedó dañado un edificio de viviendas de cinco pisos en el distrito de Desnianskyi, según datos preliminares de la administración militar de la ciudad, sin información sobre víctimas hasta las 21:44 de Montevideo (Slovo i Dilo). Quedan otras dos treguas pactadas, y la próxima va del 30 de diciembre al 1 de enero (RBC-Ucrania).",
-          "lectura": "La tregua duró lo pactado y los misiles sobre Kiev tardaron alrededor de una hora en volver, con la luz y el agua entre lo primero que se cortó. Es probable que la pausa del 30 de diciembre se cumpla igual, porque tiene fecha y mediador, y que el resto del calendario quede disponible para los ataques: dos días de silencio, varios de guerra y los horarios a la vista de todos.",
-          "tendencia": "escala",
-          "intensidad": 3,
-          "corto": "Kiev",
-          "dato": "1 hora",
-          "objetivo": "Capital",
-          "fuente": {
-            "nombre": "The Kyiv Independent",
-            "url": "https://kyivindependent.com/russia-launches-ballistic-missile-at-kyiv-shortly-after-christmas-ceasefire-ends/"
-          },
-          "actualizado": "2026-12-25T22:29"
+          "actualizado": "2026-12-25T07:33"
         },
         {
           "n": 1,
@@ -226,14 +225,14 @@
       "senales": [
         {
           "n": 16,
-          "titulo": "Trump dice que firmará la ley de chips, pese a sus reparos",
-          "lugar": "Washington, EE.UU.",
+          "titulo": "China advierte un \"caos\" si se aplica la ley de chips de EE.UU.",
+          "lugar": "Beijing, China / Washington, EE.UU.",
           "lugarMapa": "Washington",
           "lat": 38.9,
           "lon": -77.04,
           "etiqueta": "izq",
-          "fecha": "2026-12-24",
-          "hecho": "El jueves 24, Donald Trump, presidente de Estados Unidos, le dijo a NBC News que firmará la ley que endurece los controles a la exportación de chips (Export Controls Modernization Act) \"pronto, cuando me la manden\", y descartó el veto; un día antes le había escrito a The Wall Street Journal que probablemente causaría \"una guerra comercial a gran escala, y algo peor\". La ley, que el Senado aprobó por unanimidad y la Cámara de Representantes por 331 votos a 0, obliga a negar las licencias para vender los chips más potentes a compradores en China; Trump tiene plazo hasta el 1 de enero y, si no actúa, se convertiría en ley sin su firma (FinanceFeeds). Guo Jiakun, vocero del Ministerio de Relaciones Exteriores de China, advirtió que Beijing tomará \"contramedidas firmes\" si Washington no da marcha atrás (Free Malaysia Today, con AFP), y el miércoles 23 Reuters informó que evalúa controles más amplios a la exportación de tierras raras, incluida una posible prohibición total, sin una decisión confirmada.",
+          "fecha": "2026-12-25",
+          "hecho": "El viernes 25, el Ministerio de Comercio de China dijo que la ley estadounidense que endurece los controles a la exportación de chips provocará, si se aplica, una enorme \"conmoción y caos\" en las cadenas internacionales de producción y suministro, y que responderá con firmeza, sin detallar medidas (The Paper). Donald Trump, presidente de Estados Unidos, le dijo el jueves 24 a NBC News que la firmará, y hasta la noche del viernes no lo había hecho (Axios); la Cámara de Representantes la aprobó por 331 votos a 0, y el plazo vence el 1 de enero (FinanceFeeds). El miércoles 23, Reuters informó que Beijing evalúa controles más amplios a las tierras raras, incluida una posible prohibición total, sin una decisión confirmada, el mismo día en que los dos países extendieron por seis meses la tregua comercial (Axios).",
           "lectura": "Trump pasó en un día de advertir que la ley de chips podía causar una guerra comercial a prometer que la firma, con una Cámara que votó 331 a 0 y poco margen para sostener un veto. Es probable que Beijing espere la firma para elegir su contramedida, con las tierras raras a mano, y que la tregua extendida hasta el 10 de julio tenga su primera prueba mucho antes de julio.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -241,10 +240,10 @@
           "dato": "331 votos a 0",
           "objetivo": "Exportación de chips",
           "fuente": {
-            "nombre": "NBC News, vía AOL",
-            "url": "https://www.aol.com/articles/trump-sign-sweeping-export-controls-173830000.html"
+            "nombre": "The Paper, en chino",
+            "url": "https://www.thepaper.cn/newsDetail_forward_34788006"
           },
-          "actualizado": "2026-12-24T22:11"
+          "actualizado": "2026-12-26T08:34"
         },
         {
           "n": 14,
@@ -358,25 +357,25 @@
       "senales": [
         {
           "n": 15,
-          "titulo": "Chile anuncia querella contra Anglo por Ley de Seguridad del Estado",
+          "titulo": "Chile pedirá extender 30 días la paralización de Los Bronces",
           "lugar": "Los Bronces, Región Metropolitana, Chile",
           "lugarMapa": "Los Bronces",
           "lat": -33.15,
           "lon": -70.28,
           "etiqueta": "izq",
-          "fecha": "2026-12-24",
-          "hecho": "El jueves 24, Daniel Mas, ministro de Minería de Chile, anunció una querella del gobierno contra Anglo American por la Ley de Seguridad del Estado, por la contaminación del agua que atribuye a su mina de cobre Los Bronces; el Consejo de Defensa del Estado ya se había querellado contra dos gerentes y había demandado la reparación del daño ambiental (La Tercera). Ese mismo día la empresa confirmó que la mina seguirá parada 15 días hábiles, prorrogables, después de que el Servicio Nacional de Geología y Minería ordenara clausurarla el miércoles 23 por incumplir cuatro exigencias de seguridad (BioBioChile); Anglo American rechaza haber actuado con culpa o dolo, en respuesta a la demanda del Consejo (T13). May Chomali, ministra de Salud, pidió no comercializar las lechugas regadas con esas aguas en la cuenca del Mapocho, porque una de 12 muestras dio cobre por encima de lo esperado, y aclaró que el riesgo de consumirlas es \"insignificante\" (El Mostrador).",
-          "lectura": "El gobierno de Chile le sumó la Ley de Seguridad del Estado a un caso que ya tenía clausura, demanda ambiental y querella contra dos gerentes, y lo anunció el mismo día en que la empresa le puso plazo a la parada. Es probable que Anglo American cumpla las cuatro exigencias de seguridad bastante antes de salir de los tribunales, porque los 15 días hábiles corren para la mina y las querellas no traen fecha de reapertura.",
+          "fecha": "2026-12-25",
+          "hecho": "El viernes 25, José Ignacio Vial, subsecretario del Medio Ambiente de Chile, anunció que el sábado 26 la Superintendencia del Medio Ambiente le pedirá al Segundo Tribunal Ambiental renovar por 30 días la paralización total de Los Bronces, la mina de cobre de Anglo American; el sábado 19 había pedido el mismo plazo y el tribunal autorizó 10 días corridos (El Dínamo y Estado Diario). La mina está además clausurada por orden del Servicio Nacional de Geología y Minería, y la empresa confirmó el jueves 24 una parada de 15 días hábiles, prorrogables (BioBioChile). Daniel Mas, ministro de Minería, dijo que Anglo American \"va a tener que pagar por lo que hizo\" (La Tercera) y que el manganeso en el río Mapocho bajó 98% desde el máximo del 19 de diciembre, aunque sigue por encima del límite para riego (Nuevo Poder).",
+          "lectura": "El tribunal le dio al gobierno de Chile 10 de los 30 días que pedía para tener parada Los Bronces, y el gobierno vuelve con el mismo número. Es probable que la extensión pese más en el expediente que en la mina, porque Los Bronces ya está clausurada por otra vía, con 15 días hábiles de parada confirmados por la empresa, y lo que queda en disputa es quién firma la reapertura.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Los Bronces",
-          "dato": "15 días hábiles",
+          "dato": "30 días",
           "objetivo": "Mina de cobre",
           "fuente": {
-            "nombre": "Diario Financiero",
-            "url": "https://www.df.cl/economia-y-politica/pais/gobierno-se-querella-por-ley-de-seguridad-del-estado-contra-anglo-american"
+            "nombre": "La Tercera",
+            "url": "https://www.latercera.com/nacional/noticia/gobierno-solicitara-extender-paralizacion-de-los-bronces-y-ministro-mas-advierte-anglo-va-a-tener-que-pagar-por-lo-que-hizo/"
           },
-          "actualizado": "2026-12-24T22:12"
+          "actualizado": "2026-12-26T08:34"
         },
         {
           "n": 7,
@@ -638,10 +637,10 @@
   ],
   "agenda": [
     {
-      "fecha": "2026-12-21",
-      "texto": "21 dic",
-      "eje": "Chokepoints",
-      "detalle": "Posible firma de la ley que veta los autos chinos en EE.UU. por al menos 15 años, según el senador Bernie Moreno."
+      "fecha": "2026-12-28",
+      "texto": "28 dic",
+      "eje": "Conflictos",
+      "detalle": "El Consejo de Seguridad de la ONU trata de urgencia, a las 17:00 de Montevideo, la tensión entre Sudán y Etiopía."
     },
     {
       "fecha": "2026-12-30",
