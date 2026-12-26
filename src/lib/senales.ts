@@ -38,6 +38,8 @@ export interface Senal {
   objetivo?: string;
   /** Si la señal se actualizó después de publicada: "2026-10-14T16:20" (hora de Montevideo). */
   actualizado?: string;
+  /** Señal fija: va siempre primera en su eje durante la semana y no se rota. */
+  fija?: boolean;
   /** Señal agregada a mitad de semana, antes de la edición siguiente. */
   ultimoMomento?: boolean;
   /**
@@ -134,13 +136,14 @@ function ordenarSenales(e: EdicionArchivo): Edicion {
       .map((eje) => ({
         ...eje,
         senales: eje.senales
-          .filter((s) => !s.rotada)
+          .filter((s) => s.fija || !s.rotada)
           .sort(
             (a, b) =>
+              Number(!!b.fija) - Number(!!a.fija) ||
               Number(umVigente(b)) - Number(umVigente(a)) || b.fecha.localeCompare(a.fecha),
           ),
         antes: eje.senales
-          .filter((s) => s.rotada)
+          .filter((s) => s.rotada && !s.fija)
           .sort((a, b) => b.rotada!.localeCompare(a.rotada!) || b.fecha.localeCompare(a.fecha)),
       })),
   };
