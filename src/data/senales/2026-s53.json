@@ -212,8 +212,8 @@
           "lat": 24.75,
           "lon": 56.55,
           "etiqueta": "der",
-          "fecha": "2026-12-24",
-          "hecho": "El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos. El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
+          "fecha": "2026-12-27",
+          "hecho": "El domingo 27, Irán dijo que otros cuatro petroleros chocaron con minas y se incendiaron en la zona del estrecho de Ormuz; EFE no pudo verificarlo de forma independiente (EFE, vía Infobae). Ese día, la agencia británica de seguridad marítima UKMTO informó que un proyectil alcanzó la sala de máquinas de un petrolero a 69 millas náuticas al noreste de Jubail, Arabia Saudita, con la tripulación a salvo (The New Arab). El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos. El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
           "lectura": "El Al Tarf estaba anclado, y eso suma los fondeaderos de Omán a los lugares donde un barco puede ser blanco sin cruzar Ormuz. Con 41,4% menos de cruces en una semana, es probable que los armadores empiecen a contar la espera como zona de riesgo, y que quedarse lejos del estrecho, que era la opción prudente, también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -223,6 +223,16 @@
           "fuente": {
             "nombre": "AFP, vía Arab News",
             "url": "https://arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
+          },
+          "actualizado": "2026-12-27T14:24",
+          "anterior": {
+            "fecha": "2026-12-24",
+            "hecho": "El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos. El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
+            "lectura": "El Al Tarf estaba anclado, y eso suma los fondeaderos de Omán a los lugares donde un barco puede ser blanco sin cruzar Ormuz. Con 41,4% menos de cruces en una semana, es probable que los armadores empiecen a contar la espera como zona de riesgo, y que quedarse lejos del estrecho, que era la opción prudente, también pase a tener precio.",
+            "fuente": {
+              "nombre": "AFP, vía Arab News",
+              "url": "https://arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
+            }
           }
         },
         {
