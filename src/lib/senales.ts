@@ -1,5 +1,5 @@
 /**
- * Señales: el monitor semanal de LIMINAL.
+ * Señales: el monitor de LIMINAL (edición nueva cada lunes, actualizada 4 veces al día).
  *
  * Cada edición es un archivo JSON en src/data/senales/ (uno por semana,
  * con nombre AAAA-sNN.json). La edición con fecha más reciente es la que
