@@ -45,25 +45,25 @@
         },
         {
           "n": 2,
-          "titulo": "Finlandia confirma que derribó un misil crucero ruso",
+          "titulo": "Vladimir Putin admite que era ruso el misil que derribó Finlandia",
           "lugar": "Pihtipudas, Finlandia",
           "lugarMapa": "Pihtipudas",
           "lat": 63.55,
           "lon": 25.6,
           "etiqueta": "arriba",
-          "fecha": "2026-12-27",
-          "hecho": "El domingo 27, la policía de Finlandia confirmó que el objeto que cazas finlandeses derribaron el miércoles 23 cerca de Pihtipudas, en el centro del país, era un misil crucero ruso Kh-101 con explosivos; todavía investiga de qué tipo eran y a dónde iba (AFP, vía CP24; Daily Finland). El viernes 25, Alexander Stubb, presidente de Finlandia, había dicho que no hay motivos para pensar en un ataque intencionado; el misil estuvo unos 35 minutos en el espacio aéreo finlandés (Yle). Ese viernes, Antti Häkkänen, ministro de Defensa, dijo que un avión militar ruso pudo haber violado ese espacio aéreo (AP, vía CBS News).",
-          "lectura": "Finlandia tardó cuatro días en confirmar qué había derribado, y en el camino eligió las palabras con cuidado: primero, \"muy probablemente\" un misil ruso, y ningún motivo para pensar en un ataque intencionado. Es probable que Helsinki prefiera tratarlo como un desvío de la guerra de Ucrania antes que como un ataque, porque la primera lectura se resuelve con defensa aérea y la segunda obliga a responder.",
-          "tendencia": "escala",
+          "fecha": "2026-12-28",
+          "hecho": "El lunes 28, Vladimir Putin, presidente de Rusia, admitió que era ruso el misil crucero Kh-101 que cazas finlandeses derribaron el 23 cerca de Pihtipudas; lo atribuyó a una falla técnica, dijo que no fue intencional y prometió investigar (AP, vía ABC News). Alexander Stubb, presidente de Finlandia, le pidió por teléfono un informe completo (Kyiv Independent) y dijo que fuerzas rusas intentaron sin éxito derribarlo sobre el lago Ladoga, y que su país decidirá pronto nuevas medidas con la Unión Europea y la OTAN (AP). El misil llevaba explosivos (AFP, vía CP24) y estuvo unos 35 minutos en el espacio aéreo finlandés (Yle).",
+          "lectura": "Vladimir Putin llamó falla técnica a lo que pasó, y esa versión encaja con la de Finlandia, que ya había dicho que no tenía motivos para pensar en un ataque. Es probable que a los dos les convenga la palabra desvío: una falla se resuelve con una investigación y un ataque obliga a responder. La explicación tiene su costo: Moscú reconoce que un misil suyo con explosivos voló sin control sobre un país de la OTAN.",
+          "tendencia": "estable",
           "intensidad": 2,
           "corto": "Finlandia",
           "dato": "35 minutos",
           "objetivo": "Espacio aéreo",
           "fuente": {
-            "nombre": "AFP, vía CP24",
-            "url": "https://www.cp24.com/news/world/2026/12/27/finland-confirms-downed-object-was-russian-cruise-missile/"
+            "nombre": "AP, vía ABC News",
+            "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
           },
-          "actualizado": "2026-12-28T09:12",
+          "actualizado": "2026-12-28T19:33",
           "anterior": {
             "titulo": "Finlandia derriba lo que sería un misil crucero ruso",
             "fecha": "2026-12-26",
@@ -124,7 +124,7 @@
           "lon": -77.04,
           "etiqueta": "izq",
           "fecha": "2026-12-27",
-          "hecho": "El domingo 27, Donald Trump, presidente de Estados Unidos, dijo que no firmará la ley que endurece los controles a la venta de chips avanzados de IA a China y otros países, y dio a entender que no la vetará; se espera que sea ley el 2 de enero. En Nochebuena había dicho a NBC News que la firmaría. También llamó \"China\" a Taiwán (The New York Times).",
+          "hecho": "El domingo 27, Donald Trump, presidente de Estados Unidos, dijo que no firmará la ley que endurece los controles a la venta de chips avanzados de IA a China y otros países, y dio a entender que no la vetará; se espera que sea ley el 1 de enero, según AP, o el 2, según The New York Times. En Nochebuena había dicho a NBC News que la firmaría. También llamó \"China\" a Taiwán (The New York Times).",
           "lectura": "Donald Trump deja pasar la ley sin poner la firma, y así puede decirle a Beijing que la decisión fue del Congreso. Es probable que la respuesta china llegue por los minerales, porque ya amenazó con contramedidas y las tierras raras son la herramienta que tiene más a mano.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -134,7 +134,7 @@
             "nombre": "Axios",
             "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
           },
-          "actualizado": "2026-12-27T22:01"
+          "actualizado": "2026-12-28T19:33"
         },
         {
           "n": 4,
@@ -377,6 +377,12 @@
       "fecha": "2026-12-29",
       "texto": "29 dic",
       "eje": "Conflictos",
+      "detalle": "Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, a las 12:00 de Montevideo, según la misión rusa (TASS)."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "29 dic",
+      "eje": "Conflictos",
       "detalle": "El Frente Amplio, coalición que gobierna Uruguay, convoca a las 18:30 una concentración por Cuba frente a la Embajada de Estados Unidos en Montevideo."
     },
     {
@@ -398,10 +404,10 @@
       "detalle": "Rigen leyes estatales de inteligencia artificial en Colorado, California, Illinois, Nueva York y Washington."
     },
     {
-      "fecha": "2027-01-02",
-      "texto": "2 ene",
+      "fecha": "2027-01-01",
+      "texto": "1 ene",
       "eje": "Infraestructura IA",
-      "detalle": "Se convertiría en ley, sin la firma de Donald Trump, presidente de Estados Unidos, la norma que endurece los controles a la venta de chips avanzados de IA a China y otros países (The New York Times)."
+      "detalle": "Se convertiría en ley, sin la firma de Donald Trump, presidente de Estados Unidos, la norma que endurece los controles a la venta de chips avanzados de IA a China y otros países (AP; The New York Times da el 2 de enero)."
     },
     {
       "fecha": "2027-01-03",
