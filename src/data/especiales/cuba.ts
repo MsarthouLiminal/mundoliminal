@@ -108,6 +108,16 @@ export const ESPECIAL_CUBA = {
         'Se publica la lectura de Martín Sarthou.',
       ],
     },
+    {
+      n: 4,
+      hora: '2026-12-28T10:45',
+      cambios: [
+        'Ocho entradas nuevas: llamados de Rubio, 32 bombas, embajada, vuelos, Cuesta Morúa, Cancillería de China, Macron y Colombia.',
+        'Se ven con fuente nueva Rusia, México, el diésel incautado y la Caricom.',
+        'En lo que no sabemos: con quién habló Rubio, en lugar de si hay un canal abierto.',
+        'En viene: acto en la Tribuna Antiimperialista a las 16:00.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -168,6 +178,30 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Al Jazeera', url: 'https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
+    {
+      id: 'eeuu-llamada-rubio', revision: 4, hora: '', categoria: 'eeuu',
+      titulo: 'Rubio llamó a dirigentes cubanos por el ataque, según NBC News',
+      hecho: 'Marco Rubio, secretario de Estado, llamó personalmente a dirigentes cubanos para informarles sobre el ataque, según dos funcionarios estadounidenses y otra fuente citados por NBC News. Uno de los funcionarios dijo que Rubio pasó los últimos días al teléfono con ellos. No trascendió con quiénes habló.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'NBC News, vía Telemundo', url: 'https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-32-bombas', revision: 4, hora: '', categoria: 'eeuu',
+      titulo: 'Trump habla de 32 bombas; sus funcionarios niegan que los aviones entraran en Cuba',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo a Fox News que se lanzaron 32 bombas de precisión y que los aviones volaron sobre la isla. Funcionarios de su gobierno dijeron a Fox News y a CBS News que no entraron en el espacio aéreo cubano.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'Latin Times', url: 'https://www.latintimes.com/diaz-canel-denies-cuba-attack-weapons-trump-strike-603518' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-embajada', revision: 4, hora: '', categoria: 'eeuu',
+      titulo: 'La embajada de Estados Unidos pide a sus ciudadanos que se resguarden',
+      hecho: 'La Embajada de Estados Unidos en La Habana pidió a sus ciudadanos en Cuba que se resguarden donde están y no se hagan visibles. Suspendió los servicios consulares de rutina y mantiene los de emergencia.',
+      estado: 'confirmado',
+      fuente: { nombre: 'CNN Chile', url: 'https://www.cnnchile.com/mundo/embajada-de-ee-uu-pide-a-sus-ciudadanos-refugiarse-en-cuba-y-suspende-servicios-consulares-de-rutina/' },
+      lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
+    },
 
     // Cuba
     {
@@ -211,6 +245,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Infobae', url: 'https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/' },
       lugar: 'La Habana', ...HAB,
     },
+    {
+      id: 'cuba-cuesta-morua', revision: 4, hora: '', categoria: 'cuba',
+      titulo: 'Detienen al opositor Manuel Cuesta Morúa, según su organización',
+      hecho: 'Manuel Cuesta Morúa, presidente del Consejo para la Transición Democrática en Cuba, fue detenido en su casa de Alamar horas después del ataque, según confirmó esa organización a la agencia EFE. La nota no recoge una versión de las autoridades cubanas.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/28/cuba-detiene-al-opositor-cuesta-morua-horas-despues-de-los-ataques-de-eeuu/' },
+      lugar: 'Alamar, La Habana', lat: 23.160, lon: -82.280,
+    },
 
     // En el terreno
     {
@@ -238,16 +280,23 @@ export const ESPECIAL_CUBA = {
       lugar: 'La Habana', ...HAB,
       corregido: 'A las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido.',
     },
+    {
+      id: 'terreno-espacio-aereo', revision: 4, hora: '', categoria: 'terreno',
+      titulo: 'Estados Unidos prohíbe volar sobre Cuba y Europa advierte del riesgo',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos prohibió a sus aerolíneas entrar en el espacio aéreo cubano hasta las 16:00 de Montevideo. La agencia europea de seguridad aérea advirtió del riesgo de volar ahí, con un aviso vigente hasta el 4 de enero.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Deep Arrival', url: 'https://deeparrival.com/news/faa-bars-us-airlines-cuba-airspace-havana-flights-december-28-2026/' },
+      lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
+    },
 
     // Reacciones
     {
-      id: 'dip-rusia', revision: 1, hora: '', categoria: 'diplomacia',
+      id: 'dip-rusia', revision: 4, hora: '', categoria: 'diplomacia',
       titulo: 'Rusia condena un "ataque no provocado"',
       hecho: 'Yuri Ushakov, asesor del Kremlin, dijo que Rusia condena "en los términos más enérgicos" el ataque y lo calificó de agresión.',
       estado: 'confirmado',
-      fuente: { nombre: 'NJ Today', url: 'https://njtoday.news/2026/12/28/global-condemnation-and-reactions-to-us-strike-on-cuba/' },
+      fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://es-us.noticias.yahoo.com/kremlin-califica-ataque-eeuu-cuba-100725708.html' },
       lugar: 'Moscú', lat: 55.752, lon: 37.617,
-      verificar: 'Reemplazar por TASS, Reuters o la cuenta del Kremlin.',
     },
     {
       id: 'dip-china', revision: 1, hora: '', categoria: 'diplomacia',
@@ -266,13 +315,12 @@ export const ESPECIAL_CUBA = {
       lugar: 'Brasilia', lat: -15.794, lon: -47.882,
     },
     {
-      id: 'dip-mexico', revision: 1, hora: '', categoria: 'diplomacia',
+      id: 'dip-mexico', revision: 4, hora: '', categoria: 'diplomacia',
       titulo: 'México rechaza la intervención y pide diálogo',
-      hecho: 'La Cancillería de México reiteró su rechazo a cualquier intervención militar en Cuba y pidió resolver la disputa por la vía del diálogo.',
+      hecho: 'La Secretaría de Relaciones Exteriores de México expresó su "firme rechazo a la amenaza o al uso de la fuerza" y pidió el cese inmediato de las acciones armadas y la vía diplomática.',
       estado: 'confirmado',
-      fuente: { nombre: 'NJ Today', url: 'https://njtoday.news/2026/12/28/global-condemnation-and-reactions-to-us-strike-on-cuba/' },
+      fuente: { nombre: 'La Crónica de Hoy', url: 'https://www.cronica.com.mx/nacional/2026/12/28/mexico-alza-la-voz-tras-el-bombardeo-de-eu-a-cuba-cancilleria-condena-el-ataque-y-exige-detener-la-ofensiva/' },
       lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
-      verificar: 'Reemplazar por el comunicado de la SRE.',
     },
     {
       id: 'dip-iran', revision: 1, hora: '', categoria: 'diplomacia',
@@ -290,6 +338,30 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'Infobae', url: 'https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/' },
       lugar: 'Kingston, Jamaica', punto: 'Kingston', lat: 17.997, lon: -76.794,
+    },
+    {
+      id: 'dip-china-cancilleria', revision: 4, hora: '', categoria: 'diplomacia',
+      titulo: 'China "condena enérgicamente" el ataque',
+      hecho: 'La Cancillería de China lo calificó de violación grave del derecho internacional y de la soberanía cubana, y pidió a Estados Unidos que detenga las operaciones militares, el bloqueo y las sanciones.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Ministerio de Relaciones Exteriores de China', url: 'https://www.fmprc.gov.cn/eng/xw/fyrbt/fyrbt/202612/t20261228_12087549.html' },
+      lugar: 'Beijing', lat: 39.904, lon: 116.407,
+    },
+    {
+      id: 'dip-francia', revision: 4, hora: '8:47', categoria: 'diplomacia',
+      titulo: 'Macron: el ataque violó el derecho internacional',
+      hecho: 'Emmanuel Macron, presidente de Francia, escribió en X que la acción militar se hizo "en violación del derecho internacional" y pidió moderación a Estados Unidos.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Ouest-France', url: 'https://www.ouest-france.fr/monde/cuba/direct-frappes-americaines-sur-cuba-emmanuel-macron-deplore-une-action-menee-en-violation-du-droit-international-4f47cd63-bd03-408e-85f4-d30fe2173a68' },
+      lugar: 'París', lat: 48.857, lon: 2.352,
+    },
+    {
+      id: 'dip-colombia', revision: 4, hora: '', categoria: 'diplomacia',
+      titulo: 'El presidente de Colombia aplaude el ataque',
+      hecho: 'Abelardo de la Espriella, presidente de Colombia, escribió en X: "Aplaudo la acción militar emprendida por los Estados Unidos contra el régimen cubano".',
+      estado: 'confirmado',
+      fuente: { nombre: 'RTVC Noticias', url: 'https://www.rtvcnoticias.com/politica/gobierno/colombia-respalda-ataque-estados-unidos-cuba' },
+      lugar: 'Bogotá', lat: 4.711, lon: -74.072,
     },
 
     // Uruguay
@@ -312,13 +384,12 @@ export const ESPECIAL_CUBA = {
 
     // Antes del ataque
     {
-      id: 'antes-diesel', revision: 1, hora: '26 dic', categoria: 'antes',
+      id: 'antes-diesel', revision: 4, hora: '26 dic', categoria: 'antes',
       titulo: 'Incautan diésel rumbo a Cuba',
       hecho: 'Autoridades de República Dominicana, con apoyo de agencias de Estados Unidos, incautaron unos 70.000 galones de diésel que iban a Cuba.',
       estado: 'confirmado',
-      fuente: { nombre: 'Wikipedia (resumen con fuentes)', url: 'https://en.wikipedia.org/wiki/2026_United_States_strikes_on_Cuba' },
+      fuente: { nombre: 'Diario Libre', url: 'https://www.diariolibre.com/mundo/america-latina/2026/12/28/buque-de-diesel-incautado-en-rd-ya-habia-sido-interceptado-por-eeuu/3759701' },
       lugar: 'Santo Domingo', lat: 18.486, lon: -69.931,
-      verificar: 'Reemplazar por la fuente primaria (Reuters o Diario Libre).',
     },
     {
       id: 'antes-cisternas', revision: 1, hora: '27 dic', categoria: 'antes',
@@ -329,13 +400,12 @@ export const ESPECIAL_CUBA = {
       lugar: 'Florida', lat: 27.8, lon: -81.7,
     },
     {
-      id: 'antes-caricom', revision: 1, hora: '27 dic', categoria: 'antes',
+      id: 'antes-caricom', revision: 4, hora: '27 dic', categoria: 'antes',
       titulo: 'La Caricom ofrece mediar',
-      hecho: 'La Comunidad del Caribe ofreció mediar entre Estados Unidos y Cuba.',
+      hecho: 'La mayoría de los miembros de la Comunidad del Caribe ofreció mediar entre Estados Unidos y Cuba. Guyana reservó su posición y Trinidad y Tobago se desvinculó.',
       estado: 'confirmado',
-      fuente: { nombre: 'Wikipedia (resumen con fuentes)', url: 'https://en.wikipedia.org/wiki/US_Bombing_of_Cuba' },
+      fuente: { nombre: 'Al Jazeera', url: 'https://www.aljazeera.com/news/2026/12/27/caricom-offers-to-mediate-between-cuba-and-the-us-amid-rising-tensions' },
       lugar: 'Georgetown, Guyana', punto: 'Georgetown', lat: 6.801, lon: -58.155,
-      verificar: 'Reemplazar por el comunicado de la Caricom.',
     },
   ] as Entrada[],
 
@@ -343,11 +413,12 @@ export const ESPECIAL_CUBA = {
     'Quién es el herido que informa La Habana y si hubo otras víctimas.',
     'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
     'Si Cuba va a responder, y cómo.',
-    'Si hay un canal abierto: Trump dice que Cuba quiere hablar y La Habana no lo confirmó.',
+    'Con quién habló Marco Rubio en La Habana y si esos llamados abren una negociación.',
   ],
 
   viene: [
     { cuando: '28 dic, 11:30', texto: 'Conferencia de prensa de Donald Trump para explicar la operación, según Fox News.' },
+    { cuando: '28 dic, 16:00', texto: 'Acto convocado por las autoridades cubanas en la Tribuna Antiimperialista, frente a la Embajada de Estados Unidos en La Habana.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
   ],
 
