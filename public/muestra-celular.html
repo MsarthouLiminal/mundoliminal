@@ -1,0 +1,9 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Muestra</title>
+<style>body{margin:0;background:#cfd3d6;display:flex;gap:24px;padding:14px 20px}iframe{width:390px;height:844px;border:0;background:#fff;flex:none}</style></head><body>
+<script>
+const q=new URLSearchParams(location.search),ps=(q.get('p')||'0,1,2').split(',').map(Number),B=q.get('b')||'';
+for(const n of ps){const f=document.createElement('iframe');f.src='/cuba/';document.body.append(f);
+f.onload=()=>{const go=()=>{const d=f.contentDocument,w=f.contentWindow,y=s=>{const e=d.querySelector(s);return e?e.getBoundingClientRect().top+w.scrollY:0};
+const globo=Math.max(.42*844,260),base=y('.ec-firma')-globo-190;w.scrollTo({top:base+n*(844-globo-30),behavior:'instant'})};
+go();setTimeout(go,1500);setTimeout(go,4000);setTimeout(go,8000)}}
+</script></body></html>
