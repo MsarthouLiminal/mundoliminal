@@ -14,6 +14,7 @@ import Manifesto from '../components/home/Manifesto.astro';
 import CommercialBlock from '../components/home/CommercialBlock.astro';
 import PortadaGlobo from '../components/senales/PortadaGlobo.astro';
 import { edicionVigente } from '../lib/senales';
+import { ESPECIAL_CUBA } from '../data/especiales/cuba';
 import {
   getYouTubeLatest,
   getSubstackLatestList,
@@ -28,12 +29,23 @@ const [yt, sbLista, sp] = await Promise.all([
 ]);
 
 const edicion = edicionVigente();
+const revCuba = ESPECIAL_CUBA.revisiones.at(-1)!;
+const horaCuba = revCuba.hora.slice(11, 16).replace(/^0/, '');
 ---
 
 <BaseLayout
   title="LIMINAL"
   description="Monitor de conflictos, infraestructura de la IA, minerales críticos y chokepoints, actualizado 4 veces al día, con fuente y fecha. Análisis de Martín Sarthou desde Montevideo."
 >
+  {ESPECIAL_CUBA.activo && (
+    <a class="especial" href="/cuba/">
+      <span class="especial__marca"><span class="especial__vivo" aria-hidden="true"></span>Especial · En seguimiento</span>
+      <span class="especial__tit">{ESPECIAL_CUBA.titulo}</span>
+      <span class="especial__rev">Revisión {revCuba.n}, {horaCuba}</span>
+      <span class="especial__ir">Seguir el especial <span aria-hidden="true">→</span></span>
+    </a>
+  )}
+
   <PortadaGlobo edicion={edicion} />
 
   <HeroHome />
@@ -156,4 +168,16 @@ const edicion = edicionVigente();
     }
   }
 </style>
-<style is:global>main:has(#pg){padding-top:0!important}main .apertura{padding-top:var(--space-12)}@media(min-width:900px){.portada__ultimo .lu__lista{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:start}.portada__ultimo .lu__item{border:0!important}}</style>
+<style is:global>
+.especial{position:relative;display:flex;flex-wrap:wrap;align-items:center;gap:6px 22px;width:100vw;margin-left:calc(50% - 50vw);padding:14px max(24px,calc(50vw - 640px));background:#0b1626;color:#e6e8e5;text-decoration:none;border-bottom:1px solid #3a4a60;font-family:Chivo,system-ui,sans-serif}
+.especial__marca{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#ee7a5f}
+.especial__vivo{width:8px;height:8px;border-radius:50%;background:#ee7a5f;animation:especial-latido 2s infinite}
+@keyframes especial-latido{0%{box-shadow:0 0 0 0 #ee7a5f99}70%{box-shadow:0 0 0 7px #ee7a5f00}100%{box-shadow:0 0 0 0 #ee7a5f00}}
+.especial__tit{font:800 28px/1.05 "Big Shoulders Display","Arial Narrow",sans-serif;color:#fff}
+.especial__rev{font-size:14px;color:#a3b2c6}
+.especial__ir{margin-left:auto;font-weight:700;font-size:16px}
+.especial:hover .especial__ir{text-decoration:underline;text-underline-offset:4px}
+.especial:focus-visible{outline:2px solid #e4ba27;outline-offset:-4px}
+@media(max-width:720px){.especial{padding:12px 18px}.especial__ir{margin-left:0}.especial__tit{font-size:24px;flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.especial__vivo{animation:none}}
+main:has(#pg){padding-top:0!important}main .apertura{padding-top:var(--space-12)}@media(min-width:900px){.portada__ultimo .lu__lista{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px;align-items:start}.portada__ultimo .lu__item{border:0!important}}</style>

@@ -1,0 +1,318 @@
+/**
+ * Especial Cuba: seguimiento del ataque de Estados Unidos a Cuba (28/12/2026).
+ *
+ * PROTOTIPO, sin publicar. Las entradas salen de la ronda de la mañana y de la
+ * búsqueda de las 8:00; antes de publicar, cada una pasa por la verificación
+ * del Monitor. Las marcadas con `verificar` necesitan fuente primaria.
+ *
+ * Cómo se usa:
+ * - `activo` prende la pestaña "Cuba" del menú y la franja de la portada.
+ *   En `false`, las dos desaparecen y la página queda como archivo.
+ * - Cada ronda suma una revisión (hora de Montevideo) con lo que cambió, y las
+ *   entradas nuevas llevan el número de esa revisión. Nada se borra: una
+ *   entrada corregida guarda `corregido` con la explicación.
+ * - `estado` es sobre el contenido: "confirmado" (lo reconocen las dos partes
+ *   o lo vio una fuente independiente), "segun-eeuu" y "segun-cuba" (lo dice
+ *   una parte y nadie más lo comprobó), "sin-confirmar".
+ */
+
+export type Categoria = 'eeuu' | 'cuba' | 'diplomacia' | 'terreno' | 'uruguay' | 'antes';
+export type Estado = 'confirmado' | 'segun-eeuu' | 'segun-cuba' | 'sin-confirmar';
+
+export interface Entrada {
+  id: string;
+  revision: number;
+  /** Hora de Montevideo del hecho, si se sabe. Vacía: la página muestra "antes de las HH:MM" con la hora de la revisión. */
+  hora: string;
+  categoria: Categoria;
+  titulo: string;
+  hecho: string;
+  estado: Estado;
+  fuente: { nombre: string; url: string };
+  lugar: string;
+  lat: number;
+  lon: number;
+  /** Necesita fuente primaria antes de publicar. */
+  verificar?: string;
+  corregido?: string;
+  /** Nombre del punto en el globo cuando no es la última parte de `lugar`. */
+  punto?: string;
+}
+
+export interface Revision {
+  n: number;
+  /** AAAA-MM-DDTHH:MM, hora de Montevideo */
+  hora: string;
+  cambios: string[];
+}
+
+export const CATEGORIAS: Record<Categoria, string> = {
+  eeuu: 'Estados Unidos',
+  cuba: 'Cuba',
+  diplomacia: 'Reacciones',
+  terreno: 'En el terreno',
+  uruguay: 'Uruguay',
+  antes: 'Antes del ataque',
+};
+
+export const ESTADOS: Record<Estado, string> = {
+  confirmado: 'Confirmado',
+  'segun-eeuu': 'Según Estados Unidos',
+  'segun-cuba': 'Según Cuba',
+  'sin-confirmar': 'Sin confirmar',
+};
+
+const HAB = { lat: 23.136, lon: -82.359 };
+const CASABLANCA = { lat: 23.147, lon: -82.338 };
+const WASH = { lat: 38.897, lon: -77.036 };
+
+export const ESPECIAL_CUBA = {
+  activo: true,
+  /** Prototipo: muestra las notas de verificación pendientes. En false no se ven. */
+  borrador: true,
+  slug: 'cuba',
+  titulo: 'Estados Unidos atacó Cuba',
+  bajada: 'Seguimiento del ataque al puerto de La Habana: qué hizo cada parte, quién reaccionó y qué no se sabe todavía. Cada revisión dice qué cambió.',
+  desde: '2026-12-28',
+  foco: CASABLANCA,
+
+  revisiones: [
+    {
+      n: 1,
+      hora: '2026-12-28T08:00',
+      cambios: [
+        'Primera revisión: el ataque al puerto de La Habana, lo que dice Washington y la primera respuesta de La Habana.',
+        'Primeras reacciones: Rusia, China, Brasil, México e Irán.',
+        'En Uruguay, todavía sin comunicado de la Cancillería.',
+      ],
+    },
+  ] as Revision[],
+
+  entradas: [
+    // Estados Unidos
+    {
+      id: 'eeuu-ataque', revision: 1, hora: '4:00', categoria: 'eeuu',
+      titulo: 'Estados Unidos ataca el puerto de La Habana',
+      hecho: 'Donald Trump, presidente de Estados Unidos, anunció a las 4:08 en su red Truth Social un "ataque de precisión" del Comando Sur contra una instalación militar y un astillero naval del puerto de La Habana. Pete Hegseth, secretario de Defensa, dijo que lo hicieron cazas F-35. Cuba reconoce el ataque.',
+      estado: 'confirmado',
+      fuente: { nombre: 'AP', url: 'https://elnacional.com.do/mundo/tension-caribe-trump-afirma-eeuu-lanzo-ataques-cuba_589806.html' },
+      lugar: 'Astillero de Casablanca, La Habana', ...CASABLANCA,
+    },
+    {
+      id: 'eeuu-objetivo', revision: 1, hora: '4:08', categoria: 'eeuu',
+      titulo: 'Trump: el blanco era un programa de drones de ataque',
+      hecho: 'Según Trump, en ese astillero Cuba fabricaba, ensamblaba y probaba drones de ataque "anfibios y aéreos" que podían amenazar a Estados Unidos, y "todas las armas ofensivas" fueron destruidas. No hay una evaluación independiente del daño.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/news/cuba-us-military-strikes/' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-limitado', revision: 1, hora: '4:17', categoria: 'eeuu',
+      titulo: 'Funcionarios: cuatro depósitos y una operación limitada',
+      hecho: 'Dos funcionarios estadounidenses dijeron a CBS News que el ataque alcanzó cuatro depósitos y que no hay otros previstos, salvo que Cuba responda.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/news/cuba-us-military-strikes/' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-advertencia', revision: 1, hora: '', categoria: 'eeuu',
+      titulo: 'Trump no busca más ataques, pero advierte',
+      hecho: 'Trump dijo a The Wall Street Journal que no busca nuevos ataques, y advirtió de una respuesta más dura si Cuba hace un movimiento ofensivo.',
+      estado: 'confirmado',
+      fuente: { nombre: 'CNBC', url: 'https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-rubio', revision: 1, hora: '', categoria: 'eeuu',
+      titulo: 'Rubio: "dirigido y exitoso"',
+      hecho: 'Marco Rubio, secretario de Estado, calificó el ataque de "dirigido y exitoso" contra un "peligroso programa de drones" del gobierno cubano.',
+      estado: 'confirmado',
+      fuente: { nombre: 'NBC News', url: 'https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-hablar', revision: 1, hora: '', categoria: 'eeuu',
+      titulo: 'Trump dice que Cuba quiere hablar',
+      hecho: 'En una entrevista con Politico, Trump dijo que Cuba quiere negociar. La Habana no lo confirmó.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'Revista Mercado (con Politico)', url: 'https://revistamercado.do/money-invest/daily-news/estados-unidos-cuba-en-vivo-aviones-buque-ultima-hora/' },
+      lugar: 'Washington', ...WASH,
+      verificar: 'Buscar la entrevista original en Politico.',
+    },
+    {
+      id: 'eeuu-congreso', revision: 1, hora: '', categoria: 'eeuu',
+      titulo: 'En el Congreso: "inconstitucional"',
+      hecho: 'Maxine Dexter, representante demócrata por Oregón, calificó el ataque de "absolutamente inconstitucional". La operación no pasó por el Congreso.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Al Jazeera', url: 'https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
+
+    // Cuba
+    {
+      id: 'cuba-cancilleria', revision: 1, hora: '7:18', categoria: 'cuba',
+      titulo: 'La Cancillería cubana: "agresión injustificada"',
+      hecho: 'El Ministerio de Relaciones Exteriores de Cuba calificó el ataque de agresión injustificada y violación flagrante del derecho internacional y de la Carta de las Naciones Unidas, y afirmó que Cuba "no representa amenaza alguna" para Estados Unidos.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Prensa Latina', url: 'https://www.prensa-latina.cu/2026/12/28/cuba-ataque-estadounidense-es-un-crimen-injustificable/' },
+      lugar: 'La Habana', ...HAB,
+    },
+    {
+      id: 'cuba-rodriguez', revision: 1, hora: '', categoria: 'cuba',
+      titulo: 'Bruno Rodríguez reivindica el derecho a defenderse',
+      hecho: 'Bruno Rodríguez, canciller de Cuba, habló de "agresión militar" y reivindicó el derecho de Cuba a defenderse. No anunció represalias.',
+      estado: 'confirmado',
+      fuente: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-28-u1-e207888-s27061-nid349315-washington-asegura-ataque-habana-fue-limitado-preve' },
+      lugar: 'La Habana', ...HAB,
+    },
+    {
+      id: 'cuba-onu', revision: 1, hora: '', categoria: 'cuba',
+      titulo: 'Cuba lleva el reclamo a la ONU',
+      hecho: 'Ernesto Soberón, embajador de Cuba ante las Naciones Unidas, calificó el ataque de "acto de agresión injustificado" y "violación flagrante del derecho internacional".',
+      estado: 'confirmado',
+      fuente: { nombre: 'ABC News (Australia)', url: 'https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
+    {
+      id: 'cuba-diazcanel', revision: 1, hora: '', categoria: 'cuba',
+      titulo: 'Díaz-Canel todavía no habló',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, no se había pronunciado tras el ataque a primera hora del lunes. El domingo 27 había dicho: "No queremos la guerra, pero no la tememos".',
+      estado: 'confirmado',
+      fuente: { nombre: 'UHN Plus', url: 'https://www.uhnplus.com/funcionarios-del-regimen-cubano-reaccionan-al-ataque-de-estados-unidos-mientras-diaz-canel-guarda-silencio/' },
+      lugar: 'La Habana', ...HAB,
+    },
+
+    // En el terreno
+    {
+      id: 'terreno-humo', revision: 1, hora: '', categoria: 'terreno',
+      titulo: 'Humo en la base naval y escombros en el astillero',
+      hecho: 'Fotos de AP muestran humo en un depósito de una base naval en La Habana, y la agencia EFE vio restos y escombros en el astillero de Casablanca.',
+      estado: 'confirmado',
+      fuente: { nombre: 'AP y EFE', url: 'https://www.aljazeera.com/news/2026/12/28/trump-says-us-launched-strike-against-cuba' },
+      lugar: 'Puerto, La Habana', lat: 23.140, lon: -82.345,
+    },
+    {
+      id: 'terreno-testigos', revision: 1, hora: '4:00', categoria: 'terreno',
+      titulo: 'Testigos: destellos y explosiones fuertes',
+      hecho: 'Vecinos de La Habana contaron que vieron destellos y oyeron explosiones fuertes durante la madrugada.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Al Jazeera', url: 'https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba' },
+      lugar: 'La Habana', ...HAB,
+    },
+    {
+      id: 'terreno-victimas', revision: 1, hora: '', categoria: 'terreno',
+      titulo: 'Sin cifra de víctimas',
+      hecho: 'Ni Estados Unidos ni Cuba dieron una cifra de víctimas, y ninguna fuente independiente la tiene.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-28-u1-e207888-s27061-nid349315-washington-asegura-ataque-habana-fue-limitado-preve' },
+      lugar: 'La Habana', ...HAB,
+    },
+
+    // Reacciones
+    {
+      id: 'dip-rusia', revision: 1, hora: '', categoria: 'diplomacia',
+      titulo: 'Rusia condena un "ataque no provocado"',
+      hecho: 'Yuri Ushakov, asesor del Kremlin, dijo que Rusia condena "en los términos más enérgicos" el ataque y lo calificó de agresión.',
+      estado: 'confirmado',
+      fuente: { nombre: 'NJ Today', url: 'https://njtoday.news/2026/12/28/global-condemnation-and-reactions-to-us-strike-on-cuba/' },
+      lugar: 'Moscú', lat: 55.752, lon: 37.617,
+      verificar: 'Reemplazar por TASS, Reuters o la cuenta del Kremlin.',
+    },
+    {
+      id: 'dip-china', revision: 1, hora: '', categoria: 'diplomacia',
+      titulo: 'China: "ambiciones imperiales al desnudo"',
+      hecho: 'Un comentario de Xinhua, la agencia estatal china, dijo que el ataque se basa en "excusas infundadas" y "expone ambiciones imperiales al desnudo".',
+      estado: 'confirmado',
+      fuente: { nombre: 'NBC News', url: 'https://www.nbcnews.com/world/cuba/live-blog/live-updates-us-launches-precision-strike-cuba-trump-rcna616709' },
+      lugar: 'Beijing', lat: 39.904, lon: 116.407,
+    },
+    {
+      id: 'dip-brasil', revision: 1, hora: '', categoria: 'diplomacia',
+      titulo: 'Brasil: un ataque a "toda América Latina"',
+      hecho: 'José Guimarães, ministro de Relaciones Institucionales de Brasil: "Atacar a Cuba es atacar la soberanía de toda América Latina".',
+      estado: 'confirmado',
+      fuente: { nombre: 'Al Jazeera', url: 'https://www.aljazeera.com/news/liveblog/2026/12/28/live-trump-says-us-launched-strike-against-cuba' },
+      lugar: 'Brasilia', lat: -15.794, lon: -47.882,
+    },
+    {
+      id: 'dip-mexico', revision: 1, hora: '', categoria: 'diplomacia',
+      titulo: 'México rechaza la intervención y pide diálogo',
+      hecho: 'La Cancillería de México reiteró su rechazo a cualquier intervención militar en Cuba y pidió resolver la disputa por la vía del diálogo.',
+      estado: 'confirmado',
+      fuente: { nombre: 'NJ Today', url: 'https://njtoday.news/2026/12/28/global-condemnation-and-reactions-to-us-strike-on-cuba/' },
+      lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
+      verificar: 'Reemplazar por el comunicado de la SRE.',
+    },
+    {
+      id: 'dip-iran', revision: 1, hora: '', categoria: 'diplomacia',
+      titulo: 'Irán: "agresión militar"',
+      hecho: 'Esmail Baqai, vocero de la Cancillería iraní, calificó el ataque de "acto de agresión militar contra Cuba".',
+      estado: 'confirmado',
+      fuente: { nombre: 'AFP (Yahoo Noticias)', url: 'https://es-us.noticias.yahoo.com/eeuu-cabo-ataque-precisi%C3%B3n-instalaciones-083734893.html' },
+      lugar: 'Teherán', lat: 35.689, lon: 51.389,
+    },
+
+    // Uruguay
+    {
+      id: 'uy-cancilleria', revision: 1, hora: '', categoria: 'uruguay',
+      titulo: 'La Cancillería todavía no se pronunció',
+      hecho: 'A las 8:00 no había un comunicado del Ministerio de Relaciones Exteriores sobre el ataque. Se revisa en la ronda de las 13:05.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Búsqueda de LIMINAL, 8:00', url: 'https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+    },
+    {
+      id: 'uy-fa', revision: 1, hora: '27 dic', categoria: 'uruguay',
+      titulo: 'El Frente Amplio convoca frente a la Embajada de Estados Unidos',
+      hecho: 'El Frente Amplio, la coalición que gobierna Uruguay, condenó el domingo 27 las amenazas de intervención militar contra Cuba y convocó una concentración frente a la Embajada de Estados Unidos en Montevideo para el martes 29 a las 18:30.',
+      estado: 'confirmado',
+      fuente: { nombre: 'France 24', url: 'https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba' },
+      lugar: 'Embajada de Estados Unidos, Montevideo', lat: -34.915, lon: -56.165,
+      verificar: 'Confirmar día y hora de la concentración: una nota dice lunes 28, la agenda del monitor dice martes 29 a las 18:30.',
+    },
+
+    // Antes del ataque
+    {
+      id: 'antes-diesel', revision: 1, hora: '26 dic', categoria: 'antes',
+      titulo: 'Incautan diésel rumbo a Cuba',
+      hecho: 'Autoridades de República Dominicana, con apoyo de agencias de Estados Unidos, incautaron unos 70.000 galones de diésel que iban a Cuba.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Wikipedia (resumen con fuentes)', url: 'https://en.wikipedia.org/wiki/2026_United_States_strikes_on_Cuba' },
+      lugar: 'Santo Domingo', lat: 18.486, lon: -69.931,
+      verificar: 'Reemplazar por la fuente primaria (Reuters o Diario Libre).',
+    },
+    {
+      id: 'antes-cisternas', revision: 1, hora: '27 dic', categoria: 'antes',
+      titulo: 'Una veintena de aviones cisterna llegan a Florida',
+      hecho: 'Estados Unidos envió a Florida una veintena de aviones cisterna en plena tensión con Cuba.',
+      estado: 'confirmado',
+      fuente: { nombre: 'France 24', url: 'https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba' },
+      lugar: 'Florida', lat: 27.8, lon: -81.7,
+    },
+    {
+      id: 'antes-caricom', revision: 1, hora: '27 dic', categoria: 'antes',
+      titulo: 'La Caricom ofrece mediar',
+      hecho: 'La Comunidad del Caribe ofreció mediar entre Estados Unidos y Cuba.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Wikipedia (resumen con fuentes)', url: 'https://en.wikipedia.org/wiki/US_Bombing_of_Cuba' },
+      lugar: 'Georgetown, Guyana', punto: 'Georgetown', lat: 6.801, lon: -58.155,
+      verificar: 'Reemplazar por el comunicado de la Caricom.',
+    },
+  ] as Entrada[],
+
+  noSabemos: [
+    'Cuántas víctimas hubo, si las hubo.',
+    'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
+    'Si Cuba va a responder, y cómo.',
+    'Si hay un canal abierto: Trump dice que Cuba quiere hablar y La Habana no lo confirmó.',
+    'Qué va a decir el gobierno uruguayo.',
+  ],
+
+  viene: [
+    { cuando: '13:05', texto: 'Revisión 2 de este seguimiento.' },
+    { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo (a confirmar).' },
+  ],
+
+  /** La lectura la escribe Martín Sarthou. Vacía, la página muestra que está pendiente. */
+  lectura: '',
+};

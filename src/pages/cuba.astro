@@ -1,0 +1,220 @@
+---
+/**
+ * Especial temporal: el seguimiento del ataque de Estados Unidos a Cuba.
+ *
+ * Panel a la izquierda (revisiones, qué cambió, entradas por categoría, lo que
+ * no se sabe, lo que viene y la lectura) y el globo a la derecha, centrado en
+ * Cuba, con un punto por lugar y el color de su categoría. Los datos viven en
+ * src/data/especiales/cuba.ts; cada ronda suma una revisión ahí y esta página
+ * se arma sola. Cuando el especial termina, `activo: false` saca la pestaña
+ * del menú y la franja de la portada, y esta página queda como archivo.
+ */
+import { readdirSync } from 'node:fs';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ESPECIAL_CUBA as E, CATEGORIAS, ESTADOS, type Categoria, type Entrada } from '../data/especiales/cuba';
+
+const ORDEN: Categoria[] = ['eeuu', 'cuba', 'terreno', 'diplomacia', 'uruguay', 'antes'];
+const RONDAS = ['07:05', '13:05', '19:05', '22:05'];
+const teselas = readdirSync(`${process.cwd()}/public/senales-globo/r`).filter((f) => f.endsWith('.h.webp')).map((f) => f.replace('.h.webp', ''));
+
+const hm = (iso: string) => iso.slice(11, 16).replace(/^0/, '');
+const revs = [...E.revisiones].sort((a, b) => a.n - b.n);
+const ultima = revs[revs.length - 1];
+const horaRev = new Map(revs.map((r) => [r.n, hm(r.hora)]));
+const diaMin = new Date(`${ultima.hora}:00-03:00`).toLocaleDateString('es-UY', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'America/Montevideo' });
+const dia = diaMin.charAt(0).toUpperCase() + diaMin.slice(1);
+const ultimaHHMM = ultima.hora.slice(11, 16);
+const pendientes = RONDAS.filter((r) => r > ultimaHHMM);
+const proxima = pendientes[0]?.replace(/^0/, '');
+
+const cuando = (e: Entrada) => e.hora || `antes de las ${horaRev.get(e.revision)}`;
+const grupos = ORDEN.map((c) => ({
+  cat: c,
+  entradas: E.entradas.filter((e) => e.categoria === c).sort((a, b) => b.revision - a.revision),
+})).filter((g) => g.entradas.length);
+
+const datos = {
+  foco: E.foco,
+  entradas: E.entradas.map((e) => ({ id: e.id, categoria: e.categoria, lugar: e.punto ?? e.lugar.split(',').pop()!.trim(), lat: e.lat, lon: e.lon })),
+};
+---
+
+<BaseLayout title={`${E.titulo}: seguimiento`} description={E.bajada}>
+  <section id="ec" data-base="/senales-globo/" aria-label={`Especial: ${E.titulo}`}>
+    <div id="ec-esc">
+      <canvas id="ec-cv" aria-hidden="true"></canvas>
+      <div id="ec-marcas"></div>
+      <div class="ec-vistas" role="group" aria-label="Vista del globo">
+        <button type="button" data-vista="cerca" aria-pressed="true">Cuba de cerca</button>
+        <button type="button" data-vista="mundo" aria-pressed="false">El mundo</button>
+      </div>
+      <ul class="ec-ley" aria-label="Colores del globo">
+        {grupos.filter((g) => g.cat !== 'antes').map((g) => <li class={`c-${g.cat}`}><i></i>{CATEGORIAS[g.cat]}</li>)}
+      </ul>
+    </div>
+
+    <div id="ec-panel">
+      <header class="ec-cab">
+        <p class="ec-kick"><span class="ec-vivo" aria-hidden="true"></span>Especial LIMINAL · En seguimiento</p>
+        <h1>{E.titulo}</h1>
+        <p class="ec-baj">{E.bajada}</p>
+        <p class="ec-meta">
+          <span class="ec-dia">{dia}</span>. Revisión {ultima.n}, {hm(ultima.hora)} (hora de Montevideo).{proxima && ` Próxima, ${proxima}.`}
+        </p>
+      </header>
+
+      <nav class="ec-revs" aria-label="Revisiones del día">
+        {revs.map((r) => (
+          <button type="button" data-rev={r.n} aria-current={r.n === ultima.n ? 'true' : 'false'}>
+            <b>Revisión {r.n}</b><small>{hm(r.hora)}</small>
+          </button>
+        ))}
+        {pendientes.map((h) => (
+          <button type="button" disabled><b>{h.replace(/^0/, '')}</b><small>pendiente</small></button>
+        ))}
+      </nav>
+
+      {revs.map((r) => (
+        <section class="ec-cambio" data-rev={r.n} hidden={r.n !== ultima.n}>
+          <h2>Qué cambió en la revisión {r.n}</h2>
+          <ul>{r.cambios.map((c) => <li>{c}</li>)}</ul>
+        </section>
+      ))}
+
+      <div class="ec-filtros" role="tablist" aria-label="Mostrar">
+        <button type="button" role="tab" data-filtro="todo" aria-selected="true">Todo <small>{E.entradas.length}</small></button>
+        {grupos.map((g) => (
+          <button type="button" role="tab" data-filtro={g.cat} aria-selected="false" class={`c-${g.cat}`}><i></i>{CATEGORIAS[g.cat]} <small>{g.entradas.length}</small></button>
+        ))}
+      </div>
+
+      {grupos.map((g) => (
+        <section class={`ec-cat c-${g.cat}`} data-cat={g.cat} aria-labelledby={`cat-${g.cat}`}>
+          <h2 id={`cat-${g.cat}`}><i></i>{CATEGORIAS[g.cat]}</h2>
+          {g.entradas.map((e) => (
+            <article class="ec-e" id={`e-${e.id}`} data-id={e.id} data-cat={e.categoria} data-rev={e.revision}>
+              <p class="ec-h"><time>{cuando(e)}</time><span class={`ec-est est-${e.estado}`}>{ESTADOS[e.estado]}</span></p>
+              <h3><button type="button" data-ir={e.id}>{e.titulo}<span class="ec-pin" aria-hidden="true"></span></button></h3>
+              <p class="ec-hecho">{e.hecho}</p>
+              <p class="ec-f"><a href={e.fuente.url} target="_blank" rel="noopener">{e.fuente.nombre}</a> · {e.lugar}</p>
+              {e.corregido && <p class="ec-corr">Corregido: {e.corregido}</p>}
+              {E.borrador && e.verificar && <p class="ec-ver">Antes de publicar: {e.verificar}</p>}
+            </article>
+          ))}
+        </section>
+      ))}
+
+      <section class="ec-bloque">
+        <h2>Lo que todavía no se sabe</h2>
+        <ul class="ec-nosabe">{E.noSabemos.map((x) => <li>{x}</li>)}</ul>
+      </section>
+
+      <section class="ec-bloque">
+        <h2>Lo que viene</h2>
+        <dl class="ec-viene">{E.viene.map((v) => <><dt>{v.cuando}</dt><dd>{v.texto}</dd></>)}</dl>
+      </section>
+
+      <section class="ec-bloque ec-lectura">
+        <h2>La lectura</h2>
+        {E.lectura ? <p>{E.lectura}</p> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
+      </section>
+
+      <p class="ec-pie">
+        Cómo se arma: cada entrada dice de dónde sale y qué tan confirmada está. "Confirmado" quiere decir que lo reconocen las dos partes o lo vio una fuente independiente; "Según Estados Unidos" y "Según Cuba", que lo dice una parte y nadie más lo comprobó. Nada se borra: si una entrada cambia, lo dice. <a href="/senales/">Volver a Señales</a>
+      </p>
+    </div>
+
+    <script is:inline type="application/json" id="ec-datos" set:html={JSON.stringify(datos)} />
+    <script is:inline type="text/plain" id="ec-teselas" set:html={teselas.join(',')} />
+  </section>
+</BaseLayout>
+
+<script is:inline src="/senales-globo/three-r160.min.js" defer></script>
+<script>import '../scripts/especial-globo.js';</script>
+
+<style is:global>
+main:has(#ec){padding-top:0!important;padding-bottom:0!important}
+#ec{--ink:#e6e8e5;--ink2:#a3b2c6;--lin:#3a4a60;--am:#e4ba27;--fon:#060d17;--g:max(24px,calc(50vw - 660px));--pw:calc(var(--g) + min(560px,44vw));
+ --eeuu:#ee7a5f;--cuba:#e4ba27;--terreno:#e6e8e5;--diplomacia:#79aee0;--uruguay:#6cc4a1;--antes:#8a99ad;
+ position:relative;width:100vw;margin-left:calc(50% - 50vw);height:calc(100svh - 91px);min-height:680px;max-height:1040px;background:var(--fon);color:var(--ink);font:16px/1.5 Chivo,system-ui,sans-serif;overflow:hidden}
+#ec *{box-sizing:border-box}#ec p{margin:0;max-width:none}#ec [hidden]{display:none!important}
+#ec h1,#ec h2,#ec h3{color:var(--ink);letter-spacing:0;text-transform:none;margin:0}
+#ec h1{font:800 clamp(44px,4.6vw,72px)/1 "Big Shoulders Display","Arial Narrow",sans-serif;text-wrap:balance}
+#ec h2{font:800 26px/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;display:flex;align-items:center;gap:10px}
+#ec a{color:var(--ink)}#ec button{font-family:inherit;color:var(--ink);background:none;border:0;cursor:pointer;text-align:left;font-size:16px;padding:0}
+#ec :is(a,button):focus-visible{outline:2px solid var(--am);outline-offset:2px}
+#ec .c-eeuu{--c:var(--eeuu)}#ec .c-cuba{--c:var(--cuba)}#ec .c-terreno{--c:var(--terreno)}#ec .c-diplomacia{--c:var(--diplomacia)}#ec .c-uruguay{--c:var(--uruguay)}#ec .c-antes{--c:var(--antes)}
+#ec i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c,var(--ink2));flex:none}
+
+/* globo */
+#ec-esc{position:absolute;top:0;bottom:0;right:0;left:var(--pw)}
+#ec-cv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;opacity:0;transition:opacity .9s}.ec-listo #ec-cv{opacity:1}#ec-cv:active{cursor:grabbing}
+.ec-sin-globo{background:radial-gradient(circle at 50% 50%,#12233a,#060d17 70%)}
+#ec-marcas{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#ec .ec-m{position:absolute;left:0;top:0;pointer-events:auto;min-height:0}
+.ec-m i{position:absolute;left:-22px;top:-22px;width:44px!important;height:44px!important;display:grid!important;place-items:center;background:none!important}
+.ec-m i::after{content:"";width:13px;height:13px;border-radius:50%;background:var(--c);box-shadow:0 0 0 3px #09131fcc}
+.ec-m.sel i::after{width:16px;height:16px;box-shadow:0 0 0 4px #09131f,0 0 0 6px var(--c)}
+.ec-m span{position:absolute;white-space:nowrap;font:700 15px/20px Chivo,sans-serif;text-shadow:0 0 4px #09131f,0 0 4px #09131f,0 0 8px #09131f}
+.ec-vistas{position:absolute;top:14px;right:18px;display:flex;border:1px solid var(--lin);border-radius:999px;background:#060d17cc;padding:3px}
+#ec .ec-vistas button{min-height:38px;padding:0 16px;border-radius:999px;font-size:15px;color:var(--ink2)}#ec .ec-vistas [aria-pressed=true]{background:var(--ink);color:#09131f;font-weight:700}
+.ec-ley{position:absolute;left:18px;top:14px;margin:0;padding:8px 12px;list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;font-size:14px;color:var(--ink2);background:#060d17b0;border-radius:6px;max-width:calc(100% - 36px)}
+.ec-ley li{display:flex;align-items:center;gap:7px}
+
+/* panel */
+#ec-panel{position:absolute;left:0;top:0;bottom:0;width:var(--pw);padding:28px 40px 48px var(--g);overflow-y:auto;scrollbar-color:var(--lin) transparent;border-right:1px solid var(--lin);display:flex;flex-direction:column;gap:22px}
+#ec-panel>*{flex:none}
+.ec-cab{display:grid;gap:12px}
+.ec-kick{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--eeuu);display:flex;align-items:center;gap:9px}
+.ec-vivo{width:9px;height:9px;border-radius:50%;background:var(--eeuu);box-shadow:0 0 0 0 #ee7a5f99;animation:ec-latido 2s infinite}
+@keyframes ec-latido{70%{box-shadow:0 0 0 8px #ee7a5f00}100%{box-shadow:0 0 0 0 #ee7a5f00}}
+.ec-baj{font-size:19px;line-height:1.45}
+.ec-meta{color:var(--ink2);font-size:15px}
+.ec-revs{display:flex;gap:0;border:1px solid var(--lin);border-radius:6px;overflow:hidden}
+#ec .ec-revs button{flex:1 1 0;padding:9px 12px;border-right:1px solid var(--lin);min-height:52px}#ec .ec-revs button:last-child{border-right:0}
+.ec-revs b{display:block;font-size:15px}.ec-revs small{display:block;font-size:13px;color:var(--ink2)}
+#ec .ec-revs [aria-current=true]{background:var(--ink);color:#09131f}#ec .ec-revs [aria-current=true] small{color:#09131f}
+#ec .ec-revs button:disabled{cursor:default;color:#6e7f96}#ec .ec-revs button:disabled small{color:#6e7f96}
+.ec-cambio{border-left:3px solid var(--am);padding:2px 0 2px 16px;display:grid;gap:8px}
+.ec-cambio h2{font-size:22px!important}.ec-cambio ul{margin:0;padding-left:18px;display:grid;gap:4px}
+.ec-filtros{display:flex;flex-wrap:wrap;gap:8px;position:sticky;top:-28px;background:var(--fon);padding:10px 0;z-index:2;border-bottom:1px solid var(--lin)}
+#ec .ec-filtros button{display:flex;align-items:center;gap:7px;min-height:38px;padding:0 13px;border:1px solid var(--lin);border-radius:999px;font-size:15px;color:var(--ink2)}
+#ec .ec-filtros [aria-selected=true]{border-color:var(--ink);color:var(--ink);background:#e6e8e514}
+.ec-filtros small{font-size:13px;color:var(--ink2)}
+.ec-cat{display:grid;gap:0}.ec-cat>h2{padding-bottom:8px;border-bottom:2px solid var(--c)}
+.ec-e{padding:16px 0 18px;border-bottom:1px solid #3a4a6090;display:grid;gap:7px;scroll-margin-top:80px;transition:background .3s}
+.ec-e.ec-sel{background:linear-gradient(90deg,#e6e8e50d,transparent)}
+.ec-e.ec-nueva .ec-h::after{content:"Nuevo";font-size:12px;font-weight:700;color:#09131f;background:var(--am);padding:1px 7px;border-radius:3px}
+.ec-h{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;font-size:14px;color:var(--ink2)}
+.ec-h time{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
+.ec-est{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:3px;border:1px solid var(--lin)}
+.est-confirmado{color:var(--ink);border-color:#6e7f96}
+.est-segun-eeuu{color:var(--eeuu);border-color:var(--eeuu)}
+.est-segun-cuba{color:var(--cuba);border-color:var(--cuba)}
+.est-sin-confirmar{color:var(--ink2);border-style:dashed}
+#ec h3{font:700 20px/1.3 Chivo,sans-serif}
+#ec h3 button{font:inherit;display:inline}#ec h3 button:hover{text-decoration:underline;text-underline-offset:4px}
+.ec-pin{display:inline-block;width:9px;height:9px;margin-left:9px;border-radius:50%;border:2px solid var(--c);vertical-align:2px}
+.ec-hecho{line-height:1.55}
+.ec-f{font-size:14px;color:var(--ink2)}.ec-f a{color:var(--ink2)!important;text-underline-offset:3px}
+.ec-corr{font-size:14px;border-left:2px solid var(--am);padding-left:10px}
+.ec-ver{font-size:14px;color:var(--am);border:1px dashed var(--am);border-radius:4px;padding:6px 10px}
+.ec-bloque{display:grid;gap:10px;padding-top:6px}
+.ec-nosabe{margin:0;padding-left:18px;display:grid;gap:6px}
+.ec-viene{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}.ec-viene dt{font:800 22px/1.15 "Big Shoulders Display","Arial Narrow",sans-serif;white-space:nowrap}.ec-viene dd{margin:0}
+.ec-pend{color:var(--ink2);font-style:italic}
+.ec-pie{font-size:14px;color:var(--ink2);border-top:1px solid var(--lin);padding-top:16px}
+
+@media(max-width:860px){
+ #ec{height:auto;max-height:none;min-height:0;overflow:clip}
+ #ec-esc{position:sticky;top:0;left:0;height:42svh;min-height:260px;z-index:3;border-bottom:1px solid var(--lin)}
+ #ec-panel{position:static;width:auto;padding:20px 18px 32px;border-right:0;overflow:visible}
+ .ec-filtros{top:calc(max(42svh,260px) - 1px);margin:0 -18px;padding:10px 18px;overflow-x:auto;flex-wrap:nowrap}
+ #ec .ec-filtros button{flex:none}
+ .ec-ley{display:none}
+ .ec-vistas{top:10px;right:10px}#ec .ec-vistas button{min-height:34px;padding:0 12px;font-size:14px}
+ #ec h1{font-size:44px}.ec-baj{font-size:17px}
+ .ec-e{scroll-margin-top:calc(max(42svh,260px) + 70px)}
+}
+@media(prefers-reduced-motion:reduce){#ec *{transition:none!important;animation:none!important}}
+</style>
