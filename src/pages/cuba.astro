@@ -2,8 +2,8 @@
 /**
  * Especial temporal: el seguimiento del ataque de Estados Unidos a Cuba.
  *
- * Panel a la izquierda (revisiones, qué cambió, entradas por categoría, lo que
- * no se sabe, lo que viene y la lectura) y el globo a la derecha, centrado en
+ * Panel a la izquierda (la lectura, entradas por categoría, lo que no se sabe y
+ * lo que viene) y el globo a la derecha, centrado en
  * Cuba, con un punto por lugar y el color de su categoría. Los datos viven en
  * src/data/especiales/cuba.ts; cada ronda suma una revisión ahí y esta página
  * se arma sola. Cuando el especial termina, `activo: false` saca la pestaña
@@ -44,7 +44,7 @@ const datos = {
 };
 ---
 
-<BaseLayout title={`${E.titulo}: seguimiento`} description={E.bajada}>
+<BaseLayout title={E.titulo} description={E.bajada}>
   <section id="ec" data-base="/senales-globo/" aria-label={`Especial: ${E.titulo}`}>
     <div id="ec-esc">
       <canvas id="ec-cv" aria-hidden="true"></canvas>
@@ -60,13 +60,18 @@ const datos = {
 
     <div id="ec-panel">
       <header class="ec-cab">
-        <p class="ec-kick"><span class="ec-vivo" aria-hidden="true"></span>Especial LIMINAL · En seguimiento</p>
+        <p class="ec-kick"><span class="ec-vivo" aria-hidden="true"></span>Especial LIMINAL · Análisis estratégico</p>
         <h1>{E.titulo}</h1>
         <p class="ec-baj">{E.bajada}</p>
         <p class="ec-meta">
           {dia}. Actualizado a las {hm(ultima.hora)}, hora de Montevideo.
         </p>
       </header>
+
+      <section class="ec-bloque ec-lectura">
+        <h2>La lectura</h2>
+        {E.lectura ? <><p>{E.lectura}</p><p class="ec-firma">Martín Sarthou, Director de LIMINAL</p></> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
+      </section>
 
       <div class="ec-filtros" role="tablist" aria-label="Mostrar">
         <button type="button" role="tab" data-filtro="todo" aria-selected="true">Todo <small>{entradas.length}</small></button>
@@ -99,11 +104,6 @@ const datos = {
       <section class="ec-bloque">
         <h2>Lo que viene</h2>
         <dl class="ec-viene">{E.viene.map((v) => <><dt>{v.cuando}</dt><dd>{v.texto}</dd></>)}</dl>
-      </section>
-
-      <section class="ec-bloque ec-lectura">
-        <h2>La lectura</h2>
-        {E.lectura ? <><p>{E.lectura}</p><p class="ec-firma">Martín Sarthou, Director de LIMINAL</p></> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
       </section>
 
       <p class="ec-pie">

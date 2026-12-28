@@ -76,8 +76,8 @@ export const ESPECIAL_CUBA = {
   /** Prototipo: muestra las notas de verificación pendientes. En false no se ven. */
   borrador: false,
   slug: 'cuba',
-  titulo: 'Estados Unidos atacó Cuba',
-  bajada: 'Seguimiento del ataque al puerto de La Habana: qué hizo cada parte, quién reaccionó y qué no se sabe todavía. Se actualiza cada hora.',
+  titulo: 'Cuba: qué busca Washington y qué puede pasar ahora',
+  bajada: 'Todo lo que tenés que saber, con análisis estratégico: la lectura de Martín Sarthou, lo confirmado, lo que falta saber y lo que viene. Se actualiza cada hora.',
   desde: '2026-12-28',
   foco: CASABLANCA,
 
@@ -164,6 +164,14 @@ export const ESPECIAL_CUBA = {
         'Trump pone un plazo sin fecha: hablar "por un periodo corto de tiempo" y después actuar.',
         'Detalles de la operación según Dan Caine, condena de António Guterres y anuncio de Tim Kaine sobre los poderes de guerra.',
         'En lo que no sabemos: cuánto dura el "periodo corto". En viene: nuevo Congreso de Estados Unidos el 3 de enero.',
+      ],
+    },
+    {
+      n: 11,
+      hora: '2026-12-28T13:06',
+      cambios: [
+        'Título y bajada nuevos: "Cuba: qué busca Washington y qué puede pasar ahora".',
+        'La lectura de Martín Sarthou pasa al principio de la página, sin cambios en el texto.',
       ],
     },
   ] as Revision[],
