@@ -118,6 +118,13 @@ export const ESPECIAL_CUBA = {
         'En viene: acto en la Tribuna Antiimperialista a las 16:00.',
       ],
     },
+    {
+      n: 5,
+      hora: '2026-12-28T11:01',
+      cambios: [
+        'Ampliada la entrada de la embajada de Estados Unidos con el texto de su alerta de seguridad, ahora la fuente.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -197,10 +204,11 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-embajada', revision: 4, hora: '', categoria: 'eeuu',
       titulo: 'La embajada de Estados Unidos pide a sus ciudadanos que se resguarden',
-      hecho: 'La Embajada de Estados Unidos en La Habana pidió a sus ciudadanos en Cuba que se resguarden donde están y no se hagan visibles. Suspendió los servicios consulares de rutina y mantiene los de emergencia.',
+      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia.',
       estado: 'confirmado',
-      fuente: { nombre: 'CNN Chile', url: 'https://www.cnnchile.com/mundo/embajada-de-ee-uu-pide-a-sus-ciudadanos-refugiarse-en-cuba-y-suspende-servicios-consulares-de-rutina/' },
+      fuente: { nombre: 'Embajada de Estados Unidos en Cuba', url: 'https://cu.usembassy.gov/security-alert-u-s-embassy-havana-december-28-2026/' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
+      corregido: 'A las 11:01 se amplió con el texto de la alerta oficial de la embajada.',
     },
 
     // Cuba
