@@ -204,6 +204,15 @@ export const ESPECIAL_CUBA = {
         'México busca una postura común de la CELAC, que preside Uruguay.',
       ],
     },
+    {
+      n: 16,
+      hora: '2026-12-28T13:50',
+      cambios: [
+        'Trump dice que "la fase 1 no es el final" y que no pone plazos.',
+        'En lo que no sabemos: cuánto dura el "periodo corto", si Trump mismo dice que no pone plazos.',
+        'Correcciones: México "busca" una postura común de la CELAC; se nombra la transcripción en la entrada de Trump sobre México.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -351,9 +360,18 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-mexico', revision: 14, hora: '', categoria: 'eeuu',
       titulo: 'Trump: México está "totalmente controlado por los cárteles"',
-      hecho: 'Donald Trump, presidente de Estados Unidos, respondió en Mar-a-Lago a Claudia Sheinbaum, presidenta de México, que había condenado el ataque: dijo que "debería ocuparse de sus propios asuntos", porque México "está totalmente controlado por los cárteles". Le habían preguntado por una posible acción militar en ese país. Sobre las drogas que llegaban por mar dijo que cayeron 97%, y agregó: "ahora vamos a empezar a trabajar en tierra". No dio lugar ni fecha.',
+      hecho: 'Donald Trump, presidente de Estados Unidos, respondió en Mar-a-Lago a Claudia Sheinbaum, presidenta de México, que había condenado el ataque: dijo que "debería ocuparse de sus propios asuntos", porque México "está totalmente controlado por los cárteles". Le habían preguntado por una posible acción militar en ese país (transcripción de The Singju Post). Sobre las drogas que llegaban por mar dijo que cayeron 97%, y agregó: "ahora vamos a empezar a trabajar en tierra". No dio lugar ni fecha.',
       estado: 'confirmado',
       fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/mundo/trump-le-respondio-sheinbaum-sus-criticas-el-ataque-cuba-deberia-ocuparse-sus-propios-asuntos-n6068473' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+      corregido: 'A las 13:50 se agregó de dónde sale la pregunta sobre una acción militar.',
+    },
+    {
+      id: 'eeuu-fase-1', revision: 16, hora: '', categoria: 'eeuu',
+      titulo: 'Trump: "la fase 1 no es el final", y sin plazos',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en Mar-a-Lago que "la fase 1 no es el final". Cuando le preguntaron qué plazo le daba a la cúpula cubana para irse, respondió: "No pongo plazos". Sobre si aceptaría que siga Miguel Díaz-Canel, presidente de Cuba, dijo que "habrá que ver" (transcripción de The Singju Post).',
+      estado: 'confirmado',
+      fuente: { nombre: 'ABC News', url: 'https://abcnews.com/video/139214070' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
     },
 
@@ -503,10 +521,11 @@ export const ESPECIAL_CUBA = {
     {
       id: 'dip-mexico-celac', revision: 15, hora: '', categoria: 'diplomacia',
       titulo: 'México busca una postura común de la CELAC, que preside Uruguay',
-      hecho: 'Claudia Sheinbaum, presidenta de México, pidió una postura común de la CELAC ante el ataque a Cuba. Su canciller habla desde el domingo con el de Uruguay, país que coordina el bloque, y con otros cancilleres de la región.',
+      hecho: 'Claudia Sheinbaum, presidenta de México, busca una postura común de la CELAC ante el ataque a Cuba. Su canciller habla desde el domingo con el de Uruguay, país que coordina el bloque, y con otros cancilleres de la región.',
       estado: 'confirmado',
       fuente: { nombre: 'Bloomberg Línea', url: 'https://www.bloomberglinea.com/latinoamerica/mexico/ataque-de-estados-unidos-a-cuba-sheinbaum-confirma-que-mexico-seguira-enviando-ayuda-humanitaria-a-la-isla/' },
       lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
+      corregido: 'A las 13:50 se reemplazó "pidió" por "busca": la fuente dice que México habla con Uruguay y otros países para acordarla.',
     },
     {
       id: 'dip-iran', revision: 1, hora: '', categoria: 'diplomacia',
@@ -633,7 +652,7 @@ export const ESPECIAL_CUBA = {
     'Si Cuba va a dar también una respuesta militar.',
     'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí, el canciller cubano dice que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
-    'Cuánto dura el "periodo corto" que Donald Trump da para hablar y qué haría después.',
+    'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
   ],
 
   viene: [
