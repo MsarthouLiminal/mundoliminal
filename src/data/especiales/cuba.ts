@@ -286,6 +286,15 @@ export const ESPECIAL_CUBA = {
         'En lo que no sabemos: qué puede salir del Consejo, y Díaz-Canel también niega los contactos.',
       ],
     },
+    {
+      n: 26,
+      hora: '2026-12-28T19:02',
+      cambios: [
+        'Trump dice que la inteligencia no indicaba un ataque inminente; Schumer, que nadie mostró una amenaza.',
+        'En lo que no sabemos: qué pruebas tiene Washington sobre los drones cubanos.',
+        'En lo que viene: la resolución de poderes de guerra en la semana del 4 de enero y la audiencia con Rubio del 27.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -461,6 +470,15 @@ export const ESPECIAL_CUBA = {
       hecho: 'Chuck Schumer, líder demócrata en el Senado de Estados Unidos, dijo que su bancada presentará una resolución de poderes de guerra sobre Cuba apenas vuelvan los legisladores, la semana próxima. También dijo que hará declarar en público y bajo juramento a Marco Rubio, secretario de Estado, y a Pete Hegseth, secretario de Defensa.',
       estado: 'confirmado',
       fuente: { nombre: 'ABC News', url: 'https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
+    {
+      id: 'eeuu-informe-congreso', revision: 26, hora: '', categoria: 'eeuu',
+      titulo: 'La amenaza "inminente": Trump no la sostiene y los demócratas dicen que nadie la mostró',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo que la inteligencia no indicaba un ataque inminente de Cuba, aunque "algo habría pasado en algún momento" (CBS News). Mike Johnson, presidente de la Cámara de Representantes, había justificado el ataque como una forma de eliminar una "amenaza inminente" (CBS News). Tras una hora de llamada con el gobierno, Chuck Schumer, líder demócrata en el Senado, dijo que nadie pudo señalar "ni una pizca" de amenaza directa o inminente (AP).',
+      estado: 'confirmado',
+      fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/' },
+      fuente2: { nombre: 'AP, vía Northern Virginia Daily', url: 'https://www.nvdaily.com/associated_press_national/the-latest-trump-calls-cuba-a-direct-threat-in-effort-to-justify-us-strikes/article_657bc664-642f-52ee-b803-e0dd4b2d061e.html' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
 
@@ -807,6 +825,7 @@ export const ESPECIAL_CUBA = {
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
+    'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos.',
   ],
 
   viene: [
@@ -814,6 +833,8 @@ export const ESPECIAL_CUBA = {
     { cuando: '29 dic, 12:00', texto: 'Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, según la misión rusa.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
+    { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
+    { cuando: '27 ene', texto: 'Audiencia con Marco Rubio, secretario de Estado, que planea el senador demócrata Chris Coons; Rubio aceptó de manera informal (AP).' },
   ],
 
   /** La lectura la escribe Martín Sarthou. Vacía, la página muestra que está pendiente. */
