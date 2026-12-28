@@ -142,6 +142,13 @@ export const ESPECIAL_CUBA = {
         'Sale de viene la conferencia de las 11:30, que ya pasó.',
       ],
     },
+    {
+      n: 8,
+      hora: '2026-12-28T12:23',
+      cambios: [
+        'Corregida la entrada sobre nuevos ataques: Trump dijo a NBC News que "podría haber más".',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -172,11 +179,12 @@ export const ESPECIAL_CUBA = {
     },
     {
       id: 'eeuu-advertencia', revision: 1, hora: '', categoria: 'eeuu',
-      titulo: 'Trump no busca más ataques, pero advierte',
-      hecho: 'Trump dijo a The Wall Street Journal que no busca nuevos ataques, y advirtió de una respuesta más dura si Cuba hace un movimiento ofensivo.',
+      titulo: 'Trump: "podría haber más" ataques',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo a The Wall Street Journal que no busca nuevos ataques (CNBC), y advirtió de una respuesta más dura si Cuba hace un movimiento ofensivo. En otra entrevista, con NBC News, respondió que "podría haber más" y que ya se verá (NBC Miami).',
       estado: 'confirmado',
-      fuente: { nombre: 'CNBC', url: 'https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html' },
+      fuente: { nombre: 'NBC Miami', url: 'https://www.nbcmiami.com/news/local/miami-is-very-close-trump-discuses-u-s-strike-on-cuba-nbc-news-reports/3904792/' },
       lugar: 'Washington', ...WASH,
+      corregido: 'A las 12:23 se cambió el título, que decía "Trump no busca más ataques, pero advierte", y se sumó lo que Trump respondió a NBC News.',
     },
     {
       id: 'eeuu-rubio', revision: 1, hora: '', categoria: 'eeuu',
