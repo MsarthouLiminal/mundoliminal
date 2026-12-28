@@ -268,6 +268,15 @@ export const ESPECIAL_CUBA = {
         'De viene sale el acto en la Tribuna Antiimperialista, convocado para las 16:00.',
       ],
     },
+    {
+      n: 24,
+      hora: '2026-12-28T16:42',
+      cambios: [
+        'Díaz-Canel dice que Cuba "nunca atacará a Estados Unidos", pero que se defenderá.',
+        'La oposición cubana denuncia cuatro arrestos (sin confirmar). En Uruguay, el mensaje de Yamandú Orsi.',
+        'En lo que no sabemos: qué haría Cuba ante otro ataque, en lugar de si dará una respuesta militar.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -522,6 +531,22 @@ export const ESPECIAL_CUBA = {
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
       corregido: 'A las 13:56 se actualizó con el pedido formal del embajador; desde las 11:40 contaba el anuncio del canciller (Excélsior).',
     },
+    {
+      id: 'cuba-no-atacara', revision: 24, hora: '', categoria: 'cuba',
+      titulo: 'Díaz-Canel: Cuba "nunca atacará a Estados Unidos"',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, dijo en un video que Cuba "nunca atacará a Estados Unidos ni a ninguna otra nación", pero que "jamás" va a renunciar a su "derecho soberano" a defenderse. Horas antes había dicho que respondería "con fuerza" a cualquier agresión.',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/28/diaz-canel-dice-que-cuba-nunca-atacara-a-eeuu-pero-que-jamas-renunciara-a-defenderse/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'cuba-detenciones', revision: 24, hora: '', categoria: 'cuba',
+      titulo: 'La oposición cubana denuncia cuatro arrestos y un operativo policial',
+      hecho: 'Opositores denunciaron la detención de cuatro activistas en La Habana y Camagüey, uno de ellos el domingo, antes del ataque. Entre los detenidos nombran a Ienelis Delgado Cué, activista, y a David Espinosa, productor audiovisual de una iglesia bautista. El medio 14ymedio informó de un operativo policial en La Habana, también en los bajos del edificio de su redacción. La nota no recoge una versión oficial sobre los arrestos.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Europa Press, vía El Informador', url: 'https://elinformadorve.com/28/12/2026/internacionales/oposicion-cubana-denuncia-un-despliegue-policial-en-la-habana-y-el-arresto-de-cuatro-activistas/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -686,6 +711,15 @@ export const ESPECIAL_CUBA = {
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
     {
+      id: 'uy-orsi', revision: 24, hora: '', categoria: 'uruguay',
+      titulo: 'Yamandú Orsi: "Hoy solo sirve desescalar"',
+      hecho: 'Yamandú Orsi, presidente de Uruguay, rechazó en X "la acción militar de esta madrugada" y dijo que "no se puede seguir violentando el Derecho Internacional". Pidió que las autoridades de Estados Unidos y de Cuba sigan dialogando, "por el bien del pueblo de Cuba".',
+      estado: 'confirmado',
+      fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/nacional/hoy-solo-sirve-desescalar-el-mensaje-yamandu-orsi-el-ataque-estados-unidos-contra-cuba-n6068453' },
+      fuente2: { nombre: 'Telenoche', url: 'https://www.telenoche.com.uy/nacionales/orsi-rechazo-ataque-estados-unidos-contra-cuba-no-se-puede-seguir-violentando-el-derecho-internacional-n5409128' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+    },
+    {
       id: 'uy-fa', revision: 1, hora: '27 dic', categoria: 'uruguay',
       titulo: 'El Frente Amplio convoca frente a la Embajada de Estados Unidos',
       hecho: 'El Frente Amplio, la coalición que gobierna Uruguay, condenó el domingo 27 las amenazas de intervención militar contra Cuba y convocó una concentración frente a la Embajada de Estados Unidos en Montevideo para el martes 29 a las 18:30.',
@@ -749,7 +783,7 @@ export const ESPECIAL_CUBA = {
   noSabemos: [
     'Quién es el herido que informa La Habana y si hubo otras víctimas.',
     'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
-    'Si Cuba va a dar también una respuesta militar.',
+    'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
     'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí, el canciller cubano dice que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
