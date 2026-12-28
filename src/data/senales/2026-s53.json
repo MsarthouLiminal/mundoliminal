@@ -104,6 +104,27 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 10,
+          "titulo": "Trump no firma la ley de chips a China, pero la deja avanzar",
+          "lugar": "Washington, EE.UU.",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "izq",
+          "fecha": "2026-12-27",
+          "hecho": "El domingo 27, Donald Trump, presidente de Estados Unidos, dijo que no firmará la ley que endurece los controles a la venta de chips avanzados de IA a China y otros países, y dio a entender que no la vetará; se espera que sea ley el 2 de enero. En Nochebuena había dicho a NBC News que la firmaría. También llamó \"China\" a Taiwán (The New York Times).",
+          "lectura": "Donald Trump deja pasar la ley sin poner la firma, y así puede decirle a Beijing que la decisión fue del Congreso. Es probable que la respuesta china llegue por los minerales, porque ya amenazó con contramedidas y las tierras raras son la herramienta que tiene más a mano.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Ley de chips",
+          "objetivo": "Chips de IA",
+          "fuente": {
+            "nombre": "Axios",
+            "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+          },
+          "actualizado": "2026-12-27T22:01"
+        },
+        {
           "n": 4,
           "titulo": "Nueva York frena los data centers y fija un aporte de USD 1 M por MW",
           "lugar": "Albany, Nueva York, EE.UU.",
