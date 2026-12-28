@@ -19,7 +19,7 @@
           "lon": -82.34,
           "etiqueta": "izq",
           "fecha": "2026-12-28",
-          "hecho": "El lunes 28, a las 4 de Montevideo, Estados Unidos atacó el puerto de La Habana con cazas F-35: Donald Trump, presidente de Estados Unidos, dijo que destruyó una instalación militar y un astillero donde Cuba fabricaba drones, y funcionarios de su país hablaron de cuatro depósitos, en una operación limitada y sin otra prevista (CBS News). El Ministerio de Comunicaciones de Cuba denunció una agresión que \"viola el derecho internacional\", y la agencia EFE vio restos y escombros en el astillero de Casablanca. Miguel Díaz-Canel, presidente de Cuba, informó un herido, llamó al ataque \"limitado, pero totalmente injustificado\" y negó que la isla haya adquirido o desarrollado armamento ofensivo para atacar a Estados Unidos (Primicias), mientras su gobierno advirtió que responderá con fuerza a otra agresión (La Estrella de Panamá); no hay una evaluación independiente del daño. Trump amenazó con un ataque \"mucho más poderoso\" si Cuba responde (AP, vía PBS) y dijo que La Habana quiere conversar (Politico, vía The Tribune).",
+          "hecho": "El lunes 28, a las 4 de Montevideo, Estados Unidos atacó el puerto de La Habana con cazas F-35: Donald Trump, presidente de Estados Unidos, dijo que destruyó una instalación militar y un astillero donde Cuba fabricaba drones, y funcionarios de su país hablaron de cuatro depósitos, en una operación limitada y sin otra prevista (CBS News). El Ministerio de Comunicaciones de Cuba denunció una agresión que \"viola el derecho internacional\", y la agencia EFE vio restos y escombros en el astillero de Casablanca. Miguel Díaz-Canel, presidente de Cuba, informó un herido, llamó al ataque \"limitado, pero totalmente injustificado\" y negó que la isla haya adquirido o desarrollado armamento ofensivo para atacar a Estados Unidos (Primicias), mientras su gobierno advirtió que responderá con fuerza a otra agresión (La Estrella de Panamá); no hay una evaluación independiente del daño. Trump amenazó con un ataque \"mucho más poderoso\" si Cuba responde (AP, vía PBS) y dijo que La Habana quiere conversar (Politico, vía The Tribune). La Cancillería de Uruguay expresó su \"firme rechazo a la acción militar unilateral\", la calificó de violación del derecho internacional y llamó a desescalar (Búsqueda; El Cronista).",
           "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -31,7 +31,7 @@
             "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
           },
           "fija": true,
-          "actualizado": "2026-12-28T09:12",
+          "actualizado": "2026-12-28T09:47",
           "anterior": {
             "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
             "fecha": "2026-12-26",
