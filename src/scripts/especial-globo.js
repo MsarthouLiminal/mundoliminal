@@ -96,7 +96,7 @@ function irAEntrada(id,desdeGlobo){const e=DATOS.entradas.find(x=>x.id==id);if(!
  sucio=true}
 function filtrar(f){filtro=f;document.querySelectorAll('[data-filtro]').forEach(b=>b.setAttribute('aria-selected',b.dataset.filtro==f));
  document.querySelectorAll('.ec-cat').forEach(s=>s.hidden=f!='todo'&&s.dataset.cat!=f);puntos();
- const bar=document.querySelector('.ec-filtros'),pan=$('ec-panel');if(pan.scrollHeight>pan.clientHeight&&getComputedStyle(pan).overflowY=='auto')pan.scrollTo({top:bar.offsetTop,behavior:quieto?'auto':'smooth'});else bar.scrollIntoView({block:'start',behavior:quieto?'auto':'smooth'})}
+ const bar=document.querySelector('.ec-filtros'),pan=$('ec-panel');if(pan.scrollHeight>pan.clientHeight&&getComputedStyle(pan).overflowY=='auto')pan.scrollTo({top:bar.offsetTop,behavior:quieto?'auto':'smooth'});else document.querySelector('.ec-cat:not([hidden])')?.scrollIntoView({block:'start',behavior:quieto?'auto':'smooth'})}
 function revision(n){document.querySelectorAll('[data-rev]').forEach(b=>b.setAttribute('aria-current',b.dataset.rev==n?'true':'false'));
  document.querySelectorAll('.ec-cambio').forEach(d=>d.hidden=d.dataset.rev!=n);
  document.querySelectorAll('.ec-e').forEach(a=>{const r=+a.dataset.rev;a.hidden=r>n;a.classList.toggle('ec-nueva',r==n&&n>1)})}
