@@ -228,6 +228,14 @@ export const ESPECIAL_CUBA = {
         'Título nuevo en la primera entrada de Cuba en la ONU, sin cambios en el texto.',
       ],
     },
+    {
+      n: 19,
+      hora: '2026-12-28T15:14',
+      cambios: [
+        'Estados Unidos extiende hasta el martes 29 a las 11:00 la prohibición de volar sobre Cuba.',
+        'Brian Fitzpatrick pide votar ya una resolución de poderes de guerra; Ursula von der Leyen y António Costa se pronuncian.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -389,6 +397,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'ABC News', url: 'https://abcnews.com/video/139214070' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
     },
+    {
+      id: 'eeuu-fitzpatrick', revision: 19, hora: '', categoria: 'eeuu',
+      titulo: 'Un republicano pide votar ya los poderes de guerra',
+      hecho: 'Brian Fitzpatrick, representante republicano por Pensilvania que deja su banca, dijo que el ataque violó "desde el principio" la ley de poderes de guerra de 1973 y pidió llevar de inmediato una resolución al pleno. John Curtis, senador republicano por Utah, reclamó que el gobierno explique por qué actuó sin autorización del Congreso. No hay una votación con fecha conocida.',
+      estado: 'confirmado',
+      fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
 
     // Cuba
     {
@@ -494,12 +510,13 @@ export const ESPECIAL_CUBA = {
       corregido: 'A las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido.',
     },
     {
-      id: 'terreno-espacio-aereo', revision: 4, hora: '', categoria: 'terreno',
+      id: 'terreno-espacio-aereo', revision: 19, hora: '', categoria: 'terreno',
       titulo: 'Estados Unidos prohíbe volar sobre Cuba y Europa advierte del riesgo',
-      hecho: 'La Administración Federal de Aviación de Estados Unidos prohibió a sus aerolíneas entrar en el espacio aéreo cubano hasta las 16:00 de Montevideo. La agencia europea de seguridad aérea advirtió del riesgo de volar ahí, con un aviso vigente hasta el 4 de enero.',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos extendió hasta el martes 29 a las 11:00 de Montevideo la prohibición a sus aerolíneas de entrar en el espacio aéreo cubano. La agencia europea de seguridad aérea recomendó no volar ahí, con un aviso vigente hasta el 4 de enero.',
       estado: 'confirmado',
-      fuente: { nombre: 'Deep Arrival', url: 'https://deeparrival.com/news/faa-bars-us-airlines-cuba-airspace-havana-flights-december-28-2026/' },
+      fuente: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
+      corregido: 'A las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00.',
     },
 
     // Reacciones
@@ -600,6 +617,14 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'El Imparcial', url: 'https://www.elimparcial.com/mexico/2026/12/28/milei-respalda-ataque-de-eeuu-contra-cuba-tras-ofrecer-ayuda-para-liberar-la-isla/' },
       lugar: 'Buenos Aires', lat: -34.6, lon: -58.4,
+    },
+    {
+      id: 'dip-union-europea', revision: 19, hora: '', categoria: 'diplomacia',
+      titulo: 'Von der Leyen pide "máxima moderación", sin condenar el ataque',
+      hecho: 'Ursula von der Leyen, presidenta de la Comisión Europea, pidió "máxima moderación" y respeto al derecho internacional, y recordó las "décadas de represión" del gobierno cubano. António Costa, presidente del Consejo Europeo, dijo que el derecho internacional "se aplica a todos, en todas partes" (Xinhua).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Demócrata', url: 'https://democrata.es/en/europe/von-der-leyen-asks-for-maximum-containment-without-condemning-the-us-attack-on-cuba' },
+      lugar: 'Bruselas', lat: 50.843, lon: 4.383,
     },
 
     // Uruguay
