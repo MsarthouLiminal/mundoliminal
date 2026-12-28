@@ -101,6 +101,13 @@ export const ESPECIAL_CUBA = {
         'En viene: conferencia de prensa de Trump a las 11:30, según Fox News.',
       ],
     },
+    {
+      n: 3,
+      hora: '2026-12-28T09:57',
+      cambios: [
+        'Se publica la lectura de Martín Sarthou.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -345,5 +352,5 @@ export const ESPECIAL_CUBA = {
   ],
 
   /** La lectura la escribe Martín Sarthou. Vacía, la página muestra que está pendiente. */
-  lectura: '',
+  lectura: 'La negociación lleva meses. En mayo, John Ratcliffe, director de la CIA, viajó a La Habana y sentó a la mesa a un jefe paramilitar que había participado en la captura de Nicolás Maduro en territorio venezolano (CBS News). En diciembre, según The New York Times, Washington les ofreció a los principales dirigentes cubanos el exilio en Turquía si dejaban el poder; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, dijo que eran fábulas (USA Today). Después, el diario español ABC publicó que Brasil se había ofrecido a recibirlos, y el gobierno brasileño lo negó. Por eso leo este ataque "de precisión" como presión para que la cúpula acepte la salida. También es una muestra de poder militar: Estados Unidos bombardea un puerto y el resto del mundo, por ahora, responde con declaraciones. En mayo la advertencia viajó en la comitiva de Ratcliffe; esta madrugada llegó en un F-35.',
 };
