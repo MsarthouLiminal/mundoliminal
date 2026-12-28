@@ -91,6 +91,16 @@ export const ESPECIAL_CUBA = {
         'Primeras reacciones: China, Brasil e Irán.',
       ],
     },
+    {
+      n: 2,
+      hora: '2026-12-28T09:41',
+      cambios: [
+        'Díaz-Canel habla en X: "golpe limitado", un herido, las FAR en disposición combativa y los consejos de defensa activados.',
+        'Corregidas "Díaz-Canel todavía no habló" y "Sin cifra de víctimas".',
+        'Jamaica y Antigua y Barbuda preparan la evacuación voluntaria de sus estudiantes en Cuba.',
+        'En viene: conferencia de prensa de Trump a las 11:30, según Fox News.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -178,11 +188,20 @@ export const ESPECIAL_CUBA = {
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
     {
-      id: 'cuba-diazcanel', revision: 1, hora: '', categoria: 'cuba',
-      titulo: 'Díaz-Canel todavía no habló',
-      hecho: 'Miguel Díaz-Canel, presidente de Cuba, no se había pronunciado tras el ataque a primera hora del lunes. El domingo 27 había dicho: "No queremos la guerra, pero no la tememos".',
+      id: 'cuba-diazcanel', revision: 2, hora: '', categoria: 'cuba',
+      titulo: 'Díaz-Canel: un ataque "totalmente injustificado"',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, habló en una serie de mensajes en X: calificó el ataque de "totalmente injustificado", negó que Cuba haya adquirido o desarrollado armas ofensivas contra territorio estadounidense y dijo que Cuba responderá "con fuerza" a cualquier agresión, aunque hará "todo lo posible" por evitar una escalada.',
       estado: 'confirmado',
-      fuente: { nombre: 'UHN Plus', url: 'https://www.uhnplus.com/funcionarios-del-regimen-cubano-reaccionan-al-ataque-de-estados-unidos-mientras-diaz-canel-guarda-silencio/' },
+      fuente: { nombre: 'Infobae', url: 'https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/' },
+      lugar: 'La Habana', ...HAB,
+      corregido: 'A las 9:41 se reemplazó "Díaz-Canel todavía no habló": el presidente se pronunció en X la mañana del lunes.',
+    },
+    {
+      id: 'cuba-defensa', revision: 2, hora: '', categoria: 'cuba',
+      titulo: 'Las FAR en "completa disposición combativa"',
+      hecho: 'Según Díaz-Canel, las Fuerzas Armadas Revolucionarias están "en completa disposición combativa" y se activaron el Consejo de Defensa Nacional y los consejos provinciales, municipales y de zona. Dijo que el trabajo sigue con normalidad "por el momento".',
+      estado: 'confirmado',
+      fuente: { nombre: 'Infobae', url: 'https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/' },
       lugar: 'La Habana', ...HAB,
     },
 
@@ -204,12 +223,13 @@ export const ESPECIAL_CUBA = {
       lugar: 'La Habana', ...HAB,
     },
     {
-      id: 'terreno-victimas', revision: 1, hora: '', categoria: 'terreno',
-      titulo: 'Sin cifra de víctimas',
-      hecho: 'Ni Estados Unidos ni Cuba dieron una cifra de víctimas, y ninguna fuente independiente la tiene.',
-      estado: 'sin-confirmar',
-      fuente: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-28-u1-e207888-s27061-nid349315-washington-asegura-ataque-habana-fue-limitado-preve' },
+      id: 'terreno-victimas', revision: 2, hora: '', categoria: 'terreno',
+      titulo: 'Un herido y un incendio limitado, según Díaz-Canel',
+      hecho: 'Díaz-Canel dijo en X que fue "un golpe limitado que provocó un herido" contra una instalación del sistema empresarial de las Fuerzas Armadas Revolucionarias, y que los bomberos apagaron un "limitado incendio". No dio datos del herido. Estados Unidos no dio cifras y ninguna fuente independiente las comprobó.',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'EFE (Infobae)', url: 'https://www.infobae.com/america/agencias/2026/12/28/cuba-confirma-un-herido-tras-el-ataque-de-eeuu/' },
       lugar: 'La Habana', ...HAB,
+      corregido: 'A las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido.',
     },
 
     // Reacciones
@@ -254,6 +274,15 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'AFP (Yahoo Noticias)', url: 'https://es-us.noticias.yahoo.com/eeuu-cabo-ataque-precisi%C3%B3n-instalaciones-083734893.html' },
       lugar: 'Teherán', lat: 35.689, lon: 51.389,
+    },
+
+    {
+      id: 'dip-evacuacion', revision: 2, hora: '', categoria: 'diplomacia',
+      titulo: 'Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes',
+      hecho: 'Jamaica y Antigua y Barbuda anunciaron planes de evacuación voluntaria para más de 140 estudiantes que están en Cuba, ante el temor a una confrontación militar.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Infobae', url: 'https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/' },
+      lugar: 'Kingston, Jamaica', punto: 'Kingston', lat: 17.997, lon: -76.794,
     },
 
     // Uruguay
@@ -304,13 +333,14 @@ export const ESPECIAL_CUBA = {
   ] as Entrada[],
 
   noSabemos: [
-    'Cuántas víctimas hubo, si las hubo.',
+    'Quién es el herido que informa La Habana y si hubo otras víctimas.',
     'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
     'Si Cuba va a responder, y cómo.',
     'Si hay un canal abierto: Trump dice que Cuba quiere hablar y La Habana no lo confirmó.',
   ],
 
   viene: [
+    { cuando: '28 dic, 11:30', texto: 'Conferencia de prensa de Donald Trump para explicar la operación, según Fox News.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
   ],
 
