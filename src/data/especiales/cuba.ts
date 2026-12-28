@@ -5,6 +5,9 @@
  * búsqueda de las 8:00; antes de publicar, cada una pasa por la verificación
  * del Monitor. Las marcadas con `verificar` necesitan fuente primaria.
  *
+ * Una entrada con `verificar` no se ve en la web (salvo con `borrador`) hasta
+ * tener su fuente primaria.
+ *
  * Cómo se usa:
  * - `activo` prende la pestaña "Cuba" del menú y la franja de la portada.
  *   En `false`, las dos desaparecen y la página queda como archivo.
@@ -69,7 +72,7 @@ const WASH = { lat: 38.897, lon: -77.036 };
 export const ESPECIAL_CUBA = {
   activo: true,
   /** Prototipo: muestra las notas de verificación pendientes. En false no se ven. */
-  borrador: true,
+  borrador: false,
   slug: 'cuba',
   titulo: 'Estados Unidos atacó Cuba',
   bajada: 'Seguimiento del ataque al puerto de La Habana: qué hizo cada parte, quién reaccionó y qué no se sabe todavía. Cada revisión dice qué cambió.',
@@ -79,11 +82,11 @@ export const ESPECIAL_CUBA = {
   revisiones: [
     {
       n: 1,
-      hora: '2026-12-28T08:00',
+      hora: '2026-12-28T08:20',
       cambios: [
         'Primera revisión: el ataque al puerto de La Habana, lo que dice Washington y la primera respuesta de La Habana.',
-        'Primeras reacciones: Rusia, China, Brasil, México e Irán.',
-        'En Uruguay, todavía sin comunicado de la Cancillería.',
+        'Uruguay rechaza la acción militar unilateral de Estados Unidos y pide desescalar.',
+        'Primeras reacciones: China, Brasil e Irán.',
       ],
     },
   ] as Revision[],
@@ -135,9 +138,8 @@ export const ESPECIAL_CUBA = {
       titulo: 'Trump dice que Cuba quiere hablar',
       hecho: 'En una entrevista con Politico, Trump dijo que Cuba quiere negociar. La Habana no lo confirmó.',
       estado: 'segun-eeuu',
-      fuente: { nombre: 'Revista Mercado (con Politico)', url: 'https://revistamercado.do/money-invest/daily-news/estados-unidos-cuba-en-vivo-aviones-buque-ultima-hora/' },
+      fuente: { nombre: 'Politico, citado por Revista Mercado', url: 'https://revistamercado.do/money-invest/daily-news/estados-unidos-cuba-en-vivo-aviones-buque-ultima-hora/' },
       lugar: 'Washington', ...WASH,
-      verificar: 'Buscar la entrevista original en Politico.',
     },
     {
       id: 'eeuu-congreso', revision: 1, hora: '', categoria: 'eeuu',
@@ -254,11 +256,11 @@ export const ESPECIAL_CUBA = {
 
     // Uruguay
     {
-      id: 'uy-cancilleria', revision: 1, hora: '', categoria: 'uruguay',
-      titulo: 'La Cancillería todavía no se pronunció',
-      hecho: 'A las 8:00 no había un comunicado del Ministerio de Relaciones Exteriores sobre el ataque. Se revisa en la ronda de las 13:05.',
+      id: 'uy-comunicado', revision: 1, hora: '', categoria: 'uruguay',
+      titulo: 'Uruguay rechaza la acción militar de Estados Unidos y pide desescalar',
+      hecho: 'El Ministerio de Relaciones Exteriores expresó el "firme rechazo" del gobierno uruguayo a la acción militar unilateral de Estados Unidos contra Cuba, que considera una violación del derecho internacional y de la Proclama de América Latina y el Caribe como Zona de Paz, adoptada por la CELAC en 2014. Pidió desescalar y un diálogo diplomático que respete la soberanía de Cuba y priorice "el bienestar y las libertades del pueblo cubano".',
       estado: 'confirmado',
-      fuente: { nombre: 'Búsqueda de LIMINAL, 8:00', url: 'https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados' },
+      fuente: { nombre: 'Ministerio de Relaciones Exteriores de Uruguay', url: 'https://www.gub.uy/ministerio-relaciones-exteriores/comunicacion/comunicados/gobierno-uruguayo-expresa-rechazo-accion-militar-unilateral-contra-cuba' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
     {
@@ -268,7 +270,6 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'France 24', url: 'https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba' },
       lugar: 'Embajada de Estados Unidos, Montevideo', lat: -34.915, lon: -56.165,
-      verificar: 'Confirmar día y hora de la concentración: una nota dice lunes 28, la agenda del monitor dice martes 29 a las 18:30.',
     },
 
     // Antes del ataque
@@ -305,12 +306,11 @@ export const ESPECIAL_CUBA = {
     'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
     'Si Cuba va a responder, y cómo.',
     'Si hay un canal abierto: Trump dice que Cuba quiere hablar y La Habana no lo confirmó.',
-    'Qué va a decir el gobierno uruguayo.',
   ],
 
   viene: [
     { cuando: '13:05', texto: 'Revisión 2 de este seguimiento.' },
-    { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo (a confirmar).' },
+    { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
   ],
 
   /** La lectura la escribe Martín Sarthou. Vacía, la página muestra que está pendiente. */

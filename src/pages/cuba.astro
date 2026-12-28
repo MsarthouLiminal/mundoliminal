@@ -27,15 +27,20 @@ const ultimaHHMM = ultima.hora.slice(11, 16);
 const pendientes = RONDAS.filter((r) => r > ultimaHHMM);
 const proxima = pendientes[0]?.replace(/^0/, '');
 
+/** Sin fuente primaria todavía: no se ve en la web (salvo en borrador). */
+const entradas = E.entradas.filter((e) => E.borrador || !e.verificar);
+const diaCorto = (iso: string) => new Date(`${iso}:00-03:00`).toLocaleDateString('es-UY', { day: 'numeric', month: 'short', timeZone: 'America/Montevideo' }).replace('.', '');
+const primerDia = revs[0].hora.slice(0, 10);
+
 const cuando = (e: Entrada) => e.hora || `antes de las ${horaRev.get(e.revision)}`;
 const grupos = ORDEN.map((c) => ({
   cat: c,
-  entradas: E.entradas.filter((e) => e.categoria === c).sort((a, b) => b.revision - a.revision),
+  entradas: entradas.filter((e) => e.categoria === c).sort((a, b) => b.revision - a.revision),
 })).filter((g) => g.entradas.length);
 
 const datos = {
   foco: E.foco,
-  entradas: E.entradas.map((e) => ({ id: e.id, categoria: e.categoria, lugar: e.punto ?? e.lugar.split(',').pop()!.trim(), lat: e.lat, lon: e.lon })),
+  entradas: entradas.map((e) => ({ id: e.id, categoria: e.categoria, lugar: e.punto ?? e.lugar.split(',').pop()!.trim(), lat: e.lat, lon: e.lon })),
 };
 ---
 
@@ -66,7 +71,7 @@ const datos = {
       <nav class="ec-revs" aria-label="Revisiones del día">
         {revs.map((r) => (
           <button type="button" data-rev={r.n} aria-current={r.n === ultima.n ? 'true' : 'false'}>
-            <b>Revisión {r.n}</b><small>{hm(r.hora)}</small>
+            <b>Revisión {r.n}</b><small>{r.hora.slice(0, 10) !== primerDia && `${diaCorto(r.hora)}, `}{hm(r.hora)}</small>
           </button>
         ))}
         {pendientes.map((h) => (
@@ -82,7 +87,7 @@ const datos = {
       ))}
 
       <div class="ec-filtros" role="tablist" aria-label="Mostrar">
-        <button type="button" role="tab" data-filtro="todo" aria-selected="true">Todo <small>{E.entradas.length}</small></button>
+        <button type="button" role="tab" data-filtro="todo" aria-selected="true">Todo <small>{entradas.length}</small></button>
         {grupos.map((g) => (
           <button type="button" role="tab" data-filtro={g.cat} aria-selected="false" class={`c-${g.cat}`}><i></i>{CATEGORIAS[g.cat]} <small>{g.entradas.length}</small></button>
         ))}
