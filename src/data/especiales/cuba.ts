@@ -181,6 +181,15 @@ export const ESPECIAL_CUBA = {
         'En Uruguay: declaraciones del Partido Nacional y del Partido Colorado.',
       ],
     },
+    {
+      n: 13,
+      hora: '2026-12-28T13:42',
+      cambios: [
+        'Trump dice que "puede que vayamos hasta el final" y anuncia conversaciones con dirigentes cubanos para el 28 y el 29.',
+        'Javier Milei respalda el ataque.',
+        'En viene: las conversaciones del 28 y 29 de diciembre.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -308,6 +317,22 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'Responsible Statecraft', url: 'https://responsiblestatecraft.org/congress-cuba-attack/' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
+    {
+      id: 'eeuu-hasta-el-final', revision: 13, hora: '', categoria: 'eeuu',
+      titulo: 'Trump: "puede que vayamos hasta el final"',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en Mar-a-Lago que "puede que vayamos hasta el final", aunque "estratégicamente no necesitamos hacerlo", y que el gobierno cubano está "a punto de colapsar" (EFE, vía Unitel). No explicó qué significaría ir hasta el final.',
+      estado: 'confirmado',
+      fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/video/trump-says-cuba-will-be-free-and-us-may-go-all-the-way-after-limited-strike-on-island/' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-conversaciones', revision: 13, hora: '', categoria: 'eeuu',
+      titulo: 'Trump anuncia conversaciones con La Habana para hoy y mañana',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo que hay conversaciones telefónicas, y quizás reuniones, previstas para el lunes 28 y el martes 29 con los principales dirigentes de Cuba. Advirtió que, si no dan "las respuestas correctas", Washington no ha terminado, y que avanzará de forma metódica, "como hicimos con Venezuela". Bruno Rodríguez Parrilla, canciller de Cuba, había negado todo diálogo.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'AFP, vía Insider Paper', url: 'https://insiderpaper.com/trump-says-rubio-holding-talks-with-cubas-top-leaders-today-and-tomorrow/' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
     },
 
     // Cuba
@@ -502,6 +527,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía El Heraldo', url: 'https://www.elheraldo.co/mundo/2026/12/28/secretario-general-de-la-onu-condena-el-ataque-de-ee-uu-a-cuba-y-urge-a-evitar-una-mayor-escalada/' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
+    {
+      id: 'dip-argentina', revision: 13, hora: '', categoria: 'diplomacia',
+      titulo: 'Milei respalda el ataque: "EXCELENTE"',
+      hecho: 'Javier Milei, presidente de Argentina, reaccionó en X con una sola palabra, "EXCELENTE", a una publicación sobre el ataque. El domingo, antes del bombardeo, había escrito que Argentina está dispuesta a ayudar al pueblo cubano a recuperar su libertad, sin decir cómo.',
+      estado: 'confirmado',
+      fuente: { nombre: 'El Imparcial', url: 'https://www.elimparcial.com/mexico/2026/12/28/milei-respalda-ataque-de-eeuu-contra-cuba-tras-ofrecer-ayuda-para-liberar-la-isla/' },
+      lugar: 'Buenos Aires', lat: -34.6, lon: -58.4,
+    },
 
     // Uruguay
     {
@@ -575,6 +608,7 @@ export const ESPECIAL_CUBA = {
 
   viene: [
     { cuando: '28 dic, 16:00', texto: 'Acto convocado por las autoridades cubanas en la Tribuna Antiimperialista, frente a la Embajada de Estados Unidos en La Habana.' },
+    { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump y que La Habana no confirmó.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
   ],
