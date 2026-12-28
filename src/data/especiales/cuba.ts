@@ -190,6 +190,13 @@ export const ESPECIAL_CUBA = {
         'En viene: las conversaciones del 28 y 29 de diciembre.',
       ],
     },
+    {
+      n: 14,
+      hora: '2026-12-28T13:42',
+      cambios: [
+        'Trump responde a Claudia Sheinbaum: México está "totalmente controlado por los cárteles".',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -332,6 +339,14 @@ export const ESPECIAL_CUBA = {
       hecho: 'Donald Trump, presidente de Estados Unidos, dijo que hay conversaciones telefónicas, y quizás reuniones, previstas para el lunes 28 y el martes 29 con los principales dirigentes de Cuba. Advirtió que, si no dan "las respuestas correctas", Washington no ha terminado, y que avanzará de forma metódica, "como hicimos con Venezuela". Bruno Rodríguez Parrilla, canciller de Cuba, había negado todo diálogo.',
       estado: 'segun-eeuu',
       fuente: { nombre: 'AFP, vía Insider Paper', url: 'https://insiderpaper.com/trump-says-rubio-holding-talks-with-cubas-top-leaders-today-and-tomorrow/' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-mexico', revision: 14, hora: '', categoria: 'eeuu',
+      titulo: 'Trump: México está "totalmente controlado por los cárteles"',
+      hecho: 'Donald Trump, presidente de Estados Unidos, respondió en Mar-a-Lago a Claudia Sheinbaum, presidenta de México, que había condenado el ataque: dijo que "debería ocuparse de sus propios asuntos", porque México "está totalmente controlado por los cárteles". Le habían preguntado por una posible acción militar en ese país. Sobre las drogas que llegaban por mar dijo que cayeron 97%, y agregó: "ahora vamos a empezar a trabajar en tierra". No dio lugar ni fecha.',
+      estado: 'confirmado',
+      fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/mundo/trump-le-respondio-sheinbaum-sus-criticas-el-ataque-cuba-deberia-ocuparse-sus-propios-asuntos-n6068473' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
     },
 
