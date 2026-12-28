@@ -221,6 +221,13 @@ export const ESPECIAL_CUBA = {
         'En lo que no sabemos: cuándo se reúne el Consejo de Seguridad.',
       ],
     },
+    {
+      n: 18,
+      hora: '2026-12-28T14:12',
+      cambios: [
+        'Título nuevo en la primera entrada de Cuba en la ONU, sin cambios en el texto.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -402,11 +409,12 @@ export const ESPECIAL_CUBA = {
     },
     {
       id: 'cuba-onu', revision: 1, hora: '', categoria: 'cuba',
-      titulo: 'Cuba lleva el reclamo a la ONU',
+      titulo: 'Cuba, en la ONU: "acto de agresión injustificado"',
       hecho: 'Ernesto Soberón, embajador de Cuba ante las Naciones Unidas, calificó el ataque de "acto de agresión injustificado" y "violación flagrante del derecho internacional".',
       estado: 'confirmado',
       fuente: { nombre: 'ABC News (Australia)', url: 'https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+      corregido: 'A las 14:12 se cambió el título, que decía "Cuba lleva el reclamo a la ONU".',
     },
     {
       id: 'cuba-diazcanel', revision: 2, hora: '', categoria: 'cuba',
