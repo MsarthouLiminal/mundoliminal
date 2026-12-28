@@ -295,6 +295,14 @@ export const ESPECIAL_CUBA = {
         'En lo que viene: la resolución de poderes de guerra en la semana del 4 de enero y la audiencia con Rubio del 27.',
       ],
     },
+    {
+      n: 27,
+      hora: '2026-12-28T19:33',
+      cambios: [
+        'Analistas que vieron las fotos de los drones dicen que no serían una amenaza urgente.',
+        'Díaz-Canel mantuvo la disposición a un diálogo "entre iguales": se suma a "nunca atacará".',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -481,6 +489,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'AP, vía Northern Virginia Daily', url: 'https://www.nvdaily.com/associated_press_national/the-latest-trump-calls-cuba-a-direct-threat-in-effort-to-justify-us-strikes/article_657bc664-642f-52ee-b803-e0dd4b2d061e.html' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
+    {
+      id: 'eeuu-drones-analisis', revision: 27, hora: '', categoria: 'eeuu',
+      titulo: 'Analistas: los drones cubanos no serían una amenaza urgente',
+      hecho: 'Analistas que vieron las fotos difundidas por Washington dijeron a The New York Times que los drones parecen hechos sobre todo para reconocimiento, y que es probable que no sean una amenaza urgente para Estados Unidos. Fabian Hoffmann, investigador del Instituto Noruego de Estudios de Defensa, calculó un alcance de unos 100 kilómetros; Florida está a unos 145 (Raw Story). Shashank Joshi, de The Economist, dijo que podrían amenazar la base de Guantánamo, pero no Florida (Newser).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Raw Story', url: 'https://www.rawstory.com/trump-cuba-2678871825/' },
+      fuente2: { nombre: 'Newser', url: 'https://www.newser.com/story/402384/analysts-underwhelmed-so-far-by-photos-of-cubas-drones.html' },
+      lugar: 'Astillero de Casablanca, La Habana', lat: 23.147, lon: -82.338,
+    },
 
     // Cuba
     {
@@ -561,10 +578,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'cuba-no-atacara', revision: 24, hora: '', categoria: 'cuba',
       titulo: 'Díaz-Canel: Cuba "nunca atacará a Estados Unidos"',
-      hecho: 'Miguel Díaz-Canel, presidente de Cuba, dijo en un video que Cuba "nunca atacará a Estados Unidos ni a ninguna otra nación", pero que "jamás" va a renunciar a su "derecho soberano" a defenderse. Horas antes había dicho que respondería "con fuerza" a cualquier agresión.',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, dijo en un video que Cuba "nunca atacará a Estados Unidos ni a ninguna otra nación", pero que "jamás" va a renunciar a su "derecho soberano" a defenderse. Horas antes había dicho que respondería "con fuerza" a cualquier agresión. También mantuvo la disposición a "un diálogo constructivo entre iguales", con respeto a la soberanía cubana (CiberCuba).',
       estado: 'confirmado',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/28/diaz-canel-dice-que-cuba-nunca-atacara-a-eeuu-pero-que-jamas-renunciara-a-defenderse/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-28-u1-e208933-s27061-nid349407-diaz-canel-dice-estar-dispuesto-dialogar-eeuu-pese' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
+      corregido: 'A las 19:33 se agregó lo que dijo sobre un diálogo "entre iguales".',
     },
     {
       id: 'cuba-detenciones', revision: 24, hora: '', categoria: 'cuba',
