@@ -312,6 +312,14 @@ export const ESPECIAL_CUBA = {
         'En lo que no sabemos: si habrá reunión de la CELAC o del Grupo de 77 más China.',
       ],
     },
+    {
+      n: 29,
+      hora: '2026-12-28T20:39',
+      cambios: [
+        'Embajada de Estados Unidos: no hubo reducción de personal antes del ataque ni hay una evacuación en marcha, según NBC News.',
+        'En lo que viene: sesión clasificada del Comité de Inteligencia del Senado, el 5 de enero.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -394,11 +402,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-embajada', revision: 4, hora: '', categoria: 'eeuu',
       titulo: 'La embajada de Estados Unidos pide a sus ciudadanos que se resguarden',
-      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia.',
+      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia. Washington no redujo el personal antes del ataque y no hay una evacuación en marcha, aunque se planifica una por si hace falta, según fuentes de NBC News (NBC Miami).',
       estado: 'confirmado',
       fuente: { nombre: 'Embajada de Estados Unidos en Cuba', url: 'https://cu.usembassy.gov/security-alert-u-s-embassy-havana-december-28-2026/' },
+      fuente2: { nombre: 'NBC Miami', url: 'https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
-      corregido: 'A las 11:01 se amplió con el texto de la alerta oficial de la embajada.',
+      corregido: 'A las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada.',
     },
     {
       id: 'eeuu-conferencia', revision: 7, hora: '', categoria: 'eeuu',
@@ -879,6 +888,7 @@ export const ESPECIAL_CUBA = {
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
+    { cuando: '5 ene', texto: 'Sesión clasificada del Comité de Inteligencia del Senado de Estados Unidos sobre el ataque, con Jay Clayton, director de Inteligencia Nacional, y John Ratcliffe, director de la CIA (NBC Miami).' },
     { cuando: '27 ene', texto: 'Audiencia con Marco Rubio, secretario de Estado, que planea el senador demócrata Chris Coons; Rubio aceptó de manera informal (AP).' },
   ],
 
