@@ -12,27 +12,28 @@
       "senales": [
         {
           "n": 1,
-          "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
-          "lugar": "La Habana y Guantánamo, Cuba",
+          "titulo": "Estados Unidos ataca el puerto de La Habana con cazas F-35",
+          "lugar": "Puerto de La Habana, Cuba",
           "lugarMapa": "La Habana",
-          "lat": 23.11,
-          "lon": -82.37,
+          "lat": 23.14,
+          "lon": -82.34,
           "etiqueta": "izq",
-          "fecha": "2026-12-26",
-          "hecho": "En 24 horas, Estados Unidos llevó al menos 22 aviones cisterna a Tampa y Jacksonville, en Florida, y el sábado 26 tres aviones de búsqueda y rescate HC-130J volaron de Georgia a los Cayos de Florida, según un recuento de datos de vuelo de AFP; el Comando Sur no confirma ni desmiente esos movimientos (The Korea Times). El jueves 24, Donald Trump, presidente de Estados Unidos, dijo a NBC News que en el próximo par de semanas resolverá si hace falta una acción militar contra Cuba; ese día se vio frente a la costa norte de la isla al buque USS Hershel \"Woody\" Williams, con helicópteros en cubierta. El Comando Sur hace ejercicios marítimos y anfibios cerca de Guantánamo, y The Wall Street Journal informó que Washington prepara el envío de varios cientos de infantes de marina a esa base, que ya tiene unos 3.000 militares (Diario Libre). Del lado cubano, el ejército anunció esta semana el despliegue de francotiradores, lanzacohetes y otros especialistas en todos los municipios (La Jornada). El sábado 26, Miguel Díaz-Canel, presidente de Cuba, dijo que \"aquí no va a haber rendición ni sorpresas\" (AFP, vía Yahoo). Ese día, República Dominicana informó que incautó, con asistencia de dos agencias de Estados Unidos, 265.740 litros de diésel con Cuba como destino declarado (Al Jazeera). El jueves 24, Trinidad y Tobago anunció el retiro de su personal diplomático de La Habana, sin romper la relación consular; la cancillería cubana calificó la decisión de injustificada (AP, vía PBS). El domingo 27, Caricom, el bloque del Caribe, se ofreció a mediar entre Estados Unidos y Cuba si ambos gobiernos aceptan, y advirtió sobre \"el grave impacto\" de una acción militar; Trinidad y Tobago se desvinculó del texto y Guyana reservó su posición (EFE, vía Infobae). Ese mismo domingo, Jamaica anunció la evacuación voluntaria de sus estudiantes en Cuba, donde su embajada cuenta unos 118, con un vuelo provisorio de La Habana a Nassau el martes 29 (The Gleaner), y Antigua y Barbuda ofreció el regreso a los 24 suyos, sin fecha (Antigua News). También el domingo, Donald Trump, presidente de Estados Unidos, acusó a Cuba de fabricar misiles y drones, sin presentar pruebas, y dijo a Fox News que su país tiene \"la oportunidad de liberar Cuba\" (EFE, vía Infobae). Días atrás había dicho que no sabía si la isla fabricaba armas (OnCuba). El mismo domingo, Miguel Díaz-Canel escribió en X que Cuba no es una amenaza para Estados Unidos y que una agresión militar \"carecería de legitimidad y legalidad\" (La Jornada). Legisladores de los dos partidos de Estados Unidos advirtieron a Donald Trump contra una operación militar sin autorización del Congreso; \"Cuba no es una amenaza directa\", dijeron el domingo los senadores Jack Reed y Chris Coons, próximos presidentes de los comités de Fuerzas Armadas y de Relaciones Exteriores (The New York Times). No hay una operación anunciada.",
-          "lectura": "Los dos lados se movieron antes de que exista una orden: un buque con helicópteros frente a la costa y francotiradores repartidos por todos los municipios. Es probable que el riesgo más cercano sea un incidente, porque con fuerzas tan próximas un error de lectura puede llegar antes que la decisión que Donald Trump se dio un par de semanas para tomar.",
+          "fecha": "2026-12-28",
+          "hecho": "El lunes 28, a las 4 de Montevideo, Estados Unidos atacó el puerto de La Habana con cazas F-35: Donald Trump, presidente de Estados Unidos, dijo que destruyó una instalación militar y un astillero donde Cuba fabricaba drones, y funcionarios de su país hablaron de cuatro depósitos, en una operación limitada y sin otra prevista (CBS News). El Ministerio de Comunicaciones de Cuba denunció una agresión que \"viola el derecho internacional\", y la agencia EFE vio restos y escombros en el astillero de Casablanca; las primeras notas no traían cifra de víctimas ni una evaluación independiente del daño. Trump amenazó con un ataque \"mucho más poderoso\" si Cuba responde (AP, vía PBS) y dijo que La Habana quiere conversar (Politico, vía The Tribune).",
+          "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Cuba",
-          "dato": "3.000 militares",
-          "objetivo": "Gobierno de Cuba",
+          "dato": "cuatro depósitos",
+          "objetivo": "Puerto y drones",
           "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/26/us-warship-seen-near-cuba-after-trumps-latest-threat-what-we-know-so-far"
+            "nombre": "CBS News",
+            "url": "https://www.cbsnews.com/news/cuba-us-military-strikes/"
           },
           "fija": true,
-          "actualizado": "2026-12-27T20:47",
+          "actualizado": "2026-12-28T07:57",
           "anterior": {
+            "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
             "fecha": "2026-12-26",
             "hecho": "El jueves 24, Donald Trump, presidente de Estados Unidos, dijo a NBC News que en el próximo par de semanas resolverá si hace falta una acción militar contra Cuba; ese día se vio frente a la costa norte de la isla al buque USS Hershel \"Woody\" Williams, con helicópteros en cubierta. El Comando Sur hace ejercicios marítimos y anfibios cerca de Guantánamo, y The Wall Street Journal informó que Washington prepara el envío de varios cientos de infantes de marina a esa base, que ya tiene unos 3.000 militares (Diario Libre). Del lado cubano, el ejército anunció esta semana el despliegue de francotiradores, lanzacohetes y otros especialistas en todos los municipios (La Jornada). No hay una operación anunciada.",
             "lectura": "Los dos lados se movieron antes de que exista una orden: un buque con helicópteros frente a la costa y francotiradores repartidos por todos los municipios. Es probable que el riesgo más cercano sea un incidente, porque con fuerzas tan próximas un error de lectura puede llegar antes que la decisión que Donald Trump se dio un par de semanas para tomar.",
@@ -366,6 +367,12 @@
       "texto": "28 dic",
       "eje": "Conflictos",
       "detalle": "El Consejo de Seguridad de la ONU trata, a las 17:00 de Montevideo, la tensión entre Sudán y Etiopía."
+    },
+    {
+      "fecha": "2026-12-29",
+      "texto": "29 dic",
+      "eje": "Conflictos",
+      "detalle": "El Frente Amplio, coalición que gobierna Uruguay, convoca a las 18:30 una concentración por Cuba frente a la Embajada de Estados Unidos en Montevideo."
     },
     {
       "fecha": "2026-12-30",
