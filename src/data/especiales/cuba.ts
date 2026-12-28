@@ -149,6 +149,14 @@ export const ESPECIAL_CUBA = {
         'Corregida la entrada sobre nuevos ataques: Trump dijo a NBC News que "podría haber más".',
       ],
     },
+    {
+      n: 9,
+      hora: '2026-12-28T12:24',
+      cambios: [
+        'Trump dice que Rubio presentó a los líderes cubanos un esquema para el futuro de la isla.',
+        'En lo que no sabemos: los contactos los afirman Trump y NBC News, el canciller cubano los niega.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -243,6 +251,14 @@ export const ESPECIAL_CUBA = {
       hecho: 'En Mar-a-Lago, junto a Marco Rubio, secretario de Estado, y Pete Hegseth, secretario de Defensa, Donald Trump, presidente de Estados Unidos, dijo que el ataque fue "un éxito total" y que Cuba sirvió durante años de base "para potencias extranjeras" (The New York Times). Dijo además que el país fue convertido en "un campo de prisioneros" y que quiere que "sea libre" (El Observador). Expertos citados por The New York Times dicen que no está claro cuánta amenaza representaban las fuerzas armadas cubanas.',
       estado: 'segun-eeuu',
       fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/mundo/en-vivo-donald-trump-habla-el-ataque-cuba-n6068459' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-esquema-rubio', revision: 9, hora: '', categoria: 'eeuu',
+      titulo: 'Trump: Rubio presentó a La Habana un esquema para el futuro de Cuba',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en Mar-a-Lago que Marco Rubio, secretario de Estado, presentó a los líderes cubanos, "incluso anoche mismo", el esquema de la visión de Washington para la isla. No trascendió con quién habló Rubio ni si hubo acuerdos. Bruno Rodríguez Parrilla, canciller de Cuba, negó que haya habido diálogo.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'EFE, vía HolaNews', url: 'https://holanews.com/trump-asegura-que-cuba-ha-desarrollado-un-programa-de-armamento-con-drones-y-misiles/' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
     },
 
@@ -480,7 +496,7 @@ export const ESPECIAL_CUBA = {
     'Quién es el herido que informa La Habana y si hubo otras víctimas.',
     'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
     'Si Cuba va a dar también una respuesta militar.',
-    'Si hubo contactos entre Washington y La Habana: NBC News informó que sí, el canciller cubano dice que no.',
+    'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí, el canciller cubano dice que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
   ],
 
