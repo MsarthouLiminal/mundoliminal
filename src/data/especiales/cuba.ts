@@ -197,6 +197,13 @@ export const ESPECIAL_CUBA = {
         'Trump responde a Claudia Sheinbaum: México está "totalmente controlado por los cárteles".',
       ],
     },
+    {
+      n: 15,
+      hora: '2026-12-28T13:44',
+      cambios: [
+        'México busca una postura común de la CELAC, que preside Uruguay.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -491,6 +498,14 @@ export const ESPECIAL_CUBA = {
       hecho: 'La Secretaría de Relaciones Exteriores de México expresó su "firme rechazo a la amenaza o al uso de la fuerza" y pidió el cese inmediato de las acciones armadas y la vía diplomática.',
       estado: 'confirmado',
       fuente: { nombre: 'La Crónica de Hoy', url: 'https://www.cronica.com.mx/nacional/2026/12/28/mexico-alza-la-voz-tras-el-bombardeo-de-eu-a-cuba-cancilleria-condena-el-ataque-y-exige-detener-la-ofensiva/' },
+      lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
+    },
+    {
+      id: 'dip-mexico-celac', revision: 15, hora: '', categoria: 'diplomacia',
+      titulo: 'México busca una postura común de la CELAC, que preside Uruguay',
+      hecho: 'Claudia Sheinbaum, presidenta de México, pidió una postura común de la CELAC ante el ataque a Cuba. Su canciller habla desde el domingo con el de Uruguay, país que coordina el bloque, y con otros cancilleres de la región.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Bloomberg Línea', url: 'https://www.bloomberglinea.com/latinoamerica/mexico/ataque-de-estados-unidos-a-cuba-sheinbaum-confirma-que-mexico-seguira-enviando-ayuda-humanitaria-a-la-isla/' },
       lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
     },
     {
