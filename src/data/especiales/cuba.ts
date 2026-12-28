@@ -252,6 +252,15 @@ export const ESPECIAL_CUBA = {
         'La entrada del Partido Independiente enlaza también a El Observador.',
       ],
     },
+    {
+      n: 22,
+      hora: '2026-12-28T15:45',
+      cambios: [
+        'Rusia y China piden una reunión de emergencia del Consejo de Seguridad.',
+        'Chuck Schumer anuncia una resolución de poderes de guerra y quiere que Marco Rubio y Pete Hegseth declaren.',
+        'En lo que no sabemos: Rusia y China se suman al pedido de reunión del Consejo.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -419,6 +428,14 @@ export const ESPECIAL_CUBA = {
       hecho: 'Brian Fitzpatrick, representante republicano por Pensilvania que deja su banca, dijo que el ataque violó "desde el principio" la ley de poderes de guerra de 1973 y pidió llevar de inmediato una resolución al pleno. John Curtis, senador republicano por Utah, reclamó que el gobierno explique por qué actuó sin autorización del Congreso. No hay una votación con fecha conocida.',
       estado: 'confirmado',
       fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
+    {
+      id: 'eeuu-schumer', revision: 22, hora: '', categoria: 'eeuu',
+      titulo: 'Schumer quiere que Rubio y Hegseth declaren bajo juramento',
+      hecho: 'Chuck Schumer, líder demócrata en el Senado de Estados Unidos, dijo que su bancada presentará una resolución de poderes de guerra sobre Cuba apenas vuelvan los legisladores, la semana próxima. También dijo que hará declarar en público y bajo juramento a Marco Rubio, secretario de Estado, y a Pete Hegseth, secretario de Defensa.',
+      estado: 'confirmado',
+      fuente: { nombre: 'ABC News', url: 'https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
 
@@ -642,6 +659,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Demócrata', url: 'https://democrata.es/en/europe/von-der-leyen-asks-for-maximum-containment-without-condemning-the-us-attack-on-cuba' },
       lugar: 'Bruselas', lat: 50.843, lon: 4.383,
     },
+    {
+      id: 'dip-rusia-china-onu', revision: 22, hora: '', categoria: 'diplomacia',
+      titulo: 'Rusia y China piden una reunión de emergencia del Consejo de Seguridad',
+      hecho: 'Rusia y China la pidieron por el "uso ilegal de la fuerza" de Estados Unidos contra Cuba, dijo Yevgeni Uspenski, vocero de la misión rusa ante la ONU. Cuba ya la había pedido. Celso Amorim, asesor especial de la presidencia de Brasil, dijo que Luiz Inácio Lula da Silva, presidente de ese país, prevé enviar una queja formal al Consejo.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Europa Press, vía Torrijos Today', url: 'https://torrijostoday.com/internacional/rusia-y-china-solicitan-una-reunion-de-emergencia-del-consejo-de-seguridad-por-los-ataques-de-eeuu-contra-cuba/' },
+      fuente2: { nombre: 'TASS', url: 'https://tass.com/politics/2242439' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
 
     // Uruguay
     {
@@ -720,7 +746,7 @@ export const ESPECIAL_CUBA = {
     'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí, el canciller cubano dice que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
-    'Cuándo se reúne el Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto: Cuba lo pidió con urgencia y no hay fecha conocida.',
+    'Cuándo se reúne el Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto: Cuba, Rusia y China lo pidieron con urgencia y no hay fecha conocida.',
   ],
 
   viene: [
