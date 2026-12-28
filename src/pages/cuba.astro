@@ -14,7 +14,6 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { ESPECIAL_CUBA as E, CATEGORIAS, ESTADOS, type Categoria, type Entrada } from '../data/especiales/cuba';
 
 const ORDEN: Categoria[] = ['eeuu', 'cuba', 'terreno', 'diplomacia', 'uruguay', 'antes'];
-const RONDAS = ['07:05', '13:05', '19:05', '22:05'];
 const teselas = readdirSync(`${process.cwd()}/public/senales-globo/r`).filter((f) => f.endsWith('.h.webp')).map((f) => f.replace('.h.webp', ''));
 
 const hm = (iso: string) => iso.slice(11, 16).replace(/^0/, '');
@@ -23,9 +22,10 @@ const ultima = revs[revs.length - 1];
 const horaRev = new Map(revs.map((r) => [r.n, hm(r.hora)]));
 const diaMin = new Date(`${ultima.hora}:00-03:00`).toLocaleDateString('es-UY', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'America/Montevideo' });
 const dia = diaMin.charAt(0).toUpperCase() + diaMin.slice(1);
-const ultimaHHMM = ultima.hora.slice(11, 16);
-const pendientes = RONDAS.filter((r) => r > ultimaHHMM);
-const proxima = pendientes[0]?.replace(/^0/, '');
+/** "Nuevo": entradas de las actualizaciones de las últimas 3 horas (nunca las de la primera). */
+const desde = new Date(new Date(`${ultima.hora}:00-03:00`).getTime() - 3 * 3600e3);
+const horaDe = new Map(revs.map((r) => [r.n, new Date(`${r.hora}:00-03:00`)]));
+const esNueva = (e: Entrada) => e.revision > 1 && (horaDe.get(e.revision) ?? 0) >= desde;
 
 /** Sin fuente primaria todavía: no se ve en la web (salvo en borrador). */
 const entradas = E.entradas.filter((e) => E.borrador || !e.verificar);
@@ -64,27 +64,9 @@ const datos = {
         <h1>{E.titulo}</h1>
         <p class="ec-baj">{E.bajada}</p>
         <p class="ec-meta">
-          <span class="ec-dia">{dia}</span>. Revisión {ultima.n}, {hm(ultima.hora)} (hora de Montevideo).{proxima && ` Próxima, ${proxima}.`}
+          {dia}. Actualizado a las {hm(ultima.hora)}, hora de Montevideo.
         </p>
       </header>
-
-      <nav class="ec-revs" aria-label="Revisiones del día">
-        {revs.map((r) => (
-          <button type="button" data-rev={r.n} aria-current={r.n === ultima.n ? 'true' : 'false'}>
-            <b>Revisión {r.n}</b><small>{r.hora.slice(0, 10) !== primerDia && `${diaCorto(r.hora)}, `}{hm(r.hora)}</small>
-          </button>
-        ))}
-        {pendientes.map((h) => (
-          <button type="button" disabled><b>{h.replace(/^0/, '')}</b><small>pendiente</small></button>
-        ))}
-      </nav>
-
-      {revs.map((r) => (
-        <section class="ec-cambio" data-rev={r.n} hidden={r.n !== ultima.n}>
-          <h2>Qué cambió en la revisión {r.n}</h2>
-          <ul>{r.cambios.map((c) => <li>{c}</li>)}</ul>
-        </section>
-      ))}
 
       <div class="ec-filtros" role="tablist" aria-label="Mostrar">
         <button type="button" role="tab" data-filtro="todo" aria-selected="true">Todo <small>{entradas.length}</small></button>
@@ -97,7 +79,7 @@ const datos = {
         <section class={`ec-cat c-${g.cat}`} data-cat={g.cat} aria-labelledby={`cat-${g.cat}`}>
           <h2 id={`cat-${g.cat}`}><i></i>{CATEGORIAS[g.cat]}</h2>
           {g.entradas.map((e) => (
-            <article class="ec-e" id={`e-${e.id}`} data-id={e.id} data-cat={e.categoria} data-rev={e.revision}>
+            <article class:list={['ec-e', { 'ec-nueva': esNueva(e) }]} id={`e-${e.id}`} data-id={e.id} data-cat={e.categoria} data-rev={e.revision}>
               <p class="ec-h"><time>{cuando(e)}</time><span class={`ec-est est-${e.estado}`}>{ESTADOS[e.estado]}</span></p>
               <h3><button type="button" data-ir={e.id}>{e.titulo}<span class="ec-pin" aria-hidden="true"></span></button></h3>
               <p class="ec-hecho">{e.hecho}</p>

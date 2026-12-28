@@ -11,8 +11,10 @@
  * Cómo se usa:
  * - `activo` prende la pestaña "Cuba" del menú y la franja de la portada.
  *   En `false`, las dos desaparecen y la página queda como archivo.
- * - Cada ronda suma una revisión (hora de Montevideo) con lo que cambió, y las
- *   entradas nuevas llevan el número de esa revisión. Nada se borra: una
+ * - Cada actualización (una por hora) suma una revisión con su hora de
+ *   Montevideo y lo que cambió, y las entradas nuevas llevan su número. La web
+ *   muestra solo "Actualizado a las HH:MM" y la marca "Nuevo": las revisiones
+ *   y sus `cambios` son de uso interno. Nada se borra: una
  *   entrada corregida guarda `corregido` con la explicación.
  * - `estado` es sobre el contenido: "confirmado" (lo reconocen las dos partes
  *   o lo vio una fuente independiente), "segun-eeuu" y "segun-cuba" (lo dice
@@ -75,7 +77,7 @@ export const ESPECIAL_CUBA = {
   borrador: false,
   slug: 'cuba',
   titulo: 'Estados Unidos atacó Cuba',
-  bajada: 'Seguimiento del ataque al puerto de La Habana: qué hizo cada parte, quién reaccionó y qué no se sabe todavía. Cada revisión dice qué cambió.',
+  bajada: 'Seguimiento del ataque al puerto de La Habana: qué hizo cada parte, quién reaccionó y qué no se sabe todavía. Se actualiza cada hora.',
   desde: '2026-12-28',
   foco: CASABLANCA,
 
@@ -309,7 +311,6 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '13:05', texto: 'Revisión 2 de este seguimiento.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
   ],
 
