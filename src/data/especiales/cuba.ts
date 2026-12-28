@@ -174,6 +174,13 @@ export const ESPECIAL_CUBA = {
         'La lectura de Martín Sarthou pasa al principio de la página, sin cambios en el texto.',
       ],
     },
+    {
+      n: 12,
+      hora: '2026-12-28T13:08',
+      cambios: [
+        'En Uruguay: declaraciones del Partido Nacional y del Partido Colorado.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -512,6 +519,22 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'France 24', url: 'https://www.france24.com/es/am%C3%A9rica-latina/20261227-ee-uu-despliega-una-veintena-de-aviones-cisterna-en-florida-en-medio-de-la-tensi%C3%B3n-con-cuba' },
       lugar: 'Embajada de Estados Unidos, Montevideo', lat: -34.915, lon: -56.165,
+    },
+    {
+      id: 'uy-pn', revision: 12, hora: '', categoria: 'uruguay',
+      titulo: 'Partido Nacional: "Ni imposiciones extranjeras, ni dictaduras sangrientas"',
+      hecho: 'El Partido Nacional, principal partido de la oposición en Uruguay, condenó "categóricamente la intervención militar de los Estados Unidos en Cuba". En la misma declaración, que firma Álvaro Delgado, presidente del partido, rechaza una "dictadura represiva, sangrienta y empobrecedora" y pide más presión política y diplomática para evitar una guerra y terminar con el régimen.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Telenoche', url: 'https://www.telenoche.com.uy/nacionales/ni-imposiciones-extranjeras-ni-dictaduras-sangrientas-partido-nacional-rechazo-intervencion-eeuu-cuba-n5409132' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+    },
+    {
+      id: 'uy-pc', revision: 12, hora: '', categoria: 'uruguay',
+      titulo: 'El Partido Colorado condena al gobierno cubano y no menciona el ataque',
+      hecho: 'El Comité Ejecutivo del Partido Colorado dijo que la dictadura cubana "debe caer" y exigió "la liberación inmediata e incondicional de todos los presos políticos". El comunicado no se pronuncia sobre el ataque de Estados Unidos.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Telenoche', url: 'https://www.telenoche.com.uy/nacionales/el-partido-colorado-condeno-la-dictadura-cubana-y-no-se-pronuncio-el-ataque-la-habana-n5409136' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
 
     // Antes del ataque
