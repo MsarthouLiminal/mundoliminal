@@ -277,6 +277,15 @@ export const ESPECIAL_CUBA = {
         'En lo que no sabemos: qué haría Cuba ante otro ataque, en lugar de si dará una respuesta militar.',
       ],
     },
+    {
+      n: 25,
+      hora: '2026-12-28T18:05',
+      cambios: [
+        'Díaz-Canel habla ante miles de personas en La Habana y niega el diálogo con Washington.',
+        'El Consejo de Seguridad de la ONU se reúne el martes 29 a las 12:00, según la misión rusa: en la entrada de Rusia y China y en lo que viene.',
+        'En lo que no sabemos: qué puede salir del Consejo, y Díaz-Canel también niega los contactos.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -547,6 +556,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Europa Press, vía El Informador', url: 'https://elinformadorve.com/28/12/2026/internacionales/oposicion-cubana-denuncia-un-despliegue-policial-en-la-habana-y-el-arresto-de-cuatro-activistas/' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-tribuna', revision: 25, hora: '16:00', categoria: 'cuba',
+      titulo: 'Díaz-Canel, ante miles de personas: "Aquí no se rinde nadie"',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, habló en el malecón de La Habana ante miles de personas, en un acto convocado por el gobierno frente a la Embajada de Estados Unidos. Dijo que Cuba no fabrica armas ni tiene planes contra Estados Unidos (AP). Esa misma tarde llamó "totalmente falso" al supuesto diálogo con Washington y sostuvo que Cuba no dialoga "bajo condiciones de presión" (AlbertoNews).',
+      estado: 'confirmado',
+      fuente: { nombre: 'AP, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/miles-cubanos-marchan-ataques-eeuu-202128480.html' },
+      fuente2: { nombre: 'AlbertoNews', url: 'https://albertonews.com/internacionales/diaz-canel-sobre-un-supuesto-dialogo-tras-el-ataque-es-totalmente-falso-no-dialogamos-bajo-condiciones-de-presion/' },
+      lugar: 'Tribuna Antiimperialista, La Habana', lat: 23.145, lon: -82.387,
+    },
 
     // En el terreno
     {
@@ -692,13 +710,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'Bruselas', lat: 50.843, lon: 4.383,
     },
     {
-      id: 'dip-rusia-china-onu', revision: 22, hora: '', categoria: 'diplomacia',
+      id: 'dip-rusia-china-onu', revision: 25, hora: '', categoria: 'diplomacia',
       titulo: 'Rusia y China piden una reunión de emergencia del Consejo de Seguridad',
-      hecho: 'Rusia y China la pidieron por el "uso ilegal de la fuerza" de Estados Unidos contra Cuba, dijo Yevgeni Uspenski, vocero de la misión rusa ante la ONU. Cuba ya la había pedido. Celso Amorim, asesor especial de la presidencia de Brasil, dijo que Luiz Inácio Lula da Silva, presidente de ese país, prevé enviar una queja formal al Consejo.',
+      hecho: 'Rusia y China la pidieron por el "uso ilegal de la fuerza" de Estados Unidos contra Cuba, dijo Yevgeni Uspenski, vocero de la misión rusa ante la ONU. Cuba ya la había pedido. Celso Amorim, asesor especial de la presidencia de Brasil, dijo que Luiz Inácio Lula da Silva, presidente de ese país, prevé enviar una queja formal al Consejo. La misión rusa anunció que la sesión será el martes 29 a las 12:00 de Montevideo (TASS).',
       estado: 'confirmado',
       fuente: { nombre: 'Europa Press, vía Torrijos Today', url: 'https://torrijostoday.com/internacional/rusia-y-china-solicitan-una-reunion-de-emergencia-del-consejo-de-seguridad-por-los-ataques-de-eeuu-contra-cuba/' },
-      fuente2: { nombre: 'TASS', url: 'https://tass.com/politics/2242439' },
+      fuente2: { nombre: 'TASS', url: 'https://tass.com/world/2242491' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+      corregido: 'A las 18:05 se agregó la fecha de la sesión, anunciada por la misión rusa ante la ONU.',
     },
 
     // Uruguay
@@ -784,14 +803,15 @@ export const ESPECIAL_CUBA = {
     'Quién es el herido que informa La Habana y si hubo otras víctimas.',
     'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
-    'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí, el canciller cubano dice que no.',
+    'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí; Miguel Díaz-Canel y su canciller, Bruno Rodríguez Parrilla, dicen que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
-    'Cuándo se reúne el Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto: Cuba, Rusia y China lo pidieron con urgencia y no hay fecha conocida.',
+    'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
   ],
 
   viene: [
-    { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump y que La Habana no confirmó.' },
+    { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
+    { cuando: '29 dic, 12:00', texto: 'Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, según la misión rusa.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
   ],
