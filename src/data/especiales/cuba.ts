@@ -125,6 +125,15 @@ export const ESPECIAL_CUBA = {
         'Ampliada la entrada de la embajada de Estados Unidos con el texto de su alerta de seguridad, ahora la fuente.',
       ],
     },
+    {
+      n: 6,
+      hora: '2026-12-28T11:40',
+      cambios: [
+        'Cuba rompe relaciones diplomáticas con Estados Unidos, niega haber dialogado con Washington y pide una convocatoria urgente de la ONU.',
+        'Corregidas "Trump dice que Cuba quiere hablar" y la llamada de Rubio: el canciller cubano negó el diálogo.',
+        'En lo que no sabemos: contactos entre Washington y La Habana, plazo de los diplomáticos y respuesta militar.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -172,10 +181,11 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-hablar', revision: 1, hora: '', categoria: 'eeuu',
       titulo: 'Trump dice que Cuba quiere hablar',
-      hecho: 'En una entrevista con Politico, Trump dijo que Cuba quiere negociar. La Habana no lo confirmó.',
+      hecho: 'En una entrevista con Politico, Trump dijo que Cuba quiere negociar. Bruno Rodríguez Parrilla, canciller de Cuba, negó que haya diálogo con Washington.',
       estado: 'segun-eeuu',
       fuente: { nombre: 'Politico, citado por Revista Mercado', url: 'https://revistamercado.do/money-invest/daily-news/estados-unidos-cuba-en-vivo-aviones-buque-ultima-hora/' },
       lugar: 'Washington', ...WASH,
+      corregido: 'A las 11:40 se reemplazó "La Habana no lo confirmó": el canciller cubano lo negó en conferencia de prensa.',
     },
     {
       id: 'eeuu-congreso', revision: 1, hora: '', categoria: 'eeuu',
@@ -188,10 +198,11 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-llamada-rubio', revision: 4, hora: '', categoria: 'eeuu',
       titulo: 'Rubio llamó a dirigentes cubanos por el ataque, según NBC News',
-      hecho: 'Marco Rubio, secretario de Estado, llamó personalmente a dirigentes cubanos para informarles sobre el ataque, según dos funcionarios estadounidenses y otra fuente citados por NBC News. Uno de los funcionarios dijo que Rubio pasó los últimos días al teléfono con ellos. No trascendió con quiénes habló.',
+      hecho: 'Marco Rubio, secretario de Estado, llamó personalmente a dirigentes cubanos para informarles sobre el ataque, según dos funcionarios estadounidenses y otra fuente citados por NBC News. Uno de los funcionarios dijo que Rubio pasó los últimos días al teléfono con ellos. No trascendió con quiénes habló. Bruno Rodríguez Parrilla, canciller de Cuba, negó después que hubiera diálogo con Washington.',
       estado: 'segun-eeuu',
       fuente: { nombre: 'NBC News, vía Telemundo', url: 'https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714' },
       lugar: 'Washington', ...WASH,
+      corregido: 'A las 11:40 se agregó el desmentido del canciller cubano.',
     },
     {
       id: 'eeuu-32-bombas', revision: 4, hora: '', categoria: 'eeuu',
@@ -260,6 +271,30 @@ export const ESPECIAL_CUBA = {
       estado: 'sin-confirmar',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/28/cuba-detiene-al-opositor-cuesta-morua-horas-despues-de-los-ataques-de-eeuu/' },
       lugar: 'Alamar, La Habana', lat: 23.160, lon: -82.280,
+    },
+    {
+      id: 'cuba-ruptura', revision: 6, hora: '', categoria: 'cuba',
+      titulo: 'Cuba rompe relaciones diplomáticas con Estados Unidos',
+      hecho: 'Bruno Rodríguez Parrilla, canciller de Cuba, declaró la ruptura de relaciones diplomáticas con Estados Unidos horas después del ataque. Dijo que se fijará un plazo perentorio para que el personal diplomático estadounidense deje el país y suspendió los vuelos que devolvían a migrantes cubanos.',
+      estado: 'confirmado',
+      fuente: { nombre: 'NBC Miami', url: 'https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/' },
+      lugar: 'La Habana', ...HAB,
+    },
+    {
+      id: 'cuba-niega-dialogo', revision: 6, hora: '', categoria: 'cuba',
+      titulo: 'La Habana niega haber dialogado con Washington',
+      hecho: 'Bruno Rodríguez Parrilla, canciller de Cuba, negó que haya habido diálogo con Washington antes, durante o después del ataque. Donald Trump, presidente de Estados Unidos, había dicho que Cuba quiere hablar, y NBC News informó que Marco Rubio, secretario de Estado, llamó a dirigentes cubanos.',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'Excélsior', url: 'https://www.excelsior.com.mx/internacional/cuba-rompe-relaciones-diplomaticas-con-eu-tras-ataque-militar-habana' },
+      lugar: 'La Habana', ...HAB,
+    },
+    {
+      id: 'cuba-onu-urgente', revision: 6, hora: '', categoria: 'cuba',
+      titulo: 'Cuba pide una convocatoria urgente de la ONU',
+      hecho: 'Bruno Rodríguez Parrilla, canciller de Cuba, pidió que se convoque con urgencia a la Asamblea General y al Consejo de Seguridad de las Naciones Unidas por el ataque de Estados Unidos.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Excélsior', url: 'https://www.excelsior.com.mx/internacional/cuba-rompe-relaciones-diplomaticas-con-eu-tras-ataque-militar-habana' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
 
     // En el terreno
@@ -420,8 +455,9 @@ export const ESPECIAL_CUBA = {
   noSabemos: [
     'Quién es el herido que informa La Habana y si hubo otras víctimas.',
     'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
-    'Si Cuba va a responder, y cómo.',
-    'Con quién habló Marco Rubio en La Habana y si esos llamados abren una negociación.',
+    'Si Cuba va a dar también una respuesta militar.',
+    'Si hubo contactos entre Washington y La Habana: NBC News informó que sí, el canciller cubano dice que no.',
+    'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
   ],
 
   viene: [
