@@ -303,6 +303,15 @@ export const ESPECIAL_CUBA = {
         'Díaz-Canel mantuvo la disposición a un diálogo "entre iguales": se suma a "nunca atacará".',
       ],
     },
+    {
+      n: 28,
+      hora: '2026-12-28T19:40',
+      cambios: [
+        'Uruguay informa que se evalúa una reunión de urgencia de la CELAC, sin definir.',
+        'Dan Caine confirma refuerzos en Guantánamo antes del ataque.',
+        'En lo que no sabemos: si habrá reunión de la CELAC o del Grupo de 77 más China.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -497,6 +506,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Raw Story', url: 'https://www.rawstory.com/trump-cuba-2678871825/' },
       fuente2: { nombre: 'Newser', url: 'https://www.newser.com/story/402384/analysts-underwhelmed-so-far-by-photos-of-cubas-drones.html' },
       lugar: 'Astillero de Casablanca, La Habana', lat: 23.147, lon: -82.338,
+    },
+    {
+      id: 'eeuu-guantanamo', revision: 28, hora: '', categoria: 'eeuu',
+      titulo: 'Dan Caine: Estados Unidos reforzó Guantánamo antes del ataque',
+      hecho: 'Dan Caine, jefe del Estado Mayor Conjunto de Estados Unidos, confirmó que se enviaron refuerzos a la base de Guantánamo, sin precisar cuántos militares. La base tenía unos 3.000, según un dato de AP del 22 de diciembre.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Military Times, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/pentagon-reinforced-guantanamo-bay-ahead-182936938.html' },
+      lugar: 'Base naval de Guantánamo, Cuba', punto: 'Guantánamo', lat: 19.906, lon: -75.097,
     },
 
     // Cuba
@@ -808,6 +825,14 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/nacional/desde-la-condena-unanime-la-intervencion-el-respaldo-un-cambio-regimen-asi-reacciono-el-sistema-politico-uruguayo-al-ataque-cuba-n6068461' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
+    {
+      id: 'uy-celac-urgencia', revision: 28, hora: '', categoria: 'uruguay',
+      titulo: 'Uruguay: se evalúa una reunión de urgencia de la CELAC, sin definir',
+      hecho: 'Valeria Csukasi, canciller interina, informó que se evalúa la posibilidad de una reunión de urgencia por Cuba en la CELAC, que preside Uruguay, y en el Grupo de 77 más China, y que aún no está definida. Csukasi y Carolina Cosse, presidenta en ejercicio, recibieron a un colectivo de hijos de exiliados uruguayos en Cuba, que pide un pronunciamiento firme del gobierno.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Caras y Caretas', url: 'https://www.carasycaretas.com.uy/politica/el-gobierno-se-reunio-hijxs-exiliados-politicos-cuba-el-ataque-eeuu-n102286' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+    },
 
     // Antes del ataque
     {
@@ -845,6 +870,7 @@ export const ESPECIAL_CUBA = {
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos.',
+    'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
   ],
 
   viene: [
