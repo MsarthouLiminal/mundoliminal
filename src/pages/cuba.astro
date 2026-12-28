@@ -96,7 +96,7 @@ const datos = {
               <p class="ec-h"><time>{cuando(e)}</time><span class={`ec-est est-${e.estado}`}>{ESTADOS[e.estado]}</span></p>
               <h3><button type="button" data-ir={e.id}>{e.titulo}<span class="ec-pin" aria-hidden="true"></span></button></h3>
               <p class="ec-hecho">{e.hecho}</p>
-              <p class="ec-f"><a href={e.fuente.url} target="_blank" rel="noopener">{e.fuente.nombre}</a> · {e.lugar}</p>
+              <p class="ec-f"><a href={e.fuente.url} target="_blank" rel="noopener">{e.fuente.nombre}</a>{e.fuente2 && <Fragment> y <a href={e.fuente2.url} target="_blank" rel="noopener">{e.fuente2.nombre}</a></Fragment>} · {e.lugar}</p>
               {e.corregido && <p class="ec-corr">Corregido: {e.corregido}</p>}
               {E.borrador && e.verificar && <p class="ec-ver">Antes de publicar: {e.verificar}</p>}
             </article>

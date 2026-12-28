@@ -34,6 +34,8 @@ export interface Entrada {
   hecho: string;
   estado: Estado;
   fuente: { nombre: string; url: string };
+  /** Segunda fuente enlazada, cuando sostiene una parte del texto. */
+  fuente2?: { nombre: string; url: string };
   lugar: string;
   lat: number;
   lon: number;
@@ -241,6 +243,13 @@ export const ESPECIAL_CUBA = {
       hora: '2026-12-28T15:20',
       cambios: [
         'En Uruguay: declaración del Partido Independiente y posición de Gerardo Sotelo.',
+      ],
+    },
+    {
+      n: 21,
+      hora: '2026-12-28T15:24',
+      cambios: [
+        'La entrada del Partido Independiente enlaza también a El Observador.',
       ],
     },
   ] as Revision[],
@@ -673,6 +682,7 @@ export const ESPECIAL_CUBA = {
       hecho: 'La Mesa Ejecutiva Nacional del Partido Independiente declaró que "en ningún caso" apoya las intervenciones militares como forma de resolver conflictos internacionales. También dijo que es "imprescindible que de una vez por todas esa dictadura caiga" y pidió una democratización con participación de la ciudadanía. Gerardo Sotelo, dirigente del partido, tomó distancia en X: sostuvo que una intervención militar de Estados Unidos es la salida viable para la isla, aunque vaya contra el derecho internacional (El Observador).',
       estado: 'confirmado',
       fuente: { nombre: 'Búsqueda', url: 'https://www.busqueda.com.uy/politica/blancos-condenaron-categoricamente-ataque-militar-estados-unidos-mientras-colorados-celebraron-eventual-caida-la-dictadura-cubana-n5420969' },
+      fuente2: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/nacional/desde-la-condena-unanime-la-intervencion-el-respaldo-un-cambio-regimen-asi-reacciono-el-sistema-politico-uruguayo-al-ataque-cuba-n6068461' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
 
