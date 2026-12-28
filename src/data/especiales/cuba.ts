@@ -236,6 +236,13 @@ export const ESPECIAL_CUBA = {
         'Brian Fitzpatrick pide votar ya una resolución de poderes de guerra; Ursula von der Leyen y António Costa se pronuncian.',
       ],
     },
+    {
+      n: 20,
+      hora: '2026-12-28T15:20',
+      cambios: [
+        'En Uruguay: declaración del Partido Independiente y posición de Gerardo Sotelo.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -658,6 +665,14 @@ export const ESPECIAL_CUBA = {
       hecho: 'El Comité Ejecutivo del Partido Colorado dijo que la dictadura cubana "debe caer" y exigió "la liberación inmediata e incondicional de todos los presos políticos". El comunicado no se pronuncia sobre el ataque de Estados Unidos.',
       estado: 'confirmado',
       fuente: { nombre: 'Telenoche', url: 'https://www.telenoche.com.uy/nacionales/el-partido-colorado-condeno-la-dictadura-cubana-y-no-se-pronuncio-el-ataque-la-habana-n5409136' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+    },
+    {
+      id: 'uy-pi', revision: 20, hora: '', categoria: 'uruguay',
+      titulo: 'Partido Independiente: contra la intervención, pero "que esa dictadura caiga"',
+      hecho: 'La Mesa Ejecutiva Nacional del Partido Independiente declaró que "en ningún caso" apoya las intervenciones militares como forma de resolver conflictos internacionales. También dijo que es "imprescindible que de una vez por todas esa dictadura caiga" y pidió una democratización con participación de la ciudadanía. Gerardo Sotelo, dirigente del partido, tomó distancia en X: sostuvo que una intervención militar de Estados Unidos es la salida viable para la isla, aunque vaya contra el derecho internacional (El Observador).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Búsqueda', url: 'https://www.busqueda.com.uy/politica/blancos-condenaron-categoricamente-ataque-militar-estados-unidos-mientras-colorados-celebraron-eventual-caida-la-dictadura-cubana-n5420969' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
 
