@@ -134,6 +134,14 @@ export const ESPECIAL_CUBA = {
         'En lo que no sabemos: contactos entre Washington y La Habana, plazo de los diplomáticos y respuesta militar.',
       ],
     },
+    {
+      n: 7,
+      hora: '2026-12-28T12:17',
+      cambios: [
+        'Conferencia de Donald Trump en Mar-a-Lago: "éxito total" y Cuba como base "para potencias extranjeras".',
+        'Sale de viene la conferencia de las 11:30, que ya pasó.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -220,6 +228,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Embajada de Estados Unidos en Cuba', url: 'https://cu.usembassy.gov/security-alert-u-s-embassy-havana-december-28-2026/' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
       corregido: 'A las 11:01 se amplió con el texto de la alerta oficial de la embajada.',
+    },
+    {
+      id: 'eeuu-conferencia', revision: 7, hora: '', categoria: 'eeuu',
+      titulo: 'Trump: Cuba fue una base "para potencias extranjeras"',
+      hecho: 'En Mar-a-Lago, junto a Marco Rubio, secretario de Estado, y Pete Hegseth, secretario de Defensa, Donald Trump, presidente de Estados Unidos, dijo que el ataque fue "un éxito total" y que Cuba sirvió durante años de base "para potencias extranjeras" (The New York Times). Dijo además que el país fue convertido en "un campo de prisioneros" y que quiere que "sea libre" (El Observador). Expertos citados por The New York Times dicen que no está claro cuánta amenaza representaban las fuerzas armadas cubanas.',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/mundo/en-vivo-donald-trump-habla-el-ataque-cuba-n6068459' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
     },
 
     // Cuba
@@ -461,7 +477,6 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '28 dic, 11:30', texto: 'Conferencia de prensa de Donald Trump para explicar la operación, según Fox News.' },
     { cuando: '28 dic, 16:00', texto: 'Acto convocado por las autoridades cubanas en la Tribuna Antiimperialista, frente a la Embajada de Estados Unidos en La Habana.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
   ],
