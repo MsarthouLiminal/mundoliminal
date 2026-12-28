@@ -213,6 +213,14 @@ export const ESPECIAL_CUBA = {
         'Correcciones: México "busca" una postura común de la CELAC; se nombra la transcripción en la entrada de Trump sobre México.',
       ],
     },
+    {
+      n: 17,
+      hora: '2026-12-28T13:56',
+      cambios: [
+        'Se actualiza el pedido de Cuba a la ONU: lo presentó el embajador Ernesto Soberón Guzmán.',
+        'En lo que no sabemos: cuándo se reúne el Consejo de Seguridad.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -442,12 +450,13 @@ export const ESPECIAL_CUBA = {
       lugar: 'La Habana', ...HAB,
     },
     {
-      id: 'cuba-onu-urgente', revision: 6, hora: '', categoria: 'cuba',
-      titulo: 'Cuba pide una convocatoria urgente de la ONU',
-      hecho: 'Bruno Rodríguez Parrilla, canciller de Cuba, pidió que se convoque con urgencia a la Asamblea General y al Consejo de Seguridad de las Naciones Unidas por el ataque de Estados Unidos.',
+      id: 'cuba-onu-urgente', revision: 17, hora: '', categoria: 'cuba',
+      titulo: 'Cuba lleva el ataque a la ONU: pide reunir al Consejo de Seguridad',
+      hecho: 'Ernesto Soberón Guzmán, embajador de Cuba ante la ONU, pidió este lunes reuniones de emergencia del Consejo de Seguridad y de la Asamblea General, como había anunciado Bruno Rodríguez Parrilla, canciller de Cuba. Reclamó que la ONU actúe "con firmeza" y dijo que Cuba "no supone una amenaza para la seguridad nacional de Estados Unidos".',
       estado: 'confirmado',
-      fuente: { nombre: 'Excélsior', url: 'https://www.excelsior.com.mx/internacional/cuba-rompe-relaciones-diplomaticas-con-eu-tras-ataque-militar-habana' },
+      fuente: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/cuba-pide-a-la-onu-que-actue-con-firmeza-y-solicita-que-se-reuna-el-consejo-de-seguridad-NH25773097' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+      corregido: 'A las 13:56 se actualizó con el pedido formal del embajador; desde las 11:40 contaba el anuncio del canciller (Excélsior).',
     },
 
     // En el terreno
@@ -653,6 +662,7 @@ export const ESPECIAL_CUBA = {
     'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí, el canciller cubano dice que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
+    'Cuándo se reúne el Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto: Cuba lo pidió con urgencia y no hay fecha conocida.',
   ],
 
   viene: [
