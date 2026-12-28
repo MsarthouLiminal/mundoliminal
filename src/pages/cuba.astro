@@ -103,7 +103,7 @@ const datos = {
 
       <section class="ec-bloque ec-lectura">
         <h2>La lectura</h2>
-        {E.lectura ? <p>{E.lectura}</p> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
+        {E.lectura ? <><p>{E.lectura}</p><p class="ec-firma">Martín Sarthou, Director de LIMINAL</p></> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
       </section>
 
       <p class="ec-pie">
@@ -190,6 +190,7 @@ main:has(#ec){padding-top:0!important;padding-bottom:0!important}
 .ec-nosabe{margin:0;padding-left:18px;display:grid;gap:6px}
 .ec-viene{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 16px}.ec-viene dt{font:800 22px/1.15 "Big Shoulders Display","Arial Narrow",sans-serif;white-space:nowrap}.ec-viene dd{margin:0}
 .ec-pend{color:var(--ink2);font-style:italic}
+.ec-firma{color:var(--ink2);font-size:15px}
 .ec-pie{font-size:14px;color:var(--ink2);border-top:1px solid var(--lin);padding-top:16px}
 
 @media(max-width:860px){
