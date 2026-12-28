@@ -11,6 +11,7 @@
  */
 import { readdirSync } from 'node:fs';
 import BaseLayout from '../layouts/BaseLayout.astro';
+import SuscribirSubstack from '../components/SuscribirSubstack.astro';
 import { ESPECIAL_CUBA as E, CATEGORIAS, ESTADOS, type Categoria, type Entrada } from '../data/especiales/cuba';
 
 const ORDEN: Categoria[] = ['eeuu', 'cuba', 'terreno', 'diplomacia', 'uruguay', 'antes'];
@@ -44,7 +45,13 @@ const datos = {
 };
 ---
 
-<BaseLayout title={E.titulo} description={E.bajada}>
+<BaseLayout
+  title={E.titulo}
+  description={E.bajada}
+  tipo="article"
+  imagen="/og/cuba.jpg"
+  imagenAlt="Especial de LIMINAL sobre Cuba: mapa con relieve del Caribe con La Habana marcada y el título Qué busca Washington y qué puede pasar ahora."
+>
   <section id="ec" data-base="/senales-globo/" aria-label={`Especial: ${E.titulo}`}>
     <div id="ec-esc">
       <canvas id="ec-cv" aria-hidden="true"></canvas>
@@ -70,9 +77,10 @@ const datos = {
 
       <section class="ec-bloque ec-lectura">
         <h2>La lectura</h2>
-        {E.lectura ? <><p>{E.lectura}</p><p class="ec-firma">Martín Sarthou, Director de LIMINAL</p></> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
+        {E.lectura ? <><p>{E.lectura}</p><p class="ec-firma">Martín Sarthou, Director de LIMINAL</p><p class="ec-talks-linea">Martín Sarthou lleva este análisis a empresas e instituciones: <a href="/talks/">LIMINAL Talks <span aria-hidden="true">→</span></a></p></> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
       </section>
 
+      <div class="ec-entradas">
       <div class="ec-filtros" role="tablist" aria-label="Mostrar">
         <button type="button" role="tab" data-filtro="todo" aria-selected="true">Todo <small>{entradas.length}</small></button>
         {grupos.map((g) => (
@@ -96,6 +104,8 @@ const datos = {
         </section>
       ))}
 
+      </div>
+
       <section class="ec-bloque">
         <h2>Lo que todavía no se sabe</h2>
         <ul class="ec-nosabe">{E.noSabemos.map((x) => <li>{x}</li>)}</ul>
@@ -104,6 +114,17 @@ const datos = {
       <section class="ec-bloque">
         <h2>Lo que viene</h2>
         <dl class="ec-viene">{E.viene.map((v) => <><dt>{v.cuando}</dt><dd>{v.texto}</dd></>)}</dl>
+      </section>
+
+      <section class="ec-sigue" aria-label="Seguir a LIMINAL">
+        <div class="ec-sigue__talks">
+          <h2>LIMINAL Talks</h2>
+          <p>Martín Sarthou da charlas y presentaciones de coyuntura internacional para empresas e instituciones: qué pasa en el mundo y qué le cambia a quien decide en Uruguay.</p>
+          <a class="ec-sigue__boton" href="/talks/">Conocé LIMINAL Talks <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="ec-sigue__sub">
+          <SuscribirSubstack titulo="Recibí LIMINAL en tu correo" texto="Las columnas y Señales, el monitor de cada lunes, con la lectura de Martín Sarthou. Es gratis." />
+        </div>
       </section>
 
       <p class="ec-pie">
@@ -151,6 +172,7 @@ main:has(#ec){padding-top:0!important;padding-bottom:0!important}
 /* panel */
 #ec-panel{position:absolute;left:0;top:0;bottom:0;width:var(--pw);padding:28px 40px 48px var(--g);overflow-y:auto;scrollbar-color:var(--lin) transparent;border-right:1px solid var(--lin);display:flex;flex-direction:column;gap:22px}
 #ec-panel>*{flex:none}
+.ec-entradas{display:grid;gap:22px}
 .ec-cab{display:grid;gap:12px}
 .ec-kick{font-size:14px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--eeuu);display:flex;align-items:center;gap:9px}
 .ec-vivo{width:9px;height:9px;border-radius:50%;background:var(--eeuu);box-shadow:0 0 0 0 #ee7a5f99;animation:ec-latido 2s infinite}
@@ -192,6 +214,15 @@ main:has(#ec){padding-top:0!important;padding-bottom:0!important}
 .ec-pend{color:var(--ink2);font-style:italic}
 .ec-firma{color:var(--ink2);font-size:15px}
 .ec-pie{font-size:14px;color:var(--ink2);border-top:1px solid var(--lin);padding-top:16px}
+.ec-talks-linea{font-size:15px;color:var(--ink2);padding-top:4px}.ec-talks-linea a{color:var(--ink)!important;font-weight:700;text-underline-offset:3px}
+.ec-sigue{display:grid;gap:14px;padding-top:6px}
+.ec-sigue__talks{border:1px solid var(--lin);border-left:3px solid var(--am);border-radius:6px;padding:18px 20px;display:grid;gap:10px}
+.ec-sigue__talks p{color:var(--ink);line-height:1.5}
+#ec .ec-sigue__boton{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border-radius:999px;background:var(--ink);color:#09131f;font-weight:700;text-decoration:none}
+#ec .ec-sigue__boton:hover{background:#fff}
+.ec-sigue__sub{background:#E8EAE3;border-radius:6px;padding:18px 20px 6px;color:#1a1f24}
+#ec .ec-sigue__sub h2,#ec .ec-sigue__sub h3{color:#0b1626}
+#ec .ec-sigue__sub p{color:#2a333d}
 
 @media(max-width:860px){
  #ec{height:auto;max-height:none;min-height:0;overflow:clip}
