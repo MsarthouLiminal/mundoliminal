@@ -261,6 +261,13 @@ export const ESPECIAL_CUBA = {
         'En lo que no sabemos: Rusia y China se suman al pedido de reunión del Consejo.',
       ],
     },
+    {
+      n: 23,
+      hora: '2026-12-28T16:01',
+      cambios: [
+        'De viene sale el acto en la Tribuna Antiimperialista, convocado para las 16:00.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -750,7 +757,6 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '28 dic, 16:00', texto: 'Acto convocado por las autoridades cubanas en la Tribuna Antiimperialista, frente a la Embajada de Estados Unidos en La Habana.' },
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump y que La Habana no confirmó.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
