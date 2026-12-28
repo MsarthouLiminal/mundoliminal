@@ -45,23 +45,34 @@
         },
         {
           "n": 2,
-          "titulo": "Finlandia derriba lo que sería un misil crucero ruso",
+          "titulo": "Finlandia confirma que derribó un misil crucero ruso",
           "lugar": "Pihtipudas, Finlandia",
           "lugarMapa": "Pihtipudas",
           "lat": 63.55,
           "lon": 25.6,
           "etiqueta": "arriba",
-          "fecha": "2026-12-26",
-          "hecho": "El viernes 25, Alexander Stubb, presidente de Finlandia, dijo que el objeto que cazas finlandeses derribaron el miércoles 23 cerca de Pihtipudas, en el centro del país, era \"muy probablemente\" un misil crucero ruso Kh-101 con explosivos, que estuvo unos 35 minutos en su espacio aéreo, y que no hay motivos para pensar en un ataque intencionado. Dmitri Peskov, vocero del Kremlin, dijo que esperarán la investigación. El sábado 26, Antti Häkkänen, ministro de Defensa, dijo que no se puede descartar ningún escenario, después de que un avión militar ruso AN-124 violara el viernes el espacio aéreo finlandés durante unos dos minutos (Infobae). Según Timo Herranen, comandante de la Fuerza Aérea, sería la primera vez desde la Segunda Guerra Mundial que Finlandia dispara contra un blanco hostil en su territorio (Yle).",
-          "lectura": "Finlandia tardó dos días en ponerle nombre al objeto que derribó y, cuando lo hizo, eligió las palabras con cuidado: misil ruso, \"muy probablemente\", y ningún motivo para pensar en un ataque intencionado. Es probable que Helsinki prefiera tratarlo como un desvío de la guerra de Ucrania antes que como un ataque, porque la primera lectura se resuelve con defensa aérea y la segunda obliga a responder.",
+          "fecha": "2026-12-27",
+          "hecho": "El domingo 27, la policía de Finlandia confirmó que el objeto que cazas finlandeses derribaron el miércoles 23 cerca de Pihtipudas, en el centro del país, era un misil crucero ruso Kh-101 con explosivos; todavía investiga de qué tipo eran y a dónde iba (AFP, vía CP24; Daily Finland). El viernes 25, Alexander Stubb, presidente de Finlandia, había dicho que no hay motivos para pensar en un ataque intencionado; el misil estuvo unos 35 minutos en el espacio aéreo finlandés (Yle). Ese viernes, Antti Häkkänen, ministro de Defensa, dijo que un avión militar ruso pudo haber violado ese espacio aéreo (AP, vía CBS News).",
+          "lectura": "Finlandia tardó cuatro días en confirmar qué había derribado, y en el camino eligió las palabras con cuidado: primero, \"muy probablemente\" un misil ruso, y ningún motivo para pensar en un ataque intencionado. Es probable que Helsinki prefiera tratarlo como un desvío de la guerra de Ucrania antes que como un ataque, porque la primera lectura se resuelve con defensa aérea y la segunda obliga a responder.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Finlandia",
           "dato": "35 minutos",
           "objetivo": "Espacio aéreo",
           "fuente": {
-            "nombre": "Yle",
-            "url": "https://yle.fi/a/74-20264001"
+            "nombre": "AFP, vía CP24",
+            "url": "https://www.cp24.com/news/world/2026/12/27/finland-confirms-downed-object-was-russian-cruise-missile/"
+          },
+          "actualizado": "2026-12-28T09:12",
+          "anterior": {
+            "titulo": "Finlandia derriba lo que sería un misil crucero ruso",
+            "fecha": "2026-12-26",
+            "hecho": "El viernes 25, Alexander Stubb, presidente de Finlandia, dijo que el objeto que cazas finlandeses derribaron el miércoles 23 cerca de Pihtipudas, en el centro del país, era \"muy probablemente\" un misil crucero ruso Kh-101 con explosivos, que estuvo unos 35 minutos en su espacio aéreo, y que no hay motivos para pensar en un ataque intencionado. Dmitri Peskov, vocero del Kremlin, dijo que esperarán la investigación. El sábado 26, Antti Häkkänen, ministro de Defensa, dijo que no se puede descartar ningún escenario, después de que un avión militar ruso AN-124 violara el viernes el espacio aéreo finlandés durante unos dos minutos (Infobae). Según Timo Herranen, comandante de la Fuerza Aérea, sería la primera vez desde la Segunda Guerra Mundial que Finlandia dispara contra un blanco hostil en su territorio (Yle).",
+            "lectura": "Finlandia tardó dos días en ponerle nombre al objeto que derribó y, cuando lo hizo, eligió las palabras con cuidado: misil ruso, \"muy probablemente\", y ningún motivo para pensar en un ataque intencionado. Es probable que Helsinki prefiera tratarlo como un desvío de la guerra de Ucrania antes que como un ataque, porque la primera lectura se resuelve con defensa aérea y la segunda obliga a responder.",
+            "fuente": {
+              "nombre": "Yle",
+              "url": "https://yle.fi/a/74-20264001"
+            }
           }
         },
         {
@@ -235,7 +246,7 @@
           "lon": 56.55,
           "etiqueta": "der",
           "fecha": "2026-12-27",
-          "hecho": "El domingo 27, Irán dijo que otros cuatro petroleros chocaron con minas y se incendiaron en la zona del estrecho de Ormuz; EFE no pudo verificarlo de forma independiente (EFE, vía Infobae). Ese día, la agencia británica de seguridad marítima UKMTO informó que un proyectil alcanzó la sala de máquinas de un petrolero a 69 millas náuticas al noreste de Jubail, Arabia Saudita, con la tripulación a salvo (The New Arab). El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos (AFP, vía Arab News). El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
+          "hecho": "El domingo 27, Irán dijo que otros cuatro petroleros chocaron con minas y se incendiaron en la zona del estrecho de Ormuz; EFE no pudo verificarlo de forma independiente (EFE, vía Infobae). Ese día, la agencia británica de seguridad marítima UKMTO informó que un proyectil alcanzó la sala de máquinas de un petrolero a 69 millas náuticas al noreste de Jubail, Arabia Saudita, con la tripulación a salvo (The New Arab). El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos (AFP, vía Arab News), y la Organización Marítima Internacional confirmó después dos marinos muertos y tres heridos (gCaptain). El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
           "lectura": "El Al Tarf estaba anclado, y eso suma los fondeaderos de Omán a los lugares donde un barco puede ser blanco sin cruzar Ormuz. Con 41,4% menos de cruces en una semana, es probable que los armadores empiecen a contar la espera como zona de riesgo, y que quedarse lejos del estrecho, que era la opción prudente, también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -246,7 +257,7 @@
             "nombre": "EFE, vía Infobae",
             "url": "https://www.infobae.com/america/agencias/2026/12/27/iran-afirma-que-otros-cuatro-petroleros-han-chocado-con-minas-en-plena-escalada-en-ormuz/"
           },
-          "actualizado": "2026-12-27T14:28",
+          "actualizado": "2026-12-28T09:12",
           "anterior": {
             "fecha": "2026-12-24",
             "hecho": "El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos. El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
