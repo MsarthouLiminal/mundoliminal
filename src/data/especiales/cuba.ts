@@ -157,6 +157,15 @@ export const ESPECIAL_CUBA = {
         'En lo que no sabemos: los contactos los afirman Trump y NBC News, el canciller cubano los niega.',
       ],
     },
+    {
+      n: 10,
+      hora: '2026-12-28T12:49',
+      cambios: [
+        'Trump pone un plazo sin fecha: hablar "por un periodo corto de tiempo" y después actuar.',
+        'Detalles de la operación según Dan Caine, condena de António Guterres y anuncio de Tim Kaine sobre los poderes de guerra.',
+        'En lo que no sabemos: cuánto dura el "periodo corto". En viene: nuevo Congreso de Estados Unidos el 3 de enero.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -260,6 +269,30 @@ export const ESPECIAL_CUBA = {
       estado: 'segun-eeuu',
       fuente: { nombre: 'EFE, vía HolaNews', url: 'https://holanews.com/trump-asegura-que-cuba-ha-desarrollado-un-programa-de-armamento-con-drones-y-misiles/' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-plazo-corto', revision: 10, hora: '', categoria: 'eeuu',
+      titulo: 'Trump: hablar "por un periodo corto de tiempo" y después actuar',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en Mar-a-Lago que su gobierno está dispuesto a hablar con los líderes cubanos "por un periodo corto de tiempo" y que después actuará. Agregó que la paciencia de Washington "no es ilimitada" (CNN Chile). No dio una fecha ni dijo en qué consistiría esa acción.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Raw Story', url: 'https://www.rawstory.com/trump-cuba-2678872042/' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-caine', revision: 10, hora: '', categoria: 'eeuu',
+      titulo: 'Caine: cuatro F-35A y ningún disparo cubano',
+      hecho: 'Dan Caine, jefe del Estado Mayor Conjunto de Estados Unidos, dijo que cuatro cazas F-35A hicieron el ataque, que todos los aviones volvieron a sus bases y que nadie les disparó. Entre los objetivos de la operación nombró preparar la evacuación del personal de la embajada en La Habana; también pidió a los militares cubanos no escalar más y dijo que el jefe del Comando Sur está en contacto con su par cubano (Revista Mercado).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'APA', url: 'https://en.apa.az/america/us-joint-chiefs-chairman-reveals-details-of-military-operation-against-cuba-545053' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-kaine', revision: 10, hora: '', categoria: 'eeuu',
+      titulo: 'Tim Kaine promete frenar los ataques desde el 3 de enero',
+      hecho: 'Tim Kaine, senador demócrata por Virginia, dijo que las nuevas mayorías demócratas, que asumen el 3 de enero, actuarán rápido con resoluciones de poderes de guerra y cortarán los fondos a las guerras sin autorización del Congreso.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Responsible Statecraft', url: 'https://responsiblestatecraft.org/congress-cuba-attack/' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
 
     // Cuba
@@ -446,6 +479,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'RTVC Noticias', url: 'https://www.rtvcnoticias.com/politica/gobierno/colombia-respalda-ataque-estados-unidos-cuba' },
       lugar: 'Bogotá', lat: 4.711, lon: -74.072,
     },
+    {
+      id: 'dip-guterres', revision: 10, hora: '', categoria: 'diplomacia',
+      titulo: 'Guterres: el ataque "viola el derecho internacional"',
+      hecho: 'António Guterres, secretario general de las Naciones Unidas, condenó el ataque ante la prensa: "Lo último que necesita nuestro mundo es otro enfrentamiento militar". Pidió a Estados Unidos y a Cuba que resuelvan sus diferencias con diálogo.',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía El Heraldo', url: 'https://www.elheraldo.co/mundo/2026/12/28/secretario-general-de-la-onu-condena-el-ataque-de-ee-uu-a-cuba-y-urge-a-evitar-una-mayor-escalada/' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
 
     // Uruguay
     {
@@ -498,11 +539,13 @@ export const ESPECIAL_CUBA = {
     'Si Cuba va a dar también una respuesta militar.',
     'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí, el canciller cubano dice que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
+    'Cuánto dura el "periodo corto" que Donald Trump da para hablar y qué haría después.',
   ],
 
   viene: [
     { cuando: '28 dic, 16:00', texto: 'Acto convocado por las autoridades cubanas en la Tribuna Antiimperialista, frente a la Embajada de Estados Unidos en La Habana.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
+    { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
   ],
 
   /** La lectura la escribe Martín Sarthou. Vacía, la página muestra que está pendiente. */
