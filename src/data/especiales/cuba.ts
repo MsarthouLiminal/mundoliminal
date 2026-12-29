@@ -470,6 +470,15 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, el nuevo vencimiento de la prohibición de volar reemplaza al del martes 29.',
       ],
     },
+    {
+      n: 47,
+      hora: '2026-12-29T17:55',
+      cambios: [
+        'Reuters: la inteligencia de Estados Unidos no indica que Cuba pueda atacarlo con drones, según dos funcionarios sin identificar.',
+        'En lo que viene, la reunión del Escudo de las Américas pasa a las 20:30, con cena a las 21:30.',
+        'El punto del mapa de la prohibición de volar pasa de La Habana a Santiago de Cuba.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -757,6 +766,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'CBS News', url: 'https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
+    {
+      id: 'eeuu-reuters-inteligencia', revision: 47, hora: '', categoria: 'eeuu',
+      titulo: 'Reuters: la inteligencia de Estados Unidos no indica que Cuba pueda atacarlo con drones',
+      hecho: 'Dos funcionarios estadounidenses, sin identificar, dijeron a Reuters que la información de inteligencia no indica que Cuba tenga capacidad para lanzar un ataque con drones contra Estados Unidos, y que su tecnología parece anticuada. Donald Trump, presidente de Estados Unidos, dijo que Cuba era una "amenaza directa" y que el ataque buscaba destruir drones y otras armas.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Reuters, vía SRN News', url: 'https://srnnews.com/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps/' },
+      fuente2: { nombre: 'Reuters, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/trump-faces-mounting-questions-over-060329456.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
 
     // Cuba
     {
@@ -905,8 +923,8 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'Aviso de la FAA', url: 'https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf' },
       fuente2: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
-      lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
-      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla.',
+      lugar: 'Santiago de Cuba', lat: 20.02, lon: -75.82,
+      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba.',
     },
     {
       id: 'terreno-danos-reuters', revision: 30, hora: '', categoria: 'terreno',
@@ -1261,7 +1279,7 @@ export const ESPECIAL_CUBA = {
   viene: [
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
-    { cuando: '29 dic, 20:45', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
+    { cuando: '29 dic, 20:30', texto: 'Reunión del Escudo de las Américas en Mar-a-Lago, con Donald Trump, y cena a las 21:30 (Latin Times). Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
     { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
     { cuando: '30 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
