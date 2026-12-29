@@ -407,6 +407,14 @@ export const ESPECIAL_CUBA = {
         'Sale de lo que viene la sesión del Consejo de Seguridad de las 12:00, que ya empezó.',
       ],
     },
+    {
+      n: 40,
+      hora: '2026-12-29T13:15',
+      cambios: [
+        'Vladimir Putin llama a Miguel Díaz-Canel y le expresa "firme solidaridad", según el Kremlin.',
+        'En lo que viene, la cena del Escudo de las Américas pasa a las 20:45 y se suman los países que mandan representantes.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1013,6 +1021,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/guterres-pide-proteger-a-los-cubanos-de-las-consecuencias-de-la-escalada-con-eeuu/' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
+    {
+      id: 'dip-putin-llamada', revision: 40, hora: '', categoria: 'diplomacia',
+      titulo: 'Putin llama a Díaz-Canel y le expresa "firme solidaridad"',
+      hecho: 'Vladimir Putin, presidente de Rusia, habló por teléfono con Miguel Díaz-Canel, presidente de Cuba, y le expresó "firme solidaridad", según el Kremlin. El comunicado llama al ataque una violación del derecho internacional y menciona más cooperación, sin detallar ayuda militar ni económica (EFE).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-diaz-canel/' },
+      lugar: 'Moscú', lat: 55.752, lon: 37.617,
+    },
 
     // Uruguay
     {
@@ -1126,7 +1142,7 @@ export const ESPECIAL_CUBA = {
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
     { cuando: '29 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre Cuba, salvo que la extienda otra vez (Antigua News).' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
-    { cuando: '29 dic', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae).' },
+    { cuando: '29 dic, 20:45', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
     { cuando: '5 ene', texto: 'Sesión clasificada del Comité de Inteligencia del Senado de Estados Unidos sobre el ataque, con Jay Clayton, director de Inteligencia Nacional, y John Ratcliffe, director de la CIA (NBC Miami).' },
