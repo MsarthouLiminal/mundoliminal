@@ -398,6 +398,15 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, el vencimiento de la prohibición de vuelos, el 29 de diciembre a las 16:00.',
       ],
     },
+    {
+      n: 39,
+      hora: '2026-12-29T12:41',
+      cambios: [
+        'António Guterres pide al Consejo de Seguridad que proteja a los cubanos de la escalada.',
+        'Mike Waltz dice que Donald Trump no dejará que Cuba sea "los hutíes del Caribe".',
+        'Sale de lo que viene la sesión del Consejo de Seguridad de las 12:00, que ya empezó.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -647,6 +656,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Demócrata, que cita a Fox News', url: 'https://www.democrata.es/internacional/eeuu-evacuacion-embajada-cuba-habana/' },
       fuente2: { nombre: 'CiberCuba', url: 'https://cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349443-diplomaticos-eeuu-podrian-tener-72-96-horas' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
+    },
+    {
+      id: 'eeuu-waltz-huties', revision: 39, hora: '28 dic', categoria: 'eeuu',
+      titulo: 'Waltz: Trump no dejará que Cuba sea "los hutíes del Caribe"',
+      hecho: 'Mike Waltz, embajador de Estados Unidos ante la ONU y próximo secretario de Prensa de la Casa Blanca, dijo a Fox News que Donald Trump, presidente de Estados Unidos, no va a permitir que el gobierno cubano se convierta en "los hutíes del Caribe", y que "todas las opciones están sobre la mesa" (Europa Press). Sobre si la amenaza era inmediata, contestó que ya no lo es, y que Trump no iba a esperar a que fuera abrumadora (The Daily Beast).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/eeuu-defiende-el-ataque-contra-cuba-para-evitar-que-la-isla-se-convierta-en-los-huties-del-caribe/' },
+      fuente2: { nombre: 'The Daily Beast', url: 'https://www.thedailybeast.com/fox-news-star-grills-trumps-new-mouthpiece-on-shock-strikes' },
+      lugar: 'Washington', ...WASH,
     },
 
     // Cuba
@@ -987,6 +1005,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/el-kremlin-afirma-que-trump-no-informo-a-putin-sobre-planes-de-ee-uu-de-atacar-cuba-KJ25794097' },
       lugar: 'Moscú', lat: 55.752, lon: 37.617,
     },
+    {
+      id: 'dip-guterres-consejo', revision: 39, hora: '', categoria: 'diplomacia',
+      titulo: 'Guterres pide al Consejo de Seguridad que proteja a los cubanos de la escalada',
+      hecho: 'António Guterres, secretario general de las Naciones Unidas, dijo en la sesión de emergencia que la población cubana no debería "cargar con las consecuencias de una confrontación militar" y pidió garantizarle alimentos, medicinas y energía. Repitió que el ataque viola el derecho internacional y reclamó a las partes que eviten nuevas acciones militares (EFE).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/guterres-pide-proteger-a-los-cubanos-de-las-consecuencias-de-la-escalada-con-eeuu/' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
 
     // Uruguay
     {
@@ -1098,7 +1124,6 @@ export const ESPECIAL_CUBA = {
 
   viene: [
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
-    { cuando: '29 dic, 12:00', texto: 'Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, confirmada por la ONU (Xinhua).' },
     { cuando: '29 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre Cuba, salvo que la extienda otra vez (Antigua News).' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '29 dic', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae).' },
