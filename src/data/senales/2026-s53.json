@@ -240,7 +240,7 @@
           "lon": -70.28,
           "etiqueta": "izq",
           "fecha": "2026-12-28",
-          "hecho": "El lunes 28, Daniel Mas, ministro de Minería de Chile, anunció que dos especialistas de la estatal Codelco seguirán las medidas de control en Los Bronces (Pauta), la mina de cobre de Anglo American paralizada hasta el 15 de enero tras los derrames que llegaron al Mapocho (BioBioChile). Codelco tiene cerca de 20% indirecto de la filial dueña de la mina y comparte con ella un plan para sumar 2,7 millones de toneladas de cobre en 21 años (The Rio Times), que el ministro dijo el domingo que habrá que revisar. La empresa contó casi 184.000 litros de ácido filtrados entre el 23 y el 25 de diciembre y los atribuye a restos del derrame del 19 (BioBioChile).",
+          "hecho": "El lunes 28, Daniel Mas, ministro de Minería de Chile, anunció que dos especialistas de la estatal Codelco seguirán las medidas de control en Los Bronces (Pauta), la mina de cobre de Anglo American paralizada hasta el 15 de enero tras los derrames que llegaron al Mapocho (BioBioChile). Codelco tiene cerca de 20% indirecto de la filial dueña de la mina y comparte con ella un plan para sumar 2,7 millones de toneladas de cobre en 21 años (The Rio Times), que el ministro dijo el domingo que habrá que revisar. La empresa contó casi 184.000 litros de ácido filtrados entre el 23 y el 25 de diciembre y los atribuye a restos del derrame del 19 (BioBioChile). Sernageomin, el servicio de geología y minería de Chile, informó en cambio que no hubo derrames al estero San Francisco entre el 24 y el 27 de diciembre (BioBioChile).",
           "lectura": "Codelco es socia de la mina, parte de un plan conjunto que el gobierno quiere revisar y, desde el lunes, también la que aporta los ojos para vigilarla. Es probable que Santiago gane en conocimiento técnico lo que pierde en distancia, porque quien informa sobre los arreglos tiene dinero puesto en que la mina vuelva a producir.",
           "tendencia": "escala",
           "intensidad": 2,
@@ -251,7 +251,7 @@
             "nombre": "Pauta",
             "url": "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
           },
-          "actualizado": "2026-12-29T07:51"
+          "actualizado": "2026-12-29T07:57"
         },
         {
           "n": 6,
