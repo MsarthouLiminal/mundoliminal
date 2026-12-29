@@ -345,6 +345,17 @@ export const ESPECIAL_CUBA = {
         'La Unión Europea pide "máxima contención" sin condenar, y Eslovaquia no firma.',
       ],
     },
+    {
+      n: 33,
+      hora: '2026-12-29T08:41',
+      cambios: [
+        'Washington dice que habla con La Habana sobre una salida ordenada del personal de su embajada.',
+        'ABC News: Marco Rubio dijo a legisladores que un ataque preventivo no requiere pruebas de una amenaza inminente (sin confirmar).',
+        'El Reino Unido no apoya el ataque y dice que no vio pruebas que lo justifiquen.',
+        'El ataque también dañó viviendas cercanas al astillero de Casablanca (EFE).',
+        'En lo que no se sabe, cambia la línea de los contactos entre Washington y La Habana.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -560,6 +571,23 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Express Tribune', url: 'https://tribune.com.pk/story/2647956/us-claim-of-cuban-drone-threat-bullsht-sources-tell-cnn' },
       lugar: 'Washington', ...WASH,
     },
+    {
+      id: 'eeuu-embajada-contacto', revision: 33, hora: '28 dic', categoria: 'eeuu',
+      titulo: 'Washington dice que habla con La Habana sobre la salida de su embajada',
+      hecho: 'Dylan Johnson, subsecretario de Estado para Asuntos Públicos Globales de Estados Unidos, dijo el lunes que su gobierno está en contacto con las autoridades cubanas para una "salida ordenada" del personal, si hiciera falta. No anunció una evacuación, y La Habana no confirmó esas conversaciones (Antigua News).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/eeuu-negocia-con-cuba-la-salida-ordenada-de-su-personal-diplomatico-en-la-habana-si-fuera-necesario/' },
+      fuente2: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/29/us-cuba-talks-havana-embassy-staff-departure' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-rubio-inminente', revision: 33, hora: '28 dic', categoria: 'eeuu',
+      titulo: 'Rubio dijo al Congreso que no hacía falta una amenaza inminente, según ABC News',
+      hecho: 'Marco Rubio, secretario de Estado, dijo a legisladores que un ataque preventivo no requiere pruebas de una amenaza inminente, según fuentes anónimas de ABC News. Funcionarios del gobierno les reconocieron que Cuba no planeaba un ataque inminente y alegaron que bastaba con sus drones y otras capacidades ofensivas cerca de Estados Unidos.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'ABC News', url: 'https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
 
     // Cuba
     {
@@ -708,6 +736,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Reuters, vía Devdiscourse', url: 'https://www.devdiscourse.com/article/international/4026427-us-prepared-for-cuba-retaliation-that-never-came' },
       lugar: 'Puerto, La Habana', lat: 23.147, lon: -82.338,
     },
+    {
+      id: 'terreno-viviendas', revision: 33, hora: '28 dic', categoria: 'terreno',
+      titulo: 'El ataque también dañó viviendas cercanas al astillero',
+      hecho: 'La agencia EFE informó de ventanas rotas y escombros en casas de la zona de Casablanca, en La Habana. Ordenys Boloy, un vecino de 51 años, mostró el hueco que un fragmento de concreto abrió en una pared de su casa (EFE, vía El Comercio). No encontramos un número oficial de casas afectadas.',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Aristegui Noticias', url: 'https://aristeguinoticias.com/2812/mundo/reportan-danos-en-viviendas-cercanas-al-sitio-del-ataque-de-ee-uu-en-la-habana' },
+      fuente2: { nombre: 'EFE, vía El Comercio', url: 'https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-vecino-reporta-danos-en-su-casa-tras-ataque-de-estados-unidos-a-instalaciones-militares-en-la-habana-noticia/' },
+      lugar: 'Casablanca, La Habana', ...CASABLANCA,
+    },
 
     // Reacciones
     {
@@ -759,7 +796,6 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'AFP (Yahoo Noticias)', url: 'https://es-us.noticias.yahoo.com/eeuu-cabo-ataque-precisi%C3%B3n-instalaciones-083734893.html' },
       lugar: 'Teherán', lat: 35.689, lon: 51.389,
     },
-
     {
       id: 'dip-evacuacion', revision: 2, hora: '', categoria: 'diplomacia',
       titulo: 'Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes',
@@ -863,6 +899,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Infobae', url: 'https://www.infobae.com/america/mundo/2026/12/29/la-union-europea-pidio-maxima-contencion-para-evitar-una-escalada-militar-tras-la-operacion-de-eeuu-contra-cuba/' },
       lugar: 'Bruselas', lat: 50.843, lon: 4.383,
     },
+    {
+      id: 'dip-reino-unido', revision: 33, hora: '', categoria: 'diplomacia',
+      titulo: 'El Reino Unido no apoya el ataque y dice que no vio pruebas que lo justifiquen',
+      hecho: 'Ed Miliband, canciller británico, dijo este martes que no vio pruebas que justifiquen la acción militar según el derecho internacional. Aseguró que su país no participó ni va a participar en acciones militares contra Cuba, y pidió desescalar.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Bloomberg, vía Business Standard', url: 'https://www.business-standard.com/amp/world-news/uk-says-it-cannot-support-trump-s-cuba-strikes-sees-no-legal-justification-126122900664_1.html' },
+      fuente2: { nombre: 'Evening Standard, vía Yahoo', url: 'https://uk.news.yahoo.com/britain-cannot-support-trump-cuba-085724690.html' },
+      lugar: 'Londres', lat: 51.503, lon: -0.128,
+    },
 
     // Uruguay
     {
@@ -955,7 +1000,7 @@ export const ESPECIAL_CUBA = {
     'Quién es el herido que informa La Habana y si hubo otras víctimas.',
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
-    'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí; Miguel Díaz-Canel y su canciller, Bruno Rodríguez Parrilla, dicen que no.',
+    'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
