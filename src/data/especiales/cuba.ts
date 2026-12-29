@@ -389,6 +389,15 @@ export const ESPECIAL_CUBA = {
         'The Washington Post no vio armas ni drones en las imágenes que examinó.',
       ],
     },
+    {
+      n: 38,
+      hora: '2026-12-29T12:07',
+      cambios: [
+        'Estados Unidos extiende por segunda vez la prohibición de volar sobre Cuba, hasta el martes 29 a las 16:00 de Montevideo.',
+        'El Kremlin dice que Donald Trump no le avisó a Vladimir Putin del ataque (sin confirmar).',
+        'En lo que viene, el vencimiento de la prohibición de vuelos, el 29 de diciembre a las 16:00.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -772,13 +781,14 @@ export const ESPECIAL_CUBA = {
       corregido: 'El 28 de diciembre a las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido. El 29 de diciembre se reemplazó "No dio datos del herido": la televisión estatal cubana lo identificó.',
     },
     {
-      id: 'terreno-espacio-aereo', revision: 19, hora: '', categoria: 'terreno',
+      id: 'terreno-espacio-aereo', revision: 38, hora: '', categoria: 'terreno',
       titulo: 'Estados Unidos prohíbe volar sobre Cuba y Europa advierte del riesgo',
-      hecho: 'La Administración Federal de Aviación de Estados Unidos extendió hasta el martes 29 a las 11:00 de Montevideo la prohibición a sus aerolíneas de entrar en el espacio aéreo cubano. La agencia europea de seguridad aérea recomendó no volar ahí, con un aviso vigente hasta el 4 de enero.',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos extendió por segunda vez, hasta el martes 29 a las 16:00 de Montevideo, la prohibición a sus aerolíneas de entrar en el espacio aéreo cubano (Antigua News). La agencia europea de seguridad aérea recomendó no volar ahí, con un aviso vigente hasta el 4 de enero (Flightradar24).',
       estado: 'confirmado',
-      fuente: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
+      fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/29/faa-extends-havana-flight-restrictions-3pm-cuba-december-29' },
+      fuente2: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
-      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00.',
+      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00.',
     },
     {
       id: 'terreno-danos-reuters', revision: 30, hora: '', categoria: 'terreno',
@@ -969,6 +979,14 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Evening Standard, vía Yahoo', url: 'https://uk.news.yahoo.com/britain-cannot-support-trump-cuba-085724690.html' },
       lugar: 'Londres', lat: 51.503, lon: -0.128,
     },
+    {
+      id: 'dip-rusia-sin-aviso', revision: 38, hora: '', categoria: 'diplomacia',
+      titulo: 'El Kremlin dice que Trump no le avisó a Putin del ataque a Cuba',
+      hecho: 'Dmitri Peskov, portavoz de la Presidencia de Rusia, dijo este martes que Donald Trump, presidente de Estados Unidos, no informó a Vladimir Putin, presidente de Rusia, de sus planes de atacar Cuba. Agregó que por ahora no hay una llamada prevista entre los dos y que Moscú seguirá en contacto con Washington (EFE).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/el-kremlin-afirma-que-trump-no-informo-a-putin-sobre-planes-de-ee-uu-de-atacar-cuba-KJ25794097' },
+      lugar: 'Moscú', lat: 55.752, lon: 37.617,
+    },
 
     // Uruguay
     {
@@ -1081,6 +1099,7 @@ export const ESPECIAL_CUBA = {
   viene: [
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
     { cuando: '29 dic, 12:00', texto: 'Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, confirmada por la ONU (Xinhua).' },
+    { cuando: '29 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre Cuba, salvo que la extienda otra vez (Antigua News).' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '29 dic', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
