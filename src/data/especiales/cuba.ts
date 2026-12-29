@@ -337,6 +337,14 @@ export const ESPECIAL_CUBA = {
         'Corrección en la declaración de Brasil, Canadá y México: la preocupación es por la situación en Cuba tras los ataques.',
       ],
     },
+    {
+      n: 32,
+      hora: '2026-12-29T07:50',
+      cambios: [
+        'CNN: cuatro fuentes anónimas que conocen los informes de inteligencia ven rudimentarios los drones cubanos (sin confirmar).',
+        'La Unión Europea pide "máxima contención" sin condenar, y Eslovaquia no firma.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -542,6 +550,15 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'Military Times, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/pentagon-reinforced-guantanamo-bay-ahead-182936938.html' },
       lugar: 'Base naval de Guantánamo, Cuba', punto: 'Guantánamo', lat: 19.906, lon: -75.097,
+    },
+    {
+      id: 'eeuu-inteligencia-drones', revision: 32, hora: '', categoria: 'eeuu',
+      titulo: 'CNN: fuentes de inteligencia ven rudimentarios los drones cubanos',
+      hecho: 'Cuatro fuentes anónimas que conocen los informes de inteligencia de Estados Unidos dijeron a CNN que los drones de fabricación cubana son rudimentarios y que Cuba no parece tener los sistemas para guiarlos hasta un blanco; una llamó a la amenaza "no seria". Según una fuente, Rusia le entregó a Cuba varios drones de ataque, y no está claro si el bombardeo los dañó. La Casa Blanca sostiene que eliminó una "amenaza directa".',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CNN, vía Ukrainska Pravda', url: 'https://www.yahoo.com/news/us/articles/cnn-cuban-made-drones-rudimentary-230600636.html' },
+      fuente2: { nombre: 'Express Tribune', url: 'https://tribune.com.pk/story/2647956/us-claim-of-cuban-drone-threat-bullsht-sources-tell-cnn' },
+      lugar: 'Washington', ...WASH,
     },
 
     // Cuba
@@ -836,6 +853,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/28/panama-se-ofrece-como-sede-de-un-encuentro-entre-eeuu-y-cuba-y-les-pide-contencion/' },
       fuente2: { nombre: 'La Estrella de Panamá', url: 'https://www.laestrella.com.pa/panama/nacional/cancilleria-de-panama-ofrece-ser-sede-de-un-dialogo-entre-estados-unidos-y-cuba-ante-las-tensiones-CJ28212303' },
       lugar: 'Ciudad de Panamá', lat: 8.95, lon: -79.53,
+    },
+    {
+      id: 'dip-ue-declaracion', revision: 32, hora: '', categoria: 'diplomacia',
+      titulo: 'La Unión Europea pide "máxima contención" sin condenar, y Eslovaquia no firma',
+      hecho: 'Kaja Kallas, alta representante de la Unión Europea para la política exterior, difundió una declaración de 26 de los 27 países que expresa "preocupación por la acción militar contra Cuba" y pide "evitar nuevas acciones militares". También reclama a La Habana que libere a los presos políticos. Eslovaquia no la firmó: Robert Fico, su primer ministro, condenó el ataque como "agresión militar".',
+      estado: 'confirmado',
+      fuente: { nombre: 'Proceso', url: 'https://www.proceso.com.mx/internacional/2026/12/28/ue-evita-condenar-el-ataque-de-eu-a-cuba-en-un-comunicado-sin-la-firma-de-eslovaquia-386292.html' },
+      fuente2: { nombre: 'Infobae', url: 'https://www.infobae.com/america/mundo/2026/12/29/la-union-europea-pidio-maxima-contencion-para-evitar-una-escalada-militar-tras-la-operacion-de-eeuu-contra-cuba/' },
+      lugar: 'Bruselas', lat: 50.843, lon: 4.383,
     },
 
     // Uruguay
