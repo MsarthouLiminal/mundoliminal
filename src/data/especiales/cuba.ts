@@ -320,6 +320,14 @@ export const ESPECIAL_CUBA = {
         'En lo que viene: sesión clasificada del Comité de Inteligencia del Senado, el 5 de enero.',
       ],
     },
+    {
+      n: 30,
+      hora: '2026-12-28T21:48',
+      cambios: [
+        'Reuters verificó daños en al menos seis edificios del puerto: entrada nueva, y cambian la del programa de drones y lo que no sabemos.',
+        'Brasil, Canadá y México ofrecen facilitar el diálogo. Brasil condena el ataque.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -335,10 +343,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-objetivo', revision: 1, hora: '4:08', categoria: 'eeuu',
       titulo: 'Trump: el blanco era un programa de drones de ataque',
-      hecho: 'Según Trump, en ese astillero Cuba fabricaba, ensamblaba y probaba drones de ataque "anfibios y aéreos" que podían amenazar a Estados Unidos, y "todas las armas ofensivas" fueron destruidas. No hay una evaluación independiente del daño.',
+      hecho: 'Según Trump, en ese astillero Cuba fabricaba, ensamblaba y probaba drones de ataque "anfibios y aéreos" que podían amenazar a Estados Unidos, y "todas las armas ofensivas" fueron destruidas. Reuters verificó daños en al menos seis edificios, pero no encontramos una comprobación independiente de las armas que Washington dice haber destruido.',
       estado: 'segun-eeuu',
       fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/news/cuba-us-military-strikes/' },
+      fuente2: { nombre: 'Reuters, vía Devdiscourse', url: 'https://www.devdiscourse.com/article/international/4026427-us-prepared-for-cuba-retaliation-that-never-came' },
       lugar: 'Washington', ...WASH,
+      corregido: 'A las 21:48 se reemplazó "No hay una evaluación independiente del daño": Reuters verificó daños en al menos seis edificios.',
     },
     {
       id: 'eeuu-limitado', revision: 1, hora: '4:17', categoria: 'eeuu',
@@ -664,6 +674,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
       corregido: 'A las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00.',
     },
+    {
+      id: 'terreno-danos-reuters', revision: 30, hora: '', categoria: 'terreno',
+      titulo: 'Reuters verifica daños en al menos seis edificios del puerto de La Habana',
+      hecho: 'Al menos seis edificios cercanos al puerto tienen daños de distinto grado, según imágenes satelitales de Planet Labs y videos que verificó Reuters. El más afectado quedó en escombros, con solo las columnas en pie. Estados Unidos había informado que las bombas alcanzaron cuatro depósitos.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Reuters, vía Devdiscourse', url: 'https://www.devdiscourse.com/article/international/4026427-us-prepared-for-cuba-retaliation-that-never-came' },
+      lugar: 'Puerto, La Habana', lat: 23.147, lon: -82.338,
+    },
 
     // Reacciones
     {
@@ -782,6 +800,24 @@ export const ESPECIAL_CUBA = {
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
       corregido: 'A las 18:05 se agregó la fecha de la sesión, anunciada por la misión rusa ante la ONU.',
     },
+    {
+      id: 'dip-brasil-canada-mexico', revision: 30, hora: '', categoria: 'diplomacia',
+      titulo: 'Brasil, Canadá y México ofrecen facilitar el diálogo y piden evitar otro ataque',
+      hecho: 'En una declaración conjunta, los ministros de Relaciones Exteriores de los tres países expresaron "profunda preocupación" por los ataques militares de Estados Unidos y pidieron "evitar toda nueva acción militar". Recordaron que la Carta de la ONU prohíbe la amenaza y el uso de la fuerza, y se declararon "dispuestos a apoyar y facilitar el diálogo, si se considera útil", con respaldo de Naciones Unidas (Aristegui Noticias).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Itamaraty', url: 'https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-ministros-das-relacoes-exteriores-do-brasil-do-canada-e-do-mexico-sobre-a-situacao-em-cuba' },
+      fuente2: { nombre: 'Aristegui Noticias', url: 'https://aristeguinoticias.com/2812/mexico/mexico-brasil-y-canada-piden-evitar-toda-nueva-accion-militar-sobre-cuba/' },
+      lugar: 'Brasilia', lat: -15.794, lon: -47.882,
+    },
+    {
+      id: 'dip-brasil-condena', revision: 30, hora: '8:59', categoria: 'diplomacia',
+      titulo: 'Brasil condena el ataque y pide el cese inmediato de las hostilidades',
+      hecho: 'Itamaraty, la cancillería de Brasil, condenó "en los más vehementes términos" los ataques de Estados Unidos y los llamó una "flagrante violación del derecho internacional". Pidió el cese inmediato de las hostilidades y una solución pacífica, y reafirmó el derecho de Cuba a decidir su propio destino político (nota oficial del lunes 28, citada por InfoMoney).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Nota de Itamaraty', url: 'https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/ataque-dos-estados-unidos-a-cuba' },
+      fuente2: { nombre: 'InfoMoney', url: 'https://www.infomoney.com.br/mundo/itamaraty-brasil-condena-nos-mais-veementes-termos-ataques-dos-eua-a-cuba/' },
+      lugar: 'Brasilia', lat: -15.794, lon: -47.882,
+    },
 
     // Uruguay
     {
@@ -872,7 +908,7 @@ export const ESPECIAL_CUBA = {
 
   noSabemos: [
     'Quién es el herido que informa La Habana y si hubo otras víctimas.',
-    'Qué se destruyó de verdad: no hay una evaluación independiente del daño.',
+    'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
     'Si hubo contactos entre Washington y La Habana, y con quién: Donald Trump y NBC News dicen que sí; Miguel Díaz-Canel y su canciller, Bruno Rodríguez Parrilla, dicen que no.',
     'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
