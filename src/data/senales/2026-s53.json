@@ -295,25 +295,25 @@
       "senales": [
         {
           "n": 7,
-          "titulo": "Ormuz: dos petroleros alcanzados y un dron iraní destruido en un día",
-          "lugar": "Khasab, Omán / Estrecho de Ormuz",
+          "titulo": "Ormuz: un dron mata a un marino y la alarma llega hasta Irak",
+          "lugar": "Estrecho de Ormuz / Al Faw, Irak",
           "lugarMapa": "Khasab",
           "lat": 26.3,
           "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-12-28",
-          "hecho": "El lunes 28, proyectiles de origen desconocido alcanzaron a dos petroleros que cruzaban el estrecho de Ormuz, uno a 9 millas náuticas al este de Kumzar y otro a 7 al norte de Khasab, en Omán; hubo un tripulante herido, según la agencia británica de seguridad marítima UKMTO, y no hay responsable identificado (Reuters, vía Free Malaysia Today). El mismo día, el Comando Central de Estados Unidos dijo que destruyó un dron marino iraní sospechado de intentar colocar minas en el estrecho (Fox News, vía Yahoo). El jueves 24, otro proyectil había alcanzado al petrolero Al Tarf, fondeado frente a Shinas, en Omán, con dos marinos muertos y tres heridos, según la Organización Marítima Internacional (gCaptain), y en la semana previa los cruces por Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
-          "lectura": "Los dos petroleros del lunes estaban cruzando Ormuz y el Al Tarf, cuatro días antes, estaba anclado frente a Omán: hubo barcos alcanzados en la ruta y en la sala de espera. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
+          "fecha": "2026-12-29",
+          "hecho": "El lunes 28, un dron alcanzó en Ormuz, frente a Kumzar, en Omán, al buque Ocean Freedom, de bandera de Antigua y Barbuda, y murió el marino indio Tudar Bellarmine Fernando, según confirmó el martes 29 Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, que no dijo quién lo lanzó (Gulf News). El mismo lunes hubo un petrolero alcanzado cerca de Khasab, según la agencia británica de seguridad marítima UKMTO (Reuters), y daños en el gasero catarí Bu Samra, según la naviera Nakilat (Al Arabiya); el martes, un proyectil explotó sin daños junto a otro petrolero a 42 millas náuticas al sur de Al Faw, en Irak (Reuters). El jueves 24 había sido alcanzado el petrolero Al Tarf, fondeado frente a Omán, con dos marinos muertos (gCaptain), y en la semana previa los cruces por Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
+          "lectura": "Los barcos del lunes estaban en Ormuz, el Al Tarf estaba anclado frente a Omán y el petrolero del martes estaba frente a Irak, en la otra punta del Golfo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
           "dato": "41,4%",
-          "objetivo": "Petroleros",
+          "objetivo": "Barcos",
           "fuente": {
-            "nombre": "Reuters, vía Free Malaysia Today",
-            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz"
+            "nombre": "Gulf News",
+            "url": "https://gulfnews.com/uae/indian-seafarers-death-in-hormuz-attack-consulate-in-dubai-offers-support-to-family-1.500799230"
           },
-          "actualizado": "2026-12-29T07:51",
+          "actualizado": "2026-12-29T13:15",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
@@ -324,6 +324,28 @@
               "url": "https://arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
             }
           }
+        },
+        {
+          "n": 13,
+          "titulo": "Un choque en el puente Belgrano corta el paso por la hidrovía",
+          "lugar": "Puente General Belgrano, Corrientes / Resistencia, Argentina",
+          "lugarMapa": "Corrientes",
+          "lat": -27.47,
+          "lon": -58.86,
+          "etiqueta": "der",
+          "fecha": "2026-12-29",
+          "hecho": "El martes 29 seguía cerrado el paso de barcos bajo el puente General Belgrano, entre Corrientes y Resistencia, después de que el 23 una barcaza golpeara una defensa y el pilote 5 con el río Paraná crecido (El Litoral y Marine Insight). El convoy, del remolcador boliviano Gamarra, llevaba más de 30.500 toneladas de mineral de hierro de Asunción a Nueva Palmira, en Uruguay (MundoMarítimo). Esperan unas 20 embarcaciones, según medios argentinos, o 56, según el sector fluvial paraguayo (Marine Insight), y la reapertura depende de las pericias y de la Justicia de Corrientes (El Litoral).",
+          "lectura": "El hierro que salió de Asunción hacia Nueva Palmira quedó frenado por un pilote argentino, y con eso la demora también es de un puerto uruguayo. Es probable que la espera la defina el expediente antes que el río, porque una crecida baja sola y una pericia necesita firma.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Hidrovía",
+          "dato": "30.500 toneladas",
+          "objetivo": "Paso fluvial",
+          "fuente": {
+            "nombre": "El Litoral",
+            "url": "https://www.ellitoral.com.ar/sociedad/2026-12-29-11-6-0-continua-cerrada-la-navegacion-bajo-el-puente-belgrano-tras-el-choque-de-una-barcaza"
+          },
+          "actualizado": "2026-12-29T13:15"
         },
         {
           "n": 8,
@@ -365,7 +387,8 @@
           "fuente": {
             "nombre": "Blasina y Asociados",
             "url": "https://blasinayasociados.com/en-noviembre-la-exportacion-de-carne-a-la-ue-fue-la-mas-alta-en-15-meses-y-por-un-monto-record/"
-          }
+          },
+          "rotada": "2026-12-29T13:15"
         }
       ],
       "tambienTitulo": "También en el radar",
