@@ -19,7 +19,7 @@
           "lon": -82.34,
           "etiqueta": "izq",
           "fecha": "2026-12-28",
-          "hecho": "El lunes 28, Bruno Rodríguez Parrilla, canciller de Cuba, anunció la ruptura de relaciones diplomáticas con Estados Unidos y la salida de sus diplomáticos, con un plazo por fijar (AP; NBC Miami). Negó además haber dialogado con Washington (Excélsior), aunque NBC News había informado que Marco Rubio, secretario de Estado, llamó a dirigentes cubanos por el ataque. A las 4 de Montevideo, cazas F-35 habían atacado el puerto de La Habana: Donald Trump, presidente de Estados Unidos, dijo que destruyó una instalación militar y un astillero donde Cuba fabricaba drones, y funcionarios de su país hablaron de cuatro depósitos, en una operación limitada y sin otra prevista (CBS News). Miguel Díaz-Canel, presidente de Cuba, informó un herido y negó tener armamento ofensivo contra Estados Unidos (Primicias); después dijo en un video que Cuba \"nunca atacará a Estados Unidos\", aunque no renuncia a defenderse (EFE, vía Infobae); Reuters verificó daños en al menos seis edificios con imágenes satelitales y videos. Trump amenazó con un ataque \"mucho más poderoso\" si Cuba responde (AP, vía PBS). En Mar-a-Lago dijo que hablará con La Habana \"por un periodo corto de tiempo\" y que después actuará (Raw Story; CNN Chile), que hay conversaciones previstas para el lunes y el martes con los principales dirigentes cubanos (AFP, vía Insider Paper) y que \"puede que vayamos hasta el final\", aunque no lo considera necesario (CBS News; EFE, vía Unitel). La Cancillería de Uruguay expresó su \"firme rechazo a la acción militar unilateral\" (Búsqueda).",
+          "hecho": "El lunes 28, Bruno Rodríguez Parrilla, canciller de Cuba, anunció la ruptura de relaciones con Estados Unidos (NBC Miami), horas después de que cazas F-35A atacaran cuatro depósitos en el puerto de La Habana; Reuters verificó daños en al menos seis edificios y Miguel Díaz-Canel, presidente de Cuba, informó un herido. Donald Trump, presidente de Estados Unidos, amenaza con un golpe \"mucho más poderoso\" si Cuba responde (AP). Cuatro fuentes que conocen los informes de inteligencia dijeron a CNN que los drones de fabricación cubana son rudimentarios (Express Tribune). En el Congreso hay críticas en los dos partidos: Brian Fitzpatrick, representante republicano por Pensilvania, pide llevar al pleno una resolución de poderes de guerra (Spectrum News), y los demócratas, que toman el control del Congreso en enero, anuncian que impulsarán una (AP).",
           "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -31,7 +31,7 @@
             "url": "https://www.nbcmiami.com/news/local/cuba/cuba-orders-u-s-diplomats-to-leave-as-it-severs-remaining-ties/3904795/"
           },
           "fija": true,
-          "actualizado": "2026-12-28T21:48",
+          "actualizado": "2026-12-29T07:51",
           "anterior": {
             "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
             "fecha": "2026-12-26",
@@ -127,6 +127,28 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 12,
+          "titulo": "China debate su primera ley integral de inteligencia artificial",
+          "lugar": "Beijing, China",
+          "lugarMapa": "Beijing",
+          "lat": 39.9,
+          "lon": 116.38,
+          "etiqueta": "izq",
+          "fecha": "2026-12-28",
+          "hecho": "El lunes 28, el Comité Permanente de la Asamblea Popular Nacional de China recibió para su primera lectura el proyecto de ley de inteligencia artificial, de seis capítulos y 81 artículos. Prevé una regulación por niveles, reglas especiales para la \"IA clave\" y responsabilidad legal para quien no cumpla las obligaciones de seguridad (Xinhua). La sesión termina el 31 de diciembre (Decrypt).",
+          "lectura": "Beijing presenta su ley de inteligencia artificial un día después de que Donald Trump dejara avanzar la que le endurece la compra de chips. Es probable que la expresión que más pese sea \"IA clave\", porque el resumen oficial la nombra sin definirla, y mientras no se aclare cada empresa tendrá que adivinar de qué lado de la línea quedó.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Ley IA China",
+          "dato": "81 artículos",
+          "objetivo": "Regulación",
+          "fuente": {
+            "nombre": "Xinhua",
+            "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html"
+          },
+          "actualizado": "2026-12-29T07:51"
+        },
+        {
           "n": 10,
           "titulo": "Trump no firma la ley de chips a China, pero la deja avanzar",
           "lugar": "Washington, EE.UU.",
@@ -187,7 +209,8 @@
           "fuente": {
             "nombre": "La Nación",
             "url": "https://www.lanacion.com.ar/politica/el-congreso-sanciono-la-ley-del-super-rigi-que-amplia-los-beneficios-para-las-grandes-inversiones-nid22122026/"
-          }
+          },
+          "rotada": "2026-12-29T07:51"
         }
       ],
       "tambienTitulo": "También en el radar",
@@ -208,6 +231,28 @@
       "nombre": "Minerales críticos",
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
+        {
+          "n": 11,
+          "titulo": "Chile suma a Codelco al seguimiento de la mina de Anglo American",
+          "lugar": "Los Bronces, Chile",
+          "lugarMapa": "Los Bronces",
+          "lat": -33.15,
+          "lon": -70.28,
+          "etiqueta": "izq",
+          "fecha": "2026-12-28",
+          "hecho": "El lunes 28, Daniel Mas, ministro de Minería de Chile, anunció que dos especialistas de la estatal Codelco seguirán las medidas de control en Los Bronces (Pauta), la mina de cobre de Anglo American paralizada hasta el 15 de enero tras los derrames que llegaron al Mapocho (BioBioChile). Codelco tiene cerca de 20% indirecto de la filial dueña de la mina y comparte con ella un plan para sumar 2,7 millones de toneladas de cobre en 21 años (The Rio Times), que el ministro dijo el domingo que habrá que revisar. La empresa contó casi 184.000 litros de ácido filtrados entre el 23 y el 25 de diciembre y los atribuye a restos del derrame del 19 (BioBioChile).",
+          "lectura": "Codelco es socia de la mina, parte de un plan conjunto que el gobierno quiere revisar y, desde el lunes, también la que aporta los ojos para vigilarla. Es probable que Santiago gane en conocimiento técnico lo que pierde en distancia, porque quien informa sobre los arreglos tiene dinero puesto en que la mina vuelva a producir.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Los Bronces",
+          "dato": "184.000 litros",
+          "objetivo": "Mina de cobre",
+          "fuente": {
+            "nombre": "Pauta",
+            "url": "https://www.pauta.cl/actualidad/2026/12/28/gobierno-incorpora-a-especialistas-de-codelco-para-supervisar-medidas-de-control-en-los-bronces.html"
+          },
+          "actualizado": "2026-12-29T07:51"
+        },
         {
           "n": 6,
           "titulo": "China multa a dos filiales japonesas por exportar galio sin licencia",
@@ -250,26 +295,27 @@
       "senales": [
         {
           "n": 7,
-          "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
-          "lugar": "Shinas, Omán / Estrecho de Ormuz",
-          "lugarMapa": "Shinas",
-          "lat": 24.75,
-          "lon": 56.55,
+          "titulo": "Ormuz: dos petroleros alcanzados y un dron iraní destruido en un día",
+          "lugar": "Khasab, Omán / Estrecho de Ormuz",
+          "lugarMapa": "Khasab",
+          "lat": 26.3,
+          "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2026-12-27",
-          "hecho": "El domingo 27, Irán dijo que otros cuatro petroleros chocaron con minas y se incendiaron en la zona del estrecho de Ormuz; EFE no pudo verificarlo de forma independiente (EFE, vía Infobae). Ese día, la agencia británica de seguridad marítima UKMTO informó que un proyectil alcanzó la sala de máquinas de un petrolero a 69 millas náuticas al noreste de Jubail, Arabia Saudita, con la tripulación a salvo (The New Arab). El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos (AFP, vía Arab News), y la Organización Marítima Internacional confirmó después dos marinos muertos y tres heridos (gCaptain). El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
-          "lectura": "El Al Tarf estaba anclado, y eso suma los fondeaderos de Omán a los lugares donde un barco puede ser blanco sin cruzar Ormuz. Con 41,4% menos de cruces en una semana, es probable que los armadores empiecen a contar la espera como zona de riesgo, y que quedarse lejos del estrecho, que era la opción prudente, también pase a tener precio.",
+          "fecha": "2026-12-28",
+          "hecho": "El lunes 28, proyectiles de origen desconocido alcanzaron a dos petroleros que cruzaban el estrecho de Ormuz, uno a 9 millas náuticas al este de Kumzar y otro a 7 al norte de Khasab, en Omán; hubo un tripulante herido, según la agencia británica de seguridad marítima UKMTO, y no hay responsable identificado (Reuters, vía Free Malaysia Today). El mismo día, el Comando Central de Estados Unidos dijo que destruyó un dron marino iraní sospechado de intentar colocar minas en el estrecho (Fox News, vía Yahoo). El jueves 24, otro proyectil había alcanzado al petrolero Al Tarf, fondeado frente a Shinas, en Omán, con dos marinos muertos y tres heridos, según la Organización Marítima Internacional (gCaptain), y en la semana previa los cruces por Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
+          "lectura": "Los dos petroleros del lunes estaban cruzando Ormuz y el Al Tarf, cuatro días antes, estaba anclado frente a Omán: hubo barcos alcanzados en la ruta y en la sala de espera. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
-          "corto": "Omán",
+          "corto": "Ormuz",
           "dato": "41,4%",
-          "objetivo": "Fondeadero",
+          "objetivo": "Petroleros",
           "fuente": {
-            "nombre": "EFE, vía Infobae",
-            "url": "https://www.infobae.com/america/agencias/2026/12/27/iran-afirma-que-otros-cuatro-petroleros-han-chocado-con-minas-en-plena-escalada-en-ormuz/"
+            "nombre": "Reuters, vía Free Malaysia Today",
+            "url": "https://www.freemalaysiatoday.com/category/world/2026/12/29/two-tankers-struck-by-projectiles-near-oman-while-transiting-hormuz"
           },
-          "actualizado": "2026-12-28T09:12",
+          "actualizado": "2026-12-29T07:51",
           "anterior": {
+            "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
             "hecho": "El jueves 24, un proyectil alcanzó al petrolero Al Tarf, con bandera de Nicaragua, fondeado frente a Shinas, en el golfo de Omán; Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, informó dos marinos indios desaparecidos y tres heridos. El mismo día, la agencia británica de seguridad marítima UKMTO informó otro ataque al norte de Sohar, y nadie se adjudicó ninguno de los dos. La semana anterior, los cruces por Ormuz habían bajado a 126, 41,4% menos que los 215 de la precedente, según Kpler y MarineTraffic (The National).",
             "lectura": "El Al Tarf estaba anclado, y eso suma los fondeaderos de Omán a los lugares donde un barco puede ser blanco sin cruzar Ormuz. Con 41,4% menos de cruces en una semana, es probable que los armadores empiecen a contar la espera como zona de riesgo, y que quedarse lejos del estrecho, que era la opción prudente, también pase a tener precio.",
