@@ -479,6 +479,16 @@ export const ESPECIAL_CUBA = {
         'El punto del mapa de la prohibición de volar pasa de La Habana a Santiago de Cuba.',
       ],
     },
+    {
+      n: 48,
+      hora: '2026-12-29T19:09',
+      cambios: [
+        'Washington pidió a Cuba ceder el control de grandes empresas estatales antes del ataque, según USA Today.',
+        'Uruguay rechaza el ataque ante el Consejo de Seguridad de la ONU.',
+        'De lo que viene sale la concentración del Frente Amplio de las 18:30.',
+        'En lo que viene, se completa la lista de asistentes a la reunión de Mar-a-Lago.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1236,8 +1246,26 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Diário do Centro do Mundo, que cita a UOL', url: 'https://diariodocentrodomundo.com.br/governos-de-direita-barram-declaracao-de-apoio-a-cuba-apos-ataque-dos-eua' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
+    {
+      id: 'uy-consejo', revision: 48, hora: '', categoria: 'uruguay',
+      titulo: 'Uruguay rechaza el ataque ante el Consejo de Seguridad de la ONU',
+      hecho: 'Laura Dupuy Lasserre, embajadora de Uruguay ante las Naciones Unidas, expresó en la sesión del martes 29 el "firme rechazo a la acción militar unilateral" y dijo que viola el derecho internacional. Uruguay no integra hoy el Consejo y no tenía voto (El Observador). También llamó a un diálogo diplomático (Nodal).',
+      estado: 'confirmado',
+      fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/nacional/uruguay-la-onu-el-ataque-eeuu-cuba-viola-el-derecho-internacional-n6068613' },
+      fuente2: { nombre: 'Nodal', url: 'https://www.nodal.am/2026/12/uruguay-la-embajadora-de-uruguay-ante-las-naciones-unidas-laura-dupuy-lasserre-exigio-respetar-la-soberania-de-cuba/' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
 
     // Antes del ataque
+    {
+      id: 'antes-negociacion-activos', revision: 48, hora: '15 dic', categoria: 'antes',
+      titulo: 'Washington pidió a Cuba ceder el control de grandes empresas estatales, según USA Today',
+      hecho: 'El gobierno de Donald Trump, presidente de Estados Unidos, presionó a Cuba para que cediera el control de grandes industrias estatales. En la versión más extrema, ayudaría a privatizar puertos y propiedades que Fidel Castro nacionalizó desde 1959, a cambio de aliviar las sanciones, según fuentes anónimas de USA Today. Un alto funcionario cubano, sin identificar, lo llamó "más que extorsión"; la Casa Blanca no le respondió al diario. Donald Trump dice que Cuba rechazó una última oportunidad en la víspera del ataque.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'USA Today, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/trumps-us-cuba-talks-collapsed-121247779.html' },
+      fuente2: { nombre: 'USA Today, vía Yahoo Canadá', url: 'https://ca.news.yahoo.com/trump-wanted-cubas-billions-talks-221540237.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
     {
       id: 'antes-diesel', revision: 4, hora: '26 dic', categoria: 'antes',
       titulo: 'Incautan diésel rumbo a Cuba',
@@ -1278,8 +1306,7 @@ export const ESPECIAL_CUBA = {
 
   viene: [
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
-    { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
-    { cuando: '29 dic, 20:30', texto: 'Reunión del Escudo de las Américas en Mar-a-Lago, con Donald Trump, y cena a las 21:30 (Latin Times). Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
+    { cuando: '29 dic, 20:30', texto: 'Reunión del Escudo de las Américas en Mar-a-Lago, con Donald Trump, y cena a las 21:30 (Latin Times). Van Javier Milei, presidente de Argentina, José Raúl Mulino, presidente de Panamá, Rodrigo Paz, presidente de Bolivia, y Luis Abinader, presidente de República Dominicana. También se espera a Kamla Persad-Bissessar, primera ministra de Trinidad y Tobago, y a Irfaan Ali, presidente de Guyana (Infobae y Latin Times). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
     { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
     { cuando: '30 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
