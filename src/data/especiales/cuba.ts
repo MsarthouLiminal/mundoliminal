@@ -382,6 +382,13 @@ export const ESPECIAL_CUBA = {
         'Nueva lectura de Martín Sarthou.',
       ],
     },
+    {
+      n: 37,
+      hora: '2026-12-29T10:49',
+      cambios: [
+        'The Washington Post no vio armas ni drones en las imágenes que examinó.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -793,10 +800,11 @@ export const ESPECIAL_CUBA = {
     {
       id: 'terreno-danos-post', revision: 35, hora: '', categoria: 'terreno',
       titulo: 'The Washington Post cuenta al menos ocho edificios dañados en el puerto de La Habana',
-      hecho: 'Un análisis de imágenes satelitales y fotos tomadas en el lugar encontró al menos ocho edificios dañados, uno de ellos destruido por completo, según The Washington Post. Reuters había verificado daños en al menos seis.',
+      hecho: 'Un análisis de imágenes satelitales y fotos tomadas en el lugar encontró al menos ocho edificios dañados, uno de ellos destruido por completo, según The Washington Post. Reuters había verificado daños en al menos seis. El diario no vio armas ni drones en las imágenes que examinó.',
       estado: 'confirmado',
       fuente: { nombre: 'Anadolu, vía aNews, que cita a The Washington Post', url: 'https://www.anews.com.tr/world/2026/12/29/us-strike-damages-at-least-8-buildings-at-havana-port-satellite-images-show-report' },
       lugar: 'Puerto, La Habana', lat: 23.147, lon: -82.338,
+      corregido: 'El 29 de diciembre a las 10:49 se agregó que el diario no vio armas ni drones en las imágenes.',
     },
 
     // Reacciones
