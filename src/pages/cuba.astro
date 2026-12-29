@@ -33,7 +33,14 @@ const entradas = E.entradas.filter((e) => E.borrador || !e.verificar);
 const diaCorto = (iso: string) => new Date(`${iso}:00-03:00`).toLocaleDateString('es-UY', { day: 'numeric', month: 'short', timeZone: 'America/Montevideo' }).replace('.', '');
 const primerDia = revs[0].hora.slice(0, 10);
 
-const cuando = (e: Entrada) => e.hora || `antes de las ${horaRev.get(e.revision)}`;
+/** Hora de cada entrada. Si su actualización es de un día anterior a la última, lleva el día adelante ("28 dic, 16:00"). Una `hora` que ya trae su fecha queda como está. */
+const isoRev = new Map(revs.map((r) => [r.n, r.hora]));
+const cuando = (e: Entrada) => {
+  if (e.hora && !/^\d{1,2}:\d{2}$/.test(e.hora)) return e.hora;
+  const iso = isoRev.get(e.revision) ?? ultima.hora;
+  const hora = e.hora || `antes de las ${horaRev.get(e.revision)}`;
+  return iso.slice(0, 10) < ultima.hora.slice(0, 10) ? `${diaCorto(iso)}, ${hora}` : hora;
+};
 const grupos = ORDEN.map((c) => ({
   cat: c,
   entradas: entradas.filter((e) => e.categoria === c).sort((a, b) => b.revision - a.revision),

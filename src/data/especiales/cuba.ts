@@ -365,7 +365,7 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/news/cuba-us-military-strikes/' },
       fuente2: { nombre: 'Reuters, vía Devdiscourse', url: 'https://www.devdiscourse.com/article/international/4026427-us-prepared-for-cuba-retaliation-that-never-came' },
       lugar: 'Washington', ...WASH,
-      corregido: 'A las 21:48 se reemplazó "No hay una evaluación independiente del daño": Reuters verificó daños en al menos seis edificios.',
+      corregido: 'El 28 de diciembre a las 21:48 se reemplazó "No hay una evaluación independiente del daño": Reuters verificó daños en al menos seis edificios.',
     },
     {
       id: 'eeuu-limitado', revision: 1, hora: '4:17', categoria: 'eeuu',
@@ -382,7 +382,7 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'NBC Miami', url: 'https://www.nbcmiami.com/news/local/miami-is-very-close-trump-discuses-u-s-strike-on-cuba-nbc-news-reports/3904792/' },
       lugar: 'Washington', ...WASH,
-      corregido: 'A las 12:23 se cambió el título, que decía "Trump no busca más ataques, pero advierte", y se sumó lo que Trump respondió a NBC News.',
+      corregido: 'El 28 de diciembre a las 12:23 se cambió el título, que decía "Trump no busca más ataques, pero advierte", y se sumó lo que Trump respondió a NBC News.',
     },
     {
       id: 'eeuu-rubio', revision: 1, hora: '', categoria: 'eeuu',
@@ -399,7 +399,7 @@ export const ESPECIAL_CUBA = {
       estado: 'segun-eeuu',
       fuente: { nombre: 'Politico, citado por Revista Mercado', url: 'https://revistamercado.do/money-invest/daily-news/estados-unidos-cuba-en-vivo-aviones-buque-ultima-hora/' },
       lugar: 'Washington', ...WASH,
-      corregido: 'A las 11:40 se reemplazó "La Habana no lo confirmó": el canciller cubano lo negó en conferencia de prensa.',
+      corregido: 'El 28 de diciembre a las 11:40 se reemplazó "La Habana no lo confirmó": el canciller cubano lo negó en conferencia de prensa.',
     },
     {
       id: 'eeuu-congreso', revision: 1, hora: '', categoria: 'eeuu',
@@ -416,7 +416,7 @@ export const ESPECIAL_CUBA = {
       estado: 'segun-eeuu',
       fuente: { nombre: 'NBC News, vía Telemundo', url: 'https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714' },
       lugar: 'Washington', ...WASH,
-      corregido: 'A las 11:40 se agregó el desmentido del canciller cubano.',
+      corregido: 'El 28 de diciembre a las 11:40 se agregó el desmentido del canciller cubano.',
     },
     {
       id: 'eeuu-32-bombas', revision: 4, hora: '', categoria: 'eeuu',
@@ -434,7 +434,7 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Embajada de Estados Unidos en Cuba', url: 'https://cu.usembassy.gov/security-alert-u-s-embassy-havana-december-28-2026/' },
       fuente2: { nombre: 'NBC Miami', url: 'https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
-      corregido: 'A las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada.',
+      corregido: 'El 28 de diciembre a las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada.',
     },
     {
       id: 'eeuu-conferencia', revision: 7, hora: '', categoria: 'eeuu',
@@ -499,7 +499,7 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/mundo/trump-le-respondio-sheinbaum-sus-criticas-el-ataque-cuba-deberia-ocuparse-sus-propios-asuntos-n6068473' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
-      corregido: 'A las 13:50 se agregó de dónde sale la pregunta sobre una acción militar.',
+      corregido: 'El 28 de diciembre a las 13:50 se agregó de dónde sale la pregunta sobre una acción militar.',
     },
     {
       id: 'eeuu-fase-1', revision: 16, hora: '', categoria: 'eeuu',
@@ -585,7 +585,7 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'ABC News (Australia)', url: 'https://www.abc.net.au/news/2026-12-28/trump-launches-a-precision-strike-against-cuba/107541404' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
-      corregido: 'A las 14:12 se cambió el título, que decía "Cuba lleva el reclamo a la ONU".',
+      corregido: 'El 28 de diciembre a las 14:12 se cambió el título, que decía "Cuba lleva el reclamo a la ONU".',
     },
     {
       id: 'cuba-diazcanel', revision: 2, hora: '', categoria: 'cuba',
@@ -594,7 +594,7 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'Infobae', url: 'https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/' },
       lugar: 'La Habana', ...HAB,
-      corregido: 'A las 9:41 se reemplazó "Díaz-Canel todavía no habló": el presidente se pronunció en X la mañana del lunes.',
+      corregido: 'El 28 de diciembre a las 9:41 se reemplazó "Díaz-Canel todavía no habló": el presidente se pronunció en X la mañana del lunes.',
     },
     {
       id: 'cuba-defensa', revision: 2, hora: '', categoria: 'cuba',
@@ -635,7 +635,7 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/cuba-pide-a-la-onu-que-actue-con-firmeza-y-solicita-que-se-reuna-el-consejo-de-seguridad-NH25773097' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
-      corregido: 'A las 13:56 se actualizó con el pedido formal del embajador; desde las 11:40 contaba el anuncio del canciller (Excélsior).',
+      corregido: 'El 28 de diciembre a las 13:56 se actualizó con el pedido formal del embajador; desde las 11:40 contaba el anuncio del canciller (Excélsior).',
     },
     {
       id: 'cuba-no-atacara', revision: 24, hora: '', categoria: 'cuba',
@@ -645,7 +645,7 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/28/diaz-canel-dice-que-cuba-nunca-atacara-a-eeuu-pero-que-jamas-renunciara-a-defenderse/' },
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-28-u1-e208933-s27061-nid349407-diaz-canel-dice-estar-dispuesto-dialogar-eeuu-pese' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
-      corregido: 'A las 19:33 se agregó lo que dijo sobre un diálogo "entre iguales".',
+      corregido: 'El 28 de diciembre a las 19:33 se agregó lo que dijo sobre un diálogo "entre iguales".',
     },
     {
       id: 'cuba-detenciones', revision: 24, hora: '', categoria: 'cuba',
@@ -689,7 +689,7 @@ export const ESPECIAL_CUBA = {
       estado: 'segun-cuba',
       fuente: { nombre: 'EFE (Infobae)', url: 'https://www.infobae.com/america/agencias/2026/12/28/cuba-confirma-un-herido-tras-el-ataque-de-eeuu/' },
       lugar: 'La Habana', ...HAB,
-      corregido: 'A las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido.',
+      corregido: 'El 28 de diciembre a las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido.',
     },
     {
       id: 'terreno-espacio-aereo', revision: 19, hora: '', categoria: 'terreno',
@@ -698,7 +698,7 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
-      corregido: 'A las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00.',
+      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00.',
     },
     {
       id: 'terreno-danos-reuters', revision: 30, hora: '', categoria: 'terreno',
@@ -749,7 +749,7 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'Bloomberg Línea', url: 'https://www.bloomberglinea.com/latinoamerica/mexico/ataque-de-estados-unidos-a-cuba-sheinbaum-confirma-que-mexico-seguira-enviando-ayuda-humanitaria-a-la-isla/' },
       lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
-      corregido: 'A las 13:50 se reemplazó "pidió" por "busca": la fuente dice que México habla con Uruguay y otros países para acordarla.',
+      corregido: 'El 28 de diciembre a las 13:50 se reemplazó "pidió" por "busca": la fuente dice que México habla con Uruguay y otros países para acordarla.',
     },
     {
       id: 'dip-iran', revision: 1, hora: '', categoria: 'diplomacia',
@@ -824,7 +824,7 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Europa Press, vía Torrijos Today', url: 'https://torrijostoday.com/internacional/rusia-y-china-solicitan-una-reunion-de-emergencia-del-consejo-de-seguridad-por-los-ataques-de-eeuu-contra-cuba/' },
       fuente2: { nombre: 'TASS', url: 'https://tass.com/world/2242491' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
-      corregido: 'A las 18:05 se agregó la fecha de la sesión, anunciada por la misión rusa ante la ONU.',
+      corregido: 'El 28 de diciembre a las 18:05 se agregó la fecha de la sesión, anunciada por la misión rusa ante la ONU.',
     },
     {
       id: 'dip-brasil-canada-mexico', revision: 30, hora: '', categoria: 'diplomacia',
@@ -834,7 +834,7 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Itamaraty', url: 'https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-ministros-das-relacoes-exteriores-do-brasil-do-canada-e-do-mexico-sobre-a-situacao-em-cuba' },
       fuente2: { nombre: 'Aristegui Noticias', url: 'https://aristeguinoticias.com/2812/mexico/mexico-brasil-y-canada-piden-evitar-toda-nueva-accion-militar-sobre-cuba/' },
       lugar: 'Brasilia', lat: -15.794, lon: -47.882,
-      corregido: 'A las 22:28 se corrigió el motivo de la "profunda preocupación": decía "por los ataques militares de Estados Unidos".',
+      corregido: 'El 28 de diciembre a las 22:28 se corrigió el motivo de la "profunda preocupación": decía "por los ataques militares de Estados Unidos".',
     },
     {
       id: 'dip-brasil-condena', revision: 30, hora: '8:59', categoria: 'diplomacia',
