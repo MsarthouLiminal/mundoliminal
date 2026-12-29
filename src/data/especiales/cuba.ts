@@ -365,6 +365,16 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, cambia la línea del plazo de los diplomáticos: La Habana todavía no lo fijó, según ABC News.',
       ],
     },
+    {
+      n: 35,
+      hora: '2026-12-29T10:41',
+      cambios: [
+        'La televisión estatal cubana identifica al herido: Armando Iznaga Pérez, custodio de una empresa militar.',
+        'Fox News: los diplomáticos de Estados Unidos podrían tener entre 72 y 96 horas para irse (sin confirmar).',
+        'The Washington Post cuenta al menos ocho edificios dañados en el puerto de La Habana.',
+        'En lo que no se sabe, cambian las líneas de las víctimas y del plazo de los diplomáticos.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -606,6 +616,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Telemundo', url: 'https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714' },
       lugar: 'Washington', ...WASH,
     },
+    {
+      id: 'eeuu-diplomaticos-plazo', revision: 35, hora: '', categoria: 'eeuu',
+      titulo: 'Los diplomáticos de Estados Unidos tendrían hasta 96 horas para irse, según Fox News',
+      hecho: 'Funcionarios estadounidenses sin identificar dijeron a Fox News que el personal de la embajada en La Habana podría tener entre 72 y 96 horas para cerrar la misión y salir de Cuba. No hay un plazo oficial ni una orden de evacuación.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Demócrata, que cita a Fox News', url: 'https://www.democrata.es/internacional/eeuu-evacuacion-embajada-cuba-habana/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349443-diplomaticos-eeuu-podrian-tener-72-96-horas' },
+      lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
+    },
 
     // Cuba
     {
@@ -729,13 +748,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'La Habana', ...HAB,
     },
     {
-      id: 'terreno-victimas', revision: 2, hora: '', categoria: 'terreno',
-      titulo: 'Un herido y un incendio limitado, según Díaz-Canel',
-      hecho: 'Díaz-Canel dijo en X que fue "un golpe limitado que provocó un herido" contra una instalación del sistema empresarial de las Fuerzas Armadas Revolucionarias, y que los bomberos apagaron un "limitado incendio". No dio datos del herido. Estados Unidos no dio cifras y ninguna fuente independiente las comprobó.',
+      id: 'terreno-victimas', revision: 35, hora: '28 dic', categoria: 'terreno',
+      titulo: 'Un herido, custodio de una empresa militar, según La Habana',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, dijo en X que fue "un golpe limitado que provocó un herido" contra una instalación del sistema empresarial de las Fuerzas Armadas Revolucionarias, y que los bomberos apagaron un "limitado incendio". La televisión estatal identificó después al herido como Armando Iznaga Pérez, custodio de la Empresa Militar Industrial Granma, en Casablanca, y lo entrevistó en el hospital, con una herida de esquirla en un muslo (CiberCuba). Estados Unidos no dio cifras y ninguna fuente independiente las comprobó.',
       estado: 'segun-cuba',
       fuente: { nombre: 'EFE (Infobae)', url: 'https://www.infobae.com/america/agencias/2026/12/28/cuba-confirma-un-herido-tras-el-ataque-de-eeuu/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349446-identifican-al-cubano-herido-ataque-eeuu-habana' },
       lugar: 'La Habana', ...HAB,
-      corregido: 'El 28 de diciembre a las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido.',
+      corregido: 'El 28 de diciembre a las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido. El 29 de diciembre se reemplazó "No dio datos del herido": la televisión estatal cubana lo identificó.',
     },
     {
       id: 'terreno-espacio-aereo', revision: 19, hora: '', categoria: 'terreno',
@@ -762,6 +782,14 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía Aristegui Noticias', url: 'https://aristeguinoticias.com/2812/mundo/reportan-danos-en-viviendas-cercanas-al-sitio-del-ataque-de-ee-uu-en-la-habana' },
       fuente2: { nombre: 'EFE, vía El Comercio', url: 'https://elcomercio.pe/mundo/centroamerica/estados-unidos-ataca-cuba-vecino-reporta-danos-en-su-casa-tras-ataque-de-estados-unidos-a-instalaciones-militares-en-la-habana-noticia/' },
       lugar: 'Casablanca, La Habana', ...CASABLANCA,
+    },
+    {
+      id: 'terreno-danos-post', revision: 35, hora: '', categoria: 'terreno',
+      titulo: 'The Washington Post cuenta al menos ocho edificios dañados en el puerto de La Habana',
+      hecho: 'Un análisis de imágenes satelitales y fotos tomadas en el lugar encontró al menos ocho edificios dañados, uno de ellos destruido por completo, según The Washington Post. Reuters había verificado daños en al menos seis.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Anadolu, vía aNews, que cita a The Washington Post', url: 'https://www.anews.com.tr/world/2026/12/29/us-strike-damages-at-least-8-buildings-at-havana-port-satellite-images-show-report' },
+      lugar: 'Puerto, La Habana', lat: 23.147, lon: -82.338,
     },
 
     // Reacciones
@@ -1024,11 +1052,11 @@ export const ESPECIAL_CUBA = {
   ] as Entrada[],
 
   noSabemos: [
-    'Quién es el herido que informa La Habana y si hubo otras víctimas.',
+    'Si hubo más víctimas que el herido que informa La Habana.',
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
     'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo.',
-    'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: La Habana todavía no lo fijó, según ABC News.',
+    'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, pero no hay un plazo oficial.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos.',
