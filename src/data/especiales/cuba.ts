@@ -489,6 +489,13 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, se completa la lista de asistentes a la reunión de Mar-a-Lago.',
       ],
     },
+    {
+      n: 49,
+      hora: '2026-12-29T20:27',
+      cambios: [
+        'Cientos de personas protestan frente a la Embajada de Estados Unidos en Montevideo contra el ataque a Cuba.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1254,6 +1261,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/nacional/uruguay-la-onu-el-ataque-eeuu-cuba-viola-el-derecho-internacional-n6068613' },
       fuente2: { nombre: 'Nodal', url: 'https://www.nodal.am/2026/12/uruguay-la-embajadora-de-uruguay-ante-las-naciones-unidas-laura-dupuy-lasserre-exigio-respetar-la-soberania-de-cuba/' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
+    {
+      id: 'uy-concentracion', revision: 49, hora: '18:30', categoria: 'uruguay',
+      titulo: 'Cientos de personas protestan en Montevideo contra el ataque a Cuba',
+      hecho: 'Cientos de personas se concentraron el martes 29 frente a la Embajada de Estados Unidos en Montevideo, convocadas por el Frente Amplio, la coalición que gobierna Uruguay, y la central sindical PIT-CNT. Marcelo Abdala, presidente del PIT-CNT, pidió el fin del "genocidio a plazos del pueblo cubano" (El Observador). Fernando Pereira, presidente del Frente Amplio, dijo que bombardear un país ajeno "es un acto que solo puede ser repudiable" y admitió que puede haber diferencias sobre el modelo de gobierno de Cuba (Subrayado).',
+      estado: 'confirmado',
+      fuente: { nombre: 'El Observador', url: 'https://www.elobservador.com.uy/nacional/cientos-personas-se-manifiestan-frente-la-embajada-estados-unidos-montevideo-apoyo-cuba-n6068639' },
+      fuente2: { nombre: 'Subrayado', url: 'https://www.subrayado.com.uy/pit-cnt-y-frente-amplio-realizan-movilizacion-rechazo-la-intervencion-estados-unidos-cuba-n1027215' },
+      lugar: 'Embajada de Estados Unidos, Montevideo', lat: -34.915, lon: -56.165,
     },
 
     // Antes del ataque
