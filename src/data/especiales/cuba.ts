@@ -453,6 +453,13 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, el informe al Congreso del 30 de diciembre y la respuesta que piden los senadores para el 4 de enero.',
       ],
     },
+    {
+      n: 45,
+      hora: '2026-12-29T16:37',
+      cambios: [
+        'Cambia el título sobre el plazo de los diplomáticos: suma que, según un funcionario de Washington, Cuba no fijó ninguno.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -696,13 +703,13 @@ export const ESPECIAL_CUBA = {
     },
     {
       id: 'eeuu-diplomaticos-plazo', revision: 44, hora: '', categoria: 'eeuu',
-      titulo: 'Los diplomáticos de Estados Unidos tendrían hasta 96 horas para irse, según Fox News',
+      titulo: 'Fox News habla de hasta 96 horas para los diplomáticos; un funcionario de Washington dice que Cuba no fijó plazo',
       hecho: 'Funcionarios estadounidenses sin identificar dijeron a Fox News que el personal de la embajada en La Habana podría tener entre 72 y 96 horas para cerrar la misión y salir de Cuba. Un funcionario del Departamento de Estado, sin identificar, dijo después a EFE que Cuba no fijó ningún plazo y que los vuelos comerciales podrían reanudarse. No hay una orden de evacuación.',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Demócrata, que cita a Fox News', url: 'https://www.democrata.es/internacional/eeuu-evacuacion-embajada-cuba-habana/' },
       fuente2: { nombre: 'EFE, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/eeuu-cuba-fijado-plazos-salida-165313740.html' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
-      corregido: 'El 29 de diciembre se agregó la respuesta del Departamento de Estado a EFE: Cuba no fijó un plazo.',
+      corregido: 'El 29 de diciembre se agregó la respuesta del Departamento de Estado a EFE: Cuba no fijó un plazo. A las 16:37 se cambió el título para incluirla.',
     },
     {
       id: 'eeuu-waltz-huties', revision: 39, hora: '28 dic', categoria: 'eeuu',
