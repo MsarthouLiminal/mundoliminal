@@ -496,6 +496,14 @@ export const ESPECIAL_CUBA = {
         'Cientos de personas protestan frente a la Embajada de Estados Unidos en Montevideo contra el ataque a Cuba.',
       ],
     },
+    {
+      n: 50,
+      hora: '2026-12-29T20:45',
+      cambios: [
+        'La OEA pide moderación y no condena el ataque a Cuba.',
+        'En lo que viene, Nayib Bukele se suma a los asistentes a la reunión de Mar-a-Lago.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1184,6 +1192,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Latin Times', url: 'https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
+    {
+      id: 'dip-oea', revision: 50, hora: '', categoria: 'diplomacia',
+      titulo: 'La OEA pide moderación y no condena el ataque a Cuba',
+      hecho: 'Albert Ramdin, secretario general de la Organización de los Estados Americanos (OEA), pidió "actuar con moderación tanto en la acción como en la reacción" y que las acciones de Estados Unidos "se fundamenten en pruebas sólidas". Recordó que los principios de la organización rechazan el uso de la fuerza contra el derecho internacional, reclamó la liberación de los presos políticos en Cuba y ofreció sus buenos oficios (Europa Press). El comunicado evita calificar la agresión y habla de "recientes acciones" (Proceso).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/la-oea-apela-al-respeto-del-derecho-internacional-y-a-una-solucion-pacifica-tras-el-ataque-de-eeuu-contra-cuba/' },
+      fuente2: { nombre: 'Proceso', url: 'https://www.proceso.com.mx/internacional/2026/12/29/la-oea-evita-condenar-ataque-de-estados-unidos-a-cuba-y-pide-moderacion-386314.html' },
+      lugar: 'Sede de la OEA, Washington', lat: 38.893, lon: -77.040,
+    },
 
     // Uruguay
     {
@@ -1322,7 +1339,7 @@ export const ESPECIAL_CUBA = {
 
   viene: [
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
-    { cuando: '29 dic, 20:30', texto: 'Reunión del Escudo de las Américas en Mar-a-Lago, con Donald Trump, y cena a las 21:30 (Latin Times). Van Javier Milei, presidente de Argentina, José Raúl Mulino, presidente de Panamá, Rodrigo Paz, presidente de Bolivia, y Luis Abinader, presidente de República Dominicana. También se espera a Kamla Persad-Bissessar, primera ministra de Trinidad y Tobago, y a Irfaan Ali, presidente de Guyana (Infobae y Latin Times). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
+    { cuando: '29 dic, 20:30', texto: 'Reunión del Escudo de las Américas en Mar-a-Lago, con Donald Trump, y cena a las 21:30 (Latin Times). Van Javier Milei, presidente de Argentina, José Raúl Mulino, presidente de Panamá, Rodrigo Paz, presidente de Bolivia, Luis Abinader, presidente de República Dominicana, y Nayib Bukele, presidente de El Salvador (EFE, vía Infobae). También se espera a Kamla Persad-Bissessar, primera ministra de Trinidad y Tobago, y a Irfaan Ali, presidente de Guyana (Infobae y Latin Times). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
     { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
     { cuando: '30 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
