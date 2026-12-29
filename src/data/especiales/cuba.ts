@@ -443,6 +443,16 @@ export const ESPECIAL_CUBA = {
         'Cambia la última oración de la lectura: la sesión del Consejo de Seguridad va con fecha y en pasado.',
       ],
     },
+    {
+      n: 44,
+      hora: '2026-12-29T15:40',
+      cambios: [
+        'Dieciocho senadores demócratas exigen por carta a Donald Trump que frene los ataques a Cuba.',
+        'Plazo de los diplomáticos: un funcionario del Departamento de Estado dijo a EFE que Cuba no fijó ninguno.',
+        'En lo que no se sabe, cambia la línea sobre ese plazo.',
+        'En lo que viene, el informe al Congreso del 30 de diciembre y la respuesta que piden los senadores para el 4 de enero.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -685,13 +695,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'Washington', ...WASH,
     },
     {
-      id: 'eeuu-diplomaticos-plazo', revision: 35, hora: '', categoria: 'eeuu',
+      id: 'eeuu-diplomaticos-plazo', revision: 44, hora: '', categoria: 'eeuu',
       titulo: 'Los diplomáticos de Estados Unidos tendrían hasta 96 horas para irse, según Fox News',
-      hecho: 'Funcionarios estadounidenses sin identificar dijeron a Fox News que el personal de la embajada en La Habana podría tener entre 72 y 96 horas para cerrar la misión y salir de Cuba. No hay un plazo oficial ni una orden de evacuación.',
+      hecho: 'Funcionarios estadounidenses sin identificar dijeron a Fox News que el personal de la embajada en La Habana podría tener entre 72 y 96 horas para cerrar la misión y salir de Cuba. Un funcionario del Departamento de Estado, sin identificar, dijo después a EFE que Cuba no fijó ningún plazo y que los vuelos comerciales podrían reanudarse. No hay una orden de evacuación.',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Demócrata, que cita a Fox News', url: 'https://www.democrata.es/internacional/eeuu-evacuacion-embajada-cuba-habana/' },
-      fuente2: { nombre: 'CiberCuba', url: 'https://cibercuba.com/noticias/2026-12-29-u1-e199291-s27061-nid349443-diplomaticos-eeuu-podrian-tener-72-96-horas' },
+      fuente2: { nombre: 'EFE, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/eeuu-cuba-fijado-plazos-salida-165313740.html' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
+      corregido: 'El 29 de diciembre se agregó la respuesta del Departamento de Estado a EFE: Cuba no fijó un plazo.',
     },
     {
       id: 'eeuu-waltz-huties', revision: 39, hora: '28 dic', categoria: 'eeuu',
@@ -719,6 +730,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'USA Today, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/americans-overwhelmingly-oppose-trumps-strikes-160751311.html' },
       fuente2: { nombre: 'Newser', url: 'https://www.newser.com/story/402424/most-americans-oppose-cuba-airstrikes-polls.html' },
       lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-carta-senadores', revision: 44, hora: '', categoria: 'eeuu',
+      titulo: 'Dieciocho senadores demócratas exigen a Trump que frene los ataques a Cuba',
+      hecho: 'Chuck Schumer, líder demócrata en el Senado, John Hickenlooper, Tim Kaine, Adam Schiff y otros 14 senadores le pidieron por carta a Donald Trump, presidente de Estados Unidos, que detenga "cualquier otra acción militar ilegal contra Cuba". Reclaman que justifique el ataque del 28 de diciembre, que explique el despliegue en Guantánamo y que pida autorización al Congreso antes de otra operación. Quieren respuestas escritas a más tardar el 4 de enero (CBS News).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Carta de los senadores', url: 'https://www.hickenlooper.senate.gov/wp-content/uploads/2026/12/Hickenlooper-Cuba-Military-Action-Letter.pdf' },
+      fuente2: { nombre: 'CBS News', url: 'https://www.cbsnews.com/live-updates/cuba-us-strikes-trump-un-world-response/' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
 
     // Cuba
@@ -1205,7 +1225,7 @@ export const ESPECIAL_CUBA = {
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
     'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo.',
-    'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, pero no hay un plazo oficial.',
+    'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente.',
@@ -1217,7 +1237,9 @@ export const ESPECIAL_CUBA = {
     { cuando: '29 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre Cuba, salvo que la extienda otra vez (Antigua News).' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '29 dic, 20:45', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
+    { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
+    { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
     { cuando: '5 ene', texto: 'Sesión clasificada del Comité de Inteligencia del Senado de Estados Unidos sobre el ataque, con Jay Clayton, director de Inteligencia Nacional, y John Ratcliffe, director de la CIA (NBC Miami).' },
     { cuando: '27 ene', texto: 'Audiencia con Marco Rubio, secretario de Estado, que planea el senador demócrata Chris Coons; Rubio aceptó de manera informal (AP).' },
