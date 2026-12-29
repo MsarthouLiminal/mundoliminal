@@ -375,6 +375,13 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, cambian las líneas de las víctimas y del plazo de los diplomáticos.',
       ],
     },
+    {
+      n: 36,
+      hora: '2026-12-29T10:44',
+      cambios: [
+        'Nueva lectura de Martín Sarthou.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1075,5 +1082,5 @@ export const ESPECIAL_CUBA = {
   ],
 
   /** La lectura la escribe Martín Sarthou. Vacía, la página muestra que está pendiente. */
-  lectura: 'La negociación lleva meses. En mayo, John Ratcliffe, director de la CIA, viajó a La Habana y sentó a la mesa a un jefe paramilitar que había participado en la captura de Nicolás Maduro en territorio venezolano (CBS News). En diciembre, según The New York Times, Washington les ofreció a los principales dirigentes cubanos el exilio en Turquía si dejaban el poder; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, dijo que eran fábulas (USA Today). Después, el diario español ABC publicó que Brasil se había ofrecido a recibirlos, y el gobierno brasileño lo negó. Por eso leo este ataque "de precisión" como presión para que la cúpula acepte la salida. También es una muestra de poder militar: Estados Unidos bombardea un puerto y el resto del mundo, por ahora, responde con declaraciones. En mayo la advertencia viajó en la comitiva de Ratcliffe; esta madrugada llegó en un F-35.',
+  lectura: 'Buena parte del mundo protesta por el ataque a Cuba y Donald Trump, presidente de Estados Unidos, avisa que no terminó. El Reino Unido dice que no vio pruebas que lo justifiquen y aun así evita criticar de frente a Washington, igual que Australia e India (The New York Times). La Unión Europea pide "máxima contención" sin condenar; Colombia y Argentina aplauden. En las reacciones que reunimos en esta página no hay una sola medida contra Estados Unidos: solo La Habana pasó a los hechos y rompió relaciones. Leo el bombardeo como presión para que la cúpula cubana acepte la salida, y ese margen que le deja el resto del mundo como parte de la presión. La negociación lleva meses. En mayo, John Ratcliffe, director de la CIA, viajó a La Habana con una advertencia (CBS News). En diciembre, según The New York Times, Washington les ofreció a los principales dirigentes el exilio en Turquía si dejaban el poder; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, dijo que eran fábulas (USA Today). El propio Trump admitió que la inteligencia no indicaba un ataque inminente de Cuba (CBS News), y ahora ofrece hablar "por un periodo corto de tiempo" antes de actuar (CNN Chile). El Consejo de Seguridad de la ONU trata el ataque este martes, con el atacante en la sala y con veto.',
 };
