@@ -84,7 +84,7 @@
           "lon": 44.02,
           "etiqueta": "izq",
           "fecha": "2026-12-28",
-          "hecho": "El lunes 28, la presidencia del gobierno de Yemen reconocido internacionalmente anunció la muerte del general Hamdi Shukri, comandante de la Cuarta Región Militar y a cargo también del frente de Bab el-Mandeb; los hutíes dicen que lo mataron el domingo en una operación \"precisa\" (Al Jazeera). El domingo 27, un ataque a un mercado mayorista de la provincia dejó al menos 12 muertos, según el Ministerio de Salud hutí: los hutíes culpan a Arabia Saudita, el gobierno yemení a un misil hutí, y AP no pudo verificarlo (AP, vía CP24). El sábado 26, un dron que el gobierno atribuye a los hutíes mató a siete civiles en una escuela con desplazados, y António Guterres, secretario general de la ONU, advierte que un millón de personas están atrapadas en la ciudad.",
+          "hecho": "El lunes 28, la presidencia del gobierno de Yemen reconocido internacionalmente anunció la muerte del general Hamdi Shukri, comandante de la Cuarta Región Militar y a cargo también del frente de Bab el-Mandeb; los hutíes dicen que lo mataron el domingo en una operación \"precisa\" (Al Jazeera). El domingo 27, un ataque a un mercado mayorista de la provincia dejó al menos 12 muertos, según el Ministerio de Salud hutí: los hutíes culpan a Arabia Saudita, el gobierno yemení a un misil hutí, y AP no pudo verificarlo (AP, vía CP24). El sábado 26, un dron que el gobierno atribuye a los hutíes mató a siete civiles en una escuela con desplazados (Reuters, vía Yahoo), y António Guterres, secretario general de la ONU, advierte que un millón de personas están atrapadas en la ciudad (AFP).",
           "lectura": "Hamdi Shukri tenía a su cargo Taiz y también Bab el-Mandeb, así que con su muerte pierden al mismo jefe la batalla por una ciudad sitiada y el frente de un estrecho por donde pasa el comercio. Es probable que el cerco se alargue, porque un general se reemplaza con un decreto y una ofensiva lleva bastante más, y esa demora la paga el millón de personas que quedó adentro.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -95,7 +95,7 @@
             "nombre": "Al Jazeera",
             "url": "https://www.aljazeera.com/news/2026/12/28/yemeni-army-commander-leading-troops-against-houthis-killed-in-taiz"
           },
-          "actualizado": "2026-12-28T22:28",
+          "actualizado": "2026-12-28T22:31",
           "anterior": {
             "titulo": "Yemen: se pelea la cumbre que domina Taiz, con un millón atrapados",
             "fecha": "2026-12-26",
