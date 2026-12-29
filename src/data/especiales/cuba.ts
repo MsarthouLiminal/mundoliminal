@@ -328,6 +328,15 @@ export const ESPECIAL_CUBA = {
         'Brasil, Canadá y México ofrecen facilitar el diálogo. Brasil condena el ataque.',
       ],
     },
+    {
+      n: 31,
+      hora: '2026-12-28T22:28',
+      cambios: [
+        'Panamá se ofrece como sede de un encuentro entre Washington y La Habana.',
+        'En lo que viene: la ONU confirma la sesión del 29, y entra la cena del Escudo de las Américas en Mar-a-Lago.',
+        'Corrección en la declaración de Brasil, Canadá y México: la preocupación es por la situación en Cuba tras los ataques.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -803,11 +812,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'dip-brasil-canada-mexico', revision: 30, hora: '', categoria: 'diplomacia',
       titulo: 'Brasil, Canadá y México ofrecen facilitar el diálogo y piden evitar otro ataque',
-      hecho: 'En una declaración conjunta, los ministros de Relaciones Exteriores de los tres países expresaron "profunda preocupación" por los ataques militares de Estados Unidos y pidieron "evitar toda nueva acción militar". Recordaron que la Carta de la ONU prohíbe la amenaza y el uso de la fuerza, y se declararon "dispuestos a apoyar y facilitar el diálogo, si se considera útil", con respaldo de Naciones Unidas (Aristegui Noticias).',
+      hecho: 'En una declaración conjunta, los ministros de Relaciones Exteriores de los tres países expresaron "profunda preocupación" por la situación en Cuba tras los ataques militares de Estados Unidos y pidieron "evitar toda nueva acción militar". Recordaron que la Carta de la ONU prohíbe la amenaza y el uso de la fuerza, y se declararon "dispuestos a apoyar y facilitar el diálogo, si se considera útil", con respaldo de Naciones Unidas (Aristegui Noticias).',
       estado: 'confirmado',
       fuente: { nombre: 'Itamaraty', url: 'https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/declaracao-conjunta-dos-ministros-das-relacoes-exteriores-do-brasil-do-canada-e-do-mexico-sobre-a-situacao-em-cuba' },
       fuente2: { nombre: 'Aristegui Noticias', url: 'https://aristeguinoticias.com/2812/mexico/mexico-brasil-y-canada-piden-evitar-toda-nueva-accion-militar-sobre-cuba/' },
       lugar: 'Brasilia', lat: -15.794, lon: -47.882,
+      corregido: 'A las 22:28 se corrigió el motivo de la "profunda preocupación": decía "por los ataques militares de Estados Unidos".',
     },
     {
       id: 'dip-brasil-condena', revision: 30, hora: '8:59', categoria: 'diplomacia',
@@ -817,6 +827,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Nota de Itamaraty', url: 'https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/notas-a-imprensa/ataque-dos-estados-unidos-a-cuba' },
       fuente2: { nombre: 'InfoMoney', url: 'https://www.infomoney.com.br/mundo/itamaraty-brasil-condena-nos-mais-veementes-termos-ataques-dos-eua-a-cuba/' },
       lugar: 'Brasilia', lat: -15.794, lon: -47.882,
+    },
+    {
+      id: 'dip-panama', revision: 31, hora: '', categoria: 'diplomacia',
+      titulo: 'Panamá se ofrece como sede de un encuentro entre Washington y La Habana',
+      hecho: 'La Cancillería de Panamá ofreció el país como "sede de un encuentro entre los Gobiernos de Estados Unidos y Cuba", siempre que las dos partes estén de acuerdo, y les pidió "máxima prudencia y contención".',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/28/panama-se-ofrece-como-sede-de-un-encuentro-entre-eeuu-y-cuba-y-les-pide-contencion/' },
+      fuente2: { nombre: 'La Estrella de Panamá', url: 'https://www.laestrella.com.pa/panama/nacional/cancilleria-de-panama-ofrece-ser-sede-de-un-dialogo-entre-estados-unidos-y-cuba-ante-las-tensiones-CJ28212303' },
+      lugar: 'Ciudad de Panamá', lat: 8.95, lon: -79.53,
     },
 
     // Uruguay
@@ -920,8 +939,9 @@ export const ESPECIAL_CUBA = {
 
   viene: [
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
-    { cuando: '29 dic, 12:00', texto: 'Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, según la misión rusa.' },
+    { cuando: '29 dic, 12:00', texto: 'Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, confirmada por la ONU (Xinhua).' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
+    { cuando: '29 dic', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
     { cuando: '5 ene', texto: 'Sesión clasificada del Comité de Inteligencia del Senado de Estados Unidos sobre el ataque, con Jay Clayton, director de Inteligencia Nacional, y John Ratcliffe, director de la CIA (NBC Miami).' },
