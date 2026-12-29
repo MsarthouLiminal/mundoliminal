@@ -356,6 +356,15 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, cambia la línea de los contactos entre Washington y La Habana.',
       ],
     },
+    {
+      n: 34,
+      hora: '2026-12-29T09:59',
+      cambios: [
+        'La Nación: Uruguay no logró consenso en la CELAC para una declaración sobre Cuba (sin confirmar).',
+        'Estados Unidos sube del nivel 2 al 3 su alerta de viaje a Cuba.',
+        'En lo que no se sabe, cambia la línea del plazo de los diplomáticos: La Habana todavía no lo fijó, según ABC News.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -587,6 +596,15 @@ export const ESPECIAL_CUBA = {
       estado: 'sin-confirmar',
       fuente: { nombre: 'ABC News', url: 'https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
+    {
+      id: 'eeuu-alerta-viaje', revision: 34, hora: '28 dic', categoria: 'eeuu',
+      titulo: 'Estados Unidos sube a nivel 3 su alerta de viaje a Cuba',
+      hecho: 'El Departamento de Estado pidió a los estadounidenses que reconsideren viajar a Cuba, por disturbios, delincuencia y fallas eléctricas. Pasó la alerta del nivel 2 al 3 (Telemundo), el segundo más alto, y advirtió que las protestas "pueden tener como objetivo a estadounidenses" (AFP).',
+      estado: 'confirmado',
+      fuente: { nombre: 'AFP, vía Unitel', url: 'https://unitel.bo/noticias/agencias/eeuu-eleva-su-alerta-de-viaje-a-cuba-ante-el-riesgo-de-disturbios-FJ25792997' },
+      fuente2: { nombre: 'Telemundo', url: 'https://www.telemundo.com/noticias/noticias-telemundo/internacional/live-blog/cuba-ataque-eeuu-lo-ultimo-rcna616714' },
+      lugar: 'Washington', ...WASH,
     },
 
     // Cuba
@@ -968,6 +986,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Caras y Caretas', url: 'https://www.carasycaretas.com.uy/politica/el-gobierno-se-reunio-hijxs-exiliados-politicos-cuba-el-ataque-eeuu-n102286' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
     },
+    {
+      id: 'uy-celac-declaracion', revision: 34, hora: '28 dic', categoria: 'uruguay',
+      titulo: 'Uruguay no logró consenso en la CELAC para una declaración sobre Cuba, según La Nación',
+      hecho: 'El gobierno de Yamandú Orsi, presidente de Uruguay, propuso el lunes una declaración que defendía a América Latina como "zona de paz", sin hablar de un ataque militar ni nombrar al gobierno de Donald Trump, presidente de Estados Unidos, según La Nación. El primero en oponerse fue Abelardo de la Espriella, presidente de Colombia, y también la rechazaron Argentina, Ecuador y Bolivia, entre otros. La nota no identifica a sus fuentes.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'La Nación', url: 'https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026/' },
+      fuente2: { nombre: 'Diário do Centro do Mundo, que cita a UOL', url: 'https://diariodocentrodomundo.com.br/governos-de-direita-barram-declaracao-de-apoio-a-cuba-apos-ataque-dos-eua' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+    },
 
     // Antes del ataque
     {
@@ -1001,7 +1028,7 @@ export const ESPECIAL_CUBA = {
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
     'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo.',
-    'Qué plazo tienen los diplomáticos de Estados Unidos para irse de Cuba.',
+    'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: La Habana todavía no lo fijó, según ABC News.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos.',
