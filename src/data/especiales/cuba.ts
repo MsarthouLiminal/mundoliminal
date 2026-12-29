@@ -436,6 +436,13 @@ export const ESPECIAL_CUBA = {
         'La entrada de Rusia y China ya no anuncia la sesión del Consejo: empezó el martes 29.',
       ],
     },
+    {
+      n: 43,
+      hora: '2026-12-29T14:43',
+      cambios: [
+        'Cambia la última oración de la lectura: la sesión del Consejo de Seguridad va con fecha y en pasado.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1217,5 +1224,5 @@ export const ESPECIAL_CUBA = {
   ],
 
   /** La lectura la escribe Martín Sarthou. Vacía, la página muestra que está pendiente. */
-  lectura: 'Buena parte del mundo protesta por el ataque a Cuba y Donald Trump, presidente de Estados Unidos, avisa que no terminó. El Reino Unido dice que no vio pruebas que lo justifiquen y aun así evita criticar de frente a Washington, igual que Australia e India (The New York Times). La Unión Europea pide "máxima contención" sin condenar; Colombia y Argentina aplauden. En las reacciones que reunimos en esta página no hay una sola medida contra Estados Unidos: solo La Habana pasó a los hechos y rompió relaciones. Leo el bombardeo como presión para que la cúpula cubana acepte la salida, y ese margen que le deja el resto del mundo como parte de la presión. La negociación lleva meses. En mayo, John Ratcliffe, director de la CIA, viajó a La Habana con una advertencia (CBS News). En diciembre, según The New York Times, Washington les ofreció a los principales dirigentes el exilio en Turquía si dejaban el poder; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, dijo que eran fábulas (USA Today). El propio Trump admitió que la inteligencia no indicaba un ataque inminente de Cuba (CBS News), y ahora ofrece hablar "por un periodo corto de tiempo" antes de actuar (CNN Chile). El Consejo de Seguridad de la ONU trata el ataque este martes, con el atacante en la sala y con veto.',
+  lectura: 'Buena parte del mundo protesta por el ataque a Cuba y Donald Trump, presidente de Estados Unidos, avisa que no terminó. El Reino Unido dice que no vio pruebas que lo justifiquen y aun así evita criticar de frente a Washington, igual que Australia e India (The New York Times). La Unión Europea pide "máxima contención" sin condenar; Colombia y Argentina aplauden. En las reacciones que reunimos en esta página no hay una sola medida contra Estados Unidos: solo La Habana pasó a los hechos y rompió relaciones. Leo el bombardeo como presión para que la cúpula cubana acepte la salida, y ese margen que le deja el resto del mundo como parte de la presión. La negociación lleva meses. En mayo, John Ratcliffe, director de la CIA, viajó a La Habana con una advertencia (CBS News). En diciembre, según The New York Times, Washington les ofreció a los principales dirigentes el exilio en Turquía si dejaban el poder; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, dijo que eran fábulas (USA Today). El propio Trump admitió que la inteligencia no indicaba un ataque inminente de Cuba (CBS News), y ahora ofrece hablar "por un periodo corto de tiempo" antes de actuar (CNN Chile). El 29 de diciembre, el Consejo de Seguridad de la ONU trató el ataque con el atacante en la sala y con poder de veto.',
 };
