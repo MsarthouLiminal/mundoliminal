@@ -460,6 +460,16 @@ export const ESPECIAL_CUBA = {
         'Cambia el título sobre el plazo de los diplomáticos: suma que, según un funcionario de Washington, Cuba no fijó ninguno.',
       ],
     },
+    {
+      n: 46,
+      hora: '2026-12-29T16:42',
+      cambios: [
+        'Estados Unidos extiende hasta el miércoles 30 a las 16:00 la prohibición de volar y la reduce al este de Cuba.',
+        'El Consejo de Seguridad termina su sesión sobre Cuba sin medidas ni votación.',
+        'En lo que no se sabe, la sesión de emergencia de la Asamblea General reemplaza a la línea sobre el Consejo de Seguridad.',
+        'En lo que viene, el nuevo vencimiento de la prohibición de volar reemplaza al del martes 29.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -889,14 +899,14 @@ export const ESPECIAL_CUBA = {
       corregido: 'El 28 de diciembre a las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido. El 29 de diciembre se reemplazó "No dio datos del herido": la televisión estatal cubana lo identificó.',
     },
     {
-      id: 'terreno-espacio-aereo', revision: 38, hora: '', categoria: 'terreno',
-      titulo: 'Estados Unidos prohíbe volar sobre Cuba y Europa advierte del riesgo',
-      hecho: 'La Administración Federal de Aviación de Estados Unidos extendió por segunda vez, hasta el martes 29 a las 16:00 de Montevideo, la prohibición a sus aerolíneas de entrar en el espacio aéreo cubano (Antigua News). La agencia europea de seguridad aérea recomendó no volar ahí, con un aviso vigente hasta el 4 de enero (Flightradar24).',
+      id: 'terreno-espacio-aereo', revision: 46, hora: '', categoria: 'terreno',
+      titulo: 'Estados Unidos limita al este de Cuba la prohibición de volar; Europa aconseja evitar toda la isla',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos volvió a extender la prohibición a sus aerolíneas, hasta el miércoles 30 a las 16:00 de Montevideo, pero la redujo a una zona del este de Cuba. Las coordenadas del aviso abarcan Santiago de Cuba y la base de Guantánamo, y dejan afuera La Habana; el motivo que da es la "actividad militar en curso". La agencia europea de seguridad aérea recomienda no volar en todo el espacio aéreo de La Habana, con un aviso vigente hasta el 4 de enero (Flightradar24).',
       estado: 'confirmado',
-      fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/29/faa-extends-havana-flight-restrictions-3pm-cuba-december-29' },
+      fuente: { nombre: 'Aviso de la FAA', url: 'https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf' },
       fuente2: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
-      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00.',
+      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla.',
     },
     {
       id: 'terreno-danos-reuters', revision: 30, hora: '', categoria: 'terreno',
@@ -1130,6 +1140,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/colombia-dice-ante-el-consejo-de-seguridad-de-onu-que-es-victima-del-regimen-cubano-HP25800153' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
+    {
+      id: 'dip-consejo-sin-medidas', revision: 46, hora: '', categoria: 'diplomacia',
+      titulo: 'El Consejo de Seguridad termina su sesión sobre Cuba sin medidas ni votación',
+      hecho: 'El Consejo de Seguridad de la ONU cerró el martes 29 su reunión de emergencia sin tomar ninguna medida, aunque varios de sus miembros dijeron que el ataque violó el derecho internacional (AP). No se votó ningún texto (Latin Times). Estados Unidos es miembro permanente y tiene poder de veto.',
+      estado: 'confirmado',
+      fuente: { nombre: 'AP, vía KSTP', url: 'https://kstp.com/ap-top-news/ap-top-news-general/the-latest-us-faces-criticism-at-un-over-cuba-strike-but-security-council-takes-no-action/' },
+      fuente2: { nombre: 'Latin Times', url: 'https://www.latintimes.com/un-security-council-no-action-us-strikes-cuba-603643' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
 
     // Uruguay
     {
@@ -1234,17 +1253,17 @@ export const ESPECIAL_CUBA = {
     'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo.',
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
-    'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
+    'Si la Asamblea General de la ONU, donde no hay veto, hará la sesión de emergencia que pidió Cuba (14ymedio).',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
   ],
 
   viene: [
     { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
-    { cuando: '29 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre Cuba, salvo que la extienda otra vez (Antigua News).' },
     { cuando: '29 dic, 18:30', texto: 'Concentración del Frente Amplio frente a la Embajada de Estados Unidos en Montevideo.' },
     { cuando: '29 dic, 20:45', texto: 'Cena del Escudo de las Américas en Mar-a-Lago, con Donald Trump. Van Javier Milei, presidente de Argentina, y José Raúl Mulino, presidente de Panamá (Infobae). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
     { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
+    { cuando: '30 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
