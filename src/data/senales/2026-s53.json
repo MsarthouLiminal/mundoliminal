@@ -85,7 +85,7 @@
           "etiqueta": "izq",
           "fecha": "2026-12-29",
           "hecho": "El martes 29, el Ministerio de Salud hutí elevó a 37 muertos y 12 heridos el saldo del bombardeo del lunes en Moca, puerto yemení del mar Rojo cercano a Bab el-Mandeb, y se lo atribuyó a Arabia Saudita; un funcionario del gobierno yemení, respaldado por Riad, dijo que el blanco eran hutíes armados y negó que se apuntara a civiles, y Reuters no pudo verificar la cifra ni las circunstancias (Reuters, vía Cyprus Mail). El mismo lunes, ese gobierno anunció la muerte del general Hamdi Shukri, comandante de la Cuarta Región Militar, que tenía a su cargo la batalla por Taiz y el frente de Bab el-Mandeb (Al Jazeera). El domingo 27, un ataque a un mercado de la provincia de Taiz había dejado al menos 18 muertos, y los dos bandos se culpan (Reuters, vía Al-Monitor); António Guterres, secretario general de la ONU, advierte que un millón de personas están atrapadas en la ciudad (AFP).",
-          "lectura": "El bombardeo de Moca cayó cerca del estrecho que Hamdi Shukri tenía a su cargo. Hamdi Shukri tenía a su cargo Taiz y también Bab el-Mandeb, así que con su muerte pierden al mismo jefe la batalla por una ciudad sitiada y el frente de un estrecho por donde pasa el comercio. Es probable que el cerco se alargue, porque un general se reemplaza con un decreto y una ofensiva lleva bastante más, y esa demora la paga el millón de personas que quedó adentro.",
+          "lectura": "El bombardeo de Moca cayó cerca del estrecho que defendía Hamdi Shukri. Hamdi Shukri tenía a su cargo Taiz y también Bab el-Mandeb, así que con su muerte pierden al mismo jefe la batalla por una ciudad sitiada y el frente de un estrecho por donde pasa el comercio. Es probable que el cerco se alargue, porque un general se reemplaza con un decreto y una ofensiva lleva bastante más, y esa demora la paga el millón de personas que quedó adentro.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Moca",
@@ -95,7 +95,7 @@
             "nombre": "Reuters, vía Cyprus Mail",
             "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold"
           },
-          "actualizado": "2026-12-29T19:12",
+          "actualizado": "2026-12-29T19:17",
           "anterior": {
             "titulo": "Yemen: se pelea la cumbre que domina Taiz, con un millón atrapados",
             "fecha": "2026-12-26",
