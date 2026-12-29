@@ -415,6 +415,17 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, la cena del Escudo de las Américas pasa a las 20:45 y se suman los países que mandan representantes.',
       ],
     },
+    {
+      n: 41,
+      hora: '2026-12-29T13:42',
+      cambios: [
+        'Mike Waltz muestra en la ONU fotos de supuestos drones submarinos cubanos, sin verificación independiente.',
+        'Encuesta de The Washington Post: el 58% de los estadounidenses se opone al ataque y el 27% lo apoya.',
+        'José Daniel Ferrer, opositor cubano exiliado, respalda ante el Consejo de Seguridad las medidas de Estados Unidos.',
+        'En lo que no se sabe, cambia la línea sobre las pruebas de Washington.',
+        'La llamada de Vladimir Putin pasa de "Confirmado" a "Sin confirmar".',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -672,6 +683,24 @@ export const ESPECIAL_CUBA = {
       estado: 'segun-eeuu',
       fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/eeuu-defiende-el-ataque-contra-cuba-para-evitar-que-la-isla-se-convierta-en-los-huties-del-caribe/' },
       fuente2: { nombre: 'The Daily Beast', url: 'https://www.thedailybeast.com/fox-news-star-grills-trumps-new-mouthpiece-on-shock-strikes' },
+      lugar: 'Washington', ...WASH,
+    },
+    {
+      id: 'eeuu-waltz-consejo', revision: 41, hora: '', categoria: 'eeuu',
+      titulo: 'Waltz muestra en la ONU fotos de supuestos drones submarinos cubanos',
+      hecho: 'Mike Waltz, embajador de Estados Unidos ante la ONU, dijo en el Consejo de Seguridad que Donald Trump, presidente de Estados Unidos, "cumplió con su deber" al ordenar el ataque (Reuters). Mostró fotos de supuestos drones submarinos que, según él, se tomaron dentro del edificio destruido el lunes; no tienen verificación independiente (Culturacr).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'Reuters, vía Devdiscourse', url: 'https://www.devdiscourse.com/article/international/4026816-us-envoy-to-the-un-waltz-says-trump-did-his-duty-by-striking-cuba' },
+      fuente2: { nombre: 'Culturacr', url: 'https://culturacr.net/drones-submarinos-de-cuba-onu/' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
+    {
+      id: 'eeuu-encuesta-post', revision: 41, hora: '', categoria: 'eeuu',
+      titulo: 'Encuesta: 58% de los estadounidenses se opone al ataque a Cuba',
+      hecho: 'El 58% se opone y el 27% lo apoya, según una encuesta de The Washington Post a 1.019 adultos, hecha el lunes 28 por mensaje de texto, con un margen de error de 3,3 puntos (USA Today). El 60% de los republicanos respalda el ataque, y el 60% del total quiere que el Congreso limite el poder presidencial para lanzar otros (Newser).',
+      estado: 'confirmado',
+      fuente: { nombre: 'USA Today, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/americans-overwhelmingly-oppose-trumps-strikes-160751311.html' },
+      fuente2: { nombre: 'Newser', url: 'https://www.newser.com/story/402424/most-americans-oppose-cuba-airstrikes-polls.html' },
       lugar: 'Washington', ...WASH,
     },
 
@@ -1025,9 +1054,18 @@ export const ESPECIAL_CUBA = {
       id: 'dip-putin-llamada', revision: 40, hora: '', categoria: 'diplomacia',
       titulo: 'Putin llama a Díaz-Canel y le expresa "firme solidaridad"',
       hecho: 'Vladimir Putin, presidente de Rusia, habló por teléfono con Miguel Díaz-Canel, presidente de Cuba, y le expresó "firme solidaridad", según el Kremlin. El comunicado llama al ataque una violación del derecho internacional y menciona más cooperación, sin detallar ayuda militar ni económica (EFE).',
-      estado: 'confirmado',
+      estado: 'sin-confirmar',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-diaz-canel/' },
       lugar: 'Moscú', lat: 55.752, lon: 37.617,
+      corregido: 'El 29 de diciembre pasó de "Confirmado" a "Sin confirmar": solo el Kremlin informó la llamada.',
+    },
+    {
+      id: 'dip-ferrer-consejo', revision: 41, hora: '', categoria: 'diplomacia',
+      titulo: 'El opositor José Daniel Ferrer respalda ante la ONU las medidas de Estados Unidos',
+      hecho: 'José Daniel Ferrer, opositor cubano exiliado en Estados Unidos, habló por videoconferencia en la sesión del Consejo de Seguridad y respaldó las medidas de Washington. Describió al gobierno cubano como una dictadura con casi 1.000 presos de conciencia (EFE).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía HolaNews', url: 'https://holanews.com/el-disidente-jose-daniel-ferrer-respalda-ante-la-onu-las-medidas-de-ee-uu-contra-cuba-2/' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
 
     // Uruguay
@@ -1134,7 +1172,7 @@ export const ESPECIAL_CUBA = {
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, pero no hay un plazo oficial.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Qué puede salir del Consejo de Seguridad de la ONU, donde Estados Unidos tiene poder de veto.',
-    'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos.',
+    'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
   ],
 
