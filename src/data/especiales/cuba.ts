@@ -426,6 +426,16 @@ export const ESPECIAL_CUBA = {
         'La llamada de Vladimir Putin pasa de "Confirmado" a "Sin confirmar".',
       ],
     },
+    {
+      n: 42,
+      hora: '2026-12-29T14:40',
+      cambios: [
+        'Cuba niega en el Consejo de Seguridad tener armas para atacar a Estados Unidos.',
+        'Colombia y Cuba se cruzan en el Consejo de Seguridad.',
+        'La llamada de Vladimir Putin vuelve a "Confirmado": también la informó Miguel Díaz-Canel.',
+        'La entrada de Rusia y China ya no anuncia la sesión del Consejo: empezó el martes 29.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -807,6 +817,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'AlbertoNews', url: 'https://albertonews.com/internacionales/diaz-canel-sobre-un-supuesto-dialogo-tras-el-ataque-es-totalmente-falso-no-dialogamos-bajo-condiciones-de-presion/' },
       lugar: 'Tribuna Antiimperialista, La Habana', lat: 23.145, lon: -82.387,
     },
+    {
+      id: 'cuba-soberon-consejo', revision: 42, hora: '', categoria: 'cuba',
+      titulo: 'Cuba niega en la ONU tener armas para atacar a Estados Unidos',
+      hecho: 'Ernesto Soberón Guzmán, embajador de Cuba ante la ONU, negó en el Consejo de Seguridad que su país tenga armas para atacar a Estados Unidos y dijo que sus fuerzas armadas están en "plena disposición combativa" (EFE). También reclamó: "Urge impedir una nueva agresión contra Cuba" (RT, medio estatal ruso).',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/cuba-niega-tener-armas-para-atacar-eeuu-pero-advierte-estar-en-plena-disposicion-combativa/' },
+      fuente2: { nombre: 'RT', url: 'https://actualidad-rt.com/actualidad/645294-cuba-onu-listos-combatir-vencer-morir' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
 
     // En el terreno
     {
@@ -979,14 +998,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'Bruselas', lat: 50.843, lon: 4.383,
     },
     {
-      id: 'dip-rusia-china-onu', revision: 25, hora: '', categoria: 'diplomacia',
+      id: 'dip-rusia-china-onu', revision: 42, hora: '28 dic', categoria: 'diplomacia',
       titulo: 'Rusia y China piden una reunión de emergencia del Consejo de Seguridad',
-      hecho: 'Rusia y China la pidieron por el "uso ilegal de la fuerza" de Estados Unidos contra Cuba, dijo Yevgeni Uspenski, vocero de la misión rusa ante la ONU. Cuba ya la había pedido. Celso Amorim, asesor especial de la presidencia de Brasil, dijo que Luiz Inácio Lula da Silva, presidente de ese país, prevé enviar una queja formal al Consejo. La misión rusa anunció que la sesión será el martes 29 a las 12:00 de Montevideo (TASS).',
+      hecho: 'Rusia y China la pidieron por el "uso ilegal de la fuerza" de Estados Unidos contra Cuba, dijo Yevgeni Uspenski, vocero de la misión rusa ante la ONU. Cuba ya la había pedido. Celso Amorim, asesor especial de la presidencia de Brasil, dijo que Luiz Inácio Lula da Silva, presidente de ese país, prevé enviar una queja formal al Consejo. La sesión empezó el martes 29 (ABC News).',
       estado: 'confirmado',
       fuente: { nombre: 'Europa Press, vía Torrijos Today', url: 'https://torrijostoday.com/internacional/rusia-y-china-solicitan-una-reunion-de-emergencia-del-consejo-de-seguridad-por-los-ataques-de-eeuu-contra-cuba/' },
-      fuente2: { nombre: 'TASS', url: 'https://tass.com/world/2242491' },
+      fuente2: { nombre: 'ABC News, vía AOL', url: 'https://www.aol.com/articles/cuba-strike-live-updates-trump-110634000.html' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
-      corregido: 'El 28 de diciembre a las 18:05 se agregó la fecha de la sesión, anunciada por la misión rusa ante la ONU.',
+      corregido: 'El 28 de diciembre a las 18:05 se agregó la fecha de la sesión, anunciada por la misión rusa ante la ONU. El 29 de diciembre se actualizó: la sesión, que estaba anunciada, ya empezó.',
     },
     {
       id: 'dip-brasil-canada-mexico', revision: 30, hora: '', categoria: 'diplomacia',
@@ -1051,13 +1070,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
     {
-      id: 'dip-putin-llamada', revision: 40, hora: '', categoria: 'diplomacia',
+      id: 'dip-putin-llamada', revision: 42, hora: '', categoria: 'diplomacia',
       titulo: 'Putin llama a Díaz-Canel y le expresa "firme solidaridad"',
-      hecho: 'Vladimir Putin, presidente de Rusia, habló por teléfono con Miguel Díaz-Canel, presidente de Cuba, y le expresó "firme solidaridad", según el Kremlin. El comunicado llama al ataque una violación del derecho internacional y menciona más cooperación, sin detallar ayuda militar ni económica (EFE).',
-      estado: 'sin-confirmar',
+      hecho: 'Vladimir Putin, presidente de Rusia, habló por teléfono con Miguel Díaz-Canel, presidente de Cuba, y le expresó "firme solidaridad", según el Kremlin. El comunicado llama al ataque una violación del derecho internacional y menciona más cooperación, sin detallar ayuda militar ni económica (EFE). Miguel Díaz-Canel también informó la llamada en X, y los dos coincidieron en que el ataque fue ilegal, arbitrario e injustificado (Prensa Latina, agencia estatal cubana).',
+      estado: 'confirmado',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/putin-expresa-apoyo-solidario-a-cuba-en-conversacion-con-diaz-canel/' },
+      fuente2: { nombre: 'Prensa Latina', url: 'https://www.prensa-latina.cu/2026/12/29/diaz-canel-agradece-a-putin-solidaridad-rusa-tras-agresion/' },
       lugar: 'Moscú', lat: 55.752, lon: 37.617,
-      corregido: 'El 29 de diciembre pasó de "Confirmado" a "Sin confirmar": solo el Kremlin informó la llamada.',
+      corregido: 'El 29 de diciembre pasó a "Sin confirmar" porque solo el Kremlin había informado la llamada, y volvió a "Confirmado" cuando también la informó Miguel Díaz-Canel.',
     },
     {
       id: 'dip-ferrer-consejo', revision: 41, hora: '', categoria: 'diplomacia',
@@ -1065,6 +1085,15 @@ export const ESPECIAL_CUBA = {
       hecho: 'José Daniel Ferrer, opositor cubano exiliado en Estados Unidos, habló por videoconferencia en la sesión del Consejo de Seguridad y respaldó las medidas de Washington. Describió al gobierno cubano como una dictadura con casi 1.000 presos de conciencia (EFE).',
       estado: 'confirmado',
       fuente: { nombre: 'EFE, vía HolaNews', url: 'https://holanews.com/el-disidente-jose-daniel-ferrer-respalda-ante-la-onu-las-medidas-de-ee-uu-contra-cuba-2/' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
+    {
+      id: 'dip-colombia-consejo', revision: 42, hora: '', categoria: 'diplomacia',
+      titulo: 'Colombia y Cuba se cruzan en el Consejo de Seguridad',
+      hecho: 'Mauricio Gaona, embajador de Colombia ante la ONU, dijo que su país es víctima del "régimen cubano", al que acusó de haber apoyado a grupos guerrilleros durante décadas. Ernesto Soberón Guzmán, embajador de Cuba, contestó que la historia pondrá al gobierno colombiano "en el basurero de la historia" (EFE).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/cuba-manda-al-gobierno-colombiano-al-basurero-de-la-historia-tras-justificar-ataque-eeuu-KP25800309' },
+      fuente2: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/colombia-dice-ante-el-consejo-de-seguridad-de-onu-que-es-victima-del-regimen-cubano-HP25800153' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
 
