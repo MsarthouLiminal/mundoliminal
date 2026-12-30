@@ -605,6 +605,17 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe: qué propuso Miguel Díaz-Canel por medio de Vladimir Putin.',
       ],
     },
+    {
+      n: 61,
+      hora: '2026-12-30T18:56',
+      cambios: [
+        'Estados Unidos reactiva la zona de advertencia militar al norte de La Habana.',
+        'Bruno Rodríguez Parrilla acusa a Washington de "imponer o comprar la complicidad" de gobiernos de la región.',
+        'En lo que no se sabe: para qué se reactivó la zona de advertencia.',
+        'En lo que viene: la zona de advertencia, el 31 de diciembre de 1:01 a 8:30.',
+        'Corrección de estilo en la nota de los estudiantes.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1230,6 +1241,15 @@ export const ESPECIAL_CUBA = {
       lugar: 'Puerto, La Habana', lat: 23.147, lon: -82.338,
       corregido: 'El 29 de diciembre a las 10:49 se agregó que el diario no vio armas ni drones en las imágenes.',
     },
+    {
+      id: 'terreno-zona-advertencia', revision: 61, hora: '', categoria: 'terreno',
+      titulo: 'Estados Unidos reactiva la zona de advertencia militar al norte de La Habana',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos activó para dos noches seguidas la zona W-174C, en aguas internacionales entre Florida y Cuba; la segunda va del jueves 31 a la 1:01 a las 8:30 de Montevideo (Anadolu). La misma zona tuvo avisos en las noches previas al ataque del 28 de diciembre (Military.com). El aviso no cierra el espacio aéreo ni dice qué actividad habrá, y no hay confirmación de que se relacione con los ataques (Newsmax).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Anadolu, vía A News', url: 'https://www.anews.com.tr/world/2026/12/30/us-activates-military-warning-area-near-cuba-for-consecutive-nights' },
+      fuente2: { nombre: 'Military.com', url: 'https://www.military.com/8-nights-of-key-west-airspace-warnings-preceded-us-f-35-strikes-on-cuba-mirroring-maduro-raid' },
+      lugar: 'Estrecho de la Florida', lat: 24.1, lon: -82.4,
+    },
 
     // Reacciones
     {
@@ -1289,7 +1309,7 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/30/watch-eleven-antiguan-and-barbudan-medical-students-return-home-from-cuba-amid-us-tensions' },
       fuente2: { nombre: 'The Gleaner', url: 'https://jamaica-gleaner.com/article/news/20261231/102-jamaican-students-return-home-safely-cuba-after-airspace-uncertainty' },
       lugar: 'Kingston, Jamaica', punto: 'Kingston', lat: 17.997, lon: -76.794,
-      corregido: 'El 30 de diciembre se cambió el título, que decía "Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes", y se agregaron el regreso de los primeros once y el vuelo reprogramado de Jamaica. Más tarde se cambió otra vez el título, por la llegada de los 102 estudiantes de Jamaica, y salió el detalle del atraso del avión.',
+      corregido: 'El 30 de diciembre se cambió el título, que decía "Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes", y se agregaron el regreso de los primeros once y el vuelo reprogramado de Jamaica. Más tarde se cambió otra vez el título, por la llegada de los 102 estudiantes de Jamaica, y se quitó el detalle del atraso del avión.',
     },
     {
       id: 'dip-china-cancilleria', revision: 4, hora: '', categoria: 'diplomacia',
@@ -1459,11 +1479,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'dip-escudo-declaracion', revision: 53, hora: '29 dic', categoria: 'diplomacia',
       titulo: 'Los aliados de Trump reconocen sus "preocupaciones de seguridad" sobre Cuba, sin mencionar el ataque',
-      hecho: 'Donald Trump, presidente de Estados Unidos, firmó en Mar-a-Lago una declaración conjunta con el Escudo de las Américas. El texto reconoce las "preocupaciones de seguridad" de Washington por el supuesto desarrollo de drones y misiles en Cuba, respalda al pueblo cubano "en sus aspiraciones de libertad" y le pide al gobierno que no escale la violencia contra su población ni contra los países del grupo. No menciona el ataque (CNN). Asistieron representantes de catorce países (El Tiempo); la Casa Blanca no difundió una lista de firmantes (Revista Mercado).',
+      hecho: 'Donald Trump, presidente de Estados Unidos, firmó en Mar-a-Lago una declaración conjunta con el Escudo de las Américas. El texto reconoce las "preocupaciones de seguridad" de Washington por el supuesto desarrollo de drones y misiles en Cuba, respalda al pueblo cubano "en sus aspiraciones de libertad" y le pide al gobierno que no escale la violencia contra su población ni contra los países del grupo. No menciona el ataque (CNN). Asistieron representantes de catorce países (El Tiempo); la Casa Blanca no difundió una lista de firmantes (Revista Mercado). El miércoles 30, Bruno Rodríguez Parrilla, canciller de Cuba, acusó en X a Washington de buscar con esa reunión "imponer o comprar la complicidad" de gobiernos de la región (EFE).',
       estado: 'confirmado',
       fuente: { nombre: 'CNN, vía Egypt Independent', url: 'https://www.egyptindependent.com/us-and-regional-nations-sign-joint-statement-on-cuba/' },
       fuente2: { nombre: 'El Tiempo', url: 'https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-aliados-del-escudo-de-las-americas-firmaron-una-declaracion-conjunta-tras-el-ataque-a-la-habana-estamos-del-lado-del-pueblo-cubano-3612678' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+      corregido: 'El 30 de diciembre se agregó la respuesta de Bruno Rodríguez Parrilla.',
     },
     {
       id: 'dip-lula-llamada', revision: 53, hora: '29 dic', categoria: 'diplomacia',
@@ -1677,9 +1698,11 @@ export const ESPECIAL_CUBA = {
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
     'A qué tercer país llevaría Estados Unidos a los cubanos que intercepte en el mar: Markwayne Mullin no lo dijo.',
     'Qué propuso Miguel Díaz-Canel por medio de Vladimir Putin y qué respondió Donald Trump: el Kremlin no lo detalló.',
+    'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
   ],
 
   viene: [
+    { cuando: '31 dic, 1:01 a 8:30', texto: 'Vuelve a estar activa la zona de advertencia militar de Estados Unidos entre Florida y Cuba (Anadolu).' },
     { cuando: '1 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '2 ene', texto: 'Fecha en que las aerolíneas de Estados Unidos prevén volver a volar a Cuba (Europa Press).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
