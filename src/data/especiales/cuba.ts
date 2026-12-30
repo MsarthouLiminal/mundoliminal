@@ -512,6 +512,16 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, si La Habana recibió ese mensaje y por qué vías.',
       ],
     },
+    {
+      n: 52,
+      hora: '2026-12-29T22:16',
+      cambios: [
+        'Marco Rubio habló con un nieto de Raúl Castro tras el ataque, según The New York Times.',
+        'Donald Trump se reserva "todas las opciones" contra Cuba ante sus aliados de la región.',
+        'Donald Trump dice que parte de la tecnología de armas cubana "podría" ser de Irán.',
+        'Salen de lo que viene las conversaciones del 28 y 29 de diciembre y la reunión de Mar-a-Lago.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -816,6 +826,33 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'AP, vía Northern Virginia Daily', url: 'https://www.nvdaily.com/associated_press_national/the-latest-trump-calls-cuba-a-direct-threat-in-effort-to-justify-us-strikes/article_657bc664-642f-52ee-b803-e0dd4b2d061e.html' },
       fuente2: { nombre: 'CiberCuba', url: 'https://en.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349538-eeuu-comunico-cuba-cinco-vias-preparaba-otro-ataque' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-rubio-nieto', revision: 52, hora: '28 dic', categoria: 'eeuu',
+      titulo: 'Rubio habló con un nieto de Raúl Castro tras el ataque, según The New York Times',
+      hecho: 'Marco Rubio, secretario de Estado de Estados Unidos, habló por teléfono el lunes 28 con Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro, según fuentes anónimas de The New York Times. Le dijo que Washington todavía quiere un acuerdo político y le recordó que podía haber más acciones militares si no había avances. La llamada fue breve y no volvieron a hablar (EFE). Bloomberg también informó el contacto. Bruno Rodríguez Parrilla, canciller de Cuba, niega todo contacto (Antigua News).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/rubio-hablo-con-el-nieto-de-raul-castro-tras-el-ataque-de-estados-unidos-a-cuba/' },
+      fuente2: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/29/marco-rubio-raul-castro-grandson-call-cuba-us-strike' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-escudo', revision: 52, hora: '', categoria: 'eeuu',
+      titulo: 'Trump se reserva "todas las opciones" contra Cuba ante sus aliados de la región',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en la reunión del Escudo de las Américas que "la paciencia de Estados Unidos con la dictadura cubana no es ilimitada" y que su país "nunca pedirá permiso para defenderse". Afirmó que Marco Rubio, secretario de Estado, fue enviado a transmitir las condiciones de Washington y habla con La Habana "a diario, cada hora" (EFE).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/' },
+      fuente2: { nombre: 'El Tiempo', url: 'https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-asegura-que-estados-unidos-no-se-disculpara-por-usar-la-fuerza-y-que-se-reserva-todas-las-opciones-tras-ataque-en-cuba-gran-amenaza-3612653' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-iran-origen', revision: 52, hora: '', categoria: 'eeuu',
+      titulo: 'Trump dice que parte de la tecnología de armas cubana "podría" ser de Irán',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo que Washington estudia el origen de parte de la tecnología de armas cubana y que "podría haber sido Irán", sin confirmarlo (The Jerusalem Post). Horas antes, Abás Araqchí, canciller iraní, había dicho que las acusaciones de haber suministrado drones a Cuba "se formulan por desesperación" (EFE).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'The Jerusalem Post', url: 'https://www.jpost.com/international/article-919760' },
+      fuente2: { nombre: 'EFE, vía El Heraldo', url: 'https://www.elheraldo.co/mundo/2026/12/29/iran-rechaza-las-acusaciones-de-eeuu-de-haber-suministrado-drones-de-ataque-a-cuba/' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
     },
 
     // Cuba
@@ -1356,8 +1393,6 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '28 y 29 dic', texto: 'Conversaciones con dirigentes cubanos que anunció Donald Trump; Miguel Díaz-Canel niega que haya diálogo.' },
-    { cuando: '29 dic, 20:30', texto: 'Reunión del Escudo de las Américas en Mar-a-Lago, con Donald Trump, y cena a las 21:30 (Latin Times). Van Javier Milei, presidente de Argentina, José Raúl Mulino, presidente de Panamá, Rodrigo Paz, presidente de Bolivia, Luis Abinader, presidente de República Dominicana, y Nayib Bukele, presidente de El Salvador (EFE, vía Infobae). También se espera a Kamla Persad-Bissessar, primera ministra de Trinidad y Tobago, y a Irfaan Ali, presidente de Guyana (Infobae y Latin Times). Paraguay, Perú, Ecuador, Colombia y Costa Rica mandan representantes en lugar de sus presidentes (Ámbito).' },
     { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
     { cuando: '30 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
