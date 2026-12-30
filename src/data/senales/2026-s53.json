@@ -127,6 +127,28 @@
       "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
       "senales": [
         {
+          "n": 15,
+          "titulo": "Brasil: parte del alivio fiscal a data centers vence el 31 sin decreto",
+          "lugar": "Brasilia, Brasil",
+          "lugarMapa": "Brasilia",
+          "lat": -15.79,
+          "lon": -47.88,
+          "etiqueta": "der",
+          "fecha": "2026-12-30",
+          "hecho": "Al miércoles 30, Brasil no había publicado el decreto que reglamenta el Redata, el régimen fiscal para data centers sancionado en setiembre, y el jueves 31 vence la suspensión de tres impuestos: PIS/Pasep, Cofins e IPI; la del impuesto de importación sigue (TV Sim Brasil). Sin decreto ninguna empresa puede pedir el beneficio (Corporis Brasil), y una de las trabas es el gas natural, que el Ministerio de Minas y Energía quiere admitir como fuente y el de Hacienda rechaza (DCD). Brasscom, la cámara del sector, calcula que en seis meses se fueron proyectos por USD 5.000 millones a México, Chile y Estados Unidos, y que otros USD 10.000 millones pueden irse si el régimen no arranca el próximo trimestre (Jornal de Brasília).",
+          "lectura": "Brasil sancionó la rebaja en setiembre y pasó el resto del año discutiendo si el gas natural entra en ella, así que tres de las exenciones llegan a su vencimiento sin que una empresa haya podido pedirlas. Es probable que buena parte del costo sea de confianza, porque un impuesto se puede volver a bajar por ley, pero al inversor que ya se llevó el proyecto a Chile habrá que venderle dos veces el mismo régimen.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Redata",
+          "dato": "USD 5.000 millones",
+          "objetivo": "Data centers",
+          "fuente": {
+            "nombre": "TV Sim Brasil",
+            "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/30/decreto-redata-nao-sai-brasil-arrisca-perder-85-bi"
+          },
+          "actualizado": "2026-12-30T08:20"
+        },
+        {
           "n": 12,
           "titulo": "China debate su primera ley integral de inteligencia artificial",
           "lugar": "Beijing, China",
@@ -188,7 +210,8 @@
           "fuente": {
             "nombre": "Gobernación de Nueva York",
             "url": "https://www.governor.ny.gov/news/governor-hochul-signs-nations-strongest-data-center-protections-law"
-          }
+          },
+          "rotada": "2026-12-30T08:20"
         },
         {
           "n": 5,
@@ -294,6 +317,29 @@
       "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
       "senales": [
         {
+          "n": 14,
+          "titulo": "Los hutíes exigen evacuar siete puertos sauditas del mar Rojo",
+          "lugar": "Refinería de Jazán, Arabia Saudita",
+          "lugarMapa": "Jazán",
+          "lat": 17.28,
+          "lon": 42.36,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-30",
+          "hecho": "Los hutíes de Yemen exigieron evacuar de inmediato siete puertos sauditas del mar Rojo, entre ellos los de Yeda, Yanbu y Jazán, porque serán \"escenario de operaciones militares\", y avisaron a las navieras que pueden atacar a los barcos que no cancelen sus viajes (Al Jazeera). En la madrugada local del miércoles 30, un proyectil sin identificar alcanzó a un petrolero en la refinería de Aramco en Jazán, que puede procesar 400.000 barriles diarios; la tripulación está a salvo, según la agencia británica UKMTO (Reuters, vía KELO), y los hutíes no se lo adjudicaron (Splash247). El martes 29, Yahya Saree, portavoz militar hutí, había reivindicado cuatro ataques en Arabia Saudita, uno de ellos contra una estación de bombeo de Aramco al este de Yanbu, que Riad no confirmó.",
+          "lectura": "El mar Rojo es la salida que le permite a Arabia Saudita exportar petróleo sin pasar por Ormuz, y la advertencia apunta a los puertos de esa costa. Es probable que la lista pese antes que el próximo proyectil, porque a un armador le alcanza con leerla y mirar lo que pasó en Jazán para encarecer el viaje, y esa factura se cobra aunque nadie vuelva a disparar.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Mar Rojo",
+          "dato": "siete puertos",
+          "objetivo": "Puertos",
+          "fuente": {
+            "nombre": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+          },
+          "ultimoMomento": true,
+          "actualizado": "2026-12-30T08:20"
+        },
+        {
           "n": 7,
           "titulo": "Ormuz: un dron mata a un marino y la alarma llega hasta Irak",
           "lugar": "Estrecho de Ormuz / Al Faw, Irak",
@@ -366,7 +412,8 @@
           "fuente": {
             "nombre": "Infobae",
             "url": "https://www.infobae.com/politica/2026/12/22/diputados-sanciono-la-nueva-ley-de-cabotaje-que-libera-el-transporte-de-carga-a-barcos-extranjeros/"
-          }
+          },
+          "rotada": "2026-12-30T08:20"
         },
         {
           "n": 9,
@@ -447,24 +494,6 @@
     }
   ],
   "agenda": [
-    {
-      "fecha": "2026-12-28",
-      "texto": "28 dic",
-      "eje": "Conflictos",
-      "detalle": "El Consejo de Seguridad de la ONU trata, a las 17:00 de Montevideo, la tensión entre Sudán y Etiopía."
-    },
-    {
-      "fecha": "2026-12-29",
-      "texto": "29 dic",
-      "eje": "Conflictos",
-      "detalle": "Sesión de emergencia del Consejo de Seguridad de la ONU sobre Cuba, a las 12:00 de Montevideo, confirmada por la ONU (Xinhua)."
-    },
-    {
-      "fecha": "2026-12-29",
-      "texto": "29 dic",
-      "eje": "Conflictos",
-      "detalle": "El Frente Amplio, coalición que gobierna Uruguay, convoca a las 18:30 una concentración por Cuba frente a la Embajada de Estados Unidos en Montevideo."
-    },
     {
       "fecha": "2026-12-30",
       "texto": "30 dic",
