@@ -79,7 +79,7 @@ export const ESPECIAL_CUBA = {
   borrador: false,
   slug: 'cuba',
   titulo: 'Ataque a Cuba: todo lo que debés saber, con análisis hora a hora',
-  bajada: 'Todo lo que tenés que saber, con análisis estratégico: la lectura de Martín Sarthou, lo confirmado, lo que falta saber y lo que viene. Se actualiza cada hora.',
+  bajada: 'Análisis estratégico: la lectura de Martín Sarthou, lo confirmado, lo que falta saber y lo que viene. Se actualiza cada hora.',
   desde: '2026-12-28',
   foco: CASABLANCA,
 
@@ -548,6 +548,23 @@ export const ESPECIAL_CUBA = {
         'Título nuevo: "Ataque a Cuba: todo lo que debés saber, con análisis hora a hora".',
       ],
     },
+    {
+      n: 56,
+      hora: '2026-12-30T13:32',
+      cambios: [
+        'El papa León XIV pide un diálogo urgente entre Estados Unidos y Cuba.',
+        'El ataque endureció a la cúpula cubana, según The Wall Street Journal.',
+        'Entre 5.000 y 12.000 estadounidenses estarían varados en Cuba, según una ONG.',
+        'Miguel Díaz-Canel dice que los drones de las fotos "en ningún momento representan una amenaza".',
+        'Washington dice que la CIA le advirtió a Cuba en mayo sobre sus drones.',
+        'Diez expertos de la ONU califican el ataque a Cuba de "acto de agresión".',
+        'Amnistía Internacional pide a Miguel Díaz-Canel que informe dónde están los detenidos.',
+        'Donald Trump recibió en 2025 un informe israelí sobre drones iraníes en Cuba, según Reuters.',
+        'Se amplían los drones según los analistas, la alerta de la embajada y Trump y "todas las opciones"; se corrigen los vuelos y los estudiantes del Caribe.',
+        'En lo que no se sabe: las conversaciones formales, los detenidos y el informe israelí.',
+        'Bajada nueva e imagen para compartir con el título nuevo.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -632,12 +649,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-embajada', revision: 4, hora: '', categoria: 'eeuu',
       titulo: 'La embajada de Estados Unidos pide a sus ciudadanos que se resguarden',
-      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia. Washington no redujo el personal antes del ataque y no hay una evacuación en marcha, aunque se planifica una por si hace falta, según fuentes de NBC News (NBC Miami).',
+      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia. Washington no redujo el personal antes del ataque y no hay una evacuación en marcha, aunque se planifica una por si hace falta, según fuentes de NBC News (NBC Miami). En una alerta posterior, el Departamento de Estado mantuvo el pedido de resguardarse y aconsejó a quienes quieran irse que consideren "todas las opciones comerciales", incluso con escala en un tercer país (Semana).',
       estado: 'confirmado',
       fuente: { nombre: 'Embajada de Estados Unidos en Cuba', url: 'https://cu.usembassy.gov/security-alert-u-s-embassy-havana-december-28-2026/' },
-      fuente2: { nombre: 'NBC Miami', url: 'https://www.nbcmiami.com/news/national-international/live-updates-us-launches-strike-against-cuba/3904700/' },
+      fuente2: { nombre: 'Semana', url: 'https://www.semana.com/mundo/noticias-estados-unidos/articulo/estados-unidos-publica-una-alerta-para-ciudadanos-en-cuba-permanecer-en-un-lugar-seguro/202648/' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
-      corregido: 'El 28 de diciembre a las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada.',
+      corregido: 'El 28 de diciembre a las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada. El 30 de diciembre se agregó una alerta posterior del Departamento de Estado.',
     },
     {
       id: 'eeuu-conferencia', revision: 7, hora: '', categoria: 'eeuu',
@@ -740,11 +757,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-drones-analisis', revision: 27, hora: '', categoria: 'eeuu',
       titulo: 'Analistas: los drones cubanos no serían una amenaza urgente',
-      hecho: 'Analistas que vieron las fotos difundidas por Washington dijeron a The New York Times que los drones parecen hechos sobre todo para reconocimiento, y que es probable que no sean una amenaza urgente para Estados Unidos. Fabian Hoffmann, investigador del Instituto Noruego de Estudios de Defensa, calculó un alcance de unos 100 kilómetros; Florida está a unos 145 (Raw Story). Shashank Joshi, de The Economist, dijo que podrían amenazar la base de Guantánamo, pero no Florida (Newser).',
+      hecho: 'Analistas que vieron las fotos difundidas por Washington dijeron a The New York Times que los drones parecen hechos sobre todo para reconocimiento, y que es probable que no sean una amenaza urgente para Estados Unidos. Fabian Hoffmann, investigador del Instituto Noruego de Estudios de Defensa, calculó un alcance de unos 100 kilómetros; Florida está a unos 145 (Raw Story). Shashank Joshi, de The Economist, dijo que podrían amenazar la base de Guantánamo, pero no Florida (Newser). Fabian Hoffmann identificó uno, de color naranja, como un posible Skywalker X8, un modelo comercial chino que se vende por internet a entre 150 y 300 dólares. Palmer Luckey, fundador de la empresa de defensa Anduril, sostiene que esos drones podrían llegar a Estados Unidos, sin aportar pruebas de que Cuba tenga una versión modificada (EFE).',
       estado: 'confirmado',
-      fuente: { nombre: 'Raw Story', url: 'https://www.rawstory.com/trump-cuba-2678871825/' },
+      fuente: { nombre: 'EFE, vía Diario Libre', url: 'https://www.diariolibre.com/mundo/estados-unidos/2026/12/29/el-arsenal-de-drones-cubanos-atacados-por-trump/3761754' },
       fuente2: { nombre: 'Newser', url: 'https://www.newser.com/story/402384/analysts-underwhelmed-so-far-by-photos-of-cubas-drones.html' },
       lugar: 'Astillero de Casablanca, La Habana', lat: 23.147, lon: -82.338,
+      corregido: 'El 30 de diciembre se agregaron el posible modelo de uno de los drones y la opinión contraria de Palmer Luckey.',
     },
     {
       id: 'eeuu-guantanamo', revision: 28, hora: '', categoria: 'eeuu',
@@ -865,11 +883,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-escudo', revision: 52, hora: '', categoria: 'eeuu',
       titulo: 'Trump se reserva "todas las opciones" contra Cuba ante sus aliados de la región',
-      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en la reunión del Escudo de las Américas que "la paciencia de Estados Unidos con la dictadura cubana no es ilimitada" y que su país "nunca pedirá permiso para defenderse". Afirmó que Marco Rubio, secretario de Estado, fue enviado a transmitir las condiciones de Washington y habla con La Habana "a diario, cada hora" (EFE).',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en la reunión del Escudo de las Américas que "la paciencia de Estados Unidos con la dictadura cubana no es ilimitada" y que su país "nunca pedirá permiso para defenderse". Afirmó que Marco Rubio, secretario de Estado, fue enviado a transmitir las condiciones de Washington y habla con La Habana "a diario, cada hora" (EFE). Dijo que Rubio mantuvo "conversaciones extremadamente buenas" en La Habana, que rechazó las afirmaciones de Washington (AFP). Rubio no quiso revelar los contactos: "No voy a discutir en la prensa con quién hablamos, cómo hablamos ni qué proponemos" (CiberCuba).',
       estado: 'confirmado',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/' },
-      fuente2: { nombre: 'El Tiempo', url: 'https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-asegura-que-estados-unidos-no-se-disculpara-por-usar-la-fuerza-y-que-se-reserva-todas-las-opciones-tras-ataque-en-cuba-gran-amenaza-3612653' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e199894-s27061-nid349616-marco-rubio-califica-significativas-conversaciones' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+      corregido: 'El 30 de diciembre se agregaron lo que Donald Trump dijo sobre las conversaciones y la respuesta de Marco Rubio sobre los contactos con La Habana.',
     },
     {
       id: 'eeuu-iran-origen', revision: 52, hora: '', categoria: 'eeuu',
@@ -879,6 +898,31 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'The Jerusalem Post', url: 'https://www.jpost.com/international/article-919760' },
       fuente2: { nombre: 'EFE, vía El Heraldo', url: 'https://www.elheraldo.co/mundo/2026/12/29/iran-rechaza-las-acusaciones-de-eeuu-de-haber-suministrado-drones-de-ataque-a-cuba/' },
       lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-wsj-negociacion', revision: 56, hora: '29 dic', categoria: 'eeuu',
+      titulo: 'El ataque endureció a la cúpula cubana, según The Wall Street Journal',
+      hecho: 'El ataque llevó a la cúpula cubana a una posición más dura, convencida de que puede esperar, según The Wall Street Journal. Personas que conocen la negociación le dijeron al diario que temen que Donald Trump, presidente de Estados Unidos, haya ordenado el ataque sin aclararle a Cuba qué acuerdo aceptaría. Hasta el martes 29, las conversaciones formales no se habían retomado (Raw Story).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Raw Story, que cita a The Wall Street Journal', url: 'https://www.rawstory.com/trump-cuba-mess-new-wsj/' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-waltz-sin-alerta', revision: 56, hora: '29 dic', categoria: 'eeuu',
+      titulo: 'Washington dice que la CIA le advirtió a Cuba en mayo sobre sus drones',
+      hecho: 'Mike Waltz, embajador de Estados Unidos ante la ONU, dijo a NBC que John Ratcliffe, director de la CIA, le hizo la advertencia a La Habana en su visita de mayo (ABC News). También dijo a CNN que Donald Trump, presidente de Estados Unidos, no tenía un aviso urgente "de algo que fuera a pasar en la próxima hora" y que actuó para prevenirlo (Mediaite).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'ABC News', url: 'https://abcnews.com/International/live-updates/cuba-strike-live-updates-trump-us-targeted-cuban/?id=139205514' },
+      fuente2: { nombre: 'Mediaite', url: 'https://www.mediaite.com/media/tv/i-cant-believe-that-im-debating-you-mike-waltz-and-dana-bash-throw-down-on-cuba-strikes-after-fiery-un-hearing/' },
+      lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
+    },
+    {
+      id: 'eeuu-inteligencia-israel', revision: 56, hora: '29 dic', categoria: 'eeuu',
+      titulo: 'Trump recibió en 2025 un informe israelí sobre drones iraníes en Cuba, según Reuters',
+      hecho: 'A mediados de 2025, Donald Trump, presidente de Estados Unidos, fue informado de datos de inteligencia israelíes según los cuales Irán había entregado a Cuba drones para atacar a Estados Unidos, dijeron tres fuentes anónimas a Reuters. Dos de ellas mencionaron Mar-a-Lago como posible blanco. La inteligencia estadounidense no lo corroboró, y Reuters no pudo determinar si influyó en el ataque a La Habana. La oficina de Benjamin Netanyahu, entonces primer ministro de Israel, negó que él le hablara a Trump de una amenaza desde Cuba.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/trump-saw-israeli-intelligence-suggesting-134048624.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
     // Cuba
@@ -1002,6 +1046,24 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'CiberCuba', url: 'https://cibercuba.com/noticias/2026-12-30-u1-e199291-s27061-nid349593-cubalex-alerta-escalada-represiva-cuba-tras-ataque' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-diazcanel-drones', revision: 56, hora: '', categoria: 'cuba',
+      titulo: 'Díaz-Canel: los drones de las fotos "en ningún momento representan una amenaza"',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, dijo el miércoles 30 a Radio Rebelde, emisora estatal, que muchos de los drones que muestra Washington son comerciales y que por su peso, sus dimensiones y su autonomía no representan una amenaza (AFP). También dijo que Cuba no está dispuesta a "arrodillarnos ante el imperio" (EFE) y llamó "lacayos" a los gobiernos de Argentina y Colombia (El Cronista).',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'AFP, vía El Comercio', url: 'https://elcomercio.pe/mundo/centroamerica/cuba-miguel-diaz-canel-dice-que-drones-mostrados-en-fotos-por-estados-unidos-en-ningun-momento-representan-una-amenaza-noticia/' },
+      fuente2: { nombre: 'El Cronista', url: 'https://www.cronista.com/internacionales/gobiernos-lacayos-diaz-canel-apunto-contra-la-argentina-por-apoyar-a-estados-unidos-tras-el-ataque-a-cuba/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'cuba-amnistia', revision: 56, hora: '', categoria: 'cuba',
+      titulo: 'Amnistía Internacional pide a Díaz-Canel que informe dónde están los detenidos',
+      hecho: 'Amnistía Internacional denunció detenciones arbitrarias, vigilancia domiciliaria y cortes de datos móviles contra opositores, activistas y periodistas tras el ataque. Pidió a Miguel Díaz-Canel, presidente de Cuba, que informe el paradero de los detenidos y de los presos trasladados. Entre los detenidos nombra a Manuel Cuesta Morúa e Ienelis Delgado Cué (EFE). Las notas no recogen una respuesta oficial.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'EFE, vía Cooperativa', url: 'https://www.cooperativa.cl/noticias/mundo/cuba/amnistia-internacional-denuncia-hostigamiento-a-opositores-cubanos/2026-12-30/095616.html' },
+      fuente2: { nombre: 'Euronews', url: 'https://es.euronews.com/2026/12/30/cuba-intensifica-la-vigilancia-y-las-detenciones-de-opositores-tras-el-ataque-de-eeuu' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1043,11 +1105,20 @@ export const ESPECIAL_CUBA = {
     {
       id: 'terreno-vuelos', revision: 54, hora: '', categoria: 'terreno',
       titulo: 'Copa vuelve a volar a Cuba y las aerolíneas de Estados Unidos prevén hacerlo el 2 de enero',
-      hecho: 'Copa Airlines reanuda el miércoles 30 sus vuelos a Cuba (Europa Press), solo de día (Independiente). Las aerolíneas de Estados Unidos prevén volver el 2 de enero. Air Europa y Air China cancelaron sus vuelos del miércoles, y la agencia europea de seguridad aérea, EASA, recomienda evitar el espacio aéreo cubano hasta el 4 de enero (Europa Press).',
+      hecho: 'Copa Airlines reanuda el miércoles 30 sus vuelos a Cuba (Europa Press), solo de día (Independiente). Las aerolíneas de Estados Unidos prevén volver el 2 de enero. Air Europa canceló sus vuelos entre Madrid y La Habana hasta el 4 de enero (EFE), y Air China, los del miércoles. La agencia europea de seguridad aérea, EASA, recomienda evitar el espacio aéreo cubano hasta esa fecha (Europa Press).',
       estado: 'confirmado',
       fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/copa-airlines-reanuda-vuelos-a-cuba-y-las-aerolineas-de-eeuu-volveran-el-2-de-enero-tras-aliviar-restricciones/' },
-      fuente2: { nombre: 'Independiente', url: 'https://independiente.com.py/copa-retoma-los-vuelos-a-cuba-solo-de-dia-y-american-airlines-aplaza-su-regreso-hasta-enero/' },
+      fuente2: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero/' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
+      corregido: 'El 30 de diciembre se actualizó la cancelación de Air Europa: abarcaba los vuelos del miércoles y se extendió hasta el 4 de enero.',
+    },
+    {
+      id: 'terreno-estadounidenses-varados', revision: 56, hora: '', categoria: 'terreno',
+      titulo: 'Entre 5.000 y 12.000 estadounidenses estarían varados en Cuba, según una ONG',
+      hecho: 'La estimación es de Project DYNAMO, una organización de veteranos de Estados Unidos. El Departamento de Estado dijo que no puede precisar cuántos hay, y que no se fijó un plazo para la salida de su personal consular (CNN).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CNN, vía CBS 58', url: 'https://www.cbs58.com/news/07coGlkYD738RfTk' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
     {
       id: 'terreno-danos-reuters', revision: 30, hora: '', categoria: 'terreno',
@@ -1127,12 +1198,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'Teherán', lat: 35.689, lon: 51.389,
     },
     {
-      id: 'dip-evacuacion', revision: 2, hora: '', categoria: 'diplomacia',
-      titulo: 'Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes',
-      hecho: 'Jamaica y Antigua y Barbuda anunciaron planes de evacuación voluntaria para más de 140 estudiantes que están en Cuba, ante el temor a una confrontación militar.',
+      id: 'dip-evacuacion', revision: 56, hora: '', categoria: 'diplomacia',
+      titulo: 'Vuelven de Cuba once estudiantes de Antigua y Barbuda; Jamaica reprogramó su vuelo',
+      hecho: 'Jamaica y Antigua y Barbuda anunciaron planes de evacuación voluntaria para más de 140 estudiantes que están en Cuba, ante el temor a una confrontación militar (Infobae). Once estudiantes de medicina de Antigua y Barbuda llegaron a su país en la madrugada del miércoles 30, y otros eligieron quedarse (Antigua News). Jamaica reprogramó para ese día el vuelo de los suyos, cancelado el martes por la incertidumbre sobre el espacio aéreo cubano (Jamaica Observer). El avión salió de Nassau hacia La Habana con más de dos horas y media de atraso (Caribbean National Weekly).',
       estado: 'confirmado',
-      fuente: { nombre: 'Infobae', url: 'https://www.infobae.com/america/america-latina/2026/12/28/diaz-canel-dijo-que-el-ataque-de-eeuu-en-la-habana-dejo-un-herido-y-provoco-danos-a-la-infraestructura-estatal/' },
+      fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/30/watch-eleven-antiguan-and-barbudan-medical-students-return-home-from-cuba-amid-us-tensions' },
+      fuente2: { nombre: 'Jamaica Observer', url: 'https://www.jamaicaobserver.com/2026/12/30/jamaican-students-cuba-expected-return-home-today/' },
       lugar: 'Kingston, Jamaica', punto: 'Kingston', lat: 17.997, lon: -76.794,
+      corregido: 'El 30 de diciembre se cambió el título, que decía "Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes", y se agregaron el regreso de los primeros once y el vuelo reprogramado de Jamaica.',
     },
     {
       id: 'dip-china-cancilleria', revision: 4, hora: '', categoria: 'diplomacia',
@@ -1333,6 +1406,24 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Reuters, vía WHBL', url: 'https://whbl.com/2026/12/29/mexico-would-consider-refuge-for-cuban-officials-sources-say/' },
       lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
     },
+    {
+      id: 'dip-papa', revision: 56, hora: '', categoria: 'diplomacia',
+      titulo: 'El papa León XIV pide un diálogo urgente entre Estados Unidos y Cuba',
+      hecho: 'León XIV dijo el miércoles 30, en su audiencia general, que es "más urgente que nunca" que las autoridades de Estados Unidos y de Cuba entablen "un diálogo sincero y constructivo". Pidió respeto por los derechos humanos, las libertades civiles y la soberanía nacional (Vida Nueva). Es la primera reacción de la Santa Sede al ataque, y no hay señales inmediatas de que tenga un papel formal (AP).',
+      estado: 'confirmado',
+      fuente: { nombre: 'AP, vía KSAT', url: 'https://www.ksat.com/news/world/2026/12/30/pope-urges-urgent-talks-between-us-and-cuba-and-affirms-respect-of-cuban-sovereignty/' },
+      fuente2: { nombre: 'Vida Nueva', url: 'https://www.vidanuevadigital.com/2026/12/30/leon-xiv-pide-un-dialogo-sincero-y-constructivo-a-las-autoridades-de-los-estados-unidos-y-de-cuba/' },
+      lugar: 'Ciudad del Vaticano', lat: 41.902, lon: 12.454,
+    },
+    {
+      id: 'dip-expertos-onu', revision: 56, hora: '', categoria: 'diplomacia',
+      titulo: 'Diez expertos de la ONU califican el ataque a Cuba de "acto de agresión"',
+      hecho: 'Diez expertos independientes designados por el Consejo de Derechos Humanos dijeron el miércoles 30 que el ataque viola la Carta de la ONU y que "la mera posesión de armas no es un ataque armado". También pidieron levantar el bloqueo de combustible y las sanciones (Reuters). Hablan a título personal, no en nombre de la ONU.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Oficina de Derechos Humanos de la ONU', url: 'https://www.ohchr.org/en/press-releases/2026/12/un-experts-deplore-united-states-military-strikes-against-cuba-demand' },
+      fuente2: { nombre: 'Reuters, vía Yahoo', url: 'https://es-us.noticias.yahoo.com/expertos-onu-condenan-ataques-militares-131908029.html' },
+      lugar: 'Ginebra', lat: 46.204, lon: 6.143,
+    },
 
     // Uruguay
     {
@@ -1461,12 +1552,14 @@ export const ESPECIAL_CUBA = {
     'Si hubo más víctimas que el herido que informa La Habana.',
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
-    'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo.',
+    'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo. Hasta el martes 29 no se habían retomado las conversaciones formales, según The Wall Street Journal (Raw Story).',
     'Si La Habana recibió el mensaje de que no habría otro ataque, que según Marco Rubio se mandó por cinco vías, y por cuáles.',
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Si la Asamblea General de la ONU, donde no hay veto, hará la sesión de emergencia que pidió Cuba (14ymedio).',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente.',
+    'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
+    'Dónde están los opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
   ],
 
