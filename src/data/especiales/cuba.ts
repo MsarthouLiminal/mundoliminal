@@ -575,6 +575,15 @@ export const ESPECIAL_CUBA = {
         'En lo que viene: la votación del 5 de enero en la Cámara de Representantes.',
       ],
     },
+    {
+      n: 58,
+      hora: '2026-12-30T15:11',
+      cambios: [
+        'Washington prepara un plan para frenar en el mar un éxodo desde Cuba, según Markwayne Mullin.',
+        'Claudia Sheinbaum: "no había un riesgo para los Estados Unidos".',
+        'En lo que no se sabe: a qué tercer país irían los cubanos interceptados en el mar.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -942,6 +951,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Politico, vía NewsBreak', url: 'https://www.newsbreak.com/politico-560779/5097452350014-house-dems-target-jan-5-cuba-war-powers-vote-to-rebuke-trump-strikes' },
       fuente2: { nombre: 'Newsmax, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/democrats-plan-vote-curb-trumps-212925492.html' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
+    {
+      id: 'eeuu-plan-exodo', revision: 58, hora: '29 dic', categoria: 'eeuu',
+      titulo: 'Washington prepara un plan para frenar en el mar un éxodo desde Cuba',
+      hecho: 'Markwayne Mullin, secretario de Seguridad Nacional de Estados Unidos, dijo el martes 29, en una entrevista con Scott Jennings, que su departamento prepara con la Marina un plan para interceptar embarcaciones si cae el gobierno cubano y hay una salida masiva (CiberCuba). Los interceptados irían a un tercer país, que no nombró. Dijo que también vigila si La Habana usa la migración como arma, con 1994 como antecedente (RedState).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e13-s27061-nid349618-eeuu-prepara-frenar-posible-exodo-cuba' },
+      fuente2: { nombre: 'RedState', url: 'https://redstate.com/terichristoph/2026/12/29/mullin-warns-cuba-against-dusting-off-one-of-fidel-castros-dirtiest-tricks-n2211029' },
+      lugar: 'Estrecho de la Florida', lat: 24.0, lon: -81.0,
     },
 
     // Cuba
@@ -1443,6 +1461,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Reuters, vía Yahoo', url: 'https://es-us.noticias.yahoo.com/expertos-onu-condenan-ataques-militares-131908029.html' },
       lugar: 'Ginebra', lat: 46.204, lon: 6.143,
     },
+    {
+      id: 'dip-mexico-sin-riesgo', revision: 58, hora: '', categoria: 'diplomacia',
+      titulo: 'Sheinbaum: "no había un riesgo para los Estados Unidos"',
+      hecho: 'Claudia Sheinbaum, presidenta de México, dijo el miércoles 30 que, con la información disponible, Cuba no era un riesgo para Estados Unidos, y que México espera que se levante el bloqueo y llegue combustible a la isla (La Jornada). También dijo que su país seguirá enviando ayuda humanitaria (Expansión Política).',
+      estado: 'confirmado',
+      fuente: { nombre: 'La Jornada', url: 'https://www.jornada.com.mx/noticia/2026/12/30/politica/sheinbaum-cuba-no-era-un-riesgo-para-eu-muy-pocos-paises-apoyaron-el-ataque-en-la-onu' },
+      fuente2: { nombre: 'Expansión Política', url: 'https://politica.expansion.mx/presidencia/2026/12/30/sheinbaum-rechaza-justificacion-ataque-estados-unidos-cuba' },
+      lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
+    },
 
     // Uruguay
     {
@@ -1583,6 +1610,7 @@ export const ESPECIAL_CUBA = {
     'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
     'Dónde están los opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
+    'A qué tercer país llevaría Estados Unidos a los cubanos que intercepte en el mar: Markwayne Mullin no lo dijo.',
   ],
 
   viene: [
