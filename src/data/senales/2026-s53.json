@@ -341,25 +341,25 @@
         },
         {
           "n": 7,
-          "titulo": "Ormuz: un dron mata a un marino y la alarma llega hasta Irak",
-          "lugar": "Estrecho de Ormuz / Al Faw, Irak",
-          "lugarMapa": "Khasab",
-          "lat": 26.3,
-          "lon": 56.25,
+          "titulo": "Un proyectil incendia un buque frente a Emiratos, fuera de Ormuz",
+          "lugar": "Frente a Fuyaira, Emiratos Árabes Unidos / Estrecho de Ormuz",
+          "lugarMapa": "Fuyaira",
+          "lat": 25.13,
+          "lon": 56.45,
           "etiqueta": "der",
-          "fecha": "2026-12-29",
-          "hecho": "El lunes 28, un dron alcanzó en Ormuz, frente a Kumzar, en Omán, al buque Ocean Freedom, de bandera de Antigua y Barbuda, y murió el marino indio Tudar Bellarmine Fernando, según confirmó el martes 29 Sarbananda Sonowal, ministro de Puertos, Navegación y Vías Navegables de India, que no dijo quién lo lanzó (Gulf News). El mismo lunes hubo un petrolero alcanzado cerca de Khasab, según la agencia británica de seguridad marítima UKMTO (Reuters), y daños en el gasero catarí Bu Samra, según la naviera Nakilat (Al Arabiya); el martes, un proyectil explotó sin daños junto a otro petrolero a 42 millas náuticas al sur de Al Faw, en Irak (Reuters), y otro proyectil alcanzó a un petrolero que entraba a Ormuz, con la tripulación a salvo, según UKMTO (Reuters, vía Arab News). El jueves 24 había sido alcanzado el petrolero Al Tarf, fondeado frente a Omán, con dos marinos muertos (gCaptain), y en la semana previa los cruces por Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
-          "lectura": "Los barcos del lunes estaban en Ormuz, el Al Tarf estaba anclado frente a Omán y uno de los dos petroleros del martes estaba frente a Irak, en la otra punta del Golfo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
+          "fecha": "2026-12-30",
+          "hecho": "El miércoles 30, un proyectil sin identificar alcanzó a un buque portavehículos a cinco millas náuticas al este de Fuyaira, en Emiratos Árabes Unidos, y causó un incendio a bordo, según la agencia británica UKMTO, que cita a un tercero (Reuters, vía Al Arabiya). El martes 29, otro había alcanzado a un petrolero que entraba a Ormuz, con la tripulación a salvo (Reuters, vía MarineLink), y la Marina de Irán dice que entre ese día y la madrugada del miércoles cuatro petroleros tocaron minas, algo que nadie independiente confirmó (The Defense Post). El lunes 28, un dron mató en Ormuz al marino indio Tudar Bellarmine Fernando, del Ocean Freedom (Gulf News), y en la semana previa al jueves 24 los cruces habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
+          "lectura": "Un buque que lleva vehículos se suma a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
           "dato": "41,4%",
           "objetivo": "Barcos",
           "fuente": {
-            "nombre": "Gulf News",
-            "url": "https://gulfnews.com/uae/indian-seafarers-death-in-hormuz-attack-consulate-in-dubai-offers-support-to-family-1.500799230"
+            "nombre": "Reuters, vía Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/vehicle-carrier-hit-by-projectile-off-fujairah-ukmto-says"
           },
-          "actualizado": "2026-12-29T22:16",
+          "actualizado": "2026-12-30T13:28",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
@@ -373,25 +373,25 @@
         },
         {
           "n": 13,
-          "titulo": "Un choque en el puente Belgrano corta el paso por la hidrovía",
+          "titulo": "La hidrovía reabrió unas horas y otro roce volvió a cerrar el paso",
           "lugar": "Puente General Belgrano, Corrientes / Resistencia, Argentina",
           "lugarMapa": "Corrientes",
           "lat": -27.47,
           "lon": -58.86,
           "etiqueta": "der",
-          "fecha": "2026-12-29",
-          "hecho": "El martes 29 seguía cerrado el paso de barcos bajo el puente General Belgrano, entre Corrientes y Resistencia, después de que el 23 una barcaza golpeara una defensa y el pilote 5 con el río Paraná crecido (El Litoral y Marine Insight). El convoy, del remolcador boliviano Gamarra, llevaba más de 30.500 toneladas de mineral de hierro de Asunción a Nueva Palmira, en Uruguay (MundoMarítimo). Esperan unas 20 embarcaciones, según medios argentinos, o 56, según el sector fluvial paraguayo (Marine Insight), y la reapertura depende de las pericias y de la Justicia de Corrientes (El Litoral).",
-          "lectura": "El hierro que salió de Asunción hacia Nueva Palmira quedó frenado por un pilote argentino, y con eso la demora también es de un puerto uruguayo. Es probable que la espera la defina el expediente antes que el río, porque una crecida baja sola y una pericia necesita firma.",
+          "fecha": "2026-12-30",
+          "hecho": "Al miércoles 30 seguía cerrado, sin fecha de reapertura y a la espera de un relevamiento con dron, el paso de barcos bajo el puente General Belgrano, entre Corrientes y Resistencia: la Prefectura Naval Argentina lo había habilitado el martes 29 después del mediodía y lo cerró de nuevo cerca de las 20:30, porque un convoy de 20 barcazas del remolcador Don Eduardo, de la empresa LHG Mining, rozó la defensa 5 con una corriente de más de 12 km/h (Perfil). El primer cierre venía del choque del 23, cuando el remolcador boliviano Gamarra llevaba más de 30.500 toneladas de mineral de hierro de Asunción a Nueva Palmira, en Uruguay (GlobalPorts). El martes había unas 50 embarcaciones demoradas, la mayoría paraguayas, según Bernd Gunther, presidente del Centro de Armadores Fluviales y Marítimos del Paraguay (Última Hora), que advirtió que Paraguay corre riesgo de desabastecimiento de combustibles si el cierre se mantiene (El Nacional).",
+          "lectura": "El hierro que salió de Asunción hacia Nueva Palmira quedó frenado por un pilote argentino, y con eso la demora también es de un puerto uruguayo. El martes llegó el permiso y el paso duró unas horas, así que es probable que la espera la defina el río antes que el expediente, porque una habilitación se firma en una tarde y una corriente de más de 12 km/h no lee disposiciones.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Hidrovía",
-          "dato": "30.500 toneladas",
+          "dato": "50 embarcaciones",
           "objetivo": "Paso fluvial",
           "fuente": {
-            "nombre": "El Litoral",
-            "url": "https://www.ellitoral.com.ar/sociedad/2026-12-29-11-6-0-continua-cerrada-la-navegacion-bajo-el-puente-belgrano-tras-el-choque-de-una-barcaza"
+            "nombre": "Perfil",
+            "url": "https://www.perfil.com/nea/roce-contra-una-defensa-del-puente-general-belgrano-prefectura-volvio-a-cerrar-la-navegacion-en-corrientes-aLj8B2h6Ln3H"
           },
-          "actualizado": "2026-12-29T13:15"
+          "actualizado": "2026-12-30T13:28"
         },
         {
           "n": 8,
