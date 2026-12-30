@@ -584,6 +584,16 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe: a qué tercer país irían los cubanos interceptados en el mar.',
       ],
     },
+    {
+      n: 59,
+      hora: '2026-12-30T17:38',
+      cambios: [
+        'Donald Trump notifica al Congreso el ataque a Cuba y avisa que está listo si La Habana escala.',
+        'La inteligencia de Estados Unidos ve afianzado al gobierno cubano, según CNN.',
+        'La prohibición de volar sobre el este de Cuba se extiende hasta el 1 de enero a las 16:00.',
+        'En lo que viene: sale el informe al Congreso, ya entregado, y entra el plazo nuevo de la FAA.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -961,6 +971,23 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'RedState', url: 'https://redstate.com/terichristoph/2026/12/29/mullin-warns-cuba-against-dusting-off-one-of-fidel-castros-dirtiest-tricks-n2211029' },
       lugar: 'Estrecho de la Florida', lat: 24.0, lon: -81.0,
     },
+    {
+      id: 'eeuu-notificacion-congreso', revision: 59, hora: '', categoria: 'eeuu',
+      titulo: 'Trump notifica al Congreso el ataque a Cuba y avisa que está listo si La Habana escala',
+      hecho: 'Donald Trump, presidente de Estados Unidos, notificó por escrito al Congreso el ataque del 28 de diciembre. Dice que respondió a amenazas de los sistemas de armas no tripulados de Cuba y que no participaron fuerzas terrestres. No indica que haga falta seguir con la acción militar, pero avisa que sus fuerzas están listas para defender Guantánamo y la embajada en La Habana si Cuba escala (ABC News). La carta tiene fecha del 29 de diciembre, está dirigida a Charles Grassley, presidente pro tempore del Senado, y anuncia cambios en el despliegue de fuerzas en la zona del Comando Sur, sin detallarlos (CiberCuba).',
+      estado: 'confirmado',
+      fuente: { nombre: 'ABC News', url: 'https://abcnews.com/Politics/white-house-sends-war-powers-notification-cuba-congress/story?id=139264663' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e13-s27061-nid349694-trump-notifica-al-congreso-ataque-cuba-advierte-eeuu' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-inteligencia-regimen', revision: 59, hora: '', categoria: 'eeuu',
+      titulo: 'La inteligencia de Estados Unidos ve afianzado al gobierno cubano, según CNN',
+      hecho: 'Las agencias de inteligencia de Estados Unidos evalúan que el gobierno cubano sigue "profundamente afianzado" y que él mismo cree que puede resistir la presión, según cinco fuentes anónimas que conocen los informes, citadas por CNN. Es poco probable que el ataque provoque un cambio de liderazgo, según esas fuentes. La nota no trae respuesta de la Casa Blanca, el Departamento de Estado ni la CIA, a los que CNN consultó.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CNN, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/inteligencia-ee-uu-r%C3%A9gimen-cubano-173926232.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
 
     // Cuba
     {
@@ -1130,14 +1157,14 @@ export const ESPECIAL_CUBA = {
       corregido: 'El 28 de diciembre a las 9:41 se reemplazó "Sin cifra de víctimas": La Habana informó un herido. El 29 de diciembre se reemplazó "No dio datos del herido": la televisión estatal cubana lo identificó.',
     },
     {
-      id: 'terreno-espacio-aereo', revision: 46, hora: '', categoria: 'terreno',
+      id: 'terreno-espacio-aereo', revision: 59, hora: '', categoria: 'terreno',
       titulo: 'Estados Unidos limita al este de Cuba la prohibición de volar; Europa aconseja evitar toda la isla',
-      hecho: 'La Administración Federal de Aviación de Estados Unidos volvió a extender la prohibición a sus aerolíneas, hasta el miércoles 30 a las 16:00 de Montevideo, pero la redujo a una zona del este de Cuba. Las coordenadas del aviso abarcan Santiago de Cuba y la base de Guantánamo, y dejan afuera La Habana; el motivo que da es la "actividad militar en curso". La agencia europea de seguridad aérea recomienda no volar en todo el espacio aéreo de La Habana, con un aviso vigente hasta el 4 de enero (Flightradar24).',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos extendió otras 48 horas la prohibición a sus aerolíneas de volar sobre una zona del este de Cuba, hasta el viernes 1 de enero a las 16:00 de Montevideo. La zona, que no cambió, abarca Santiago de Cuba y la base de Guantánamo, y deja afuera La Habana; el motivo que da es la actividad militar en curso. La agencia europea de seguridad aérea recomienda no volar en todo el espacio aéreo de La Habana, con un aviso vigente hasta el 4 de enero (Flightradar24).',
       estado: 'confirmado',
-      fuente: { nombre: 'Aviso de la FAA', url: 'https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0062_26_CUBA.pdf' },
+      fuente: { nombre: 'Aviso de la FAA', url: 'https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf' },
       fuente2: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
       lugar: 'Santiago de Cuba', lat: 20.02, lon: -75.82,
-      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba.',
+      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba. El 30 de diciembre se actualizó el plazo: la prohibición vencía ese día a las 16:00 y se extendió hasta el 1 de enero a las 16:00.',
     },
     {
       id: 'terreno-vuelos', revision: 54, hora: '', categoria: 'terreno',
@@ -1614,8 +1641,7 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
-    { cuando: '30 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
+    { cuando: '1 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '2 ene', texto: 'Fecha en que las aerolíneas de Estados Unidos prevén volver a volar a Cuba (Europa Press).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
