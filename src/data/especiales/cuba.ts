@@ -594,6 +594,17 @@ export const ESPECIAL_CUBA = {
         'En lo que viene: sale el informe al Congreso, ya entregado, y entra el plazo nuevo de la FAA.',
       ],
     },
+    {
+      n: 60,
+      hora: '2026-12-30T17:47',
+      cambios: [
+        'Vladimir Putin le transmitió a Donald Trump ideas de Miguel Díaz-Canel para evitar una escalada, según el Kremlin.',
+        'Suiza se ofrece a mediar entre Washington y La Habana si se lo piden.',
+        'Washington dice que deportará cubanos a otros países si La Habana no los recibe.',
+        'Llegaron a Kingston 102 estudiantes de Jamaica que estaban en Cuba.',
+        'En lo que no se sabe: qué propuso Miguel Díaz-Canel por medio de Vladimir Putin.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -988,6 +999,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'CNN, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/inteligencia-ee-uu-r%C3%A9gimen-cubano-173926232.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
+    {
+      id: 'eeuu-homan-deportaciones', revision: 60, hora: '', categoria: 'eeuu',
+      titulo: 'Washington dice que deportará cubanos a otros países si La Habana no los recibe',
+      hecho: 'Tom Homan, zar de la frontera de la Casa Blanca, dijo a Newsmax que los cubanos con orden de deportación irán "en un avión rumbo a África o Suramérica" si La Habana no los acepta (EFE). Cuba suspendió los vuelos de devolución de migrantes al romper relaciones. Homan no dio detalles de acuerdos con otros países (Newsmax).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'EFE, vía BioBioChile', url: 'https://www.biobiochile.cl/noticias/internacional/eeuu/2026/12/30/eeuu-deportara-inmigrantes-cubanos-a-otros-paises-si-la-habana-se-niega-a-recibirlos.shtml' },
+      fuente2: { nombre: 'Newsmax, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/homan-newsmax-us-increasing-sea-164049316.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
 
     // Cuba
     {
@@ -1262,14 +1282,14 @@ export const ESPECIAL_CUBA = {
       lugar: 'Teherán', lat: 35.689, lon: 51.389,
     },
     {
-      id: 'dip-evacuacion', revision: 56, hora: '', categoria: 'diplomacia',
-      titulo: 'Vuelven de Cuba once estudiantes de Antigua y Barbuda; Jamaica reprogramó su vuelo',
-      hecho: 'Jamaica y Antigua y Barbuda anunciaron planes de evacuación voluntaria para más de 140 estudiantes que están en Cuba, ante el temor a una confrontación militar (Infobae). Once estudiantes de medicina de Antigua y Barbuda llegaron a su país en la madrugada del miércoles 30, y otros eligieron quedarse (Antigua News). Jamaica reprogramó para ese día el vuelo de los suyos, cancelado el martes por la incertidumbre sobre el espacio aéreo cubano (Jamaica Observer). El avión salió de Nassau hacia La Habana con más de dos horas y media de atraso (Caribbean National Weekly).',
+      id: 'dip-evacuacion', revision: 60, hora: '', categoria: 'diplomacia',
+      titulo: 'Vuelven de Cuba 102 estudiantes de Jamaica y once de Antigua y Barbuda',
+      hecho: 'Jamaica y Antigua y Barbuda anunciaron planes de evacuación voluntaria para más de 140 estudiantes que están en Cuba, ante el temor a una confrontación militar (Infobae). Once estudiantes de medicina de Antigua y Barbuda llegaron a su país en la madrugada del miércoles 30, y otros eligieron quedarse (Antigua News). Ese mismo día aterrizaron en Kingston 102 jamaiquinos, cuyo vuelo se había cancelado el martes por la incertidumbre sobre el espacio aéreo cubano (The Gleaner). Otros 20 se quedaron por un examen del 4 de enero (Antigua News).',
       estado: 'confirmado',
       fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/30/watch-eleven-antiguan-and-barbudan-medical-students-return-home-from-cuba-amid-us-tensions' },
-      fuente2: { nombre: 'Jamaica Observer', url: 'https://www.jamaicaobserver.com/2026/12/30/jamaican-students-cuba-expected-return-home-today/' },
+      fuente2: { nombre: 'The Gleaner', url: 'https://jamaica-gleaner.com/article/news/20261231/102-jamaican-students-return-home-safely-cuba-after-airspace-uncertainty' },
       lugar: 'Kingston, Jamaica', punto: 'Kingston', lat: 17.997, lon: -76.794,
-      corregido: 'El 30 de diciembre se cambió el título, que decía "Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes", y se agregaron el regreso de los primeros once y el vuelo reprogramado de Jamaica.',
+      corregido: 'El 30 de diciembre se cambió el título, que decía "Jamaica y Antigua y Barbuda preparan evacuar a sus estudiantes", y se agregaron el regreso de los primeros once y el vuelo reprogramado de Jamaica. Más tarde se cambió otra vez el título, por la llegada de los 102 estudiantes de Jamaica, y salió el detalle del atraso del avión.',
     },
     {
       id: 'dip-china-cancilleria', revision: 4, hora: '', categoria: 'diplomacia',
@@ -1497,6 +1517,24 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Expansión Política', url: 'https://politica.expansion.mx/presidencia/2026/12/30/sheinbaum-rechaza-justificacion-ataque-estados-unidos-cuba' },
       lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
     },
+    {
+      id: 'dip-putin-trump', revision: 60, hora: '', categoria: 'diplomacia',
+      titulo: 'Putin le transmitió a Trump ideas de Díaz-Canel para evitar una escalada, según el Kremlin',
+      hecho: 'Vladimir Putin, presidente de Rusia, habló 40 minutos por teléfono con Donald Trump, presidente de Estados Unidos, a pedido de Moscú. Le transmitió ideas de Miguel Díaz-Canel, presidente de Cuba, sobre "posibles soluciones para evitar una escalada", según Yuri Ushakov, asesor del Kremlin (EFE). Trump comentó la llamada en Truth Social, pero en lo que citan las notas habla de Ucrania y no de Cuba (The Moscow Times).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'EFE, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/putin-aborda-ataque-militar-estados-180703369.html' },
+      fuente2: { nombre: 'The Moscow Times', url: 'https://www.themoscowtimes.com/2026/12/30/trump-and-putin-discuss-ukraine-war-attack-on-cuba-in-latest-phone-call-a812644' },
+      lugar: 'Moscú', lat: 55.752, lon: 37.618,
+    },
+    {
+      id: 'dip-suiza', revision: 60, hora: '', categoria: 'diplomacia',
+      titulo: 'Suiza se ofrece a mediar entre Washington y La Habana si se lo piden',
+      hecho: 'El Ministerio de Asuntos Exteriores de Suiza dijo el miércoles 30 que está listo para ofrecer sus "buenos oficios" si lo pide una de las partes o las dos (Al Jazeera). Suiza representó los intereses de Estados Unidos en Cuba desde 1961 hasta 2015, cuando los dos países restablecieron relaciones (Free Malaysia Today).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Al Jazeera', url: 'https://www.aljazeera.com/news/2026/12/30/switzerland-offers-to-negotiate-us-cuba-crisis-as-european-criticism-grows' },
+      fuente2: { nombre: 'Free Malaysia Today', url: 'https://www.freemalaysiatoday.com/category/world/2026/12/30/switzerland-ready-to-mediate-between-us-and-cuba' },
+      lugar: 'Berna', lat: 46.948, lon: 7.447,
+    },
 
     // Uruguay
     {
@@ -1638,6 +1676,7 @@ export const ESPECIAL_CUBA = {
     'Dónde están los opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
     'A qué tercer país llevaría Estados Unidos a los cubanos que intercepte en el mar: Markwayne Mullin no lo dijo.',
+    'Qué propuso Miguel Díaz-Canel por medio de Vladimir Putin y qué respondió Donald Trump: el Kremlin no lo detalló.',
   ],
 
   viene: [
