@@ -565,6 +565,16 @@ export const ESPECIAL_CUBA = {
         'Bajada nueva e imagen para compartir con el título nuevo.',
       ],
     },
+    {
+      n: 57,
+      hora: '2026-12-30T14:07',
+      cambios: [
+        'Los demócratas planean votar el 5 de enero un freno a los ataques a Cuba.',
+        'Uruguay confirma que la CELAC no logró acordar una declaración sobre Cuba.',
+        'Yamandú Orsi no había decidido convocar a la CELAC, según La Política Online.',
+        'En lo que viene: la votación del 5 de enero en la Cámara de Representantes.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -923,6 +933,15 @@ export const ESPECIAL_CUBA = {
       estado: 'sin-confirmar',
       fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/trump-saw-israeli-intelligence-suggesting-134048624.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-voto-5-enero', revision: 57, hora: '29 dic', categoria: 'eeuu',
+      titulo: 'Los demócratas planean votar el 5 de enero un freno a los ataques a Cuba',
+      hecho: 'La nueva mayoría demócrata prevé votar el martes 5 de enero, en la Cámara de Representantes, una resolución de poderes de guerra sobre Cuba, según Politico. Gregory Meeks, próximo presidente del Comité de Asuntos Exteriores de esa cámara, dijo que será conjunta con el Senado y que espera un veto de Donald Trump, presidente de Estados Unidos. Superar el veto exige dos tercios de los votos en cada cámara (Newsmax).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Politico, vía NewsBreak', url: 'https://www.newsbreak.com/politico-560779/5097452350014-house-dems-target-jan-5-cuba-war-powers-vote-to-rebuke-trump-strikes' },
+      fuente2: { nombre: 'Newsmax, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/democrats-plan-vote-curb-trumps-212925492.html' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
 
     // Cuba
@@ -1479,19 +1498,22 @@ export const ESPECIAL_CUBA = {
     {
       id: 'uy-celac-urgencia', revision: 28, hora: '', categoria: 'uruguay',
       titulo: 'Uruguay: se evalúa una reunión de urgencia de la CELAC, sin definir',
-      hecho: 'Valeria Csukasi, canciller interina, informó que se evalúa la posibilidad de una reunión de urgencia por Cuba en la CELAC, que preside Uruguay, y en el Grupo de 77 más China, y que aún no está definida. Csukasi y Carolina Cosse, presidenta en ejercicio, recibieron a un colectivo de hijos de exiliados uruguayos en Cuba, que pide un pronunciamiento firme del gobierno.',
+      hecho: 'Valeria Csukasi, canciller interina, informó que se evalúa la posibilidad de una reunión de urgencia por Cuba en la CELAC, que preside Uruguay, y en el Grupo de 77 más China, y que aún no está definida. Csukasi y Carolina Cosse, presidenta en ejercicio, recibieron a un colectivo de hijos de exiliados uruguayos en Cuba, que pide un pronunciamiento firme del gobierno. Al martes 29, Yamandú Orsi, presidente de Uruguay, no había decidido convocarla, y sectores progresistas de la región se lo reclamaban, según La Política Online, que no nombra a sus fuentes.',
       estado: 'confirmado',
       fuente: { nombre: 'Caras y Caretas', url: 'https://www.carasycaretas.com.uy/politica/el-gobierno-se-reunio-hijxs-exiliados-politicos-cuba-el-ataque-eeuu-n102286' },
+      fuente2: { nombre: 'La Política Online', url: 'https://www.lapoliticaonline.com/internacionales/malestar-con-el-uruguayo-orsi-porque-no-convoca-a-una-cumbre-de-celac-para-havbalr-de/' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+      corregido: 'El 30 de diciembre se agregó que Yamandú Orsi no había decidido convocar la reunión.',
     },
     {
       id: 'uy-celac-declaracion', revision: 34, hora: '28 dic', categoria: 'uruguay',
-      titulo: 'Uruguay no logró consenso en la CELAC para una declaración sobre Cuba, según La Nación',
-      hecho: 'El gobierno de Yamandú Orsi, presidente de Uruguay, propuso el lunes una declaración que defendía a América Latina como "zona de paz", sin hablar de un ataque militar ni nombrar al gobierno de Donald Trump, presidente de Estados Unidos, según La Nación. El primero en oponerse fue Abelardo de la Espriella, presidente de Colombia, y también la rechazaron Argentina, Ecuador y Bolivia, entre otros. La nota no identifica a sus fuentes.',
-      estado: 'sin-confirmar',
-      fuente: { nombre: 'La Nación', url: 'https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026/' },
-      fuente2: { nombre: 'Diário do Centro do Mundo, que cita a UOL', url: 'https://diariodocentrodomundo.com.br/governos-de-direita-barram-declaracao-de-apoio-a-cuba-apos-ataque-dos-eua' },
+      titulo: 'Uruguay confirma que la CELAC no logró acordar una declaración sobre Cuba',
+      hecho: 'Mario Lubetkin, canciller de Uruguay, informó el lunes 28 que hubo gestiones en la CELAC para un pronunciamiento conjunto, pero que no se pudo consensuar la redacción, según Cadena del Mar. Qué países se opusieron es versión de La Nación. El gobierno de Yamandú Orsi, presidente de Uruguay, propuso el lunes una declaración que defendía a América Latina como "zona de paz", sin hablar de un ataque militar ni nombrar al gobierno de Donald Trump, presidente de Estados Unidos, según La Nación. El primero en oponerse fue Abelardo de la Espriella, presidente de Colombia, y también la rechazaron Argentina, Ecuador y Bolivia, entre otros. La nota no identifica a sus fuentes.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Cadena del Mar', url: 'https://cadenadelmar.uy/internacional/ministro-lubetkin-intervencion-a-cuba-no-es-con-mas-misiles-o-menos-que-se-resuelve-el-tema-27943' },
+      fuente2: { nombre: 'La Nación', url: 'https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026/' },
       lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+      corregido: 'El 30 de diciembre se agregó lo que informó Mario Lubetkin, según Cadena del Mar, y se cambió el título, que atribuía la falta de consenso a La Nación.',
     },
     {
       id: 'uy-consejo', revision: 48, hora: '', categoria: 'uruguay',
@@ -1569,7 +1591,7 @@ export const ESPECIAL_CUBA = {
     { cuando: '2 ene', texto: 'Fecha en que las aerolíneas de Estados Unidos prevén volver a volar a Cuba (Europa Press).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
-    { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
+    { cuando: '5 ene', texto: 'Los demócratas prevén votar en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba (Politico).' },
     { cuando: '5 ene', texto: 'Sesión clasificada del Comité de Inteligencia del Senado de Estados Unidos sobre el ataque, con Jay Clayton, director de Inteligencia Nacional, y John Ratcliffe, director de la CIA (NBC Miami).' },
     { cuando: '27 ene', texto: 'Audiencia con Marco Rubio, secretario de Estado, que planea el senador demócrata Chris Coons; Rubio aceptó de manera informal (AP).' },
   ],
