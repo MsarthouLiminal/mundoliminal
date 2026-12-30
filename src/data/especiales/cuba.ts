@@ -616,6 +616,13 @@ export const ESPECIAL_CUBA = {
         'Corrección de estilo en la nota de los estudiantes.',
       ],
     },
+    {
+      n: 62,
+      hora: '2026-12-30T19:05',
+      cambios: [
+        'Corrección: las fuentes de la zona de advertencia militar, y las ocho noches seguidas de avisos.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1244,11 +1251,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'terreno-zona-advertencia', revision: 61, hora: '', categoria: 'terreno',
       titulo: 'Estados Unidos reactiva la zona de advertencia militar al norte de La Habana',
-      hecho: 'La Administración Federal de Aviación de Estados Unidos activó para dos noches seguidas la zona W-174C, en aguas internacionales entre Florida y Cuba; la segunda va del jueves 31 a la 1:01 a las 8:30 de Montevideo (Anadolu). La misma zona tuvo avisos en las noches previas al ataque del 28 de diciembre (Military.com). El aviso no cierra el espacio aéreo ni dice qué actividad habrá, y no hay confirmación de que se relacione con los ataques (Newsmax).',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos activó para dos noches seguidas la zona W-174C, entre Florida y Cuba; la segunda va del jueves 31 a la 1:01 a las 8:30 de Montevideo (Anadolu). Está en aguas internacionales (Newsmax). La misma zona tuvo avisos ocho noches seguidas, y el ataque del 28 de diciembre ocurrió en la octava (Military.com). El aviso no cierra el espacio aéreo ni dice qué actividad habrá (Anadolu), y no hay confirmación de que se relacione con los ataques (Newsmax).',
       estado: 'confirmado',
       fuente: { nombre: 'Anadolu, vía A News', url: 'https://www.anews.com.tr/world/2026/12/30/us-activates-military-warning-area-near-cuba-for-consecutive-nights' },
       fuente2: { nombre: 'Military.com', url: 'https://www.military.com/8-nights-of-key-west-airspace-warnings-preceded-us-f-35-strikes-on-cuba-mirroring-maduro-raid' },
       lugar: 'Estrecho de la Florida', lat: 24.1, lon: -82.4,
+      corregido: 'El 30 de diciembre se corrigieron las fuentes de dos datos, que estaban cruzadas entre Anadolu y Newsmax, y se precisó que los avisos fueron ocho noches seguidas.',
     },
 
     // Reacciones
