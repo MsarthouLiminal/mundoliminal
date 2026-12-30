@@ -504,6 +504,14 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, Nayib Bukele se suma a los asistentes a la reunión de Mar-a-Lago.',
       ],
     },
+    {
+      n: 51,
+      hora: '2026-12-29T21:46',
+      cambios: [
+        'Washington dice que avisó a Cuba por cinco vías que no venía otro ataque, según el senador Chris Coons.',
+        'En lo que no se sabe, si La Habana recibió ese mensaje y por qué vías.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -798,6 +806,15 @@ export const ESPECIAL_CUBA = {
       estado: 'sin-confirmar',
       fuente: { nombre: 'Reuters, vía SRN News', url: 'https://srnnews.com/trump-faces-mounting-questions-over-cuba-strikes-as-us-weighs-next-steps/' },
       fuente2: { nombre: 'Reuters, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/trump-faces-mounting-questions-over-060329456.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-coons-cinco-vias', revision: 51, hora: '28 dic', categoria: 'eeuu',
+      titulo: 'Washington dice que avisó a Cuba por cinco vías que no venía otro ataque, según un senador',
+      hecho: 'Chris Coons, senador demócrata de Estados Unidos, contó que Marco Rubio, secretario de Estado, le dijo por teléfono que Washington le comunicó a Cuba por cinco vías que no habría otro ataque. También le dijo que antes le había advertido que podía haber acción militar si no cerraba su programa de drones (AP). No se sabe cuáles fueron las vías ni si hubo respuesta. Bruno Rodríguez Parrilla, canciller de Cuba, niega que haya habido diálogo antes, durante o después del ataque (CiberCuba).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'AP, vía Northern Virginia Daily', url: 'https://www.nvdaily.com/associated_press_national/the-latest-trump-calls-cuba-a-direct-threat-in-effort-to-justify-us-strikes/article_657bc664-642f-52ee-b803-e0dd4b2d061e.html' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://en.cibercuba.com/noticias/2026-12-29-u1-e13-s27061-nid349538-eeuu-comunico-cuba-cinco-vias-preparaba-otro-ataque' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
@@ -1330,6 +1347,7 @@ export const ESPECIAL_CUBA = {
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
     'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo.',
+    'Si La Habana recibió el mensaje de que no habría otro ataque, que según Marco Rubio se mandó por cinco vías, y por cuáles.',
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Si la Asamblea General de la ONU, donde no hay veto, hará la sesión de emergencia que pidió Cuba (14ymedio).',
