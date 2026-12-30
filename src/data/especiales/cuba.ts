@@ -522,6 +522,15 @@ export const ESPECIAL_CUBA = {
         'Salen de lo que viene las conversaciones del 28 y 29 de diciembre y la reunión de Mar-a-Lago.',
       ],
     },
+    {
+      n: 53,
+      hora: '2026-12-30T08:21',
+      cambios: [
+        'Los aliados de Donald Trump reconocen sus "preocupaciones de seguridad" sobre Cuba, sin mencionar el ataque.',
+        'Luiz Inácio Lula da Silva llama a Miguel Díaz-Canel y critica la omisión del Consejo de Seguridad.',
+        'China advierte que el abuso de la fuerza contra Cuba "abrirá la caja de Pandora".',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1254,6 +1263,32 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/29/la-oea-apela-al-respeto-del-derecho-internacional-y-a-una-solucion-pacifica-tras-el-ataque-de-eeuu-contra-cuba/' },
       fuente2: { nombre: 'Proceso', url: 'https://www.proceso.com.mx/internacional/2026/12/29/la-oea-evita-condenar-ataque-de-estados-unidos-a-cuba-y-pide-moderacion-386314.html' },
       lugar: 'Sede de la OEA, Washington', lat: 38.893, lon: -77.040,
+    },
+    {
+      id: 'dip-escudo-declaracion', revision: 53, hora: '29 dic', categoria: 'diplomacia',
+      titulo: 'Los aliados de Trump reconocen sus "preocupaciones de seguridad" sobre Cuba, sin mencionar el ataque',
+      hecho: 'Donald Trump, presidente de Estados Unidos, firmó en Mar-a-Lago una declaración conjunta con el Escudo de las Américas. El texto reconoce las "preocupaciones de seguridad" de Washington por el supuesto desarrollo de drones y misiles en Cuba, respalda al pueblo cubano "en sus aspiraciones de libertad" y le pide al gobierno que no escale la violencia contra su población ni contra los países del grupo. No menciona el ataque (CNN). Asistieron representantes de catorce países (El Tiempo); la Casa Blanca no difundió una lista de firmantes (Revista Mercado).',
+      estado: 'confirmado',
+      fuente: { nombre: 'CNN, vía Egypt Independent', url: 'https://www.egyptindependent.com/us-and-regional-nations-sign-joint-statement-on-cuba/' },
+      fuente2: { nombre: 'El Tiempo', url: 'https://www.eltiempo.com/mundo/eeuu-y-canada/donald-trump-y-aliados-del-escudo-de-las-americas-firmaron-una-declaracion-conjunta-tras-el-ataque-a-la-habana-estamos-del-lado-del-pueblo-cubano-3612678' },
+      lugar: 'Mar-a-Lago, Florida', punto: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'dip-lula-llamada', revision: 53, hora: '29 dic', categoria: 'diplomacia',
+      titulo: 'Lula llama a Díaz-Canel y critica la omisión del Consejo de Seguridad',
+      hecho: 'Luiz Inácio Lula da Silva, presidente de Brasil, llamó el martes 29 a Miguel Díaz-Canel, presidente de Cuba, para expresar solidaridad con el pueblo cubano, según el Palacio del Planalto. Criticó la omisión del Consejo de Seguridad de la ONU y condenó "el uso del poder económico y bélico contra la soberanía de los países" (Reuters, vía InfoMoney).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Reuters, vía InfoMoney', url: 'https://www.infomoney.com.br/politica/lula-liga-para-presidente-de-cuba-apos-ataque-dos-eua-e-critica-omissao-da-onu/' },
+      lugar: 'Brasilia', lat: -15.794, lon: -47.882,
+    },
+    {
+      id: 'dip-china-pandora', revision: 53, hora: '', categoria: 'diplomacia',
+      titulo: 'China advierte que el abuso de la fuerza contra Cuba "abrirá la caja de Pandora"',
+      hecho: 'Mao Ning, portavoz de la Cancillería de China, lo dijo el miércoles 30 en Beijing y expresó el apoyo de su país a que Cuba salvaguarde "su independencia y soberanía" (EFE, vía Infobae). Un día antes, Kim Jong-un, líder de Corea del Norte, había llamado "agresiva y bárbara" a la violación de la soberanía cubana, y dijo que mantiene "buenos sentimientos" hacia Donald Trump, presidente de Estados Unidos (Reuters, vía The Gazette).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/china-advierte-de-que-el-abuso-de-la-fuerza-contra-cuba-abrira-la-caja-de-pandora/' },
+      fuente2: { nombre: 'Reuters, vía The Gazette', url: 'https://gazette.com/2026/12/29/north-koreas-kim-calls-us-strike-on-cuba-barbaric-but-he-has-good-feelings-toward-trump/' },
+      lugar: 'Beijing', lat: 39.904, lon: 116.407,
     },
 
     // Uruguay
