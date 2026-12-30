@@ -531,6 +531,16 @@ export const ESPECIAL_CUBA = {
         'China advierte que el abuso de la fuerza contra Cuba "abrirá la caja de Pandora".',
       ],
     },
+    {
+      n: 54,
+      hora: '2026-12-30T08:43',
+      cambios: [
+        'México evaluaría dar refugio a funcionarios cubanos, según fuentes de Reuters.',
+        'Cubalex cuenta 38 incidentes represivos en Cuba el día del ataque.',
+        'Copa vuelve a volar a Cuba y las aerolíneas de Estados Unidos prevén hacerlo el 2 de enero.',
+        'En lo que viene, el 2 de enero, la vuelta prevista de las aerolíneas de Estados Unidos.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -976,6 +986,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'RT', url: 'https://actualidad-rt.com/actualidad/645294-cuba-onu-listos-combatir-vencer-morir' },
       lugar: 'Naciones Unidas, Nueva York', lat: 40.749, lon: -73.968,
     },
+    {
+      id: 'cuba-cubalex', revision: 54, hora: '28 dic', categoria: 'cuba',
+      titulo: 'Cubalex cuenta 38 incidentes represivos en Cuba el día del ataque',
+      hecho: 'Cubalex, organización de derechos humanos, registró 38 incidentes represivos el lunes 28. De ellos, 16 afectaron a 18 personas, con cinco arrestos y ocho cercos domiciliarios (CiberCuba). También denuncia el "vaciamiento total" de la prisión de Ivanov, en La Habana, con traslados a destinos desconocidos (EFE). Ninguna de las dos notas recoge una respuesta del gobierno cubano.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/ong-denuncia-16-detenciones-de-opositores-en-cuba-tras-el-ataque-de-eeuu-en-la-habana/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://cibercuba.com/noticias/2026-12-30-u1-e199291-s27061-nid349593-cubalex-alerta-escalada-represiva-cuba-tras-ataque' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1013,6 +1032,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
       lugar: 'Santiago de Cuba', lat: 20.02, lon: -75.82,
       corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba.',
+    },
+    {
+      id: 'terreno-vuelos', revision: 54, hora: '', categoria: 'terreno',
+      titulo: 'Copa vuelve a volar a Cuba y las aerolíneas de Estados Unidos prevén hacerlo el 2 de enero',
+      hecho: 'Copa Airlines reanuda el miércoles 30 sus vuelos a Cuba (Europa Press), solo de día (Independiente). Las aerolíneas de Estados Unidos prevén volver el 2 de enero. Air Europa y Air China cancelaron sus vuelos del miércoles, y la agencia europea de seguridad aérea, EASA, recomienda evitar el espacio aéreo cubano hasta el 4 de enero (Europa Press).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/copa-airlines-reanuda-vuelos-a-cuba-y-las-aerolineas-de-eeuu-volveran-el-2-de-enero-tras-aliviar-restricciones/' },
+      fuente2: { nombre: 'Independiente', url: 'https://independiente.com.py/copa-retoma-los-vuelos-a-cuba-solo-de-dia-y-american-airlines-aplaza-su-regreso-hasta-enero/' },
+      lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
     },
     {
       id: 'terreno-danos-reuters', revision: 30, hora: '', categoria: 'terreno',
@@ -1290,6 +1318,14 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Reuters, vía The Gazette', url: 'https://gazette.com/2026/12/29/north-koreas-kim-calls-us-strike-on-cuba-barbaric-but-he-has-good-feelings-toward-trump/' },
       lugar: 'Beijing', lat: 39.904, lon: 116.407,
     },
+    {
+      id: 'dip-mexico-refugio', revision: 54, hora: '29 dic', categoria: 'diplomacia',
+      titulo: 'México evaluaría dar refugio a funcionarios cubanos, según fuentes de Reuters',
+      hecho: 'México consideraría recibir a funcionarios cubanos que busquen refugio si eso ayuda a una salida pacífica, según dos funcionarios mexicanos anónimos citados por Reuters. Dependería de un entendimiento con Washington, y todavía no hubo ningún pedido. El vocero de Claudia Sheinbaum, presidenta de México, no quiso comentar. Celso Amorim, asesor especial de la presidencia de Brasil, dijo que su país no lo contempla y que sería admitir que ganaron "el unilateralismo y la violencia".',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Reuters, vía WHBL', url: 'https://whbl.com/2026/12/29/mexico-would-consider-refuge-for-cuban-officials-sources-say/' },
+      lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
+    },
 
     // Uruguay
     {
@@ -1430,6 +1466,7 @@ export const ESPECIAL_CUBA = {
   viene: [
     { cuando: '30 dic', texto: 'Vence el plazo para que el gobierno de Donald Trump entregue al Congreso el informe que exige la ley de poderes de guerra, según la carta de los senadores demócratas.' },
     { cuando: '30 dic, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
+    { cuando: '2 ene', texto: 'Fecha en que las aerolíneas de Estados Unidos prevén volver a volar a Cuba (Europa Press).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: 'Semana del 4 ene', texto: 'Los demócratas impulsan en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba, según su líder, Hakeem Jeffries (CBS News).' },
