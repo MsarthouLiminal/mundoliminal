@@ -78,7 +78,7 @@ export const ESPECIAL_CUBA = {
   /** Prototipo: muestra las notas de verificación pendientes. En false no se ven. */
   borrador: false,
   slug: 'cuba',
-  titulo: 'Cuba: qué busca Washington y qué puede pasar ahora',
+  titulo: 'Ataque a Cuba: todo lo que debés saber, con análisis hora a hora',
   bajada: 'Todo lo que tenés que saber, con análisis estratégico: la lectura de Martín Sarthou, lo confirmado, lo que falta saber y lo que viene. Se actualiza cada hora.',
   desde: '2026-12-28',
   foco: CASABLANCA,
@@ -539,6 +539,13 @@ export const ESPECIAL_CUBA = {
         'Cubalex cuenta 38 incidentes represivos en Cuba el día del ataque.',
         'Copa vuelve a volar a Cuba y las aerolíneas de Estados Unidos prevén hacerlo el 2 de enero.',
         'En lo que viene, el 2 de enero, la vuelta prevista de las aerolíneas de Estados Unidos.',
+      ],
+    },
+    {
+      n: 55,
+      hora: '2026-12-30T08:54',
+      cambios: [
+        'Título nuevo: "Ataque a Cuba: todo lo que debés saber, con análisis hora a hora".',
       ],
     },
   ] as Revision[],
