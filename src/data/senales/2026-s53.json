@@ -12,26 +12,26 @@
       "senales": [
         {
           "n": 1,
-          "titulo": "Trump se reserva \"todas las opciones\" contra Cuba tras la ruptura",
+          "titulo": "Reuters: la inteligencia de EE.UU. no halló los misiles que citó Trump",
           "lugar": "Puerto de La Habana, Cuba",
           "lugarMapa": "La Habana",
           "lat": 23.14,
           "lon": -82.34,
           "etiqueta": "izq",
-          "fecha": "2026-12-29",
-          "hecho": "El martes 29, Donald Trump, presidente de Estados Unidos, se reservó \"todas las opciones\" contra Cuba y dijo que Marco Rubio, secretario de Estado, habla \"a diario, cada hora\" con sus dirigentes (EFE, vía Infobae); The New York Times cuenta una sola llamada, breve, a Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro (Cubanet), y La Habana, que negaba todo contacto, reconoció el miércoles 30 que hubo comunicación, aunque no una negociación (EFE, vía Yahoo Noticias). El lunes 28, cazas F-35A atacaron cuatro depósitos en el puerto de La Habana y Bruno Rodríguez Parrilla, canciller de Cuba, anunció la ruptura de relaciones (NBC Miami); Reuters verificó daños en al menos seis edificios, Miguel Díaz-Canel, presidente de Cuba, informó un herido, y Donald Trump amenaza con un golpe \"mucho más poderoso\" si Cuba responde (AP). En el Congreso, Brian Fitzpatrick, representante republicano por Pensilvania, pide llevar al pleno una resolución de poderes de guerra (Spectrum News), y los demócratas, que toman el control en enero, anuncian que impulsarán una (AP).",
+          "fecha": "2026-12-31",
+          "hecho": "El jueves 31, Reuters informó que la inteligencia de Estados Unidos no ha determinado que Cuba desarrolle misiles capaces de llegar a su territorio continental, según tres fuentes anónimas; Donald Trump, presidente de Estados Unidos, había dicho que el ataque del lunes 28 al puerto de La Habana destruyó un programa secreto de drones y misiles, y la Casa Blanca no respondió a la consulta (Reuters, vía WHTC). El miércoles 30, el Pentágono ordenó al Comando Sur ajustar planes ante represalias cubanas o un eventual colapso del gobierno, según un funcionario anónimo citado por NBC News (Telemundo 51), la embajada en La Habana recomendó a los estadounidenses considerar irse de Cuba (EFE, vía Infobae), y La Habana, que negaba todo contacto, reconoció que hubo comunicación, aunque no una negociación (EFE, vía Yahoo Noticias). Cuba rompió relaciones con Estados Unidos (NBC Miami) e informó un herido; Reuters verificó daños en al menos seis edificios, y Donald Trump amenaza con un golpe \"mucho más poderoso\" si Cuba responde (AP).",
           "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Cuba",
-          "dato": "cuatro depósitos",
+          "dato": "seis edificios",
           "objetivo": "Puerto y drones",
           "fuente": {
-            "nombre": "EFE, vía Infobae",
-            "url": "https://www.infobae.com/america/agencias/2026/12/30/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/"
+            "nombre": "Reuters, vía WHTC",
+            "url": "https://whtc.com/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say/"
           },
           "fija": true,
-          "actualizado": "2026-12-30T22:12",
+          "actualizado": "2026-12-31T07:22",
           "anterior": {
             "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
             "fecha": "2026-12-26",
@@ -256,25 +256,25 @@
       "senales": [
         {
           "n": 11,
-          "titulo": "Los Bronces: 80.050 m³ de ácido al Mapocho, según el regulador",
+          "titulo": "Anglo American pone USD 100 M por Los Bronces y Chile estima más daño",
           "lugar": "Los Bronces, Chile",
           "lugarMapa": "Los Bronces",
           "lat": -33.15,
           "lon": -70.28,
           "etiqueta": "izq",
-          "fecha": "2026-12-29",
-          "hecho": "El martes 29, Emanuel Ibarra, superintendente del Medio Ambiente de Chile, dijo ante una comisión de diputados que se vertieron al río Mapocho 80.050 metros cúbicos de solución ácida de Los Bronces, la mina de cobre de Anglo American (Diario Financiero). Su organismo cuenta al menos 17 episodios de derrames o aportes desde el 25 de noviembre (Redimin); la mina está paralizada hasta el 15 de enero y tiene además una clausura productiva, sin fecha de término, de Sernageomin, el servicio de geología y minería. El lunes 28, Daniel Mas, ministro de Minería, sumó a la vigilancia a dos especialistas de Codelco (Pauta), la estatal que tiene cerca de 20% indirecto de la filial dueña de la mina y un plan conjunto para sumar 2,7 millones de toneladas de cobre en 21 años (The Rio Times), que el ministro quiere revisar; el martes dijo que no hay nuevos derrames, sino filtraciones, y que se habían detenido en el punto que revisó (El Mostrador).",
+          "fecha": "2026-12-30",
+          "hecho": "El miércoles 30, Anglo American anunció un fondo de USD 100 millones para agricultores, empresas y personas afectados por las descargas de su mina de cobre Los Bronces al río Mapocho (The Clinic); Daniel Mas, ministro de Minería de Chile, lo llamó \"un primer fondo\", dijo que, según las estimaciones del gobierno, \"los daños son mayores\" y pidió que los primeros pagos salgan en enero (La Tercera). El martes 29, Emanuel Ibarra, superintendente del Medio Ambiente, había calculado en 80.050 metros cúbicos la solución ácida vertida (Diario Financiero), y su organismo cuenta al menos 17 episodios desde el 25 de noviembre (Redimin). La mina está paralizada hasta el 15 de enero y tiene además una clausura productiva, sin fecha de término, de Sernageomin, el servicio de geología y minería; para vigilarla, el ministro sumó el lunes 28 a dos especialistas de Codelco (Pauta), la estatal que tiene cerca de 20% indirecto de la filial dueña de la mina y un plan conjunto para sumar 2,7 millones de toneladas de cobre en 21 años (The Rio Times), que el ministro quiere revisar.",
           "lectura": "Codelco es socia de la mina, parte de un plan conjunto que el gobierno quiere revisar y, desde el lunes, también la que aporta los ojos para vigilarla. Es probable que Santiago gane en conocimiento técnico lo que pierde en distancia, porque quien informa sobre los arreglos tiene dinero puesto en que la mina vuelva a producir.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Los Bronces",
-          "dato": "80.050 metros cúbicos",
+          "dato": "USD 100 millones",
           "objetivo": "Mina de cobre",
           "fuente": {
-            "nombre": "Diario Financiero",
-            "url": "https://www.df.cl/empresas/actualidad/sma-contabiliza-16-derrames-en-los-bronces-y-junto-a-sernageomin-alertan"
+            "nombre": "La Tercera",
+            "url": "https://latercera.com/nacional/noticia/mas-senala-que-fondos-compensatorios-de-anglo-american-son-insuficientes-nuestras-estimaciones-son-que-los-danos-son-mayores"
           },
-          "actualizado": "2026-12-29T22:16"
+          "actualizado": "2026-12-31T07:22"
         },
         {
           "n": 6,
@@ -348,7 +348,7 @@
           "lon": 56.45,
           "etiqueta": "der",
           "fecha": "2026-12-30",
-          "hecho": "El miércoles 30, un proyectil sin identificar alcanzó a un buque portavehículos a cinco millas náuticas al este de Fuyaira, en Emiratos Árabes Unidos, y causó un incendio a bordo, según la agencia británica UKMTO, que cita a un tercero (Reuters, vía Al Arabiya). El martes 29, otro había alcanzado a un petrolero que entraba a Ormuz, con la tripulación a salvo (Reuters, vía MarineLink), y la Marina de Irán dice que entre ese día y la madrugada del miércoles cuatro petroleros tocaron minas, algo que nadie independiente confirmó (The Defense Post). El lunes 28, un dron mató en Ormuz al marino indio Tudar Bellarmine Fernando, del Ocean Freedom (Gulf News), y en la semana previa al jueves 24 los cruces habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
+          "hecho": "El miércoles 30, un proyectil sin identificar alcanzó a un buque portavehículos a cinco millas náuticas al este de Fuyaira, en Emiratos Árabes Unidos, y causó un incendio a bordo, según la agencia británica UKMTO, que cita a un tercero (Reuters, vía Al Arabiya). El martes 29, otro había alcanzado a un petrolero que entraba a Ormuz, con la tripulación a salvo (Reuters, vía MarineLink), y el ejército de Irán dice que en dos noches, hasta la madrugada del jueves 31, 13 barcos tocaron minas al este del estrecho, algo que nadie independiente confirmó; hay expertos que creen que Irán ataca con drones y misiles, y no con minas (Reuters, vía Arab News). El lunes 28, un dron mató en Ormuz al marino indio Tudar Bellarmine Fernando, del Ocean Freedom (Gulf News), y en la semana previa al jueves 24 los cruces habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
           "lectura": "Un buque que lleva vehículos se suma a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -359,7 +359,7 @@
             "nombre": "Reuters, vía Al Arabiya",
             "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/vehicle-carrier-hit-by-projectile-off-fujairah-ukmto-says"
           },
-          "actualizado": "2026-12-30T13:28",
+          "actualizado": "2026-12-31T07:22",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
