@@ -44,36 +44,27 @@
           }
         },
         {
-          "n": 2,
-          "titulo": "Vladimir Putin admite que era ruso el misil que derribó Finlandia",
-          "lugar": "Pihtipudas, Finlandia",
-          "lugarMapa": "Pihtipudas",
-          "lat": 63.55,
-          "lon": 25.6,
-          "etiqueta": "arriba",
-          "fecha": "2026-12-28",
-          "hecho": "El lunes 28, Vladimir Putin, presidente de Rusia, admitió que era ruso el misil crucero Kh-101 que cazas finlandeses derribaron el 23 cerca de Pihtipudas; lo atribuyó a una falla técnica, dijo que no fue intencional y prometió investigar (AP, vía ABC News). Alexander Stubb, presidente de Finlandia, le pidió por teléfono un informe completo (Kyiv Independent) y dijo que fuerzas rusas intentaron sin éxito derribarlo sobre el lago Ladoga, y que su país decidirá pronto nuevas medidas con la Unión Europea y la OTAN (AP). El misil llevaba explosivos (AFP, vía CP24) y estuvo unos 35 minutos en el espacio aéreo finlandés (Yle).",
-          "lectura": "Vladimir Putin llamó falla técnica a lo que pasó, y esa versión encaja con la de Finlandia, que ya había dicho que no tenía motivos para pensar en un ataque. Es probable que a los dos les convenga la palabra desvío: una falla se resuelve con una investigación y un ataque obliga a responder. La explicación tiene su costo: Moscú reconoce que un misil suyo con explosivos voló sin control sobre un país de la OTAN.",
-          "tendencia": "estable",
-          "intensidad": 2,
-          "corto": "Finlandia",
-          "dato": "35 minutos",
-          "objetivo": "Espacio aéreo",
+          "n": 16,
+          "titulo": "Etiopía acusa al ejército de Sudán de matar a decenas de civiles",
+          "lugar": "Metema, Etiopía / Gedaref, Sudán",
+          "lugarMapa": "Metema",
+          "lat": 12.96,
+          "lon": 36.15,
+          "etiqueta": "der",
+          "fecha": "2026-12-31",
+          "hecho": "El jueves 31, Amgad Fareid, asesor del Consejo Soberano de Sudán, llamó infundada la acusación de Etiopía de que el ejército sudanés mató a decenas de civiles el domingo 27 al bombardear Metema, ciudad etíope de la frontera (Reuters, vía Yahoo); Etiopía no dio una cifra exacta y la denuncia no tiene verificación independiente (The Defense Post). En la madrugada del mismo jueves, un ataque con drones a un hotel de Gedaref, en el este de Sudán, dejó tres muertos, entre ellos Eltayib Hassan, camarógrafo de Al Jazeera, según la organización Emergency Lawyers, que culpa a las Fuerzas de Apoyo Rápido, las RSF (AFP, vía Arab News); la Cancillería sudanesa dice que el dron salió de Etiopía (The Defense Post), que niega dejar que las RSF ataquen desde su territorio. Sudán llamó de regreso el domingo a su embajador en Adís Abeba, y pidió que el Consejo de Seguridad de la ONU mande una misión independiente y que se cree una franja desmilitarizada en la frontera (Reuters).",
+          "lectura": "Cada gobierno le atribuye al otro los muertos de su lado de la frontera, y hasta ahora ninguna de las dos versiones tiene una comprobación independiente. Es probable que el próximo ataque pese más que los anteriores aunque sea más chico, porque Sudán ya llamó de regreso a su embajador, y dos vecinos que se hablan por comunicado tardan más en aclarar un dron que en contestarlo.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Metema",
+          "dato": "tres muertos",
+          "objetivo": "Frontera",
           "fuente": {
-            "nombre": "AP, vía ABC News",
-            "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+            "nombre": "Reuters, vía Yahoo",
+            "url": "https://www.yahoo.com/news/world/articles/ethiopia-says-sudan-shelling-killed-090804505.html"
           },
-          "actualizado": "2026-12-28T19:33",
-          "anterior": {
-            "titulo": "Finlandia derriba lo que sería un misil crucero ruso",
-            "fecha": "2026-12-26",
-            "hecho": "El viernes 25, Alexander Stubb, presidente de Finlandia, dijo que el objeto que cazas finlandeses derribaron el miércoles 23 cerca de Pihtipudas, en el centro del país, era \"muy probablemente\" un misil crucero ruso Kh-101 con explosivos, que estuvo unos 35 minutos en su espacio aéreo, y que no hay motivos para pensar en un ataque intencionado. Dmitri Peskov, vocero del Kremlin, dijo que esperarán la investigación. El sábado 26, Antti Häkkänen, ministro de Defensa, dijo que no se puede descartar ningún escenario, después de que un avión militar ruso AN-124 violara el viernes el espacio aéreo finlandés durante unos dos minutos (Infobae). Según Timo Herranen, comandante de la Fuerza Aérea, sería la primera vez desde la Segunda Guerra Mundial que Finlandia dispara contra un blanco hostil en su territorio (Yle).",
-            "lectura": "Finlandia tardó dos días en ponerle nombre al objeto que derribó y, cuando lo hizo, eligió las palabras con cuidado: misil ruso, \"muy probablemente\", y ningún motivo para pensar en un ataque intencionado. Es probable que Helsinki prefiera tratarlo como un desvío de la guerra de Ucrania antes que como un ataque, porque la primera lectura se resuelve con defensa aérea y la segunda obliga a responder.",
-            "fuente": {
-              "nombre": "Yle",
-              "url": "https://yle.fi/a/74-20264001"
-            }
-          }
+          "ultimoMomento": true,
+          "actualizado": "2026-12-31T14:06"
         },
         {
           "n": 3,
@@ -106,6 +97,39 @@
               "url": "https://www.yahoo.com/news/articles/seven-killed-strike-school-yemens-131433161.html"
             }
           }
+        },
+        {
+          "n": 2,
+          "titulo": "Vladimir Putin admite que era ruso el misil que derribó Finlandia",
+          "lugar": "Pihtipudas, Finlandia",
+          "lugarMapa": "Pihtipudas",
+          "lat": 63.55,
+          "lon": 25.6,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-28",
+          "hecho": "El lunes 28, Vladimir Putin, presidente de Rusia, admitió que era ruso el misil crucero Kh-101 que cazas finlandeses derribaron el 23 cerca de Pihtipudas; lo atribuyó a una falla técnica, dijo que no fue intencional y prometió investigar (AP, vía ABC News). Alexander Stubb, presidente de Finlandia, le pidió por teléfono un informe completo (Kyiv Independent) y dijo que fuerzas rusas intentaron sin éxito derribarlo sobre el lago Ladoga, y que su país decidirá pronto nuevas medidas con la Unión Europea y la OTAN (AP). El misil llevaba explosivos (AFP, vía CP24) y estuvo unos 35 minutos en el espacio aéreo finlandés (Yle).",
+          "lectura": "Vladimir Putin llamó falla técnica a lo que pasó, y esa versión encaja con la de Finlandia, que ya había dicho que no tenía motivos para pensar en un ataque. Es probable que a los dos les convenga la palabra desvío: una falla se resuelve con una investigación y un ataque obliga a responder. La explicación tiene su costo: Moscú reconoce que un misil suyo con explosivos voló sin control sobre un país de la OTAN.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "Finlandia",
+          "dato": "35 minutos",
+          "objetivo": "Espacio aéreo",
+          "fuente": {
+            "nombre": "AP, vía ABC News",
+            "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568"
+          },
+          "actualizado": "2026-12-28T19:33",
+          "anterior": {
+            "titulo": "Finlandia derriba lo que sería un misil crucero ruso",
+            "fecha": "2026-12-26",
+            "hecho": "El viernes 25, Alexander Stubb, presidente de Finlandia, dijo que el objeto que cazas finlandeses derribaron el miércoles 23 cerca de Pihtipudas, en el centro del país, era \"muy probablemente\" un misil crucero ruso Kh-101 con explosivos, que estuvo unos 35 minutos en su espacio aéreo, y que no hay motivos para pensar en un ataque intencionado. Dmitri Peskov, vocero del Kremlin, dijo que esperarán la investigación. El sábado 26, Antti Häkkänen, ministro de Defensa, dijo que no se puede descartar ningún escenario, después de que un avión militar ruso AN-124 violara el viernes el espacio aéreo finlandés durante unos dos minutos (Infobae). Según Timo Herranen, comandante de la Fuerza Aérea, sería la primera vez desde la Segunda Guerra Mundial que Finlandia dispara contra un blanco hostil en su territorio (Yle).",
+            "lectura": "Finlandia tardó dos días en ponerle nombre al objeto que derribó y, cuando lo hizo, eligió las palabras con cuidado: misil ruso, \"muy probablemente\", y ningún motivo para pensar en un ataque intencionado. Es probable que Helsinki prefiera tratarlo como un desvío de la guerra de Ucrania antes que como un ataque, porque la primera lectura se resuelve con defensa aérea y la segunda obliga a responder.",
+            "fuente": {
+              "nombre": "Yle",
+              "url": "https://yle.fi/a/74-20264001"
+            }
+          },
+          "rotada": "2026-12-31T14:06"
         }
       ],
       "tambienTitulo": "Focos en observación",
@@ -469,14 +493,6 @@
       "eje": "con"
     },
     {
-      "nombre": "Sudán y Etiopía",
-      "lugarMapa": "Gallabat",
-      "lat": 12.97,
-      "lon": 36.15,
-      "etiqueta": "izq",
-      "eje": "con"
-    },
-    {
       "nombre": "Pakistán y Afganistán",
       "lugarMapa": "Khyber",
       "lat": 33.9,
@@ -495,10 +511,10 @@
   ],
   "agenda": [
     {
-      "fecha": "2026-12-30",
-      "texto": "30 dic",
+      "fecha": "2027-01-01",
+      "texto": "1 ene",
       "eje": "Conflictos",
-      "detalle": "Empieza la tregua de Año Nuevo en Ucrania, hasta el 1 de enero."
+      "detalle": "Termina la tregua de Año Nuevo en Ucrania, a las 18:01 de Montevideo."
     },
     {
       "fecha": "2027-01-01",
