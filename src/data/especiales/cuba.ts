@@ -649,6 +649,15 @@ export const ESPECIAL_CUBA = {
         'Sale de la agenda la zona de advertencia militar de la madrugada del 31, que venció a las 8:30.',
       ],
     },
+    {
+      n: 66,
+      hora: '2026-12-31T08:43',
+      cambios: [
+        'La CIA evaluó que los drones cubanos no podían llegar a Estados Unidos, según CNN y CBS News, también en lo que no se sabe.',
+        'Corrección: los planes del Pentágono y el refuerzo de Guantánamo.',
+        'El link de la encuesta de YouGov, en lugar del de Newser.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -925,9 +934,9 @@ export const ESPECIAL_CUBA = {
       hecho: 'El 58% se opone y el 27% lo apoya, según una encuesta de The Washington Post a 1.019 adultos, hecha el lunes 28 por mensaje de texto, con un margen de error de 3,3 puntos (USA Today). El 60% de los republicanos respalda el ataque, y el 60% del total quiere que el Congreso limite el poder presidencial para lanzar otros (Newser). Otra encuesta, de YouGov, hecha el miércoles 30 a 2.339 adultos, da 58% en contra de nuevos ataques, 15% a favor y 27% sin opinión.',
       estado: 'confirmado',
       fuente: { nombre: 'USA Today, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/americans-overwhelmingly-oppose-trumps-strikes-160751311.html' },
-      fuente2: { nombre: 'Newser', url: 'https://www.newser.com/story/402424/most-americans-oppose-cuba-airstrikes-polls.html' },
+      fuente2: { nombre: 'YouGov', url: 'https://yougov.com/en-us/daily-results/20261230-c544d-2' },
       lugar: 'Washington', ...WASH,
-      corregido: 'El 31 de diciembre se agregó la encuesta de YouGov.',
+      corregido: 'El 31 de diciembre se agregó la encuesta de YouGov, con su link.',
     },
     {
       id: 'eeuu-carta-senadores', revision: 44, hora: '', categoria: 'eeuu',
@@ -1074,10 +1083,20 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-planes-colapso', revision: 64, hora: '30 dic', categoria: 'eeuu',
       titulo: 'El Pentágono pide planes ante represalias de Cuba o un colapso de su gobierno, según NBC News',
-      hecho: 'El Departamento de Defensa de Estados Unidos ordenó al Comando Sur ajustar sus planes de corto plazo, ante posibles represalias cubanas contra la base de Guantánamo u otros activos, y los de largo plazo, ante un eventual colapso del gobierno cubano, según un funcionario anónimo citado por NBC News. No se conocen medidas concretas, y son planes de contingencia, no una operación decidida (Telemundo 51).',
+      hecho: 'El Departamento de Defensa de Estados Unidos ordenó al Comando Sur ajustar sus planes de corto plazo, ante posibles represalias cubanas contra la base de Guantánamo u otros activos, y los de largo plazo, ante un eventual colapso del gobierno cubano, según un funcionario anónimo citado por NBC News. No se conocen los detalles de esos planes, que son de contingencia y no una operación decidida (Telemundo 51). Estados Unidos ya había reforzado la base de Guantánamo por orden de Pete Hegseth, secretario de Defensa (Anadolu).',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Telemundo 51', url: 'https://www.telemundo51.com/noticias/local/eeuu-prepara-planes-de-contingencia-ante-posibles-represalias-de-cuba-y-un-eventual-colapso-del-regimen/2865416/' },
       fuente2: { nombre: 'Anadolu, vía A News', url: 'https://www.anews.com.tr/world/2026/12/31/pentagon-updates-contingency-plans-for-possible-cuban-retaliation-report' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+      corregido: 'El 31 de diciembre se precisó que lo que no se conoce son los detalles de los planes, y se agregó el refuerzo de Guantánamo.',
+    },
+    {
+      id: 'eeuu-cia-drones', revision: 66, hora: '30 dic', categoria: 'eeuu',
+      titulo: 'La CIA evaluó que los drones cubanos no podían llegar a Estados Unidos, según CNN y CBS News',
+      hecho: 'Una evaluación de la CIA, con información de los últimos dos meses, concluyó que los drones de fabricación cubana no podían llegar al territorio continental de Estados Unidos, según tres fuentes anónimas de CNN y dos funcionarios que lo confirmaron a CBS News. Según CNN, estaban pensados para defenderse de una posible incursión, y algunos funcionarios cubanos temían que acumular armas de largo alcance le diera a Washington una excusa para atacar. La CIA no quiso comentar, y un funcionario de Estados Unidos dijo a CNN que el ataque eliminó una amenaza.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CNN, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/exclusive-recent-cia-assessment-cuban-222301032.html' },
+      fuente2: { nombre: 'CBS News, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/cia-assessed-cuban-made-drones-033530453.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
@@ -1763,7 +1782,7 @@ export const ESPECIAL_CUBA = {
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Si la Asamblea General de la ONU, donde no hay veto, hará la sesión de emergencia que pidió Cuba (14ymedio).',
-    'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente.',
+    'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente, y la CIA había evaluado que los de fabricación cubana no llegaban a su territorio continental (CNN y CBS News).',
     'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
     'Dónde están los opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
