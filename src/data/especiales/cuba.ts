@@ -680,6 +680,15 @@ export const ESPECIAL_CUBA = {
         'Cuba decidió no responder militarmente al ataque, según su embajador en Nueva Zelanda, también en lo que no se sabe.',
       ],
     },
+    {
+      n: 70,
+      hora: '2026-12-31T12:52',
+      cambios: [
+        'Canadá le pide a Rubio evitar otro ataque, y Rubio reclama reformas inmediatas en Cuba.',
+        'El Pentágono dice que China parecía ampliar su espionaje desde Cuba en 2025.',
+        'En lo que no se sabe, qué reformas concretas exige Washington.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1120,6 +1129,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'CNN, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/exclusive-recent-cia-assessment-cuban-222301032.html' },
       fuente2: { nombre: 'CBS News, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/cia-assessed-cuban-made-drones-033530453.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-china-espionaje', revision: 70, hora: '29 dic', categoria: 'eeuu',
+      titulo: 'El Pentágono dice que China parecía ampliar su espionaje desde Cuba en 2025',
+      hecho: 'El informe anual del Pentágono sobre el poder militar de China, publicado al día siguiente del ataque, dice que Beijing parecía ampliar, en mayo de 2025, su capacidad de interceptar comunicaciones en una instalación cercana a La Habana, que no identifica (Fox News). Liu Chang, portavoz de la embajada china, respondió que la cooperación con Cuba es abierta y "no está dirigida contra terceros"; La Habana también rechazó las acusaciones (International Business Times). Washington no dijo que el ataque del 28 de diciembre apuntara a un centro de inteligencia (Fox News).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'Fox News, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/china-closest-spy-foothold-us-145401784.html' },
+      fuente2: { nombre: 'International Business Times, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/pentagon-warns-china-could-monitoring-140601836.html' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
 
     // Cuba
@@ -1686,6 +1704,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Free Malaysia Today', url: 'https://www.freemalaysiatoday.com/category/world/2026/12/30/switzerland-ready-to-mediate-between-us-and-cuba' },
       lugar: 'Berna', lat: 46.948, lon: 7.447,
     },
+    {
+      id: 'dip-canada-rubio', revision: 70, hora: '30 dic', categoria: 'diplomacia',
+      titulo: 'Canadá le pide a Rubio evitar otro ataque, y Rubio reclama reformas inmediatas en Cuba',
+      hecho: 'Anita Anand, ministra de Relaciones Exteriores de Canadá, le dijo por teléfono a Marco Rubio, secretario de Estado de Estados Unidos, que la diplomacia debe ir primero y que hay que evitar más acciones militares; defendió una transición pacífica conducida por los cubanos (Global News). Según el Departamento de Estado, Rubio insistió en que Cuba necesita reformas inmediatas y significativas (APA).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Global News', url: 'https://globalnews.ca/news/12210943/us-airstrikes-cuba-canada-reaction/' },
+      fuente2: { nombre: 'APA', url: 'https://en.apa.az/america/us-considers-urgent-reforms-in-cuba-necessary-us-secretary-of-state-545495' },
+      lugar: 'Ottawa', lat: 45.421, lon: -75.697,
+    },
 
     // Uruguay
     {
@@ -1831,6 +1858,7 @@ export const ESPECIAL_CUBA = {
     'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
     'Si La Habana participa en las conversaciones sobre ayuda humanitaria que, según Seán O\'Malley, Marco Rubio prometió continuar.',
     'Si la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago trató sobre Cuba, y si salió alguna decisión (Reuters).',
+    'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá, y USA Today habló de ceder grandes empresas estatales, según fuentes anónimas.',
   ],
 
   viene: [
