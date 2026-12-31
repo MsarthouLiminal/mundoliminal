@@ -673,6 +673,13 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, el 2 de enero nombra a American Airlines.',
       ],
     },
+    {
+      n: 69,
+      hora: '2026-12-31T10:41',
+      cambios: [
+        'Cuba decidió no responder militarmente al ataque, según su embajador en Nueva Zelanda, también en lo que no se sabe.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1272,6 +1279,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'RT', url: 'https://actualidad-rt.com/actualidad/645513-fechas-simbolicas-diaz-canel-ambiciones-imperiales' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-no-responder', revision: 69, hora: '29 dic', categoria: 'cuba',
+      titulo: 'Cuba decidió no responder militarmente al ataque, según su embajador en Nueva Zelanda',
+      hecho: 'Luis Ernesto Morejón Rodríguez, embajador de Cuba en Nueva Zelanda, dijo a la televisión pública de ese país que La Habana decidió no responder militarmente al ataque porque prefiere "desescalar el conflicto". Agregó que Cuba defenderá su derecho a la autodefensa si Estados Unidos sigue intentando tomar el control (1News).',
+      estado: 'segun-cuba',
+      fuente: { nombre: '1News', url: 'https://www.1news.co.nz/2026/12/30/cuba-is-the-victim-ambassador-to-nz-responds-to-peters-on-us-strike/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349700-embajador-regimen-cubano-revela-habana-decidio' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1800,7 +1816,7 @@ export const ESPECIAL_CUBA = {
   noSabemos: [
     'Si hubo más víctimas que el herido que informa La Habana.',
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
-    'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
+    'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel, presidente de Cuba, dice que no atacará a Estados Unidos, pero que se defenderá; su embajador en Nueva Zelanda dice que La Habana decidió no responder militarmente al del 28 de diciembre (1News).',
     'Qué contactos hay entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, niega una negociación y reconoce que hubo comunicación, sin decir cuándo ni entre quiénes. Hasta el martes 29 no se habían retomado las conversaciones formales, según The Wall Street Journal (Raw Story).',
     'Si La Habana recibió el mensaje de que no habría otro ataque, que según Marco Rubio se mandó por cinco vías, y por cuáles.',
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
