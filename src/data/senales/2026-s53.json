@@ -279,6 +279,34 @@
       "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
       "senales": [
         {
+          "n": 17,
+          "titulo": "EE.UU. pone 15% al cobre refinado, y Chile es su mayor proveedor",
+          "lugar": "Washington, Estados Unidos / Santiago, Chile",
+          "lugarMapa": "Washington",
+          "lat": 38.9,
+          "lon": -77.04,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -33.45,
+            "lon": -70.67,
+            "nombre": "Santiago"
+          },
+          "fecha": "2026-12-30",
+          "hecho": "El miércoles 30, Donald Trump, presidente de Estados Unidos, firmó un arancel de 15% a las importaciones de cobre refinado y sus aleaciones, que rige desde el 1 de enero de 2027 y sube a 30% el 1 de enero de 2028 (Casa Blanca); quedan afuera los concentrados y la chatarra (StoneX), y el Departamento de Comercio puede suspenderlo o modificarlo para los países que cierren un acuerdo comercial antes de enero de 2028 (El Mostrador). Chile aporta 46% del cobre refinado que importa Estados Unidos (StoneX), y ese mercado recibió en 2026 más de la mitad del refinado que Chile exportó, según la cámara de comercio AmCham (La Tercera). El jueves 31, la Cancillería chilena respondió que la medida no está dirigida contra el país y que le planteará sus preocupaciones a Washington (BioBioChile), y el cobre llegó a subir 18,6% en Nueva York y 9% en Londres, antes de moderarse (Reuters, vía Business Recorder).",
+          "lectura": "Washington grava el cobre refinado y deja pasar el concentrado, así que el arancel les conviene más a los países que mandan el mineral que a los que lo procesan en casa. Es probable que a Chile le pese el calendario tanto como el 15%, porque la salida que le dejaron es un acuerdo comercial, y se negocia con menos margen cuando la otra parte ya tiene firmada la suba a 30%.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Cobre EE.UU.",
+          "dato": "arancel de 15%",
+          "objetivo": "Cobre refinado",
+          "fuente": {
+            "nombre": "Casa Blanca",
+            "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
+          },
+          "ultimoMomento": true,
+          "actualizado": "2026-12-31T19:26"
+        },
+        {
           "n": 11,
           "titulo": "Anglo American pone USD 100 M por Los Bronces y Chile estima más daño",
           "lugar": "Los Bronces, Chile",
@@ -319,7 +347,8 @@
           "fuente": {
             "nombre": "The Japan Times",
             "url": "https://www.japantimes.co.jp/business/2026/12/23/companies/china-fines-japan-firms-mineral-exports/"
-          }
+          },
+          "rotada": "2026-12-31T19:26"
         }
       ],
       "tambienTitulo": "También en el radar",
@@ -364,6 +393,28 @@
           "actualizado": "2026-12-30T22:12"
         },
         {
+          "n": 13,
+          "titulo": "Hidrovía: a un paso cerrado se le suma la crecida récord del Paraguay",
+          "lugar": "Puente General Belgrano, Corrientes / Resistencia, Argentina",
+          "lugarMapa": "Corrientes",
+          "lat": -27.47,
+          "lon": -58.86,
+          "etiqueta": "der",
+          "fecha": "2026-12-31",
+          "hecho": "El jueves 31, el río Paraguay marcó 9,39 metros en Asunción, un nuevo récord (La Nación de Paraguay), y Bernd Gunther, presidente del Centro de Armadores Fluviales y Marítimos del Paraguay, advirtió que al menos 75% de la infraestructura portuaria del país puede quedar afectada, en todo o en parte, si el agua sigue subiendo; Puerto Fénix, en Mariano Roque Alonso, está inundado y dejó de operar (ABC Color). El paso bajo el puente General Belgrano, entre Corrientes y Resistencia, sigue cerrado y sin fecha de reapertura, con unas 40 embarcaciones en espera (ABC Color): la Prefectura Naval Argentina lo había habilitado el martes 29 y lo cerró de nuevo esa noche, porque un convoy de 20 barcazas rozó una defensa con una corriente de más de 12 km/h (Perfil). El primer cierre venía del choque del 23, cuando el remolcador boliviano Gamarra llevaba más de 30.500 toneladas de mineral de hierro de Asunción a Nueva Palmira, en Uruguay (GlobalPorts).",
+          "lectura": "El hierro que salió de Asunción hacia Nueva Palmira quedó frenado por un pilote argentino, y con eso la demora también es de un puerto uruguayo. El martes llegó el permiso y el paso duró unas horas, así que es probable que la espera la defina el río antes que el expediente, porque una habilitación se firma en una tarde y una corriente de más de 12 km/h no lee disposiciones.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Hidrovía",
+          "dato": "40 embarcaciones",
+          "objetivo": "Paso fluvial",
+          "fuente": {
+            "nombre": "ABC Color",
+            "url": "https://www.abc.com.py/economia/2026/12/31/inundaciones-advierten-que-el-75-de-la-infraestructura-portuaria-podria-verse-afectada/"
+          },
+          "actualizado": "2026-12-31T19:26"
+        },
+        {
           "n": 7,
           "titulo": "Un proyectil incendia un buque frente a Emiratos, fuera de Ormuz",
           "lugar": "Frente a Fuyaira, Emiratos Árabes Unidos / Estrecho de Ormuz",
@@ -394,28 +445,6 @@
               "url": "https://arabnews.com/middle-east/2-indian-sailors-missing-after-tanker-struck-off-oman-minister-3017709"
             }
           }
-        },
-        {
-          "n": 13,
-          "titulo": "La hidrovía reabrió unas horas y otro roce volvió a cerrar el paso",
-          "lugar": "Puente General Belgrano, Corrientes / Resistencia, Argentina",
-          "lugarMapa": "Corrientes",
-          "lat": -27.47,
-          "lon": -58.86,
-          "etiqueta": "der",
-          "fecha": "2026-12-30",
-          "hecho": "Al miércoles 30 seguía cerrado, sin fecha de reapertura y a la espera de un relevamiento con dron, el paso de barcos bajo el puente General Belgrano, entre Corrientes y Resistencia: la Prefectura Naval Argentina lo había habilitado el martes 29 después del mediodía y lo cerró de nuevo cerca de las 20:30, porque un convoy de 20 barcazas del remolcador Don Eduardo, de la empresa LHG Mining, rozó la defensa 5 con una corriente de más de 12 km/h (Perfil). El primer cierre venía del choque del 23, cuando el remolcador boliviano Gamarra llevaba más de 30.500 toneladas de mineral de hierro de Asunción a Nueva Palmira, en Uruguay (GlobalPorts). El martes había unas 50 embarcaciones demoradas, la mayoría paraguayas, según Bernd Gunther, presidente del Centro de Armadores Fluviales y Marítimos del Paraguay (Última Hora), que advirtió que Paraguay corre riesgo de desabastecimiento de combustibles si el cierre se mantiene (El Nacional).",
-          "lectura": "El hierro que salió de Asunción hacia Nueva Palmira quedó frenado por un pilote argentino, y con eso la demora también es de un puerto uruguayo. El martes llegó el permiso y el paso duró unas horas, así que es probable que la espera la defina el río antes que el expediente, porque una habilitación se firma en una tarde y una corriente de más de 12 km/h no lee disposiciones.",
-          "tendencia": "escala",
-          "intensidad": 2,
-          "corto": "Hidrovía",
-          "dato": "50 embarcaciones",
-          "objetivo": "Paso fluvial",
-          "fuente": {
-            "nombre": "Perfil",
-            "url": "https://www.perfil.com/nea/roce-contra-una-defensa-del-puente-general-belgrano-prefectura-volvio-a-cerrar-la-navegacion-en-corrientes-aLj8B2h6Ln3H"
-          },
-          "actualizado": "2026-12-30T13:28"
         },
         {
           "n": 8,
