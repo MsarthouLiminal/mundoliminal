@@ -19,7 +19,7 @@
           "lon": -82.34,
           "etiqueta": "izq",
           "fecha": "2026-12-29",
-          "hecho": "El martes 29, Donald Trump, presidente de Estados Unidos, se reservó \"todas las opciones\" contra Cuba y dijo que Marco Rubio, secretario de Estado, habla \"a diario, cada hora\" con sus dirigentes (EFE, vía Infobae); The New York Times cuenta una sola llamada, breve, a Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro (Cubanet), y La Habana niega todo contacto. El lunes 28, cazas F-35A atacaron cuatro depósitos en el puerto de La Habana y Bruno Rodríguez Parrilla, canciller de Cuba, anunció la ruptura de relaciones (NBC Miami); Reuters verificó daños en al menos seis edificios, Miguel Díaz-Canel, presidente de Cuba, informó un herido, y Donald Trump amenaza con un golpe \"mucho más poderoso\" si Cuba responde (AP). En el Congreso, Brian Fitzpatrick, representante republicano por Pensilvania, pide llevar al pleno una resolución de poderes de guerra (Spectrum News), y los demócratas, que toman el control en enero, anuncian que impulsarán una (AP).",
+          "hecho": "El martes 29, Donald Trump, presidente de Estados Unidos, se reservó \"todas las opciones\" contra Cuba y dijo que Marco Rubio, secretario de Estado, habla \"a diario, cada hora\" con sus dirigentes (EFE, vía Infobae); The New York Times cuenta una sola llamada, breve, a Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro (Cubanet), y La Habana, que negaba todo contacto, reconoció el miércoles 30 que hubo comunicación, aunque no una negociación (EFE, vía Yahoo Noticias). El lunes 28, cazas F-35A atacaron cuatro depósitos en el puerto de La Habana y Bruno Rodríguez Parrilla, canciller de Cuba, anunció la ruptura de relaciones (NBC Miami); Reuters verificó daños en al menos seis edificios, Miguel Díaz-Canel, presidente de Cuba, informó un herido, y Donald Trump amenaza con un golpe \"mucho más poderoso\" si Cuba responde (AP). En el Congreso, Brian Fitzpatrick, representante republicano por Pensilvania, pide llevar al pleno una resolución de poderes de guerra (Spectrum News), y los demócratas, que toman el control en enero, anuncian que impulsarán una (AP).",
           "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -31,7 +31,7 @@
             "url": "https://www.infobae.com/america/agencias/2026/12/30/trump-advierte-a-cuba-que-se-reserva-todas-las-opciones-con-respaldo-de-aliados-regionales/"
           },
           "fija": true,
-          "actualizado": "2026-12-29T22:16",
+          "actualizado": "2026-12-30T22:12",
           "anterior": {
             "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
             "fecha": "2026-12-26",
@@ -318,14 +318,14 @@
       "senales": [
         {
           "n": 14,
-          "titulo": "Los hutíes exigen evacuar siete puertos sauditas del mar Rojo",
+          "titulo": "Los hutíes reivindican el ataque a un petrolero en un puerto saudita",
           "lugar": "Refinería de Jazán, Arabia Saudita",
           "lugarMapa": "Jazán",
           "lat": 17.28,
           "lon": 42.36,
           "etiqueta": "arriba",
           "fecha": "2026-12-30",
-          "hecho": "Los hutíes de Yemen exigieron evacuar de inmediato siete puertos sauditas del mar Rojo, entre ellos los de Yeda, Yanbu y Jazán, porque serán \"escenario de operaciones militares\", y avisaron a las navieras que pueden atacar a los barcos que no cancelen sus viajes (Al Jazeera). En la madrugada local del miércoles 30, un proyectil sin identificar alcanzó a un petrolero en la refinería de Aramco en Jazán, que puede procesar 400.000 barriles diarios; la tripulación está a salvo, según la agencia británica UKMTO (Reuters, vía KELO), y los hutíes no se lo adjudicaron (Splash247). El martes 29, Yahya Saree, portavoz militar hutí, había reivindicado cuatro ataques en Arabia Saudita, uno de ellos contra una estación de bombeo de Aramco al este de Yanbu, que Riad no confirmó.",
+          "hecho": "El miércoles 30, Yahya Saree, portavoz militar hutí, reivindicó cuatro operaciones en Arabia Saudita, entre ellas un ataque al puerto de Jazán y a un petrolero que estaba adentro (Middle East Eye); las otras apuntaron, según los hutíes, al puerto de Yeda, a una central eléctrica en Riad y al aeropuerto de Abha, sin confirmación saudita inmediata (Reuters, vía The Times of Israel). El buque es el Ursus Arctos, de bandera liberiana: dos drones le incendiaron la cubierta de proa mientras descargaba, según la firma Vanguard, y la tripulación está a salvo, según la agencia británica UKMTO (AFP, vía 24 News HD); es el segundo petrolero alcanzado en Jazán en diez días (The Maritime Executive). El martes 29, los hutíes habían exigido evacuar siete puertos sauditas del mar Rojo y avisado a las navieras que pueden atacar a los barcos que no cancelen sus viajes (The Defense Post).",
           "lectura": "El mar Rojo es la salida que le permite a Arabia Saudita exportar petróleo sin pasar por Ormuz, y la advertencia apunta a los puertos de esa costa. Es probable que la lista pese antes que el próximo proyectil, porque a un armador le alcanza con leerla y mirar lo que pasó en Jazán para encarecer el viaje, y esa factura se cobra aunque nadie vuelva a disparar.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -333,11 +333,11 @@
           "dato": "siete puertos",
           "objetivo": "Puertos",
           "fuente": {
-            "nombre": "Al Jazeera",
-            "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports"
+            "nombre": "Middle East Eye",
+            "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
           },
           "ultimoMomento": true,
-          "actualizado": "2026-12-30T08:20"
+          "actualizado": "2026-12-30T22:12"
         },
         {
           "n": 7,
