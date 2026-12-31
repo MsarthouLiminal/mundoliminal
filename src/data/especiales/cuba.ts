@@ -715,6 +715,15 @@ export const ESPECIAL_CUBA = {
         'Estados Unidos emite una alerta de seguridad para todo el Caribe por la situación en Cuba.',
       ],
     },
+    {
+      n: 74,
+      hora: '2026-12-31T19:26',
+      cambios: [
+        'Díaz-Canel dice que dialogaría con Washington, sin precondiciones ni injerencia.',
+        'La nota original de NBC News reemplaza a la que la citaba en las entradas del informe israelí y de los estadounidenses varados.',
+        'En lo que no se sabe, cambia la línea sobre la reunión del 30 de diciembre en Mar-a-Lago.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1070,12 +1079,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-inteligencia-israel', revision: 56, hora: '29 dic', categoria: 'eeuu',
       titulo: 'Trump recibió en 2025 un informe israelí sobre drones iraníes en Cuba, según Reuters',
-      hecho: 'A mediados de 2025, Donald Trump, presidente de Estados Unidos, fue informado de datos de inteligencia israelíes según los cuales Irán había entregado a Cuba drones para atacar a Estados Unidos, dijeron tres fuentes anónimas a Reuters. Dos de ellas mencionaron Mar-a-Lago como posible blanco. La inteligencia estadounidense no lo corroboró, y Reuters no pudo determinar si influyó en el ataque a La Habana. La oficina de Benjamin Netanyahu, entonces primer ministro de Israel, negó que él le hablara a Trump de una amenaza desde Cuba. El jueves 31, Trump dijo a NBC News que los informes de inteligencia advertían que drones cubanos podían amenazar Mar-a-Lago, y le restó importancia: "No es peligroso mientras lo sepamos" (ENM News).',
+      hecho: 'A mediados de 2025, Donald Trump, presidente de Estados Unidos, fue informado de datos de inteligencia israelíes según los cuales Irán había entregado a Cuba drones para atacar a Estados Unidos, dijeron tres fuentes anónimas a Reuters. Dos de ellas mencionaron Mar-a-Lago como posible blanco. La inteligencia estadounidense no lo corroboró, y Reuters no pudo determinar si influyó en el ataque a La Habana. La oficina de Benjamin Netanyahu, entonces primer ministro de Israel, negó que él le hablara a Trump de una amenaza desde Cuba. El jueves 31, Trump dijo a NBC News que había sido informado de datos de inteligencia israelíes según los cuales drones cubanos podían apuntar contra Mar-a-Lago, y le restó importancia: "No es peligroso mientras lo sepamos".',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/trump-saw-israeli-intelligence-suggesting-134048624.html' },
-      fuente2: { nombre: 'ENM News', url: 'https://enmnews.com/2026/12/31/trump-shrugs-drone-threat-mar-lago-after-cuba-strike' },
+      fuente2: { nombre: 'NBC News, vía AOL', url: 'https://www.aol.com/articles/trump-confirms-briefed-cuban-drones-191143000.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
-      corregido: 'El 31 de diciembre se agregó lo que Donald Trump dijo a NBC News sobre Mar-a-Lago.',
+      corregido: 'El 31 de diciembre se agregó lo que Donald Trump dijo a NBC News sobre Mar-a-Lago. A las 19:26 se corrigió esa frase con la nota original de NBC News.',
     },
     {
       id: 'eeuu-voto-5-enero', revision: 57, hora: '29 dic', categoria: 'eeuu',
@@ -1178,11 +1187,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-salida-estadounidenses', revision: 72, hora: '31 dic', categoria: 'eeuu',
       titulo: 'Trump dice que trabaja para sacar de Cuba a los estadounidenses varados',
-      hecho: 'Donald Trump, presidente de Estados Unidos, respondió el jueves 31 a NBC News, cuando le preguntaron por los estadounidenses varados en Cuba: "Estamos trabajando para sacarlos". No dio más detalles (Reuters). Hasta el miércoles 30, el Departamento de Estado no había empezado a evacuar a sus diplomáticos de La Habana, según una fuente anónima (ENM News).',
+      hecho: 'Donald Trump, presidente de Estados Unidos, respondió el jueves 31 a NBC News, cuando le preguntaron por los estadounidenses varados en Cuba: "Estamos trabajando para sacarlos". No dio más detalles (Reuters). Hasta el miércoles 30, el Departamento de Estado no había empezado a evacuar a sus diplomáticos de La Habana, según una fuente anónima (NBC News).',
       estado: 'segun-eeuu',
       fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://ca.news.yahoo.com/trump-says-administration-working-americans-190040988.html' },
-      fuente2: { nombre: 'ENM News', url: 'https://enmnews.com/2026/12/31/trump-shrugs-drone-threat-mar-lago-after-cuba-strike' },
+      fuente2: { nombre: 'NBC News, vía AOL', url: 'https://www.aol.com/articles/trump-confirms-briefed-cuban-drones-191143000.html' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
+      corregido: 'El 31 de diciembre a las 19:26 se cambió la segunda fuente por la nota original de NBC News.',
     },
     {
       id: 'eeuu-alerta-caribe', revision: 73, hora: '30 dic', categoria: 'eeuu',
@@ -1376,6 +1386,15 @@ export const ESPECIAL_CUBA = {
       estado: 'segun-cuba',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/31/cuba-afirma-que-los-asuntos-internos-no-tienen-cabida-en-dialogos-bilaterales-con-eeuu/' },
       fuente2: { nombre: 'El Comercio', url: 'https://elcomercio.pe/mundo/centroamerica/cuba-afirma-que-los-asuntos-internos-no-tienen-cabida-en-los-dialogos-bilaterales-con-estados-unidos-donald-trump-noticia/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'cuba-dialogo-condiciones', revision: 74, hora: '31 dic', categoria: 'cuba',
+      titulo: 'Díaz-Canel dice que dialogaría con Washington, sin precondiciones ni injerencia',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, escribió el jueves 31 en X que las "contradicciones" con Estados Unidos podrían abordarse con "un diálogo respetuoso, serio y responsable", "sin injerencia en nuestros asuntos internos" y "sin precondiciones y en igualdad" (EFE). En el mismo hilo contó que les transmitió a líderes solidarios su "firme determinación" de defender la Revolución y el socialismo (CiberCuba). El lunes 28 ya había planteado un diálogo "entre iguales".',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://infobae.com/america/agencias/2026/12/31/diaz-canel-cree-que-las-contradicciones-con-eeuu-podrian-abordarse-desde-el-dialogo' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-31-u1-e199291-s27061-nid349821-diaz-canel-insiste-defender-revolucion-socialismo' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
 
@@ -1938,7 +1957,7 @@ export const ESPECIAL_CUBA = {
     'Qué propuso Miguel Díaz-Canel por medio de Vladimir Putin y qué respondió Donald Trump: el Kremlin no lo detalló.',
     'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
     'Si La Habana participa en las conversaciones sobre ayuda humanitaria que, según Seán O\'Malley, Marco Rubio prometió continuar.',
-    'Si de la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago salió alguna decisión sobre Cuba: funcionarios anónimos dicen que la isla fue uno de los temas, junto con Irán y Ucrania (ENM News).',
+    'Si de la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago salió alguna decisión sobre Cuba: un funcionario anónimo dice que la isla fue uno de los temas, junto con Irán y Ucrania (NBC News).',
     'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá, y USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
     'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
     'Cómo y cuándo sacaría Estados Unidos a sus ciudadanos varados en Cuba: Donald Trump no lo detalló (Reuters).',
