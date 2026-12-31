@@ -708,6 +708,13 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, cambia la línea sobre la reunión del 30 de diciembre en Mar-a-Lago.',
       ],
     },
+    {
+      n: 73,
+      hora: '2026-12-31T18:20',
+      cambios: [
+        'Estados Unidos emite una alerta de seguridad para todo el Caribe por la situación en Cuba.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1176,6 +1183,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://ca.news.yahoo.com/trump-says-administration-working-americans-190040988.html' },
       fuente2: { nombre: 'ENM News', url: 'https://enmnews.com/2026/12/31/trump-shrugs-drone-threat-mar-lago-after-cuba-strike' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'eeuu-alerta-caribe', revision: 73, hora: '30 dic', categoria: 'eeuu',
+      titulo: 'Estados Unidos emite una alerta de seguridad para todo el Caribe por la situación en Cuba',
+      hecho: 'El Departamento de Estado avisó el miércoles 30 a los estadounidenses que viajan por el Caribe que la situación en Cuba es "compleja e impredecible" y que el transporte aéreo de la región puede verse afectado. Les pidió consultar a su aerolínea y evitar multitudes y manifestaciones (ABC News). La alerta habla de "posibles impactos regionales" (WSVN).',
+      estado: 'confirmado',
+      fuente: { nombre: 'ABC News', url: 'https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803' },
+      fuente2: { nombre: 'WSVN', url: 'https://wsvn.com/news/us-world/us-state-dept-caribbean-alert/' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
     // Cuba
