@@ -632,6 +632,16 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe: qué contactos hay, si La Habana participa en las conversaciones sobre ayuda y qué trató la reunión de Mar-a-Lago del 30.',
       ],
     },
+    {
+      n: 64,
+      hora: '2026-12-31T07:22',
+      cambios: [
+        'Reuters: la inteligencia de Estados Unidos no ha determinado que Cuba desarrolle misiles para alcanzarlo.',
+        'El Pentágono pide planes ante represalias de Cuba o un colapso de su gobierno, según NBC News.',
+        'La embajada de Estados Unidos dice que sus ciudadanos también deben considerar salir de Cuba.',
+        'Una encuesta de YouGov sobre nuevos ataques.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -716,12 +726,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-embajada', revision: 4, hora: '', categoria: 'eeuu',
       titulo: 'La embajada de Estados Unidos pide a sus ciudadanos que se resguarden',
-      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia. Washington no redujo el personal antes del ataque y no hay una evacuación en marcha, aunque se planifica una por si hace falta, según fuentes de NBC News (NBC Miami). En una alerta posterior, el Departamento de Estado mantuvo el pedido de resguardarse y aconsejó a quienes quieran irse que consideren "todas las opciones comerciales", incluso con escala en un tercer país (Semana).',
+      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia. Washington no redujo el personal antes del ataque y no hay una evacuación en marcha, aunque se planifica una por si hace falta, según fuentes de NBC News (NBC Miami). En una alerta posterior, el Departamento de Estado mantuvo el pedido de resguardarse y aconsejó a quienes quieran irse que consideren "todas las opciones comerciales", incluso con escala en un tercer país (Semana). El miércoles 30, la embajada agregó que los estadounidenses "también deben considerar salir de Cuba" (EFE).',
       estado: 'confirmado',
       fuente: { nombre: 'Embajada de Estados Unidos en Cuba', url: 'https://cu.usembassy.gov/security-alert-u-s-embassy-havana-december-28-2026/' },
-      fuente2: { nombre: 'Semana', url: 'https://www.semana.com/mundo/noticias-estados-unidos/articulo/estados-unidos-publica-una-alerta-para-ciudadanos-en-cuba-permanecer-en-un-lugar-seguro/202648/' },
+      fuente2: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/31/eeuu-recomienda-a-sus-ciudadanos-abandonar-cuba-en-una-nueva-alerta-de-seguridad/' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
-      corregido: 'El 28 de diciembre a las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada. El 30 de diciembre se agregó una alerta posterior del Departamento de Estado.',
+      corregido: 'El 28 de diciembre a las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada. El 30 de diciembre se agregó una alerta posterior del Departamento de Estado. El 31 de diciembre se agregó la recomendación de considerar salir de Cuba.',
     },
     {
       id: 'eeuu-conferencia', revision: 7, hora: '', categoria: 'eeuu',
@@ -905,11 +915,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-encuesta-post', revision: 41, hora: '', categoria: 'eeuu',
       titulo: 'Encuesta: 58% de los estadounidenses se opone al ataque a Cuba',
-      hecho: 'El 58% se opone y el 27% lo apoya, según una encuesta de The Washington Post a 1.019 adultos, hecha el lunes 28 por mensaje de texto, con un margen de error de 3,3 puntos (USA Today). El 60% de los republicanos respalda el ataque, y el 60% del total quiere que el Congreso limite el poder presidencial para lanzar otros (Newser).',
+      hecho: 'El 58% se opone y el 27% lo apoya, según una encuesta de The Washington Post a 1.019 adultos, hecha el lunes 28 por mensaje de texto, con un margen de error de 3,3 puntos (USA Today). El 60% de los republicanos respalda el ataque, y el 60% del total quiere que el Congreso limite el poder presidencial para lanzar otros (Newser). Otra encuesta, de YouGov, hecha el miércoles 30 a 2.339 adultos, da 58% en contra de nuevos ataques, 15% a favor y 27% sin opinión.',
       estado: 'confirmado',
       fuente: { nombre: 'USA Today, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/americans-overwhelmingly-oppose-trumps-strikes-160751311.html' },
       fuente2: { nombre: 'Newser', url: 'https://www.newser.com/story/402424/most-americans-oppose-cuba-airstrikes-polls.html' },
       lugar: 'Washington', ...WASH,
+      corregido: 'El 31 de diciembre se agregó la encuesta de YouGov.',
     },
     {
       id: 'eeuu-carta-senadores', revision: 44, hora: '', categoria: 'eeuu',
@@ -1043,6 +1054,24 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'America Magazine', url: 'https://www.americamagazine.org/politics-society/dispatches/2026/12/30/cardinal-omalley-humanitarian-aid-cuba-trump/' },
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e135253-s27061-nid349696-cardenal-omalley-rubio-le-aseguro-seguiran' },
       lugar: 'Departamento de Estado, Washington', lat: 38.894, lon: -77.048,
+    },
+    {
+      id: 'eeuu-reuters-misiles', revision: 64, hora: '', categoria: 'eeuu',
+      titulo: 'Reuters: la inteligencia de Estados Unidos no ha determinado que Cuba desarrolle misiles para alcanzarlo',
+      hecho: 'Tres fuentes anónimas que conocen los informes dijeron a Reuters que la inteligencia de Estados Unidos no ha determinado que Cuba pruebe o produzca misiles capaces de llegar a su territorio continental. Donald Trump, presidente de Estados Unidos, había dicho que el ataque destruyó un programa secreto que incluía misiles; las fotos que difundió su gobierno muestran drones y un arma con forma de torpedo, y ningún misil. La Casa Blanca no respondió a la consulta, y algunos expertos dicen que puede haber inteligencia clasificada que no se conoce.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Reuters, vía WHTC', url: 'https://whtc.com/2026/12/31/us-intelligence-has-not-found-that-cuba-is-developing-missiles-cited-by-trump-sources-say/' },
+      fuente2: { nombre: 'Reuters, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/servicios-inteligencia-contradicen-afirmaciones-trump-065108089.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-planes-colapso', revision: 64, hora: '30 dic', categoria: 'eeuu',
+      titulo: 'El Pentágono pide planes ante represalias de Cuba o un colapso de su gobierno, según NBC News',
+      hecho: 'El Departamento de Defensa de Estados Unidos ordenó al Comando Sur ajustar sus planes de corto plazo, ante posibles represalias cubanas contra la base de Guantánamo u otros activos, y los de largo plazo, ante un eventual colapso del gobierno cubano, según un funcionario anónimo citado por NBC News. No se conocen medidas concretas, y son planes de contingencia, no una operación decidida (Telemundo 51).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Telemundo 51', url: 'https://www.telemundo51.com/noticias/local/eeuu-prepara-planes-de-contingencia-ante-posibles-represalias-de-cuba-y-un-eventual-colapso-del-regimen/2865416/' },
+      fuente2: { nombre: 'Anadolu, vía A News', url: 'https://www.anews.com.tr/world/2026/12/31/pentagon-updates-contingency-plans-for-possible-cuban-retaliation-report' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
     // Cuba
