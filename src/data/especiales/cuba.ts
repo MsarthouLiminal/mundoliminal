@@ -642,6 +642,13 @@ export const ESPECIAL_CUBA = {
         'Una encuesta de YouGov sobre nuevos ataques.',
       ],
     },
+    {
+      n: 65,
+      hora: '2026-12-31T08:33',
+      cambios: [
+        'Sale de la agenda la zona de advertencia militar de la madrugada del 31, que venció a las 8:30.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1768,7 +1775,6 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '31 dic, 1:01 a 8:30', texto: 'Vuelve a estar activa la zona de advertencia militar de Estados Unidos entre Florida y Cuba (Anadolu).' },
     { cuando: '1 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '2 ene', texto: 'Fecha en que las aerolíneas de Estados Unidos prevén volver a volar a Cuba (Europa Press).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
