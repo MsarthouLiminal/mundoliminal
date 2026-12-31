@@ -699,6 +699,15 @@ export const ESPECIAL_CUBA = {
         'Trump acusó a Cuba de financiar protestas en Estados Unidos, con pocas pruebas, según CNN.',
       ],
     },
+    {
+      n: 72,
+      hora: '2026-12-31T17:18',
+      cambios: [
+        'Trump dice que trabaja para sacar de Cuba a los estadounidenses varados, también en lo que no se sabe.',
+        'La entrada del informe israelí suma lo que Donald Trump dijo a NBC News sobre Mar-a-Lago.',
+        'En lo que no se sabe, cambia la línea sobre la reunión del 30 de diciembre en Mar-a-Lago.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1054,10 +1063,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-inteligencia-israel', revision: 56, hora: '29 dic', categoria: 'eeuu',
       titulo: 'Trump recibió en 2025 un informe israelí sobre drones iraníes en Cuba, según Reuters',
-      hecho: 'A mediados de 2025, Donald Trump, presidente de Estados Unidos, fue informado de datos de inteligencia israelíes según los cuales Irán había entregado a Cuba drones para atacar a Estados Unidos, dijeron tres fuentes anónimas a Reuters. Dos de ellas mencionaron Mar-a-Lago como posible blanco. La inteligencia estadounidense no lo corroboró, y Reuters no pudo determinar si influyó en el ataque a La Habana. La oficina de Benjamin Netanyahu, entonces primer ministro de Israel, negó que él le hablara a Trump de una amenaza desde Cuba.',
+      hecho: 'A mediados de 2025, Donald Trump, presidente de Estados Unidos, fue informado de datos de inteligencia israelíes según los cuales Irán había entregado a Cuba drones para atacar a Estados Unidos, dijeron tres fuentes anónimas a Reuters. Dos de ellas mencionaron Mar-a-Lago como posible blanco. La inteligencia estadounidense no lo corroboró, y Reuters no pudo determinar si influyó en el ataque a La Habana. La oficina de Benjamin Netanyahu, entonces primer ministro de Israel, negó que él le hablara a Trump de una amenaza desde Cuba. El jueves 31, Trump dijo a NBC News que los informes de inteligencia advertían que drones cubanos podían amenazar Mar-a-Lago, y le restó importancia: "No es peligroso mientras lo sepamos" (ENM News).',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/trump-saw-israeli-intelligence-suggesting-134048624.html' },
+      fuente2: { nombre: 'ENM News', url: 'https://enmnews.com/2026/12/31/trump-shrugs-drone-threat-mar-lago-after-cuba-strike' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+      corregido: 'El 31 de diciembre se agregó lo que Donald Trump dijo a NBC News sobre Mar-a-Lago.',
     },
     {
       id: 'eeuu-voto-5-enero', revision: 57, hora: '29 dic', categoria: 'eeuu',
@@ -1156,6 +1167,15 @@ export const ESPECIAL_CUBA = {
       estado: 'sin-confirmar',
       fuente: { nombre: 'CNN, vía Yahoo', url: 'https://sg.news.yahoo.com/trump-claim-cuban-funding-us-090021016.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-salida-estadounidenses', revision: 72, hora: '31 dic', categoria: 'eeuu',
+      titulo: 'Trump dice que trabaja para sacar de Cuba a los estadounidenses varados',
+      hecho: 'Donald Trump, presidente de Estados Unidos, respondió el jueves 31 a NBC News, cuando le preguntaron por los estadounidenses varados en Cuba: "Estamos trabajando para sacarlos". No dio más detalles (Reuters). Hasta el miércoles 30, el Departamento de Estado no había empezado a evacuar a sus diplomáticos de La Habana, según una fuente anónima (ENM News).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'Reuters, vía Yahoo', url: 'https://ca.news.yahoo.com/trump-says-administration-working-americans-190040988.html' },
+      fuente2: { nombre: 'ENM News', url: 'https://enmnews.com/2026/12/31/trump-shrugs-drone-threat-mar-lago-after-cuba-strike' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
 
     // Cuba
@@ -1902,9 +1922,10 @@ export const ESPECIAL_CUBA = {
     'Qué propuso Miguel Díaz-Canel por medio de Vladimir Putin y qué respondió Donald Trump: el Kremlin no lo detalló.',
     'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
     'Si La Habana participa en las conversaciones sobre ayuda humanitaria que, según Seán O\'Malley, Marco Rubio prometió continuar.',
-    'Si la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago trató sobre Cuba, y si salió alguna decisión (Reuters).',
+    'Si de la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago salió alguna decisión sobre Cuba: funcionarios anónimos dicen que la isla fue uno de los temas, junto con Irán y Ucrania (ENM News).',
     'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá, y USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
     'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
+    'Cómo y cuándo sacaría Estados Unidos a sus ciudadanos varados en Cuba: Donald Trump no lo detalló (Reuters).',
   ],
 
   viene: [
