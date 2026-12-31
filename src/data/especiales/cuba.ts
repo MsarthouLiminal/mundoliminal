@@ -689,6 +689,16 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, qué reformas concretas exige Washington.',
       ],
     },
+    {
+      n: 71,
+      hora: '2026-12-31T16:21',
+      cambios: [
+        'Soldados, vehículos militares y baterías antiaéreas en puntos estratégicos de La Habana, también en lo que no se sabe.',
+        'La Habana dice que los asuntos internos no entran en las conversaciones con Washington, también en lo que no se sabe.',
+        'Liberan al opositor Manuel Cuesta Morúa, con arresto domiciliario, según su organización; cambia la línea de los detenidos.',
+        'Trump acusó a Cuba de financiar protestas en Estados Unidos, con pocas pruebas, según CNN.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1139,6 +1149,14 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'International Business Times, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/pentagon-warns-china-could-monitoring-140601836.html' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'eeuu-protestas-financiacion', revision: 71, hora: '31 dic', categoria: 'eeuu',
+      titulo: 'Trump acusó a Cuba de financiar protestas en Estados Unidos, con pocas pruebas, según CNN',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo el lunes 28 que Cuba gastó "mucho dinero" en Minnesota y en la organización Black Lives Matter para causar problemas. El informe del Departamento de Estado que citó Mike Waltz, embajador ante la ONU, no afirma que Cuba haya financiado esas protestas, y un funcionario dijo que el FBI no investiga fondos cubanos a organizaciones del país, según CNN. La nota no recoge una respuesta del gobierno cubano.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CNN, vía Yahoo', url: 'https://sg.news.yahoo.com/trump-claim-cuban-funding-us-090021016.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
 
     // Cuba
     {
@@ -1306,6 +1324,24 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349700-embajador-regimen-cubano-revela-habana-decidio' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-cuesta-morua-liberado', revision: 71, hora: '30 dic', categoria: 'cuba',
+      titulo: 'Liberan al opositor Manuel Cuesta Morúa, con arresto domiciliario, según su organización',
+      hecho: 'Manuel Cuesta Morúa, presidente del Consejo para la Transición Democrática en Cuba, salió el miércoles 30 tras 57 horas detenido, según esa organización. Lo acusan de un presunto delito de "instigación a delinquir", le pusieron una multa de 7.000 pesos cubanos y no puede salir de su casa ni recibir visitas (EFE). La acusación se apoya en el supuesto testimonio de un policía, y no se informó cuánto durarán las restricciones (Diario de Cuba).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'EFE, vía El Espectador', url: 'https://www.elespectador.com/mundo/america/gobierno-de-cuba-libera-al-opositor-manuel-cuesta-morua-detenido-tras-el-ataque-de-ee-uu/' },
+      fuente2: { nombre: 'Diario de Cuba', url: 'https://diariodecuba.com/derechos-humanos/1798715464_70527.html' },
+      lugar: 'Alamar, La Habana', lat: 23.160, lon: -82.280,
+    },
+    {
+      id: 'cuba-cossio-limites', revision: 71, hora: '31 dic', categoria: 'cuba',
+      titulo: 'La Habana dice que los asuntos internos no entran en las conversaciones con Washington',
+      hecho: 'Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, escribió el jueves 31 en X que "los asuntos internos de ambos países no tienen cabida en las conversaciones bilaterales" (EFE). Un día antes había negado que hubiera una negociación en curso. Marco Rubio, secretario de Estado de Estados Unidos, reclama reformas "inmediatas" en la isla.',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/31/cuba-afirma-que-los-asuntos-internos-no-tienen-cabida-en-dialogos-bilaterales-con-eeuu/' },
+      fuente2: { nombre: 'El Comercio', url: 'https://elcomercio.pe/mundo/centroamerica/cuba-afirma-que-los-asuntos-internos-no-tienen-cabida-en-los-dialogos-bilaterales-con-estados-unidos-donald-trump-noticia/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1397,6 +1433,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Military.com', url: 'https://www.military.com/8-nights-of-key-west-airspace-warnings-preceded-us-f-35-strikes-on-cuba-mirroring-maduro-raid' },
       lugar: 'Estrecho de la Florida', lat: 24.1, lon: -82.4,
       corregido: 'El 30 de diciembre se corrigieron las fuentes de dos datos, que estaban cruzadas entre Anadolu y Newsmax, y se precisó que los avisos fueron ocho noches seguidas.',
+    },
+    {
+      id: 'terreno-despliegue-habana', revision: 71, hora: '31 dic', categoria: 'terreno',
+      titulo: 'Soldados, vehículos militares y baterías antiaéreas en puntos estratégicos de La Habana',
+      hecho: 'Tres testigos de Reuters vieron el jueves 31 baterías antiaéreas y al menos un vehículo militar armado en la Plaza de la Revolución, otro en Siboney, donde viven altos funcionarios, y soldados con armas largas cerca del Náutico. La calle junto al Ministerio del Interior estaba cerrada y custodiada. Patrick Oppmann, corresponsal de CNN, publicó una foto de un blindado en la Plaza; ninguna de las dos notas recoge una explicación oficial del despliegue (CiberCuba).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Reuters, vía WHBL', url: 'https://whbl.com/2026/12/31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witness/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados' },
+      lugar: 'Plaza de la Revolución, La Habana', lat: 23.123, lon: -82.387,
     },
 
     // Reacciones
@@ -1851,14 +1896,15 @@ export const ESPECIAL_CUBA = {
     'Si la Asamblea General de la ONU, donde no hay veto, hará la sesión de emergencia que pidió Cuba (14ymedio).',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente, y la CIA había evaluado que los de fabricación cubana no llegaban a su territorio continental (CNN y CBS News).',
     'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
-    'Dónde están los opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe.',
+    'Dónde están los demás opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe. Manuel Cuesta Morúa está en su casa, con arresto domiciliario, según su organización.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
     'A qué tercer país llevaría Estados Unidos a los cubanos que intercepte en el mar: Markwayne Mullin no lo dijo.',
     'Qué propuso Miguel Díaz-Canel por medio de Vladimir Putin y qué respondió Donald Trump: el Kremlin no lo detalló.',
     'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
     'Si La Habana participa en las conversaciones sobre ayuda humanitaria que, según Seán O\'Malley, Marco Rubio prometió continuar.',
     'Si la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago trató sobre Cuba, y si salió alguna decisión (Reuters).',
-    'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá, y USA Today habló de ceder grandes empresas estatales, según fuentes anónimas.',
+    'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá, y USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
+    'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
   ],
 
   viene: [
