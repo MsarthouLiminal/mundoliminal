@@ -658,6 +658,14 @@ export const ESPECIAL_CUBA = {
         'El link de la encuesta de YouGov, en lugar del de Newser.',
       ],
     },
+    {
+      n: 67,
+      hora: '2026-12-31T09:48',
+      cambios: [
+        'Díaz-Canel dice que los peligros no terminaron y señala el aniversario de la Revolución, también en lo que viene.',
+        'Vuelven a Cuba los chárter de Miami, y American Airlines prevé hacerlo el 2 de enero.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1248,6 +1256,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349714-regimen-cubano-niega-negociaciones-eeuu-reconoce' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-fechas-simbolicas', revision: 67, hora: '30 dic', categoria: 'cuba',
+      titulo: 'Díaz-Canel dice que los peligros no terminaron y señala el aniversario de la Revolución',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, advirtió que "ni las amenazas ni los peligros han terminado" (La Jornada) y que vienen "fechas muy simbólicas", como el aniversario del triunfo de la Revolución, el 1 de enero (RT, que cita a Granma). La Jornada lo presenta como una alerta de otro ataque para ese día; en las citas publicadas, Díaz-Canel no lo anuncia ni presenta pruebas.',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'La Jornada', url: 'https://www.jornada.com.mx/2026/12/31/mundo/015n1mun' },
+      fuente2: { nombre: 'RT', url: 'https://actualidad-rt.com/actualidad/645513-fechas-simbolicas-diaz-canel-ambiciones-imperiales' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1287,14 +1304,14 @@ export const ESPECIAL_CUBA = {
       corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba. El 30 de diciembre se actualizó el plazo: la prohibición vencía ese día a las 16:00 y se extendió hasta el 1 de enero a las 16:00.',
     },
     {
-      id: 'terreno-vuelos', revision: 54, hora: '', categoria: 'terreno',
-      titulo: 'Copa vuelve a volar a Cuba y las aerolíneas de Estados Unidos prevén hacerlo el 2 de enero',
-      hecho: 'Copa Airlines reanuda el miércoles 30 sus vuelos a Cuba (Europa Press), solo de día (Independiente). Las aerolíneas de Estados Unidos prevén volver el 2 de enero. Air Europa canceló sus vuelos entre Madrid y La Habana hasta el 4 de enero (EFE), y Air China, los del miércoles. La agencia europea de seguridad aérea, EASA, recomienda evitar el espacio aéreo cubano hasta esa fecha (Europa Press).',
+      id: 'terreno-vuelos', revision: 67, hora: '30 dic', categoria: 'terreno',
+      titulo: 'Vuelven a Cuba los chárter de Miami, y American Airlines prevé hacerlo el 2 de enero',
+      hecho: 'Copa Airlines reanuda el miércoles 30 sus vuelos a Cuba (Europa Press), solo de día (Independiente). Desde la noche del martes 29 volvieron a salir chárter de Miami hacia Cuba; American Airlines prevé volver el 2 de enero y Delta canceló sus vuelos hasta el 31 de diciembre (Miami Herald). Air Europa canceló sus vuelos entre Madrid y La Habana hasta el 4 de enero (EFE), y Air China, los del miércoles. La agencia europea de seguridad aérea, EASA, recomienda evitar el espacio aéreo cubano hasta esa fecha (Europa Press).',
       estado: 'confirmado',
       fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/copa-airlines-reanuda-vuelos-a-cuba-y-las-aerolineas-de-eeuu-volveran-el-2-de-enero-tras-aliviar-restricciones/' },
-      fuente2: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/air-europa-cancela-todos-sus-vuelos-entre-madrid-y-la-habana-hasta-el-4-de-enero/' },
+      fuente2: { nombre: 'Miami Herald, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/flights-mia-cuba-resume-airspace-153008444.html' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
-      corregido: 'El 30 de diciembre se actualizó la cancelación de Air Europa: abarcaba los vuelos del miércoles y se extendió hasta el 4 de enero.',
+      corregido: 'El 30 de diciembre se actualizó la cancelación de Air Europa: abarcaba los vuelos del miércoles y se extendió hasta el 4 de enero. El 31 de diciembre se agregó el regreso de los chárter de Miami y se precisó qué aerolíneas de Estados Unidos informaron fechas.',
     },
     {
       id: 'terreno-estadounidenses-varados', revision: 56, hora: '', categoria: 'terreno',
@@ -1794,6 +1811,7 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
+    { cuando: '1 ene', texto: 'Aniversario del triunfo de la Revolución cubana, una de las fechas "muy simbólicas" que señaló Miguel Díaz-Canel, presidente de Cuba (RT).' },
     { cuando: '1 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '2 ene', texto: 'Fecha en que las aerolíneas de Estados Unidos prevén volver a volar a Cuba (Europa Press).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
