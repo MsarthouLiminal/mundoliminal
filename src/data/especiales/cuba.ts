@@ -623,6 +623,15 @@ export const ESPECIAL_CUBA = {
         'Corrección: las fuentes de la zona de advertencia militar, y las ocho noches seguidas de avisos.',
       ],
     },
+    {
+      n: 63,
+      hora: '2026-12-30T22:11',
+      cambios: [
+        'La Habana niega una negociación con Washington, pero reconoce que hubo comunicación.',
+        'Marco Rubio prometió seguir hablando de ayuda para Cuba, según el cardenal Seán O\'Malley.',
+        'En lo que no se sabe: qué contactos hay, si La Habana participa en las conversaciones sobre ayuda y qué trató la reunión de Mar-a-Lago del 30.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1026,6 +1035,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Newsmax, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/homan-newsmax-us-increasing-sea-164049316.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
+    {
+      id: 'eeuu-omalley-ayuda', revision: 63, hora: '29 dic', categoria: 'eeuu',
+      titulo: 'Rubio prometió seguir hablando de ayuda para Cuba, según un cardenal',
+      hecho: 'Seán O\'Malley, cardenal y arzobispo emérito de Boston, dijo que Marco Rubio, secretario de Estado de Estados Unidos, le aseguró el martes 29 que seguirán las conversaciones sobre la crisis humanitaria en Cuba, pese al ataque (America Magazine). Desde julio, Catholic Relief Services y Cáritas Cuba reparten 60 millones de dólares de ayuda del Departamento de Estado, y O\'Malley advierte que la falta de combustible lo dificulta (CiberCuba). En noviembre se reunió dos horas con Miguel Díaz-Canel, presidente de Cuba.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'America Magazine', url: 'https://www.americamagazine.org/politics-society/dispatches/2026/12/30/cardinal-omalley-humanitarian-aid-cuba-trump/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e135253-s27061-nid349696-cardenal-omalley-rubio-le-aseguro-seguiran' },
+      lugar: 'Departamento de Estado, Washington', lat: 38.894, lon: -77.048,
+    },
 
     // Cuba
     {
@@ -1164,6 +1182,15 @@ export const ESPECIAL_CUBA = {
       estado: 'sin-confirmar',
       fuente: { nombre: 'EFE, vía Cooperativa', url: 'https://www.cooperativa.cl/noticias/mundo/cuba/amnistia-internacional-denuncia-hostigamiento-a-opositores-cubanos/2026-12-30/095616.html' },
       fuente2: { nombre: 'Euronews', url: 'https://es.euronews.com/2026/12/30/cuba-intensifica-la-vigilancia-y-las-detenciones-de-opositores-tras-el-ataque-de-eeuu' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'cuba-cossio-comunicacion', revision: 63, hora: '', categoria: 'cuba',
+      titulo: 'La Habana niega una negociación con Washington, pero reconoce que hubo comunicación',
+      hecho: 'Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, escribió en X que "no hay en estos momentos negociación, ni proceso de diálogo estructurado" con Estados Unidos, pero que "ha existido comunicación entre ambas partes, como ha habido siempre" (EFE). No precisó cuándo, entre quiénes ni sobre qué (CiberCuba). El lunes 28, Bruno Rodríguez Parrilla, canciller de Cuba, había negado todo diálogo antes, durante o después del ataque.',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'EFE, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/gobierno-cuba-asegura-momentos-negociaci%C3%B3n-225347272.html' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-30-u1-e208933-s27061-nid349714-regimen-cubano-niega-negociaciones-eeuu-reconoce' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
 
@@ -1695,7 +1722,7 @@ export const ESPECIAL_CUBA = {
     'Si hubo más víctimas que el herido que informa La Habana.',
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel dice que no atacará a Estados Unidos, pero que se defenderá.',
-    'Si hay contactos entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones, y el Departamento de Estado habla de una salida ordenada de su embajada; Miguel Díaz-Canel, presidente de Cuba, y Bruno Rodríguez Parrilla, su canciller, dicen que no hay diálogo. Hasta el martes 29 no se habían retomado las conversaciones formales, según The Wall Street Journal (Raw Story).',
+    'Qué contactos hay entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, niega una negociación y reconoce que hubo comunicación, sin decir cuándo ni entre quiénes. Hasta el martes 29 no se habían retomado las conversaciones formales, según The Wall Street Journal (Raw Story).',
     'Si La Habana recibió el mensaje de que no habría otro ataque, que según Marco Rubio se mandó por cinco vías, y por cuáles.',
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
@@ -1707,6 +1734,8 @@ export const ESPECIAL_CUBA = {
     'A qué tercer país llevaría Estados Unidos a los cubanos que intercepte en el mar: Markwayne Mullin no lo dijo.',
     'Qué propuso Miguel Díaz-Canel por medio de Vladimir Putin y qué respondió Donald Trump: el Kremlin no lo detalló.',
     'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
+    'Si La Habana participa en las conversaciones sobre ayuda humanitaria que, según Seán O\'Malley, Marco Rubio prometió continuar.',
+    'Si la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago trató sobre Cuba, y si salió alguna decisión (Reuters).',
   ],
 
   viene: [
