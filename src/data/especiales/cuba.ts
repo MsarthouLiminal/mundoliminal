@@ -666,6 +666,13 @@ export const ESPECIAL_CUBA = {
         'Vuelven a Cuba los chárter de Miami, y American Airlines prevé hacerlo el 2 de enero.',
       ],
     },
+    {
+      n: 68,
+      hora: '2026-12-31T10:01',
+      cambios: [
+        'En lo que viene, el 2 de enero nombra a American Airlines.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1813,7 +1820,7 @@ export const ESPECIAL_CUBA = {
   viene: [
     { cuando: '1 ene', texto: 'Aniversario del triunfo de la Revolución cubana, una de las fechas "muy simbólicas" que señaló Miguel Díaz-Canel, presidente de Cuba (RT).' },
     { cuando: '1 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
-    { cuando: '2 ene', texto: 'Fecha en que las aerolíneas de Estados Unidos prevén volver a volar a Cuba (Europa Press).' },
+    { cuando: '2 ene', texto: 'Fecha en que American Airlines prevé volver a volar a Cuba (Miami Herald).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: '5 ene', texto: 'Los demócratas prevén votar en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba (Politico).' },
