@@ -12,14 +12,14 @@
       "senales": [
         {
           "n": 1,
-          "titulo": "Trump no descarta mandar tropas a Cuba tras el ataque a La Habana",
+          "titulo": "Cuba admite que hacía drones y dice que su alcance no pasaba de 10 km",
           "lugar": "Puerto de La Habana, Cuba",
           "lugarMapa": "La Habana",
           "lat": 23.14,
           "lon": -82.34,
           "etiqueta": "izq",
-          "fecha": "2026-12-31",
-          "hecho": "La noche del jueves 31, en Mar-a-Lago, Donald Trump, presidente de Estados Unidos, respondió \"todas las opciones están abiertas\" cuando CNN le preguntó si podía liberar a Cuba sin tropas en el terreno, y dijo que cree que los Castro se irán (CNN, vía KITV); no anunció un despliegue ni dio plazos (Antigua News), y ya había amenazado con un golpe \"mucho más poderoso\" si Cuba responde (AP). El mismo día, tres testigos de Reuters vieron soldados, vehículos militares armados y baterías antiaéreas en puntos estratégicos de La Habana (Reuters, vía WHBL), y Raúl Castro, expresidente de Cuba, afirmó que \"venceremos todos los obstáculos\" en su primer mensaje desde el ataque, que no menciona (EFE, vía Infobae). Cuba rompió relaciones con Estados Unidos (NBC Miami) por el bombardeo del lunes 28 al puerto de La Habana, que dañó al menos seis edificios, según verificó Reuters, y dejó un herido, según el gobierno cubano; Donald Trump dijo que destruyó un programa secreto de drones y misiles, y la inteligencia de su país no ha determinado que Cuba desarrolle misiles capaces de llegar a su territorio continental, según tres fuentes anónimas (Reuters, vía WHTC).",
+          "fecha": "2027-01-01",
+          "hecho": "El viernes 1, el gobierno cubano mostró a la prensa extranjera el complejo militar del puerto de La Habana que Estados Unidos bombardeó el lunes 28, y su director, el capitán Lázaro Hernández Gómez, reconoció que allí se fabricaban drones, \"puramente defensivos\", y que guardaba hasta 30 aéreos y 50 navales (CBS News), sin alcance mayor a 10 kilómetros (AP, vía Yahoo); la prensa estatal había dicho que una de esas instalaciones hacía artículos para el hogar (Reuters, vía WSAU). En una carta al Congreso que se conoció el mismo día, la CIA y otras agencias de inteligencia de Estados Unidos dijeron que Cuba aumentó en el último año la producción de drones y que a comienzos de 2026 los pidió con más urgencia a otro país, sin dar pruebas de que preparara un ataque inminente (PBS News), y la autoridad de aviación de Estados Unidos, la FAA, extendió hasta el domingo 3 la prohibición a sus aerolíneas de volar sobre el este de la isla (CiberCuba). Donald Trump, presidente de Estados Unidos, sostiene que el ataque buscó eliminar un programa de drones y misiles ofensivos (Reuters, vía WSAU), y la noche del jueves 31 no descartó mandar tropas (CNN, vía KITV); Cuba rompió relaciones por el ataque (NBC Miami), que dañó al menos seis edificios, según verificó Reuters, y dejó un herido, según el gobierno cubano.",
           "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -27,11 +27,11 @@
           "dato": "seis edificios",
           "objetivo": "Puerto y drones",
           "fuente": {
-            "nombre": "CNN, vía KITV",
-            "url": "https://www.kitv.com/news/national/trump-declines-to-rule-out-sending-troops-into-cuba/article_a3c891fa-4879-564e-b02b-662de81e54d2.html"
+            "nombre": "CBS News",
+            "url": "https://www.cbsnews.com/news/cuba-says-drones-bombed-military-site-defensive/"
           },
           "fija": true,
-          "actualizado": "2027-01-01T09:33",
+          "actualizado": "2027-01-01T19:26",
           "anterior": {
             "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
             "fecha": "2026-12-26",
@@ -63,7 +63,6 @@
             "nombre": "Reuters, vía Yahoo",
             "url": "https://www.yahoo.com/news/world/articles/ethiopia-says-sudan-shelling-killed-090804505.html"
           },
-          "ultimoMomento": true,
           "actualizado": "2026-12-31T14:06"
         },
         {
@@ -303,7 +302,6 @@
             "nombre": "Casa Blanca",
             "url": "https://www.whitehouse.gov/fact-sheets/2026/12/fact-sheet-president-donald-j-trump-addresses-national-security-risks-by-protecting-the-american-copper-refining-industry/"
           },
-          "ultimoMomento": true,
           "actualizado": "2026-12-31T19:26"
         },
         {
@@ -443,14 +441,14 @@
         },
         {
           "n": 7,
-          "titulo": "Explosiones sin explicar junto a Ormuz, y EE.UU. niega un ataque",
-          "lugar": "Bandar Abás y Qeshm, Irán / Golfo de Omán",
+          "titulo": "Ormuz: Londres retira a su personal de Irán por precaución",
+          "lugar": "Teherán y Bandar Abás, Irán / Sohar, Omán",
           "lugarMapa": "Bandar Abás",
           "lat": 27.18,
           "lon": 56.27,
           "etiqueta": "der",
-          "fecha": "2026-12-31",
-          "hecho": "La noche del jueves 31, ya madrugada del viernes en Irán, medios iraníes informaron explosiones en Bandar Abás y en la isla de Qeshm, junto al estrecho de Ormuz, sin causa confirmada; altos funcionarios del Comando Central de Estados Unidos, sin nombre, negaron un ataque, y la gobernación de Hormozgán dijo que el aeropuerto de Bandar Abás no fue alcanzado (The Jerusalem Post). Esa misma noche, el capitán de un petrolero avisó de la explosión de un proyectil sin identificar a unas nueve millas náuticas al norte de Sohar, en Omán, sin víctimas informadas, según la agencia británica UKMTO (Iran International). El miércoles 30, otro proyectil había incendiado un buque portavehículos a cinco millas náuticas de Fuyaira, en Emiratos Árabes Unidos (Reuters, vía Al Arabiya), y en la semana previa al jueves 24 los cruces de Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
+          "fecha": "2027-01-01",
+          "hecho": "El viernes 1, el Reino Unido informó que retiró por precaución, y de forma temporal, a su personal de la embajada en Teherán, como había hecho en febrero, justo antes de los ataques de Estados Unidos e Israel, y en julio, cuando se reanudaron las hostilidades; Donald Trump, presidente de Estados Unidos, evalúa volver a bombardear Irán, según medios de su país, y dijo que no hay \"nada inminente\" (BBC, vía AOL). El mismo día se conocieron dos incidentes con petroleros frente a Sohar, en Omán, la explosión de un proyectil junto a uno y la caída de otro proyectil cerca de un segundo, sin víctimas informadas, según la agencia británica UKMTO (Reuters, vía Arab News), e Irán dijo que otros dos se incendiaron al chocar con minas en Ormuz, sin confirmación independiente (Anadolu); las explosiones de esa madrugada en Bandar Abás y Qeshm siguen sin causa conocida, y Estados Unidos e Irán niegan un ataque (Euronews). El miércoles 30, otro proyectil había incendiado un buque portavehículos a cinco millas náuticas de Fuyaira, en Emiratos Árabes Unidos (Reuters, vía Al Arabiya), y en la semana previa al jueves 24 los cruces de Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
           "lectura": "Un buque que lleva vehículos se sumó el miércoles a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -458,10 +456,10 @@
           "dato": "41,4%",
           "objetivo": "Barcos",
           "fuente": {
-            "nombre": "The Jerusalem Post",
-            "url": "https://www.jpost.com/middle-east/iran-news/article-920017"
+            "nombre": "BBC, vía AOL",
+            "url": "https://www.aol.com/articles/staff-temporarily-pulled-uk-embassy-191015000.html"
           },
-          "actualizado": "2027-01-01T09:33",
+          "actualizado": "2027-01-01T19:26",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
@@ -569,12 +567,6 @@
     {
       "fecha": "2027-01-01",
       "texto": "1 ene",
-      "eje": "Conflictos",
-      "detalle": "Termina la tregua de Año Nuevo en Ucrania, a las 18:01 de Montevideo."
-    },
-    {
-      "fecha": "2027-01-01",
-      "texto": "1 ene",
       "eje": "Minerales críticos",
       "detalle": "Entra en vigor el veto de Zimbabue a exportar concentrado de litio, salvo que el comité de gabinete lo corra."
     },
@@ -595,6 +587,12 @@
       "texto": "3 ene",
       "eje": "Chokepoints",
       "detalle": "Empieza la ventana de los 66 cupos de tránsito que subastó el Canal de Panamá."
+    },
+    {
+      "fecha": "2027-01-05",
+      "texto": "5 ene",
+      "eje": "Conflictos",
+      "detalle": "Empieza la tregua de la Navidad ortodoxa en Ucrania, a las 18:01 de Montevideo, hasta el 7 a la misma hora."
     },
     {
       "fecha": "2027-01-15",
