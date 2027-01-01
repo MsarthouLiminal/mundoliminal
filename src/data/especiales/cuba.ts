@@ -771,6 +771,13 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe entra una línea sobre los asesores militares iraníes.',
       ],
     },
+    {
+      n: 80,
+      hora: '2027-01-01T13:41',
+      cambios: [
+        'Sin novedades.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
