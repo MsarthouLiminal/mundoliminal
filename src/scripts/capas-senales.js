@@ -382,7 +382,7 @@ function desdeEnlace() {
   const n = +(location.hash.match(/^#ver-(\d+)$/)?.[1] ?? 0), x = n && D.semanas[HOY].s.find((s) => s.n === n);
   if (!x) return false;
   if (semana !== HOY) irSemana(HOY);
-  elegirEje(x.e); abrir(n, { mover: true }); return true;
+  elegirEje(x.e); if (EW() > 900) ROOT.scrollIntoView({ block: 'nearest' }); abrir(n, { mover: true }); return true;
 }
 addEventListener('hashchange', desdeEnlace);
 if (!desdeEnlace() && eje !== 'esp') abrirPrimera();

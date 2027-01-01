@@ -158,7 +158,7 @@ const datos = {
           <h3 class="cp-grupo__t" id={`cp-g-${eje.id}`}>{eje.nombre}</h3>
           <ol>
             {eje.senales.map((s) => (
-              <li class:list={['cp-s', 'senal', { 'senal--um': umVigente(s) }]} id={`ver-${s.n}`} data-n={s.n}>
+              <li class:list={['cp-s', 'senal', { 'senal--um': umVigente(s) }]} data-n={s.n}>
                 <h4>
                   <button type="button" class="cp-s__b" aria-expanded="false" aria-controls={`cp-c-${s.n}`}>
                     <span class="cp-s__k">
