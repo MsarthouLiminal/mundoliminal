@@ -63,7 +63,7 @@ const ESPECIAL: Especial = {
   revisiones: [
     {
       n: 1,
-      hora: '2027-01-01T20:33',
+      hora: '2027-01-01T20:35',
       cambios: ['Primera revisión: el ataque, lo que dice Donald Trump, la alerta en Israel y lo que Irán dice que empezó a responder.'],
     },
   ],
@@ -73,7 +73,7 @@ const ESPECIAL: Especial = {
     {
       id: 'ataque', revision: 1, hora: '19:40', categoria: 'terreno',
       titulo: 'Estados Unidos e Israel vuelven a atacar Irán',
-      hecho: 'Un periodista de AFP escuchó explosiones en el centro de Teherán (Infobae), y Donald Trump, presidente de Estados Unidos, confirmó el ataque en Truth Social. La participación de Israel la confirmó a NBC un funcionario estadounidense; el ejército israelí no la había comentado.',
+      hecho: 'Un periodista de AFP escuchó explosiones en el centro de Teherán (Infobae), y Donald Trump, presidente de Estados Unidos, confirmó el ataque en Truth Social. La participación de Israel la confirmó a NBC un funcionario estadounidense.',
       estado: 'confirmado',
       fuente: NBC,
       fuente2: { nombre: 'Infobae', url: 'https://www.infobae.com/america/mundo/2027/01/01/estados-unidos-e-israel-lanzaron-nuevos-ataques-contra-iran/' },
@@ -100,7 +100,7 @@ const ESPECIAL: Especial = {
     {
       id: 'blancos', revision: 1, hora: '', categoria: 'terreno',
       titulo: 'Los blancos serían dirigentes e instalaciones nucleares',
-      hecho: 'Lo informó el Canal 12 de Israel, que cita fuentes estadounidenses. Ni Washington ni Israel publicaron una lista de blancos, y no hay una evaluación independiente del daño.',
+      hecho: 'Lo informó el Canal 12 de Israel, que cita fuentes estadounidenses. No hay una evaluación independiente del daño.',
       estado: 'sin-confirmar',
       fuente: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/report-us-and-israeli-attacks-are-targeting-iranian-leaders-nuclear-facilities-and-other-targets/' },
       ...TEHERAN,
