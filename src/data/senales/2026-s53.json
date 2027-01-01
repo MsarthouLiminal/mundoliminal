@@ -45,25 +45,25 @@
         },
         {
           "n": 19,
-          "titulo": "EE.UU. e Israel vuelven a atacar Irán, con explosiones en Teherán",
+          "titulo": "Irán lanza misiles a Israel tras el ataque de EE.UU. e Israel",
           "lugar": "Teherán y Mashhad, Irán",
           "lugarMapa": "Teherán",
           "lat": 35.69,
           "lon": 51.39,
           "etiqueta": "der",
           "fecha": "2027-01-01",
-          "hecho": "La noche del viernes 1, ya madrugada del sábado en Irán, Estados Unidos e Israel volvieron a bombardear Irán, por orden de Donald Trump, presidente de Estados Unidos, según funcionarios de ese país (Fox News), y él mismo lo confirmó en Truth Social (LBC); hubo explosiones en el centro de Teherán y tres en Mashhad (AFP, vía Infobae), donde Israel quiso matar a Mojtaba Jamenei, líder supremo de Irán, según tres fuentes de Axios, sin que se sepa si resultó herido. De confirmarse su alcance, sería el ataque más amplio desde al menos julio (AP, vía Boston 25 News), y llega menos de 48 horas antes de que asuma un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae). Israel hizo sonar las sirenas en todo el país, Jerusalén incluida, como aviso preventivo por posibles misiles (JBizNews y LBC), y después su ejército dijo que detectó misiles lanzados desde Irán (Ynet); el jueves 31, Donald Trump había dicho que no había \"nada inminente\" (Townhall).",
+          "hecho": "La noche del viernes 1, ya madrugada del sábado en Irán, Estados Unidos e Israel volvieron a bombardear Irán, según confirmaron Donald Trump, presidente de Estados Unidos, en Truth Social (LBC), y el ejército israelí, que dijo haber apuntado a comandantes, sitios de lanzamiento de misiles y defensas aéreas (The Times of Israel); hubo explosiones en Teherán y en Mashhad (AFP, vía Infobae), donde Israel quiso matar a Mojtaba Jamenei, líder supremo de Irán, según tres fuentes de Axios, sin que se sepa si resultó herido. Irán respondió con misiles balísticos contra Israel, según el ejército israelí, y sonaron sirenas en el centro del país (The Times of Israel). El jueves 31, Donald Trump había dicho que no había \"nada inminente\" (Townhall), y el ataque llegó menos de 48 horas antes de que asuma un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
           "lectura": "Donald Trump dijo el jueves que no había nada inminente y el viernes ordenó el ataque, con un Congreso demócrata a punto de asumir. Es probable que el calendario haya pesado tanto como los blancos, porque desde el domingo cada bombardeo va a tener que defenderse ante una mayoría que ya anunció que quiere terminar la guerra.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Irán",
           "objetivo": "Teherán y Mashhad",
           "fuente": {
-            "nombre": "Fox News",
-            "url": "https://foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran"
+            "nombre": "The Times of Israel",
+            "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-it-identified-ballistic-missile-launch-from-iran-sirens-expected-in-central-israel/"
           },
           "ultimoMomento": true,
-          "actualizado": "2027-01-01T20:43"
+          "actualizado": "2027-01-01T20:51"
         },
         {
           "n": 16,
