@@ -1,8 +1,8 @@
 /**
  * Especial Irán: el ataque conjunto de Estados Unidos e Israel del 1/1/2027.
  *
- * PROPUESTA, sin publicar: espera el ok escrito de Martín Sarthou. La lectura
- * es un borrador para que la corrija y la firme (`lecturaBorrador`).
+ * Aprobado por Martín Sarthou el 1/1/2027 (la lectura, con su firma, y la
+ * publicación). Ningún cambio de este archivo se publica sin su ok escrito.
  *
  * Reglas de las entradas (las mismas de Cuba): "confirmado" es lo que
  * reconocen las dos partes, lo que vio una fuente independiente o lo que un
@@ -63,7 +63,7 @@ const ESPECIAL: Especial = {
   revisiones: [
     {
       n: 1,
-      hora: '2027-01-01T20:30',
+      hora: '2027-01-01T20:33',
       cambios: ['Primera revisión: el ataque, lo que dice Donald Trump, la alerta en Israel y lo que Irán dice que empezó a responder.'],
     },
   ],
@@ -81,10 +81,10 @@ const ESPECIAL: Especial = {
     },
     {
       id: 'mashhad', revision: 1, hora: '', categoria: 'terreno',
-      titulo: 'Mashhad: Israel buscaba matar a un alto dirigente, según dos fuentes',
-      hecho: 'Hubo tres explosiones en la segunda ciudad de Irán. Dos fuentes anónimas dijeron a Axios que fue un intento de Israel de matar a un alto dirigente iraní, sin dar el nombre (The Times of Israel). La televisión estatal de Irán dice que alcanzaron dos edificios civiles.',
+      titulo: 'Mashhad: Israel buscaba matar a Mojtaba Jamenei, según tres fuentes',
+      hecho: 'Hubo tres explosiones en la segunda ciudad de Irán. Tres fuentes anónimas dijeron a Axios que Israel intentó matar a Mojtaba Jamenei, líder supremo iraní; no se sabe si resultó herido. La televisión estatal de Irán dice que alcanzaron dos edificios civiles (Türkiye Today).',
       estado: 'sin-confirmar',
-      fuente: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/strike-in-irans-mashhad-reported-assassination-attempt-by-israel-on-senior-iranian-leader/' },
+      fuente: { nombre: 'Axios', url: 'https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel' },
       fuente2: TURKIYE,
       lugar: 'Mashhad, Irán', punto: 'Mashhad', lat: 36.3, lon: 59.61,
     },
@@ -157,8 +157,8 @@ const ESPECIAL: Especial = {
     // Irán
     {
       id: 'iran-respuesta', revision: 1, hora: '', categoria: 'iran',
-      titulo: 'Irán dice que empezó a responder; nadie más lo confirmó',
-      hecho: 'La televisión estatal dijo que las fuerzas armadas iraníes empezaron a disparar contra "objetivos", sin decir cuáles (Clash Report). Otros medios iraníes hablan de misiles hacia Israel (Türkiye Today). Ni el ejército israelí ni las agencias internacionales habían confirmado lanzamientos o impactos.',
+      titulo: 'Irán dice que empezó a responder',
+      hecho: 'La televisión estatal dijo que las fuerzas armadas iraníes empezaron a disparar contra "objetivos", sin decir cuáles (Clash Report). Otros medios iraníes hablan de misiles hacia Israel (Türkiye Today).',
       estado: 'segun-iran',
       fuente: CLASH,
       fuente2: TURKIYE,
@@ -215,8 +215,8 @@ const ESPECIAL: Especial = {
 
   noSabemos: [
     'Cuántas víctimas hay: ni Irán ni Estados Unidos dieron una cifra.',
-    'A quién buscaban en Mashhad y qué pasó con esa persona. Un periodista de Axios dijo que el blanco era Mojtaba Jamenei, líder supremo de Irán (LBC); nadie lo confirmó.',
-    'Si Irán ya lanzó misiles y contra qué. Un medio iraquí, con fuentes anónimas, habla de bases de Estados Unidos en el Golfo, sin decir cuáles (APA).',
+    'Cómo está Mojtaba Jamenei, líder supremo de Irán: Axios dice que era el blanco en Mashhad, y no aclara si resultó herido.',
+    'Contra qué disparó Irán. Un medio iraquí, con fuentes anónimas, habla de bases de Estados Unidos en el Golfo, sin decir cuáles (APA).',
     'Si fueron alcanzadas instalaciones nucleares, y cuáles.',
     'Cuánto va a durar: en lo que se conoce de su mensaje, Donald Trump no lo dice (NBC).',
     'Qué muestra la inteligencia que Donald Trump dice haber desclasificado.',
@@ -229,8 +229,7 @@ const ESPECIAL: Especial = {
     { cuando: '4 ene', texto: 'Primer lunes de mercados después del ataque: el Brent había cerrado 2026 en US$ 90,33 (The Rio Times).' },
   ],
 
-  lecturaBorrador: true,
-  lectura: 'Donald Trump, presidente de Estados Unidos, atacó Irán a dos días de que asuma un Congreso cuyos líderes prometen votar el fin de la guerra (Politico). El calendario cambia el costo de lo que sigue: el ataque de este viernes lo ordenó pese a las objeciones de varios funcionarios (Axios, vía International Business Times), y desde el domingo cada bombardeo va a tener que defenderse ante una mayoría adversa. Si en Mashhad buscaban a un alto dirigente, como dicen dos fuentes de Axios, Washington e Israel repiten la apuesta de febrero, cuando murió Alí Jamenei, su hijo ocupó el cargo y la guerra siguió diez meses. Irán llega más aislado, con sus puertos bloqueados, y conserva Ormuz, que es lo que más se siente lejos de Medio Oriente. Es probable que su respuesta se mida en petroleros tanto como en misiles. El barril ya había subido 7% el jueves, cuando el ataque todavía era un rumor.',
+  lectura: 'Donald Trump, presidente de Estados Unidos, atacó Irán a dos días de que asuma un Congreso cuyos líderes prometen votar el fin de la guerra (Politico). El calendario cambia el costo de lo que sigue: el ataque de este viernes lo ordenó pese a las objeciones de varios funcionarios (Axios, vía International Business Times), y desde el domingo cada bombardeo va a tener que defenderse ante una mayoría adversa. Si en Mashhad buscaban a Mojtaba Jamenei, líder supremo de Irán, como dicen tres fuentes de Axios, Washington e Israel repiten la apuesta de febrero, cuando murió Alí Jamenei, su hijo ocupó el cargo y la guerra siguió diez meses. Irán llega más aislado, con sus puertos bloqueados, y conserva Ormuz, que es lo que más se siente lejos de Medio Oriente. Es probable que su respuesta se mida en petroleros tanto como en misiles. El barril ya había subido 7% el jueves, cuando el ataque todavía era un rumor.',
 };
 
 export default ESPECIAL;
