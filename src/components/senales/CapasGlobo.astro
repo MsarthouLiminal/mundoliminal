@@ -164,7 +164,7 @@ const datos = {
                     <span class="cp-s__k">
                       <b>{s.corto ?? s.lugarMapa}</b>
                       {s.ultimoMomento && <span class="cp-um" data-um-hasta={umHasta(s)} hidden={!umVigente(s)}>Último momento</span>}
-                      <span data-um-relevo hidden={umVigente(s)}>{s.actualizado ? `Actualizada el ${fechaHora(s.actualizado)}` : fechaCorta(s.fecha)}</span>
+                      <span>{s.actualizado ? `Actualizada el ${fechaHora(s.actualizado)}` : fechaCorta(s.fecha)}</span>
                     </span>
                     <span class="cp-s__t" id={`cp-t-${s.n}`}>{s.titulo}</span>
                   </button>
@@ -442,7 +442,7 @@ main:has(#cp){padding-top:0!important}
  #cp #cp-play{width:44px;height:44px}#cp-rango{height:44px}
  /* en el teléfono el globo se achica para que los títulos entren en la primera pantalla */
  #cp:not(.cp-esp-on) .cp-pest{position:static;transform:none;margin:10px 10px 0;order:0;max-width:none}
- #cp:not(.cp-esp-on) #cp-esc{height:32svh;min-height:230px}
+ #cp:not(.cp-esp-on) #cp-esc{height:25svh;min-height:200px}
 }
 @media(prefers-reduced-motion:reduce){#cp *{transition:none!important}}
 </style>
