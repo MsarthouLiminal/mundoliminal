@@ -739,6 +739,14 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, la línea de los detenidos suma el conteo de Justicia 11J.',
       ],
     },
+    {
+      n: 77,
+      hora: '2027-01-01T00:36',
+      cambios: [
+        'Un embajador de Cuba llama "neocolonial" a la exigencia de elecciones de Washington.',
+        'En lo que no se sabe, la línea de las reformas suma lo que preguntó Marco Rubio sobre las elecciones.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1430,6 +1438,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'AP, vía ABC News', url: 'https://abcnews.com/US/wireStory/cuba-releases-opposition-activist-detained-after-us-strike-139286159' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-elecciones-embajador', revision: 77, hora: '30 dic', categoria: 'cuba',
+      titulo: 'Un embajador de Cuba llama "neocolonial" a la exigencia de elecciones de Washington',
+      hecho: 'Rodney Amaury González Maestrey, embajador de Cuba en el Reino Unido, llamó "neocolonial" a la exigencia de elecciones de Estados Unidos y dijo que "no nos interesa tener una democracia para las cámaras" (The Telegraph). El martes 29, Marco Rubio, secretario de Estado de Estados Unidos, había preguntado por qué en casi todo el hemisferio la gente puede elegir a sus líderes, "excepto en un lugar" (EFE). The Telegraph leyó en la entrevista una apertura a la democracia, pero el embajador no anunció ninguna reforma electoral (CiberCuba).',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'The Telegraph, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/cuba-opens-door-democracy-us-202628520.html' },
+      fuente2: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/marco-rubio-por-que-cuba-es-la-excepcion-en-un-continente-donde-se-elige-a-los-lideres/' },
+      lugar: 'Londres', lat: 51.507, lon: -0.128,
+    },
 
     // En el terreno
     {
@@ -1991,7 +2008,7 @@ export const ESPECIAL_CUBA = {
     'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
     'Si La Habana participa en las conversaciones sobre ayuda humanitaria que, según Seán O\'Malley, Marco Rubio prometió continuar.',
     'Si de la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago salió alguna decisión sobre Cuba: un funcionario anónimo dice que la isla fue uno de los temas, junto con Irán y Ucrania (NBC News).',
-    'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá, y USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
+    'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá. El martes 29 preguntó por qué en casi todo el hemisferio la gente puede elegir a sus líderes, "excepto en un lugar" (EFE). USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
     'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
     'Cómo y cuándo sacaría Estados Unidos a sus ciudadanos varados en Cuba: Donald Trump no lo detalló (Reuters).',
     'Si habrá un encuentro presencial entre Washington y La Habana, con quiénes y cuándo: Carlos Fernández de Cossío dice que es posible, sin dar fecha (AP).',
