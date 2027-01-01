@@ -1,8 +1,8 @@
 ---
-import { ESPECIAL_CUBA } from '../../data/especiales/cuba';
+import { ACTIVOS } from '../../data/especiales';
 
-/** Un especial activo suma su pestaña al principio, con el punto de "en seguimiento". */
-const especial = ESPECIAL_CUBA.activo ? [{ href: '/cuba', label: 'Cuba', vivo: true }] : [];
+/** Cada especial activo suma su pestaña al principio, con el punto de "en seguimiento". */
+const especial = ACTIVOS.map((e) => ({ href: `/${e.slug}`, label: e.nombre, vivo: true }));
 
 const links: { href: string; label: string; vivo?: boolean }[] = [
   ...especial,

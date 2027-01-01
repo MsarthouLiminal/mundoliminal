@@ -1,20 +1,26 @@
 ---
 /**
- * Especial temporal: el seguimiento del ataque de Estados Unidos a Cuba.
+ * La página de un especial: el seguimiento de un conflicto grande (Cuba, Irán).
  *
  * Panel a la izquierda (la lectura, entradas por categoría, lo que no se sabe y
- * lo que viene) y el globo a la derecha, centrado en
- * Cuba, con un punto por lugar y el color de su categoría. Los datos viven en
- * src/data/especiales/cuba.ts; cada ronda suma una revisión ahí y esta página
- * se arma sola. Cuando el especial termina, `activo: false` saca la pestaña
- * del menú y la franja de la portada, y esta página queda como archivo.
+ * lo que viene) y el globo a la derecha, con un punto por lugar y el color de su
+ * categoría. Todo sale del archivo del especial en src/data/especiales/: cada
+ * ronda suma una revisión ahí y esta página se arma sola.
  */
 import { readdirSync } from 'node:fs';
-import BaseLayout from '../layouts/BaseLayout.astro';
-import SuscribirSubstack from '../components/SuscribirSubstack.astro';
-import { ESPECIAL_CUBA as E, CATEGORIAS, ESTADOS, type Categoria, type Entrada } from '../data/especiales/cuba';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SuscribirSubstack from '../SuscribirSubstack.astro';
+import type { Entrada, Especial } from '../../data/especiales/tipos';
 
-const ORDEN: Categoria[] = ['eeuu', 'cuba', 'terreno', 'diplomacia', 'uruguay', 'antes'];
+interface Props { especial: Especial }
+const { especial: E } = Astro.props;
+const ORDEN = Object.keys(E.categorias);
+const nombre = (c: string) => E.categorias[c].nombre;
+/** "Según X": los estados que dicen quién lo afirma. */
+const partes = Object.keys(E.estados).filter((k) => k.startsWith('segun-')).map((k) => `"${E.estados[k]}"`);
+const segun = partes.length > 1 ? `${partes.slice(0, -1).join(', ')} y ${partes[partes.length - 1]}` : partes[0];
+/** Colores del especial: cada categoría, y cada "Según X" con el color de X. */
+const colores = ORDEN.map((c) => `#ec .c-${c}{--c:${E.categorias[c].color}}#ec .est-segun-${c}{color:${E.categorias[c].color};border-color:${E.categorias[c].color}}`).join('');
 const teselas = readdirSync(`${process.cwd()}/public/senales-globo/r`).filter((f) => f.endsWith('.h.webp')).map((f) => f.replace('.h.webp', ''));
 
 const hm = (iso: string) => iso.slice(11, 16).replace(/^0/, '');
@@ -48,6 +54,8 @@ const grupos = ORDEN.map((c) => ({
 
 const datos = {
   foco: E.foco,
+  globo: E.globo,
+  colores: Object.fromEntries(ORDEN.map((c) => [c, E.categorias[c].color])),
   entradas: entradas.map((e) => ({ id: e.id, categoria: e.categoria, lugar: e.punto ?? e.lugar.split(',').pop()!.trim(), lat: e.lat, lon: e.lon })),
 };
 ---
@@ -56,19 +64,20 @@ const datos = {
   title={E.titulo}
   description={E.bajada}
   tipo="article"
-  imagen="/og/cuba.jpg?v=2"
-  imagenAlt="Especial de LIMINAL sobre Cuba: mapa con relieve del Caribe con La Habana marcada y el título Ataque a Cuba: todo lo que debés saber, con análisis hora a hora."
+  imagen={E.imagen}
+  imagenAlt={E.imagenAlt}
 >
+  <style is:inline set:html={colores} />
   <section id="ec" data-base="/senales-globo/" aria-label={`Especial: ${E.titulo}`}>
     <div id="ec-esc">
       <canvas id="ec-cv" aria-hidden="true"></canvas>
       <div id="ec-marcas"></div>
       <div class="ec-vistas" role="group" aria-label="Vista del globo">
-        <button type="button" data-vista="cerca" aria-pressed="true">Cuba de cerca</button>
+        <button type="button" data-vista="cerca" aria-pressed="true">{E.globo.boton}</button>
         <button type="button" data-vista="mundo" aria-pressed="false">El mundo</button>
       </div>
       <ul class="ec-ley" aria-label="Colores del globo">
-        {grupos.filter((g) => g.cat !== 'antes').map((g) => <li class={`c-${g.cat}`}><i></i>{CATEGORIAS[g.cat]}</li>)}
+        {grupos.filter((g) => g.cat !== 'antes').map((g) => <li class={`c-${g.cat}`}><i></i>{nombre(g.cat)}</li>)}
       </ul>
     </div>
 
@@ -84,7 +93,8 @@ const datos = {
 
       <section class="ec-bloque ec-lectura" id="lectura">
         <h2>La lectura</h2>
-        {E.lectura ? <><p>{E.lectura}</p><p class="ec-firma">Martín Sarthou, Director de LIMINAL</p><p class="ec-talks-linea">Martín Sarthou lleva este análisis a empresas e instituciones: <a href="/talks/">LIMINAL Talks <span aria-hidden="true">→</span></a></p></> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
+        {E.lecturaBorrador && <p class="ec-ver">Borrador: falta que lo corrija y lo firme Martín Sarthou.</p>}
+        {E.lectura && E.lecturaBorrador ? <p>{E.lectura}</p> : E.lectura ? <><p>{E.lectura}</p><p class="ec-firma">Martín Sarthou, Director de LIMINAL</p><p class="ec-talks-linea">Martín Sarthou lleva este análisis a empresas e instituciones: <a href="/talks/">LIMINAL Talks <span aria-hidden="true">→</span></a></p></> : <p class="ec-pend">La escribe Martín Sarthou. Pendiente.</p>}
       </section>
 
       <section class="ec-sigue__sub" aria-label="Recibir LIMINAL en el correo">
@@ -95,16 +105,16 @@ const datos = {
       <div class="ec-filtros" role="tablist" aria-label="Mostrar">
         <button type="button" role="tab" data-filtro="todo" aria-selected="true">Todo <small>{entradas.length}</small></button>
         {grupos.map((g) => (
-          <button type="button" role="tab" data-filtro={g.cat} aria-selected="false" class={`c-${g.cat}`}><i></i>{CATEGORIAS[g.cat]} <small>{g.entradas.length}</small></button>
+          <button type="button" role="tab" data-filtro={g.cat} aria-selected="false" class={`c-${g.cat}`}><i></i>{nombre(g.cat)} <small>{g.entradas.length}</small></button>
         ))}
       </div>
 
       {grupos.map((g) => (
         <section class={`ec-cat c-${g.cat}`} data-cat={g.cat} aria-labelledby={`cat-${g.cat}`}>
-          <h2 id={`cat-${g.cat}`}><i></i>{CATEGORIAS[g.cat]}</h2>
+          <h2 id={`cat-${g.cat}`}><i></i>{nombre(g.cat)}</h2>
           {g.entradas.map((e) => (
             <article class:list={['ec-e', { 'ec-nueva': esNueva(e) }]} id={`e-${e.id}`} data-id={e.id} data-cat={e.categoria} data-rev={e.revision}>
-              <p class="ec-h"><time>{cuando(e)}</time><span class={`ec-est est-${e.estado}`}>{ESTADOS[e.estado]}</span></p>
+              <p class="ec-h"><time>{cuando(e)}</time><span class={`ec-est est-${e.estado}`}>{E.estados[e.estado]}</span></p>
               <h3><button type="button" data-ir={e.id}>{e.titulo}<span class="ec-pin" aria-hidden="true"></span></button></h3>
               <p class="ec-hecho">{e.hecho}</p>
               <p class="ec-f"><a href={e.fuente.url} target="_blank" rel="noopener">{e.fuente.nombre}</a>{e.fuente2 && <Fragment> y <a href={e.fuente2.url} target="_blank" rel="noopener">{e.fuente2.nombre}</a></Fragment>} · {e.lugar}</p>
@@ -136,7 +146,7 @@ const datos = {
       </section>
 
       <p class="ec-pie">
-        Cómo se arma: cada entrada dice de dónde sale y qué tan confirmada está. "Confirmado" quiere decir que lo reconocen las dos partes o lo vio una fuente independiente; "Según Estados Unidos" y "Según Cuba", que lo dice una parte y nadie más lo comprobó. Nada se borra: si una entrada cambia, lo dice. <a href="/senales/">Volver a Señales</a>
+        Cómo se arma: cada entrada dice de dónde sale y qué tan confirmada está. "Confirmado" quiere decir que lo reconocen las dos partes o lo vio una fuente independiente; {segun}, que lo dice una parte y nadie más lo comprobó. Nada se borra: si una entrada cambia, lo dice. <a href="/senales/">Volver a Señales</a>
       </p>
     </div>
 
@@ -146,12 +156,12 @@ const datos = {
 </BaseLayout>
 
 <script is:inline src="/senales-globo/three-r160.min.js" defer></script>
-<script>import '../scripts/especial-globo.js';</script>
+<script>import '../../scripts/especial-globo.js';</script>
 
 <style is:global>
 main:has(#ec){padding-top:0!important;padding-bottom:0!important}
 #ec{--ink:#e6e8e5;--ink2:#a3b2c6;--lin:#3a4a60;--am:#e4ba27;--fon:#060d17;--g:max(24px,calc(50vw - 660px));--pw:calc(var(--g) + min(560px,44vw));
- --eeuu:#ee7a5f;--cuba:#e4ba27;--terreno:#e6e8e5;--diplomacia:#79aee0;--uruguay:#6cc4a1;--antes:#8a99ad;
+ --eeuu:#ee7a5f;
  position:relative;width:100vw;margin-left:calc(50% - 50vw);height:calc(100svh - 91px);min-height:680px;max-height:1040px;background:var(--fon);color:var(--ink);font:16px/1.5 Chivo,system-ui,sans-serif;overflow:hidden}
 #ec *{box-sizing:border-box}#ec p{margin:0;max-width:none}#ec [hidden]{display:none!important}
 #ec h1,#ec h2,#ec h3{color:var(--ink);letter-spacing:0;text-transform:none;margin:0}
@@ -159,7 +169,6 @@ main:has(#ec){padding-top:0!important;padding-bottom:0!important}
 #ec h2{font:800 26px/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;display:flex;align-items:center;gap:10px}
 #ec a{color:var(--ink)}#ec button{font-family:inherit;color:var(--ink);background:none;border:0;cursor:pointer;text-align:left;font-size:16px;padding:0}
 #ec :is(a,button):focus-visible{outline:2px solid var(--am);outline-offset:2px}
-#ec .c-eeuu{--c:var(--eeuu)}#ec .c-cuba{--c:var(--cuba)}#ec .c-terreno{--c:var(--terreno)}#ec .c-diplomacia{--c:var(--diplomacia)}#ec .c-uruguay{--c:var(--uruguay)}#ec .c-antes{--c:var(--antes)}
 #ec i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--c,var(--ink2));flex:none}
 
 /* globo */
@@ -206,8 +215,6 @@ main:has(#ec){padding-top:0!important;padding-bottom:0!important}
 .ec-h time{font-weight:700;color:var(--ink);font-variant-numeric:tabular-nums}
 .ec-est{font-size:12px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;padding:2px 8px;border-radius:3px;border:1px solid var(--lin)}
 .est-confirmado{color:var(--ink);border-color:#6e7f96}
-.est-segun-eeuu{color:var(--eeuu);border-color:var(--eeuu)}
-.est-segun-cuba{color:var(--cuba);border-color:var(--cuba)}
 .est-sin-confirmar{color:var(--ink2);border-style:dashed}
 #ec h3{font:700 20px/1.3 Chivo,sans-serif}
 #ec h3 button{font:inherit;display:inline}#ec h3 button:hover{text-decoration:underline;text-underline-offset:4px}

@@ -1,6 +1,6 @@
 // @ts-nocheck
 /**
- * Especial (/cuba): el globo centrado en el lugar del hecho, con las entradas del
+ * Especial (/cuba, /iran): el globo centrado en el lugar del hecho, con las entradas del
  * seguimiento marcadas por categoría. Dos vistas: de cerca y el mundo. Tocar una
  * entrada lleva el globo a su lugar; tocar un punto lleva a sus entradas.
  * Usa el mismo three.js (r160) y el mismo relieve que el globo de la portada.
@@ -10,10 +10,9 @@ const ROOT=$('ec'),BASE=ROOT.dataset.base,DATOS=JSON.parse($('ec-datos').textCon
 const quieto=matchMedia('(prefers-reduced-motion:reduce)').matches,EW=()=>$('ec-esc').clientWidth,EH=()=>$('ec-esc').clientHeight;
 const TES=new Set($('ec-teselas').textContent.split(','));
 const v3=(la,lo,r=1)=>new THREE.Vector3(Math.cos(la*R)*Math.cos(lo*R)*r,Math.sin(la*R)*r,-Math.cos(la*R)*Math.sin(lo*R)*r);
-const COLOR={eeuu:0xee7a5f,cuba:0xe4ba27,terreno:0xe6e8e5,diplomacia:0x79aee0,uruguay:0x6cc4a1,antes:0x8a99ad};
+const COLOR=Object.fromEntries(Object.entries(DATOS.colores).map(([k,v])=>[k,parseInt(v.slice(1),16)])),GL=DATOS.globo;
 let ren,esc3,cam,arcos,parche,ok=true,sucio=true,vuelo=null,visible=true,filtro='todo',sel=null;
-const c={lat:23,lon:-79.6,r:.42,p:66,h:0};
-const VISTAS={cerca:{lat:23,lon:-79.6,r:.42,p:66,h:0},mundo:{lat:12,lon:-42,r:2.7,p:82,h:0}};
+const VISTAS={cerca:{...GL.cerca,h:0},mundo:{...GL.mundo,h:0}},c={...VISTAS.cerca};
 let vista='cerca';
 const ajuste=()=>EW()/EH()<.9?Math.min(1.8,.95/(EW()/EH())):1;
 
@@ -72,8 +71,8 @@ function puntos(){
   const b=document.createElement('button'),i=document.createElement('i'),x=document.createElement('span');b.className='ec-m c-'+cat;b.setAttribute('aria-label',`${nom}: ${L.length} ${L.length==1?'entrada':'entradas'}`);
   x.textContent=L.length>1?`${nom} (${L.length})`:nom;b.append(i,x);b.onclick=()=>irAEntrada(L[0].id,true);$('ec-marcas').append(b);
   return{nom,L,b,x,cat,p:v3(s.lat,s.lon,1.0005)}});
- if(ok){arcos.clear();const hav=grupos.find(g=>g.nom=='La Habana')||{p:v3(DATOS.foco.lat,DATOS.foco.lon)};
-  for(const g of grupos){if(g.nom=='La Habana')continue;const a=g.p.clone().normalize(),b=hav.p.clone().normalize(),w=a.angleTo(b);if(w<.01)continue;const q=[];
+ if(ok){arcos.clear();const hav=grupos.find(g=>g.nom==GL.centro)||{p:v3(DATOS.foco.lat,DATOS.foco.lon)};
+  for(const g of grupos){if(g.nom==GL.centro)continue;const a=g.p.clone().normalize(),b=hav.p.clone().normalize(),w=a.angleTo(b);if(w<.01)continue;const q=[];
    for(let i=0;i<=80;i++){const t=i/80;q.push(a.clone().multiplyScalar(Math.sin((1-t)*w)/Math.sin(w)).addScaledVector(b,Math.sin(t*w)/Math.sin(w)).multiplyScalar(1+Math.sin(Math.PI*t)*w*.12))}
    const l=new THREE.Line(new THREE.BufferGeometry().setFromPoints(q),new THREE.LineBasicMaterial({color:COLOR[g.cat],transparent:true,opacity:.7}));l.renderOrder=3;arcos.add(l)}}
  sucio=true}
@@ -89,7 +88,7 @@ function marcas(){const W=EW(),H=EH(),oc=[],cp=cam.position;
 function verVista(v){vista=v;document.querySelectorAll('[data-vista]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.vista==v));const o={...VISTAS[v]};if(v=='mundo')o.r*=ajuste();ir(o)}
 function irAEntrada(id,desdeGlobo){const e=DATOS.entradas.find(x=>x.id==id);if(!e)return;sel=id;
  document.querySelectorAll('.ec-e').forEach(a=>a.classList.toggle('ec-sel',a.dataset.id==id));
- const lejos=v3(e.lat,e.lon).angleTo(v3(VISTAS.cerca.lat,VISTAS.cerca.lon))>.16;
+ const lejos=v3(e.lat,e.lon).angleTo(v3(VISTAS.cerca.lat,VISTAS.cerca.lon))>GL.radio;
  if(lejos){parche(e.lat,e.lon);ir({lat:e.lat,lon:e.lon,r:.5,p:64,h:0});document.querySelectorAll('[data-vista]').forEach(b=>b.setAttribute('aria-pressed','false'))}
  else{ir(VISTAS.cerca);vista='cerca';document.querySelectorAll('[data-vista]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.vista=='cerca'))}
  if(desdeGlobo){const a=document.querySelector(`.ec-e[data-id="${id}"]`);if(a){if(filtro!='todo'&&a.dataset.cat!=filtro)filtrar('todo');a.scrollIntoView({behavior:quieto?'auto':'smooth',block:'center'});a.querySelector('h3 button')?.focus({preventScroll:true})}}
@@ -104,4 +103,4 @@ function revision(n){document.querySelectorAll('[data-rev]').forEach(b=>b.setAtt
 ROOT.addEventListener('click',ev=>{const b=ev.target.closest('[data-vista],[data-filtro],[data-ir],[data-rev]');if(!b||b.disabled)return;const d=b.dataset;
  if(d.vista)verVista(d.vista);else if(d.filtro)filtrar(d.filtro);else if(d.ir)irAEntrada(d.ir,false);else if(d.rev)revision(+d.rev)});
 new ResizeObserver(medir).observe($('ec-esc'));new IntersectionObserver(([e])=>{visible=e.isIntersecting;sucio=true}).observe($('ec-esc'));
-medir();parche(23.1,-80.5);parche(23.1,-75);puntos();ROOT.classList.add('ec-listo');requestAnimationFrame(cuadro);
+medir();GL.relieve.forEach(([la,lo])=>parche(la,lo));puntos();ROOT.classList.add('ec-listo');requestAnimationFrame(cuadro);
