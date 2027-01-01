@@ -824,6 +824,18 @@ export const ESPECIAL_CUBA = {
         'Sin novedades.',
       ],
     },
+    {
+      n: 87,
+      hora: '2027-01-01T20:42',
+      cambios: [
+        'Donald Trump dice que evalúa otra acción militar contra Cuba, sin hablar de plazos; también en lo que no se sabe.',
+        'El Pentágono se prepara para un posible segundo ataque, según The Wall Street Journal.',
+        'China promete más ayuda eléctrica a Cuba.',
+        'La prohibición de volar sobre el este de Cuba se extiende hasta el 3 de enero a las 16:00: sale de lo que no se sabe y entra en lo que viene.',
+        'La carta de las agencias de inteligencia suma lo que dice sobre China y Rusia.',
+        'En lo que no se sabe, la línea de las reformas suma lo que enumera The Wall Street Journal.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1334,10 +1346,28 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-carta-inteligencia', revision: 83, hora: '', categoria: 'eeuu',
       titulo: 'Las agencias de inteligencia de Estados Unidos informan al Congreso sobre los drones cubanos, sin probar una amenaza inminente',
-      hecho: 'Los jefes de la CIA, de la Oficina del Director de Inteligencia Nacional y de otras agencias le mandaron el viernes 1 una carta al Congreso que dice que "a comienzos de 2026, funcionarios cubanos pidieron con más urgencia drones a otro país" y que, si La Habana viera amenazada la estabilidad del gobierno, "podría recurrir a una serie de opciones" contra intereses de Estados Unidos. La carta no afirma que Cuba fuera una amenaza inminente ni da pruebas de que preparara un ataque (AP). Mark Warner, senador demócrata del Comité de Inteligencia del Senado, dijo que casi todo lo divulgado "ya es información pública" y que el gobierno no demostró una justificación de seguridad nacional para el ataque (PBS News).',
+      hecho: 'Los jefes de la CIA, de la Oficina del Director de Inteligencia Nacional y de otras agencias le mandaron el viernes 1 una carta al Congreso que dice que "a comienzos de 2026, funcionarios cubanos pidieron con más urgencia drones a otro país" y que, si La Habana viera amenazada la estabilidad del gobierno, "podría recurrir a una serie de opciones" contra intereses de Estados Unidos. La carta dice que Cuba y Nicaragua dependen en gran medida de China, y posiblemente de otros socios como Rusia, para los componentes y el apoyo técnico de sus drones (NBC News). No afirma que Cuba fuera una amenaza inminente ni da pruebas de que preparara un ataque (AP). Mark Warner, senador demócrata del Comité de Inteligencia del Senado, dijo que casi todo lo divulgado "ya es información pública" y que el gobierno no demostró una justificación de seguridad nacional para el ataque (PBS News).',
       estado: 'confirmado',
       fuente: { nombre: 'PBS News', url: 'https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes' },
       fuente2: { nombre: 'AP, vía WSLS', url: 'https://www.wsls.com/news/politics/2027/01/01/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike/' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+      corregido: 'El 1 de enero se agregó lo que la carta dice sobre China y Rusia.',
+    },
+    {
+      id: 'eeuu-evalua-otro-ataque', revision: 87, hora: '', categoria: 'eeuu',
+      titulo: 'Donald Trump dice que evalúa otra acción militar contra Cuba, sin hablar de plazos',
+      hecho: 'Donald Trump, presidente de Estados Unidos, confirmó el viernes 1 a NBC News que evalúa más acciones militares contra Cuba y no quiso hablar de plazos. Sobre un posible veto a la resolución de poderes de guerra que impulsan los demócratas, respondió: "Le echaremos un vistazo" (WLRN).',
+      estado: 'confirmado',
+      fuente: { nombre: 'WLRN', url: 'https://www.wlrn.org/americas/2027-01-01/trump-considers-more-military-action-against-cuba-nbc-news-reports' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-segunda-ronda', revision: 87, hora: '', categoria: 'eeuu',
+      titulo: 'El Pentágono se prepara para un posible segundo ataque a Cuba, según The Wall Street Journal',
+      hecho: 'El Pentágono mueve equipo militar ofensivo que podría usar en una segunda ronda de ataques contra Cuba si Donald Trump, presidente de Estados Unidos, da la orden, según funcionarios citados por The Wall Street Journal. Reuters no pudo verificarlo de inmediato. Los funcionarios dijeron que no hay una decisión final y que el presidente quiere dar espacio a la diplomacia, y no precisaron blancos ni fechas (Mediaite).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Reuters, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/eeuu-prepara-ronda-ataques-cuba-213623444.html' },
+      fuente2: { nombre: 'Mediaite, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/just-u-reportedly-moving-military-215209656.html' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
@@ -1629,12 +1659,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'terreno-espacio-aereo', revision: 59, hora: '', categoria: 'terreno',
       titulo: 'Estados Unidos limita al este de Cuba la prohibición de volar; Europa aconseja evitar toda la isla',
-      hecho: 'La Administración Federal de Aviación de Estados Unidos extendió otras 48 horas la prohibición a sus aerolíneas de volar sobre una zona del este de Cuba, hasta el viernes 1 de enero a las 16:00 de Montevideo. La zona, que no cambió, abarca Santiago de Cuba y la base de Guantánamo, y deja afuera La Habana; el motivo que da es la actividad militar en curso. La agencia europea de seguridad aérea recomienda no volar en todo el espacio aéreo de La Habana, con un aviso vigente hasta el 4 de enero (Flightradar24).',
+      hecho: 'La Administración Federal de Aviación de Estados Unidos extendió por cuarta vez la prohibición a sus aerolíneas de volar sobre una zona del este de Cuba, hasta el domingo 3 de enero a las 16:00 de Montevideo (CiberCuba). La zona, que no cambió, abarca Santiago de Cuba y la base de Guantánamo, y deja afuera La Habana; el motivo que da es la actividad militar en curso. La agencia europea de seguridad aérea recomienda no volar en todo el espacio aéreo de La Habana, con un aviso vigente hasta el 4 de enero (Flightradar24).',
       estado: 'confirmado',
-      fuente: { nombre: 'Aviso de la FAA', url: 'https://www.faa.gov/air_traffic/publications/us_restrictions/KICZ_NOTAM_A0064_26_CUBA.pdf' },
+      fuente: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-01-u1-e199894-s27061-nid349934-faa-prorroga-3-enero-restriccion-vuelos-eeuu-oriente' },
       fuente2: { nombre: 'Flightradar24', url: 'https://www.flightradar24.com/blog/aviation-news/airspace-restrictions-in-place-following-us-strikes-on-cuba/' },
       lugar: 'Santiago de Cuba', lat: 20.02, lon: -75.82,
-      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba. El 30 de diciembre se actualizó el plazo: la prohibición vencía ese día a las 16:00 y se extendió hasta el 1 de enero a las 16:00.',
+      corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba. El 30 de diciembre se actualizó el plazo: la prohibición vencía ese día a las 16:00 y se extendió hasta el 1 de enero a las 16:00. El 1 de enero se actualizó el plazo: la prohibición vencía ese día a las 16:00 y se extendió hasta el 3 de enero a las 16:00.',
     },
     {
       id: 'terreno-vuelos-ene', revision: 85, hora: '', categoria: 'terreno',
@@ -2049,6 +2079,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Asharq Al-Awsat', url: 'https://english.aawsat.com/world/5359160-iran-denies-us-claim-it-provided-military-aid-cuba' },
       lugar: 'Teherán', lat: 35.689, lon: 51.389,
     },
+    {
+      id: 'dip-china-ayuda-electrica', revision: 87, hora: '1 ene', categoria: 'diplomacia',
+      titulo: 'China promete más ayuda eléctrica a Cuba después del ataque',
+      hecho: 'Hua Xin, embajador de China en Cuba, dijo que su país seguirá ayudando a los cubanos con el suministro eléctrico (South China Morning Post). Según China, ya se conectaron a la red cubana plantas solares por 85 megavatios con su asistencia, y el embajador reiteró el rechazo al uso de la fuerza de Estados Unidos contra Cuba (Anadolu).',
+      estado: 'confirmado',
+      fuente: { nombre: 'South China Morning Post', url: 'https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes' },
+      fuente2: { nombre: 'Anadolu, vía A News', url: 'https://www.anews.com.tr/world/2027/01/01/china-vows-continued-energy-assistance-to-cuba' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // Uruguay
     {
@@ -2195,11 +2234,11 @@ export const ESPECIAL_CUBA = {
     'Para qué reactivó Estados Unidos la zona de advertencia militar al norte de La Habana: los avisos no lo dicen.',
     'Si La Habana participa en las conversaciones sobre ayuda humanitaria que, según Seán O\'Malley, Marco Rubio prometió continuar.',
     'Si de la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago salió alguna decisión sobre Cuba: un funcionario anónimo dice que la isla fue uno de los temas, junto con Irán y Ucrania (NBC News).',
-    'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá. El martes 29 preguntó por qué en casi todo el hemisferio la gente puede elegir a sus líderes, "excepto en un lugar" (EFE). USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
+    'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá. El martes 29 preguntó por qué en casi todo el hemisferio la gente puede elegir a sus líderes, "excepto en un lugar" (EFE). USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. The Wall Street Journal enumera privatizar empresas estatales, reformar la banca, dar acceso a internet sin restricciones, liberar a los presos políticos y terminar la cooperación de seguridad con Rusia y China (CiberCuba). La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
     'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
     'Cómo y cuándo sacaría Estados Unidos a sus ciudadanos varados en Cuba: Donald Trump no lo detalló (Reuters).',
     'Si habrá un encuentro presencial entre Washington y La Habana, con quiénes y cuándo: Carlos Fernández de Cossío dice que es posible, sin dar fecha (AP).',
-    'Si Estados Unidos extendió la prohibición a sus aerolíneas de volar sobre el este de Cuba, que vencía el viernes 1 a las 16:00: no encontramos un aviso nuevo de la FAA.',
+    'Si Donald Trump ordenará un segundo ataque, cuándo y contra qué blancos: dijo que lo evalúa, sin hablar de plazos (NBC News, citada por WLRN), y funcionarios dijeron a The Wall Street Journal que no tomó una decisión final (Mediaite).',
     'A qué país pidió drones Cuba a comienzos de 2026, según la carta de las agencias de inteligencia de Estados Unidos al Congreso: no lo nombra (PBS News).',
   ],
 
@@ -2207,6 +2246,7 @@ export const ESPECIAL_CUBA = {
     { cuando: '2 ene', texto: 'Delta prevé retomar su vuelo entre Miami y La Habana (Antigua News).' },
     { cuando: '3 ene', texto: 'Lo antes que American Airlines prevé volver a Cuba, primero a Santa Clara (Antigua News).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
+    { cuando: '3 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda (CiberCuba).' },
     { cuando: '4 ene', texto: 'Southwest, que canceló sus vuelos a La Habana hasta ese día, da una actualización (Antigua News).' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: '5 ene, 1:59', texto: 'Vence el control aéreo de Estados Unidos en la zona W-1001, junto a Guantánamo, salvo que lo extienda (Antigua News).' },
