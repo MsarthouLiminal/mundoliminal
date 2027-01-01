@@ -66,6 +66,11 @@ const ESPECIAL: Especial = {
       hora: '2027-01-01T20:35',
       cambios: ['Primera revisión: el ataque, lo que dice Donald Trump, la alerta en Israel y lo que Irán dice que empezó a responder.'],
     },
+    {
+      n: 2,
+      hora: '2027-01-01T20:45',
+      cambios: ['Misiles iraníes contra Israel, detectados por el ejército israelí.', 'Israel confirma su parte en el ataque y dice a qué apuntó.'],
+    },
   ],
 
   entradas: [
@@ -137,6 +142,14 @@ const ESPECIAL: Especial = {
 
     // Israel
     {
+      id: 'israel-confirma', revision: 2, hora: 'antes de las 20:35', categoria: 'israel',
+      titulo: 'Israel confirma el ataque y dice que apunta al programa nuclear',
+      hecho: 'El ejército israelí dijo que retomó los ataques para degradar el programa nuclear de Irán y frenar su reconstrucción. Según ese ejército, los primeros golpes fueron contra comandantes militares, sitios de lanzamiento de misiles y defensas aéreas (AP).',
+      estado: 'segun-israel',
+      fuente: { nombre: 'AP, vía KCRA', url: 'https://www.kcra.com/article/iranian-state-media-reports-explosions-in-tehran-and-mashhad-as-us-iran-tensions-ratchet-up/74828073' },
+      ...ISRAEL,
+    },
+    {
       id: 'israel-sirenas', revision: 1, hora: '20:00', categoria: 'israel',
       titulo: 'Suenan sirenas en todo Israel, y Jerusalén queda en alerta por misiles',
       hecho: 'El ejército israelí avisó por sirenas y celulares "ante la posibilidad de que se lancen misiles" (EFE, vía Infobae). Testigos contaron a Reuters que las sirenas se oyeron en todo el país (LBC).',
@@ -156,12 +169,13 @@ const ESPECIAL: Especial = {
 
     // Irán
     {
-      id: 'iran-respuesta', revision: 1, hora: '', categoria: 'iran',
-      titulo: 'Irán dice que empezó a responder',
-      hecho: 'La televisión estatal dijo que las fuerzas armadas iraníes empezaron a disparar contra "objetivos", sin decir cuáles (Clash Report). Otros medios iraníes hablan de misiles hacia Israel (Türkiye Today).',
-      estado: 'segun-iran',
-      fuente: CLASH,
-      fuente2: TURKIYE,
+      id: 'iran-respuesta', revision: 2, hora: 'antes de las 20:20', categoria: 'iran',
+      titulo: 'Irán responde con misiles contra Israel',
+      hecho: 'El ejército israelí dijo que detectó misiles lanzados desde Irán hacia su territorio (Ynet). La televisión estatal iraní ya había anunciado que empezaba a disparar (Clash Report). Hasta las 20:45 no encontramos un informe de impactos ni de víctimas en Israel.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Ynet', url: 'https://www.ynetnews.com/article/k6aunqbee' },
+      fuente2: CLASH,
+      corregido: 'El 1 de enero a las 20:45 se agregó que el ejército israelí detectó los misiles.',
       ...TEHERAN,
     },
     {
