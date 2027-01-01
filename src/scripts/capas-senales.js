@@ -6,9 +6,9 @@
  * sin saltos. Las cuentas salen del JSON de cada edición. La textura que se
  * mueve adentro del campo es decorativa y la página lo dice.
  *
- * Si hay un especial activo, su pestaña ("esp") va primera y el globo abre en
- * ella: un punto por lugar de los hechos del especial, con el color de su
- * categoría. Sus paneles vienen armados desde el servidor.
+ * Cada especial activo tiene su pestaña ("esp-cuba", "esp-iran"), y el globo
+ * abre en la primera: un punto por lugar de los hechos del especial, con el
+ * color de su categoría. Sus paneles vienen armados desde el servidor.
  *
  * En las pestañas del monitor manda la lista de señales (también armada en el
  * servidor): cada título abre su hecho, su lectura y su fuente. Con lugar al
@@ -22,15 +22,16 @@ const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const EW = () => $('cp-esc').clientWidth, EH = () => $('cp-esc').clientHeight;
 const COL = { con: [1, 0.42, 0.3], ia: [0.27, 0.74, 1], min: [0.94, 0.69, 0.23], cho: [0.21, 0.85, 0.64] };
 const PESO_T = { escala: 1, estable: 0.72, afloja: 0.45 };
-const E = D.especial;
-const COL_ESP = { eeuu: [0.93, 0.48, 0.37], cuba: [0.89, 0.73, 0.15], terreno: [0.9, 0.91, 0.9], diplomacia: [0.47, 0.68, 0.88], uruguay: [0.42, 0.77, 0.63], antes: [0.54, 0.6, 0.68] };
+const ESPS = D.especiales ?? [], esEsp = (id) => id.startsWith('esp-');
+let E = ESPS[0]; // el especial que se ve, o el último que se vio
+const rgb = (h) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255);
 const NOMBRE = Object.fromEntries(D.ejes.map((e) => [e.id, e.nombre]));
 const MAX = 64;
 const v3 = (la, lo, r = 1) => new THREE.Vector3(Math.cos(la * R) * Math.cos(lo * R) * r, Math.sin(la * R) * r, -Math.cos(la * R) * Math.sin(lo * R) * r);
 
-let eje = E ? 'esp' : 'todo', semana = D.semanas.length - 1, t = semana, play = false, sel = null;
+let eje = E ? E.id : 'todo', semana = D.semanas.length - 1, t = semana, play = false, sel = null;
 let ren, esc3, cam, mat, ok = true, sucio = true, vuelo = null, visible = true;
-const mezcla = E ? { con: 0, ia: 0, min: 0, cho: 0, esp: 1 } : { con: 1, ia: 1, min: 1, cho: 1, esp: 0 }, objetivo = { ...mezcla };
+const mezcla = { con: +!E, ia: +!E, min: +!E, cho: +!E, ...Object.fromEntries(ESPS.map((x) => [x.id, +(x === E)])) }, objetivo = { ...mezcla };
 const c = { lat: 18, lon: -30, r: 2.35, p: 90, h: 0 };
 
 /* ---------- escena ---------- */
@@ -101,7 +102,7 @@ function camara() {
 }
 /** Lo que ocupan, a cada lado del globo, la lista y la señal abierta. En el especial y en el teléfono, nada. */
 function costados() {
-  if (eje === 'esp' || EW() < 901) return [0, 0];
+  if (esEsp(eje) || EW() < 901) return [0, 0];
   const ancho = (q) => (q ? q.getBoundingClientRect().width + 40 : 0);
   return [ancho(ROOT.querySelector('.cp-lista')), alCostado() ? ancho(ROOT.querySelector('.cp-s__c:not([hidden])')) : 0];
 }
@@ -129,7 +130,7 @@ const pesoEsp = (n) => Math.min(1.9, 0.5 + 0.3 * Math.log2(1 + n));
 const sigmaEsp = (n) => (2 + 0.5 * Math.log2(1 + n)) * R;
 function subir() {
   if (!ok) return;
-  const esp = E && mezcla.esp > 0.002 ? E.lugares.map((l) => ({ la: l.la, lo: l.lo, w: pesoEsp(l.t) * mezcla.esp, sg: sigmaEsp(l.t), k: COL_ESP[l.k] ?? COL_ESP.terreno })) : [];
+  const esp = ESPS.flatMap((x) => (mezcla[x.id] > 0.002 ? x.lugares.map((l) => ({ la: l.la, lo: l.lo, w: pesoEsp(l.t) * mezcla[x.id], sg: sigmaEsp(l.t), k: rgb(x.cats[l.k].color) })) : []));
   const sig = puntosEn(t).map((p) => ({ ...p, w: p.w * mezcla[p.e], k: COL[p.e] }));
   const pts = [...esp, ...sig].filter((p) => p.w > 0.002).slice(0, MAX);
   const P = mat.uniforms.uP.value, K = mat.uniforms.uK.value;
@@ -142,14 +143,14 @@ let marcas = [];
 function armarMarcas() {
   $('cp-marcas').replaceChildren();
   const s = D.semanas[semana];
-  const lista = eje === 'esp' ? E.lugares.map((g) => ({ esp: true, e: g.k, la: g.la, lo: g.lo, i: g.t, c: g.n, ti: `${g.t} ${g.t === 1 ? 'hecho' : 'hechos'}`, g }))
+  const lista = esEsp(eje) ? E.lugares.map((g) => ({ esp: true, e: g.k, la: g.la, lo: g.lo, i: g.t, c: g.n, ti: `${g.t} ${g.t === 1 ? 'hecho' : 'hechos'}`, g }))
     : s.s.filter((x) => eje === 'todo' || x.e === eje);
-  if (eje === 'esp' && lista.length) { // el lugar del foco del especial siempre lleva su nombre
+  if (esEsp(eje) && lista.length) { // el lugar del foco del especial siempre lleva su nombre
     const f = v3(E.foco.lat, E.foco.lon); lista.reduce((a, b) => (v3(a.la, a.lo).angleTo(f) <= v3(b.la, b.lo).angleTo(f) ? a : b)).foco = true;
   }
   marcas = lista.map((x) => {
     const b = document.createElement('button'), i = document.createElement('i'), l = document.createElement('span');
-    b.className = 'cp-m c-' + x.e + (x.um > Date.now() ? ' um' : ''); b.type = 'button'; b.setAttribute('aria-label', `${x.c}: ${x.ti}`); b.title = x.c;
+    b.className = 'cp-m c-' + x.e + (x.um > Date.now() ? ' um' : ''); b.type = 'button'; if (x.esp) b.style.setProperty('--c', E.cats[x.e].color); b.setAttribute('aria-label', `${x.c}: ${x.ti}`); b.title = x.c;
     l.textContent = x.c; b.append(i, l); b.onclick = () => (enLista(x) ? abrir(x.n, { mover: true }) : ficha(x)); $('cp-marcas').append(b);
     if (enLista(x)) { b.tabIndex = -1; b.setAttribute('aria-hidden', 'true'); } // con teclado o lector de pantalla, la señal está en la lista
     return { x, b, l, p: v3(x.la, x.lo, 1.002) };
@@ -202,11 +203,12 @@ function ubicar() {
 function ficha(x) {
   sel = x; const s = D.semanas[semana];
   $('cp-ficha').className = 'cp-ficha c-' + x.e; $('cp-ficha').hidden = false;
+  if (x.esp) $('cp-ficha').style.setProperty('--c', E.cats[x.e].color); else $('cp-ficha').style.removeProperty('--c');
   if (x.esp) {
     const u = x.g.u;
     $('cp-f-k').textContent = `Especial ${E.nombre} · ${x.c} · ${x.ti}`;
     $('cp-f-t').textContent = u.ti;
-    $('cp-f-l').textContent = `${E.cats[u.cat] ?? ''} · ${u.cu}`;
+    $('cp-f-l').textContent = `${E.cats[u.cat]?.nombre ?? ''} · ${u.cu}`;
     $('cp-f-a').href = `${E.url}#e-${u.id}`; $('cp-f-a').firstChild.textContent = 'Ver en el especial ';
   } else {
     $('cp-f-k').textContent = `${NOMBRE[x.e]} · señal ${x.n}`;
@@ -278,8 +280,9 @@ function listaVieja(s) {
 /* ---------- paneles ---------- */
 function frase(n, total) { return !total ? 'Sin señales' : !n ? `Ninguna de ${total} escala` : `${n} de ${total} ${total === 1 ? 'señal' : 'señales'} ${n === 1 ? 'escala' : 'escalan'}`; }
 function paneles() {
-  ROOT.classList.toggle('cp-esp-on', eje === 'esp'); ROOT.classList.toggle('cp-todos', eje === 'todo');
-  if (eje === 'esp') { ROOT.style.setProperty('--c', 'var(--esp)'); return; }
+  ROOT.classList.toggle('cp-esp-on', esEsp(eje)); ROOT.classList.toggle('cp-todos', eje === 'todo');
+  ROOT.querySelectorAll('[data-esp]').forEach((a) => a.classList.toggle('cp-on', a.dataset.esp === eje));
+  if (esEsp(eje)) { ROOT.style.setProperty('--c', 'var(--esp)'); return; }
   const s = D.semanas[semana], lista = s.s.filter((x) => eje === 'todo' || x.e === eje), hoy = semana === HOY;
   ROOT.style.setProperty('--c', eje === 'todo' ? 'var(--todo)' : `var(--${eje})`);
   $('cp-capa').textContent = eje === 'todo' ? 'Todos los ejes' : NOMBRE[eje];
@@ -292,7 +295,7 @@ function paneles() {
   if (!hoy) { if (sel && !sel.esp) cerrar(); listaVieja(s); }
   curva();
 }
-function avisar() { if (eje !== 'esp') $('cp-aviso').textContent = `${$('cp-capa').textContent}. ${$('cp-cuenta').textContent} ${$('cp-ed').textContent}`; }
+function avisar() { if (!esEsp(eje)) $('cp-aviso').textContent = `${$('cp-capa').textContent}. ${$('cp-cuenta').textContent} ${$('cp-ed').textContent}`; }
 function curva() {
   const vals = D.semanas.map((s) => s.s.filter((x) => (eje === 'todo' || x.e === eje) && x.t === 'escala').length);
   const mx = Math.max(1, ...vals), n = vals.length, X = (i) => (i / (n - 1)) * 236 + 2, Y = (v) => 60 - (v / mx) * 54;
@@ -313,19 +316,19 @@ function vista(lista) {
 }
 /** Dónde mira el globo en cada pestaña: el especial, en su foco; un eje, en el centro de sus señales. */
 function encuadre() {
-  if (eje === 'esp') return { lat: E.foco.lat + 5, lon: E.foco.lon + 3, r: 2.0 };
+  if (esEsp(eje)) return { lat: E.foco.lat + 5, lon: E.foco.lon + 3, r: 2.0 };
   return vista(D.semanas[semana].s.filter((x) => eje === 'todo' || x.e === eje));
 }
-const LUZ = { esp: 0.45, ia: 1 };
+const LUZ = { ia: 1 }, luz = (id) => (esEsp(id) ? 0.45 : LUZ[id] ?? 0.15);
 function elegirEje(id) {
-  if (id === 'esp' && !E) id = 'todo';
-  eje = id; cerrar(); $('cp-ficha').hidden = true; if (id === 'esp') parar();
+  if (esEsp(id)) { E = ESPS.find((x) => x.id === id) ?? E; parar(); }
+  eje = id; cerrar(); $('cp-ficha').hidden = true;
   document.querySelectorAll('[data-eje]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.eje === id));
-  for (const k of Object.keys(objetivo)) objetivo[k] = k === 'esp' ? +(id === 'esp') : +(id === 'todo' || id === k);
-  mat && (mat.uniforms.uLuz.value = LUZ[id] ?? 0.15);
+  for (const k of Object.keys(objetivo)) objetivo[k] = esEsp(k) ? +(id === k) : +(id === 'todo' || id === k);
+  mat && (mat.uniforms.uLuz.value = luz(id));
   armarMarcas(); paneles(); avisar(); $('cp-senales').scrollTop = 0;
   const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 });
-  if (id !== 'esp') abrirPrimera();
+  if (!esEsp(id)) abrirPrimera();
   requestAnimationFrame(medirTapas);
 }
 function irSemana(i) { semana = Math.max(0, Math.min(D.semanas.length - 1, i)); if (!play) t = semana; $('cp-ficha').hidden = true; armarMarcas(); paneles(); avisar(); subir(); requestAnimationFrame(medirTapas); }
@@ -368,9 +371,9 @@ function cuadro(now) {
 function medir() { if (!ok) return; ren.setPixelRatio(Math.min(devicePixelRatio, EW() < 700 ? 1.5 : 2)); ren.setSize(EW(), EH(), false); medirTapas(); sucio = true; }
 new ResizeObserver(medir).observe($('cp-esc'));
 new IntersectionObserver(([e]) => { visible = e.isIntersecting; sucio = true; }).observe($('cp-esc'));
-Object.assign(c, encuadre()); c.r *= ajuste(); medir(); if (mat) mat.uniforms.uLuz.value = LUZ[eje] ?? 0.15;
-{ // la hora del especial: si la última actualización no es de hoy, se dice el día
-  const h = $('cp-esp-hora'), iso = h?.dataset.iso;
+Object.assign(c, encuadre()); c.r *= ajuste(); medir(); if (mat) mat.uniforms.uLuz.value = luz(eje);
+for (const h of document.querySelectorAll('.cp-esp-hora')) { // la hora del especial: si la última actualización no es de hoy, se dice el día
+  const iso = h.dataset.iso;
   if (iso && iso.slice(0, 10) !== new Date().toLocaleDateString('en-CA', { timeZone: 'America/Montevideo' })) {
     const dia = new Date(`${iso}:00-03:00`).toLocaleDateString('es-UY', { day: 'numeric', month: 'short', timeZone: 'America/Montevideo' }).replace('.', '');
     h.textContent = `Actualizado el ${dia}, a las ${iso.slice(11, 16).replace(/^0/, '')}`;
@@ -385,4 +388,4 @@ function desdeEnlace() {
   elegirEje(x.e); if (EW() > 900) ROOT.scrollIntoView({ block: 'nearest' }); abrir(n, { mover: true }); return true;
 }
 addEventListener('hashchange', desdeEnlace);
-if (!desdeEnlace() && eje !== 'esp') abrirPrimera();
+if (!desdeEnlace() && !esEsp(eje)) abrirPrimera();

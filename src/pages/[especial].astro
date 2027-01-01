@@ -1,0 +1,13 @@
+---
+/**
+ * Un especial por página: /cuba/, /iran/ y los que se sumen en
+ * src/data/especiales/. Los que tienen `activo: false` siguen acá, como archivo.
+ */
+import Especial from '../components/especial/Especial.astro';
+import { ESPECIALES } from '../data/especiales';
+
+export const getStaticPaths = () => ESPECIALES.map((e) => ({ params: { especial: e.slug }, props: { especial: e } }));
+const { especial } = Astro.props;
+---
+
+<Especial especial={especial} />

@@ -15,15 +15,16 @@
  * del servidor, así que se lee aunque el globo no cargue. Los puntos del globo
  * abren la misma señal. En las semanas anteriores, cada título lleva a su edición.
  *
- * Especial: si hay uno activo (hoy, Cuba), su pestaña va primera y la página
- * abre en ella, con la lectura, los últimos hechos, lo que viene y la hora de
- * actualización. Sale de src/data/especiales/cuba.ts, así que cada revisión
- * del especial la pone al día al publicarse. Con `activo: false` la pestaña
- * desaparece y el globo abre en "Todos".
+ * Especiales: cada uno activo (Cuba, Irán) tiene su pestaña, primero el más
+ * nuevo, y la página abre en ese, con la lectura, los últimos hechos, lo que
+ * viene y la hora de actualización. Salen de src/data/especiales/, así que cada
+ * revisión los pone al día al publicarse. Sin ninguno activo, el globo abre en
+ * "Todos".
  */
 import { ediciones, edicionVigente, fechaCorta, fechaHora, INTENSIDAD, ORDEN_EJES, umHasta, umVigente } from '../../lib/senales';
 import TextoHecho from './TextoHecho.astro';
-import { ESPECIAL_CUBA as E, CATEGORIAS, type Categoria, type Entrada } from '../../data/especiales/cuba';
+import { ACTIVOS } from '../../data/especiales';
+import type { Entrada, Especial } from '../../data/especiales/tipos';
 
 interface Props { nivel?: 'h1' | 'h2' }
 const { nivel = 'h2' } = Astro.props;
@@ -36,13 +37,13 @@ const primera = eds[0];
 const TEND: Record<string, string> = { escala: 'Escala', estable: 'Se sostiene', afloja: 'Afloja' };
 const CORTO: Record<string, string> = { con: 'Conflictos', ia: 'IA', min: 'Minerales', cho: 'Chokepoints' };
 
-/* ---------- especial ---------- */
+/* ---------- especiales ---------- */
 const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'dic'];
 const fecha = (iso: string) => new Date(`${iso}:00-03:00`);
 const hm = (iso: string) => iso.slice(11, 16).replace(/^0/, '');
 const diaCorto = (iso: string) => fecha(iso).toLocaleDateString('es-UY', { day: 'numeric', month: 'short', timeZone: 'America/Montevideo' }).replace('.', '');
-const esp = (() => {
-  if (!E.activo) return null;
+const armar = (E: Especial) => {
+  const nombreCat = (k: string) => E.categorias[k].nombre;
   const revs = [...E.revisiones].sort((a, b) => a.n - b.n);
   const ultima = revs[revs.length - 1];
   const isoRev = new Map(revs.map((r) => [r.n, r.hora]));
@@ -85,15 +86,18 @@ const esp = (() => {
     const mes = MESES.indexOf(m[2]) + 1, anio = mes < dm ? dy + 1 : dy;
     return `${anio}-${String(mes).padStart(2, '0')}-${m[1].padStart(2, '0')}` >= hoy;
   }).slice(0, 2);
-  const cats = (['eeuu', 'cuba', 'terreno', 'diplomacia', 'uruguay', 'antes'] as Categoria[]).filter((c) => entradas.some((e) => e.categoria === c));
+  const cats = Object.keys(E.categorias).filter((c) => entradas.some((e) => e.categoria === c));
   return {
-    nombre: E.slug.charAt(0).toUpperCase() + E.slug.slice(1), titulo: E.titulo, url: `/${E.slug}/`,
+    id: `esp-${E.slug}`, nombre: E.nombre, cadencia: E.cadencia, borrador: !!E.lecturaBorrador, nombreCat, categorias: E.categorias, titulo: E.titulo, url: `/${E.slug}/`,
     iso: ultima.hora, hora: hm(ultima.hora), desde: diaCorto(`${E.desde}T12:00`),
     total: entradas.length, nuevos: entradas.filter(esNueva).length,
     ultimos: recientes.slice(0, 4).map((e) => ({ id: e.id, cat: e.categoria, ti: e.titulo, cu: cuando(e), nuevo: esNueva(e) })),
     lectura, viene, cats, lugares: listaLugares, foco: E.foco,
   };
-})();
+};
+const esps = ACTIVOS.map(armar);
+const esp = esps[0];
+const color = (e: (typeof esps)[number], k: string) => `--c:${e.categorias[k].color}`;
 
 const datos = {
   ejes: ORDEN_EJES.map((id) => ({ id, nombre: nombres[id] ?? id })),
@@ -109,7 +113,7 @@ const datos = {
       })),
     ),
   })),
-  especial: esp && { nombre: esp.nombre, url: esp.url, foco: esp.foco, lugares: esp.lugares, cats: CATEGORIAS },
+  especiales: esps.map((e) => ({ id: e.id, nombre: e.nombre, url: e.url, foco: e.foco, lugares: e.lugares, cats: e.categorias })),
 };
 ---
 
@@ -121,30 +125,34 @@ const datos = {
   </div>
 
   <nav class="cp-pest" aria-label="Capas">
-    {esp && <button type="button" data-eje="esp" class="cp-pest__esp c-esp" aria-pressed="true"><span class="cp-vivo" aria-hidden="true"></span><span>Especial {esp.nombre}</span></button>}
+    {esps.length > 0 && (
+      <span class="cp-pest__esps">
+        {esps.map((e, i) => <button type="button" data-eje={e.id} class="cp-pest__esp c-esp" aria-pressed={i === 0 ? 'true' : 'false'}><span class="cp-vivo" aria-hidden="true"></span><span>Especial {e.nombre}</span></button>)}
+      </span>
+    )}
     <button type="button" data-eje="todo" aria-pressed={esp ? 'false' : 'true'}><i class="c-todo"></i><span>Todos</span></button>
     {datos.ejes.map((e) => <button type="button" data-eje={e.id} aria-pressed="false" aria-label={e.nombre}><i class={`c-${e.id}`}></i><span class="cp-largo">{e.nombre}</span><span class="cp-corto" aria-hidden="true">{CORTO[e.id] ?? e.nombre}</span></button>)}
   </nav>
 
-  {esp && (
-    <aside class="cp-izq cp-solo-esp cp-esp-izq">
+  {esps.map((esp, i) => (
+    <aside class:list={['cp-izq cp-solo-esp cp-esp-izq', { 'cp-on': i === 0 }]} data-esp={esp.id}>
       <p class="cp-kick cp-kick--esp"><span class="cp-vivo" aria-hidden="true"></span>Especial · Análisis estratégico</p>
       <H class="cp-h c-esp">{esp.nombre}</H>
       <p class="cp-esp-tit">{esp.titulo}</p>
       {esp.lectura && (
         <div class="cp-esp-lec">
-          <p class="cp-sub">La lectura de Martín Sarthou</p>
+          <p class="cp-sub">{esp.borrador ? 'La lectura (borrador, sin firmar)' : 'La lectura de Martín Sarthou'}</p>
           <p>{esp.lectura}</p>
           <a href={`${esp.url}#lectura`}>Leer la lectura completa <span aria-hidden="true">→</span></a>
         </div>
       )}
       <a class="cp-esp-cta" href={esp.url}>Seguir el especial <span aria-hidden="true">→</span></a>
       <ul class="cp-esp-ley">
-        {esp.cats.map((k) => <li class={`c-${k}`}><i></i>{CATEGORIAS[k]}</li>)}
+        {esp.cats.map((k) => <li style={color(esp, k)}><i></i>{esp.nombreCat(k)}</li>)}
         <li class="cp-esp-ley__nota">Cada punto es un lugar de los hechos: brilla más donde hay más.</li>
       </ul>
     </aside>
-  )}
+  ))}
 
   <section class="cp-izq cp-solo-ejes cp-lista" aria-labelledby="cp-capa">
     <header class="cp-cab">
@@ -198,16 +206,16 @@ const datos = {
     <p id="cp-aviso" class="cp-voz" role="status"></p>
   </section>
 
-  {esp && (
-    <aside class="cp-der cp-solo-esp cp-esp-der">
-      <p class="cp-fecha"><b id="cp-esp-hora" data-iso={esp.iso}>Actualizado a las {esp.hora}</b><span>Se revisa cada hora</span></p>
+  {esps.map((esp, i) => (
+    <aside class:list={['cp-der cp-solo-esp cp-esp-der', { 'cp-on': i === 0 }]} data-esp={esp.id}>
+      <p class="cp-fecha"><b class="cp-esp-hora" data-iso={esp.iso}>Actualizado a las {esp.hora}</b><span>{esp.cadencia}</span></p>
       <p class="cp-cifra"><span class="cp-num">{esp.total}</span><small>hechos y declaraciones con fuente, desde el {esp.desde}</small></p>
       {esp.nuevos > 0 && <p class="cp-resto">{esp.nuevos} {esp.nuevos === 1 ? 'nuevo' : 'nuevos'} en las últimas tres horas.</p>}
       <div class="cp-ult">
         <p class="cp-sub">Lo último</p>
         <ol>
           {esp.ultimos.map((u) => (
-            <li class={`c-${u.cat}`}><a href={`${esp.url}#e-${u.id}`}><span class="cp-ult__k"><i></i>{CATEGORIAS[u.cat]} · {u.cu}{u.nuevo && <em>Nuevo</em>}</span><b>{u.ti}</b></a></li>
+            <li style={color(esp, u.cat)}><a href={`${esp.url}#e-${u.id}`}><span class="cp-ult__k"><i></i>{esp.nombreCat(u.cat)} · {u.cu}{u.nuevo && <em>Nuevo</em>}</span><b>{u.ti}</b></a></li>
           ))}
         </ol>
       </div>
@@ -218,7 +226,7 @@ const datos = {
         </div>
       )}
     </aside>
-  )}
+  ))}
 
   <div class="cp-tira cp-solo-ejes" role="group" aria-label="Las últimas semanas">
     <p class="cp-tira__t"><span>Señales que escalan, últimas {eds.length} semanas</span><b id="cp-sem"></b></p>
@@ -240,7 +248,7 @@ const datos = {
 
   <footer class="cp-pie">
     <p><b>Cómo se hace.</b> Cada señal del monitor ilumina su lugar: el brillo crece con su intensidad (1 a 3) y es mayor si escala.{esp && ` En la pestaña del especial, cada punto es un lugar de los hechos publicados, con el color de su categoría.`} La textura en movimiento es decorativa, no representa datos. Es una forma de mirar el monitor, no una medición.</p>
-    <p><b>Fuentes.</b> Señales: Monitor Señales de LIMINAL, edición semanal con actualizaciones diarias; las semanas van desde el {fechaCorta(primera.fechaEdicion)}.{esp && ` Especial ${esp.nombre}: seguimiento de LIMINAL, con la fuente enlazada en cada hecho.`} Luces nocturnas: NASA Earth Observatory, Black Marble. Costas y fronteras: Natural Earth.</p>
+    <p><b>Fuentes.</b> Señales: Monitor Señales de LIMINAL, edición semanal con actualizaciones diarias; las semanas van desde el {fechaCorta(primera.fechaEdicion)}.{esp && ` ${esps.length > 1 ? 'Especiales' : 'Especial'} ${esps.map((e) => e.nombre).join(' y ')}: seguimiento de LIMINAL, con la fuente enlazada en cada hecho.`} Luces nocturnas: NASA Earth Observatory, Black Marble. Costas y fronteras: Natural Earth.</p>
   </footer>
 
   <script is:inline type="application/json" id="cp-datos" set:html={JSON.stringify(datos)} />
@@ -306,9 +314,10 @@ main:has(#cp){padding-top:0!important}
 
 
 /* especial: pestaña primera, abierta de entrada */
-#cp{--esp:#ee7a5f;--eeuu:#ee7a5f;--cuba:#e4ba27;--terreno:#e6e8e5;--diplomacia:#79aee0;--uruguay:#6cc4a1;--antes:#8a99ad}
-#cp .c-esp{--c:var(--esp)}#cp .c-eeuu{--c:var(--eeuu)}#cp .c-cuba{--c:var(--cuba)}#cp .c-terreno{--c:var(--terreno)}#cp .c-diplomacia{--c:var(--diplomacia)}#cp .c-uruguay{--c:var(--uruguay)}#cp .c-antes{--c:var(--antes)}
-#cp .cp-solo-esp{display:none}#cp.cp-esp-on .cp-solo-esp{display:grid}#cp.cp-esp-on .cp-solo-ejes{display:none}
+#cp{--esp:#ee7a5f;--nuevo:#e4ba27}
+#cp .c-esp{--c:var(--esp)}
+.cp-pest__esps{display:contents}
+#cp .cp-solo-esp{display:none}#cp.cp-esp-on .cp-solo-esp.cp-on{display:grid}#cp.cp-esp-on .cp-solo-ejes{display:none}
 .cp-vivo{width:9px;height:9px;border-radius:50%;background:var(--esp);box-shadow:0 0 0 0 #ee7a5f99;animation:cp-latido 2s infinite;flex:none}
 @keyframes cp-latido{0%{box-shadow:0 0 0 0 #ee7a5f99}70%{box-shadow:0 0 0 8px #ee7a5f00}100%{box-shadow:0 0 0 0 #ee7a5f00}}
 #cp .cp-pest .cp-pest__esp{color:var(--ink);box-shadow:inset 0 0 0 1px #ee7a5f66}
@@ -332,7 +341,7 @@ main:has(#cp){padding-top:0!important}
 #cp .cp-ult a:hover b{text-decoration:underline;text-underline-offset:3px}
 .cp-ult__k{display:flex;align-items:center;justify-content:flex-end;gap:6px;font-size:11.5px;color:var(--ink2)}
 .cp-ult__k i{width:7px;height:7px;border-radius:50%;background:var(--c)}
-.cp-ult__k em{font-style:normal;font-weight:700;font-size:10.5px;color:#09131f;background:var(--cuba);padding:0 6px;border-radius:3px}
+.cp-ult__k em{font-style:normal;font-weight:700;font-size:10.5px;color:#09131f;background:var(--nuevo);padding:0 6px;border-radius:3px}
 .cp-ult b{font-size:13.5px;line-height:1.3;font-weight:700}
 .cp-viene li{font-size:12.5px;line-height:1.35;color:var(--ink2)}.cp-viene b{color:var(--ink);font-weight:700}
 @media(min-width:901px){#cp.cp-esp-on .cp-ficha{right:auto;left:50%;transform:translateX(-50%);bottom:22px}}
@@ -356,7 +365,8 @@ main:has(#cp){padding-top:0!important}
  .cp-pest{left:10px;right:10px;transform:none;max-width:none;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;border-radius:12px}
  #cp .cp-pest button{flex-direction:column;justify-content:center;gap:5px;min-height:46px;padding:4px 2px;border-radius:9px;font-size:11.5px}
  .cp-largo{display:none}.cp-corto{display:inline}
- #cp .cp-pest .cp-pest__esp{grid-column:1/-1;flex-direction:row;min-height:38px;font-size:13px;margin-bottom:2px}
+ .cp-pest__esps{grid-column:1/-1;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:2px;margin-bottom:2px}
+ #cp .cp-pest .cp-pest__esp{flex-direction:row;min-height:38px;font-size:13px}
 }
 
 /* lista de señales: se lee de entrada en cada pestaña del monitor */
