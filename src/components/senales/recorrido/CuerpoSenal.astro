@@ -5,6 +5,7 @@
  * las dos digan lo mismo con el mismo orden.
  */
 import { type Senal, fechaCorta } from '../../../lib/senales';
+import TextoHecho from '../TextoHecho.astro';
 
 interface Props {
   s: Senal;
@@ -22,7 +23,7 @@ const { s, fechaEdicion } = Astro.props;
   </dl>
 )}
 <h4 class="rot">El hecho</h4>
-<p>{s.hecho}</p>
+<div class="hecho"><TextoHecho texto={s.hecho} /></div>
 <h4 class="rot">La lectura</h4>
 <p class="la-lectura">{s.lectura}</p>
 <p class="fuente">

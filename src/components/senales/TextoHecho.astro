@@ -1,0 +1,7 @@
+---
+/** El hecho de una señal, un párrafo por oración y las fuentes en un tono más bajo. El texto es el del JSON, entero. */
+import { parrafos } from '../../lib/parrafos';
+interface Props { texto: string }
+const { texto } = Astro.props;
+---
+{parrafos(texto).map((p) => <p>{p.map((x) => (x.cita ? <span class="cita">{x.t}</span> : x.t))}</p>)}

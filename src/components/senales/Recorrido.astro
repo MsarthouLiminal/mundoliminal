@@ -2,8 +2,10 @@
 /**
  * Recorrido: el monitor Señales como lectura guiada.
  *
- * Arriba, la síntesis de la semana y el pulso por eje. Después, una señal por
- * vez (hecho, lectura y fuente), con un índice fijo al costado. El globo vive
+ * Arriba, la síntesis de la semana y la lista de señales con su título, por eje:
+ * desde ahí se salta a cualquiera. Después, una señal por vez (hecho, lectura y
+ * fuente), con un índice fijo al costado y el salto a la siguiente, y al final el
+ * pulso de las últimas semanas. El globo vive
  * solo en la portada. El color dice una sola cosa: si la señal escala, afloja
  * o se sostiene. Todo sale del JSON de la edición, así que cada publicación lo
  * actualiza solo. La versión de sala, a pantalla completa, sigue siendo el
@@ -23,7 +25,7 @@ import {
   umHasta,
   umVigente,
 } from '../../lib/senales';
-import { cuenta, conteoEje, dos } from '../../lib/recorrido';
+import { cuenta, conteoEje, dos, mayuscula, resto } from '../../lib/recorrido';
 
 interface Props {
   edicion: Edicion;
@@ -33,6 +35,10 @@ interface Props {
 
 const { edicion, archivada = false } = Astro.props;
 const actualizada = ultimaActualizacion(edicion);
+const general = cuenta(edicion.ejes.flatMap((e) => e.senales));
+/** Todas las activas, en el orden de la página: para ir a la siguiente. */
+const seguidas = edicion.ejes.flatMap((e) => e.senales);
+const siguiente = (n: number) => seguidas[seguidas.findIndex((s) => s.n === n) + 1];
 const TEND: Record<string, string> = { escala: 'Escala', estable: 'Se sostiene', afloja: 'Afloja' };
 /** El eje de conflictos lleva focos en el mapa: su lista de "también" los muestra en el globo. */
 const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && edicion.focos.some((f) => f.eje === ejeId);
@@ -67,7 +73,32 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
         </header>
 
         <section class="paso paso--inicio" data-tipo="inicio" id="senales">
-          <Pulso edicion={edicion} archivada={archivada} />
+          <h2 class="sintesis__titular">
+            {general.escala > 0 ? <><b>{general.escala}</b> de {seguidas.length} señales {general.escala === 1 ? 'escala' : 'escalan'}</> : <>Ninguna de las {seguidas.length} señales escala</>}
+          </h2>
+          <p class="sintesis__resto">{resto(general) ? `${mayuscula(resto(general))}.` : 'Ninguna afloja.'} Tocá un título para leer esa señal.</p>
+          <nav class="tabla" aria-label="Las señales de la semana">
+            {edicion.ejes.filter((e) => e.senales.length).map((eje) => (
+              <div class="tabla__eje">
+                <h3><a href={`#${eje.slug}`}>{eje.nombre}</a></h3>
+                <ol>
+                  {eje.senales.map((s) => (
+                    <li class="senal">
+                      <a href={`#senal-${s.n}`}>
+                        <span class="tabla__k">
+                          <i class={`ico ico--${s.tendencia}`}></i><span class="solo-voz">{TEND[s.tendencia]}. </span>
+                          <b>{s.corto ?? s.lugarMapa}</b>
+                          <span>{fechaCorta(s.fecha)}</span>
+                          {s.ultimoMomento && <span class="tabla__um" data-um-hasta={umHasta(s)} hidden={!umVigente(s)}>Último momento</span>}
+                        </span>
+                        <span class="tabla__t">{s.titulo}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            ))}
+          </nav>
         </section>
 
         {edicion.ejes.map((eje, i) => (
@@ -109,7 +140,13 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
                 )}
                 <h3>{s.titulo}</h3>
                 <CuerpoSenal s={s} fechaEdicion={edicion.fechaEdicion} />
-                {!archivada && <p class="al-globo"><a href={`/#ver-${s.n}`}>Ver {s.corto ?? s.lugarMapa} en el globo →</a></p>}
+                <nav class="sigue" aria-label={`Desde ${s.corto ?? s.lugarMapa}`}>
+                  {siguiente(s.n) && (
+                    <a class="sigue__otra" href={`#senal-${siguiente(s.n).n}`}><span>Siguiente señal</span><b>{siguiente(s.n).titulo}</b></a>
+                  )}
+                  <a href="#senales">Todas las señales</a>
+                  {!archivada && <a href={`/#ver-${s.n}`}>Ver en el globo</a>}
+                </nav>
               </article>
             ))}
 
@@ -156,6 +193,11 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
             )}
           </>
         ))}
+
+        <section class="paso paso--pulso" id="pulso">
+          <h2>El pulso, semana a semana</h2>
+          <Pulso edicion={edicion} archivada={archivada} sinTitular />
+        </section>
       </div>
     </div>
 
@@ -186,6 +228,17 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
   abrir();
   addEventListener('hashchange', abrir);
   import '../../scripts/ultimo-momento.ts';
+
+  // El índice del costado marca la señal que se está leyendo.
+  const enlaces = new Map([...document.querySelectorAll<HTMLAnchorElement>('.indice li a')].map((a) => [a.hash.slice(1), a]));
+  const mira = new IntersectionObserver((es) => {
+    for (const e of es) {
+      if (!e.isIntersecting) continue;
+      enlaces.forEach((a) => a.removeAttribute('aria-current'));
+      enlaces.get(e.target.id)?.setAttribute('aria-current', 'true');
+    }
+  }, { rootMargin: '-20% 0px -70% 0px' });
+  document.querySelectorAll('.paso--senal').forEach((s) => mira.observe(s));
 </script>
 
 <style is:global>
@@ -198,6 +251,39 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
   .rec--recorrido .indice li a:hover { text-decoration: underline; }
   .rec--recorrido .paso--senal, .rec--recorrido .paso--eje, .rec--recorrido .paso--radar { min-height: 0; }
   .rec--recorrido .paso { padding-block: clamp(32px, 5vh, 56px); }
-  .rec--recorrido .al-globo a { font-weight: 700; }
+  /* Letra más grande en lo chico: se lee en el teléfono sin agrandar la página. */
+  .rec--recorrido { --fs-rot: .82rem; --fs-chico: .94rem; --fs-lectura: 1.16rem; }
+  .rec--recorrido .rot { letter-spacing: .04em; text-transform: none; font-weight: 700; }
+  .rec--recorrido .um { font-size: .88rem; }
+  .rec--recorrido .um--vigente { letter-spacing: 0; text-transform: none; }
+  .rec--recorrido .indice li a[aria-current] { color: var(--escala); }
+  .rec--recorrido .sintesis__titular { font-size: clamp(2.2rem, 4.4vw, 3.2rem); }
+  .rec--recorrido .paso--inicio { padding-top: 26px; }
+  .rec--recorrido .solo-voz { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  /* La lista de arriba: todos los títulos, por eje */
+  .rec--recorrido .tabla { display: grid; gap: 30px; margin-top: 28px; }
+  .rec--recorrido .tabla h3 { font-size: 1.5rem; line-height: 1.1; padding-bottom: 8px; }
+  .rec--recorrido .tabla h3 a { text-decoration: none; }
+  .rec--recorrido .tabla h3 a:hover { text-decoration: underline; text-decoration-thickness: 2px; }
+  .rec--recorrido .tabla li { max-width: none; border-top: 1px solid var(--regla); }
+  .rec--recorrido .tabla li a { display: grid; gap: 4px; min-height: 56px; padding: 12px 10px 13px; margin-inline: -10px; text-decoration: none; }
+  .rec--recorrido .tabla li a:hover { background: var(--panel); }
+  .rec--recorrido .tabla li a:hover .tabla__t { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+  .rec--recorrido .tabla__k { display: flex; flex-wrap: wrap; align-items: center; gap: 2px 10px; font-size: .9rem; line-height: 1.35; color: var(--meta); }
+  .rec--recorrido .tabla__k b { color: var(--tinta); }
+  .rec--recorrido .tabla__um { padding: 0 8px; background: var(--tinta-fuerte); color: var(--fondo); font-weight: 700; }
+  .rec--recorrido .tabla__t { font-size: 1.14rem; font-weight: 700; line-height: 1.3; color: var(--tinta-fuerte); text-wrap: pretty; }
+  /* El hecho, un párrafo por oración y la fuente de cada dato más abajo de tono */
+  .rec--recorrido .hecho { display: grid; gap: 14px; font-size: 1.06rem; line-height: 1.62; }
+  .rec--recorrido .paso--senal .rot + .hecho, .rec--recorrido .antes__cuerpo .rot + .hecho { margin-top: 8px; }
+  .rec--recorrido .hecho p:first-child { color: var(--tinta-fuerte); }
+  .rec--recorrido .hecho .cita { color: var(--meta); font-size: .92em; }
+  /* Al pie de cada señal, adónde seguir */
+  .rec--recorrido .sigue { display: flex; flex-wrap: wrap; gap: 12px 26px; align-items: center; margin-top: 30px; }
+  .rec--recorrido .sigue a { display: inline-flex; align-items: center; min-height: 44px; font-weight: 700; text-decoration-color: var(--meta); }
+  .rec--recorrido .sigue .sigue__otra { flex: 1 1 100%; max-width: 62ch; flex-direction: column; align-items: flex-start; gap: 3px; padding: 14px 18px; border: 1px solid var(--regla); text-decoration: none; }
+  .rec--recorrido .sigue .sigue__otra:hover { background: var(--panel); }
+  .rec--recorrido .sigue .sigue__otra span { font-size: .9rem; font-weight: 400; color: var(--meta); }
+  .rec--recorrido .paso--pulso h2 { font-size: clamp(1.9rem, 3.4vw, 2.6rem); }
   @media (max-width: 860px) { .rec--recorrido .indice { position: static; max-height: none; padding: 20px 0 0; } .rec--recorrido .indice > div { display: none; } }
 </style>

@@ -9,6 +9,12 @@
  * Si hay un especial activo, su pestaña ("esp") va primera y el globo abre en
  * ella: un punto por lugar de los hechos del especial, con el color de su
  * categoría. Sus paneles vienen armados desde el servidor.
+ *
+ * En las pestañas del monitor manda la lista de señales (también armada en el
+ * servidor): cada título abre su hecho, su lectura y su fuente. Con lugar al
+ * costado del globo, la primera ya viene abierta; en el teléfono se ven todos
+ * los títulos y cada uno se abre en su lugar. El punto del globo y el título son
+ * la misma señal. "/#ver-7" abre la portada en esa señal.
  */
 const $ = (i) => document.getElementById(i), R = Math.PI / 180;
 const ROOT = $('cp'), BASE = ROOT.dataset.base, D = JSON.parse($('cp-datos').textContent);
@@ -19,13 +25,6 @@ const PESO_T = { escala: 1, estable: 0.72, afloja: 0.45 };
 const E = D.especial;
 const COL_ESP = { eeuu: [0.93, 0.48, 0.37], cuba: [0.89, 0.73, 0.15], terreno: [0.9, 0.91, 0.9], diplomacia: [0.47, 0.68, 0.88], uruguay: [0.42, 0.77, 0.63], antes: [0.54, 0.6, 0.68] };
 const NOMBRE = Object.fromEntries(D.ejes.map((e) => [e.id, e.nombre]));
-const QUE = {
-  todo: 'Las señales de los cuatro ejes del monitor, cada una en el lugar del hecho. Cada eje tiene su color.',
-  con: 'Dónde está el conflicto que el monitor sigue esta semana: guerras, ataques, crisis y sus derrames.',
-  ia: 'Dónde se mueve la infraestructura de la inteligencia artificial: data centers, chips, energía y regulación. Debajo, las luces de las ciudades.',
-  min: 'Dónde se disputa el acceso a los minerales críticos: producción, refinación, controles y acuerdos.',
-  cho: 'Dónde se aprietan los flujos del comercio y la energía: estrechos, canales, puertos y rutas.',
-};
 const MAX = 64;
 const v3 = (la, lo, r = 1) => new THREE.Vector3(Math.cos(la * R) * Math.cos(lo * R) * r, Math.sin(la * R) * r, -Math.cos(la * R) * Math.sin(lo * R) * r);
 
@@ -98,10 +97,16 @@ function camara() {
   const u = v3(c.lat, c.lon), e = new THREE.Vector3(-Math.sin(c.lon * R), 0, -Math.cos(c.lon * R)), n = new THREE.Vector3().crossVectors(u, e);
   const f = n.multiplyScalar(Math.cos(c.h * R)).addScaledVector(e, Math.sin(c.h * R));
   cam.position.copy(u).addScaledVector(u, c.r * Math.sin(c.p * R)).addScaledVector(f, -c.r * Math.cos(c.p * R));
-  cam.up.copy(f); cam.lookAt(u); cam.aspect = EW() / EH(); cam.setViewOffset(EW(), EH(), 0, -BAJA, EW(), EH()); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
+  cam.up.copy(f); cam.lookAt(u); cam.aspect = EW() / EH(); cam.setViewOffset(EW(), EH(), CORRE, -BAJA, EW(), EH()); cam.updateProjectionMatrix(); cam.updateMatrixWorld();
 }
-const ajuste = () => Math.max(1, Math.min(2.4, 1.1 / (EW() / EH())));
-let BAJA = 0; // corre el globo hacia abajo lo que ocupan las pestañas
+/** Lo que ocupan, a cada lado del globo, la lista y la señal abierta. En el especial y en el teléfono, nada. */
+function costados() {
+  if (eje === 'esp' || EW() < 901) return [0, 0];
+  const ancho = (q) => (q ? q.getBoundingClientRect().width + 40 : 0);
+  return [ancho(ROOT.querySelector('.cp-lista')), alCostado() ? ancho(ROOT.querySelector('.cp-s__c:not([hidden])')) : 0];
+}
+const ajuste = () => { const [a, b] = costados(); return Math.max(1, Math.min(2.4, (a + b ? 0.95 : 1.1) / ((EW() - a - b) / EH()))); };
+let BAJA = 0, CORRE = 0, CENTRO = 0; // corren el globo: abajo, lo que ocupan las pestañas; al costado, para centrarlo en el lugar libre
 
 /* ---------- datos por semana, con transición ---------- */
 const peso = (s) => (0.55 + 0.25 * s.i) * (PESO_T[s.t] ?? 0.7);
@@ -144,8 +149,9 @@ function armarMarcas() {
   }
   marcas = lista.map((x) => {
     const b = document.createElement('button'), i = document.createElement('i'), l = document.createElement('span');
-    b.className = 'cp-m c-' + x.e; b.type = 'button'; b.setAttribute('aria-label', `${x.c}: ${x.ti}`); b.title = x.c;
-    l.textContent = x.c; b.append(i, l); b.onclick = () => ficha(x); $('cp-marcas').append(b);
+    b.className = 'cp-m c-' + x.e + (x.um > Date.now() ? ' um' : ''); b.type = 'button'; b.setAttribute('aria-label', `${x.c}: ${x.ti}`); b.title = x.c;
+    l.textContent = x.c; b.append(i, l); b.onclick = () => (enLista(x) ? abrir(x.n, { mover: true }) : ficha(x)); $('cp-marcas').append(b);
+    if (enLista(x)) { b.tabIndex = -1; b.setAttribute('aria-hidden', 'true'); } // con teclado o lector de pantalla, la señal está en la lista
     return { x, b, l, p: v3(x.la, x.lo, 1.002) };
   });
   sucio = true;
@@ -153,9 +159,10 @@ function armarMarcas() {
 let tapas = [];
 function medirTapas() {
   const e = $('cp-esc').getBoundingClientRect();
-  tapas = ['.cp-izq', '.cp-der', '.cp-pest', '#cp-ficha'].map((s) => ROOT.querySelector(s)).filter((x) => x && !x.hidden).map((x) => x.getBoundingClientRect())
+  const [izq, der] = costados(); CENTRO = (der - izq) / 2; if (quieto) CORRE = CENTRO;
+  tapas = [...ROOT.querySelectorAll('.cp-izq, .cp-der, .cp-tira, .cp-pest, #cp-ficha, .cp-s__c')].filter((x) => !x.hidden).map((x) => x.getBoundingClientRect())
     .filter((r) => r.width && r.bottom > e.top && r.top < e.bottom).map((r) => [r.left - e.left - 8, r.top - e.top - 6, r.right - e.left + 8, r.bottom - e.top + 6, null]);
-  const p = ROOT.querySelector('.cp-pest').getBoundingClientRect(); BAJA = Math.max(0, Math.min(40, (p.bottom - e.top) * 0.45)); sucio = true;
+  const p = ROOT.querySelector('.cp-pest').getBoundingClientRect(); BAJA = Math.max(0, Math.min(40, (p.bottom - e.top) * 0.45)) * (izq ? 0.4 : 1); sucio = true;
 }
 function ubicar() {
   const W = EW(), H = EH(), cp = cam.position, oc = [...tapas], d = new THREE.Vector3();
@@ -214,27 +221,78 @@ $('cp-ficha').querySelector('.cp-ficha__x').onclick = () => {
   const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 }, 1400);
 };
 
+/* ---------- la lista: cada señal con su título y, al abrirla, su hecho, su lectura y su fuente ---------- */
+const HOY = D.semanas.length - 1, FILAS = [...ROOT.querySelectorAll('.cp-s')];
+const alCostado = () => matchMedia('(min-width:1180px)').matches; // hay lugar para leer al lado del globo
+const fila = (n) => FILAS.find((f) => +f.dataset.n === n);
+const aLaVista = () => FILAS.filter((f) => eje === 'todo' || f.closest('[data-grupo]').dataset.grupo === eje);
+function enLista(x) { return !x.esp && semana === HOY && !!fila(x.n); }
+function cerrar() {
+  FILAS.forEach((f) => { f.querySelector('.cp-s__b').setAttribute('aria-expanded', 'false'); f.querySelector('.cp-s__c').hidden = true; });
+  sel = null;
+}
+/** Abre una señal de la lista. mover: lleva la lista hasta ella; foco: también el foco del teclado; lejos: deja el globo abierto, sin acercarse. */
+function abrir(n, { mover = false, foco = false, lejos = false } = {}) {
+  const f = fila(n), x = D.semanas[HOY].s.find((s) => s.n === n); if (!f || !x) return;
+  cerrar(); sel = x; $('cp-ficha').hidden = true;
+  const b = f.querySelector('.cp-s__b'), c0 = f.querySelector('.cp-s__c'), vistas = aLaVista(), i = vistas.indexOf(f);
+  b.setAttribute('aria-expanded', 'true'); c0.hidden = false;
+  const texto = c0.querySelector('.cp-s__rollo'); texto.scrollTop = 0; if (alCostado()) texto.tabIndex = 0; else texto.removeAttribute('tabindex');
+  for (const k of c0.querySelectorAll('[data-paso]')) { const o = vistas[i + +k.dataset.paso]; k.hidden = !o; if (o) k.setAttribute('aria-label', `${+k.dataset.paso > 0 ? 'Siguiente' : 'Anterior'}: ${o.querySelector('.cp-s__t').textContent}`); }
+  if (foco) b.focus({ preventScroll: true });
+  if (mover) {
+    const r = b.getBoundingClientRect(), suave = quieto ? 'auto' : 'smooth';
+    if (EW() > 900) { const q = $('cp-senales'), m = q.getBoundingClientRect(); if (r.top < m.top || r.bottom > m.bottom - 30) q.scrollBy({ top: r.top - m.top - 40, behavior: suave }); } else f.scrollIntoView({ block: 'start', behavior: suave });
+  }
+  medirTapas();
+  const e = encuadre(), cerca = v3(e.lat, e.lon).angleTo(v3(x.la, x.lo)) / R < 50;
+  if (lejos) ir({ ...(cerca ? e : { lat: x.la * 0.7, lon: x.lo }), r: Math.max(2, e.r) * ajuste(), p: 90 }); else ir({ lat: x.la, lon: x.lo, r: 1.75 * ajuste(), p: 88 }, 1400);
+  sucio = true;
+}
+/** Con lugar al costado del globo, la primera señal de la pestaña ya viene abierta. */
+function abrirPrimera() { const f = aLaVista()[0]; if (f && semana === HOY && alCostado()) abrir(+f.dataset.n, { lejos: true }); }
+function soltar() { cerrar(); medirTapas(); const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 }, 1400); }
+FILAS.forEach((f) => {
+  const n = +f.dataset.n, b = f.querySelector('.cp-s__b');
+  b.onclick = () => { if (b.getAttribute('aria-expanded') === 'true') return soltar(); const antes = b.getBoundingClientRect().top; abrir(n); if (EW() <= 900) { const d = b.getBoundingClientRect().top - antes; if (Math.abs(d) > 1) scrollBy(0, d); } };
+  f.querySelector('.cp-s__x').onclick = () => { soltar(); b.focus(); };
+  f.querySelectorAll('[data-paso]').forEach((k) => (k.onclick = () => { const v = aLaVista(), o = v[v.indexOf(f) + +k.dataset.paso]; if (o) abrir(+o.dataset.n, { mover: true, foco: true }); }));
+});
+ROOT.addEventListener('keydown', (e) => { if (e.key === 'Escape' && e.target.closest?.('.cp-s__c')) { const b = e.target.closest('.cp-s').querySelector('.cp-s__b'); soltar(); b.focus(); } });
+$('cp-hoy').onclick = () => { parar(); irSemana(HOY); abrirPrimera(); $('cp-rango').focus({ preventScroll: true }); };
+
+/** Una semana anterior: los títulos de esa edición, cada uno con su enlace. */
+function listaVieja(s) {
+  const el = (q, k, txt) => { const o = document.createElement(q); if (k) o.className = k; if (txt) o.textContent = txt; return o; };
+  $('cp-viejas').replaceChildren(...D.ejes.filter((g) => (eje === 'todo' || g.id === eje) && s.s.some((x) => x.e === g.id)).map((g) => {
+    const sec = el('section', 'cp-grupo c-' + g.id), ol = el('ol');
+    sec.append(el('h3', 'cp-grupo__t', g.nombre), ol);
+    for (const x of s.s.filter((y) => y.e === g.id)) {
+      const li = el('li', 'cp-s'), a = el('a', 'cp-v'), k = el('span', 'cp-s__k');
+      a.href = `${s.url}#senal-${x.n}`; k.append(el('b', '', x.c), el('span', '', x.f)); a.append(k, el('span', 'cp-s__t', x.ti)); li.append(a); ol.append(li);
+    }
+    return sec;
+  }));
+}
+
 /* ---------- paneles ---------- */
-function frase(n, total) { return `de ${total} ${total === 1 ? 'señal' : 'señales'} ${n === 1 ? 'escala' : 'escalan'}`; }
+function frase(n, total) { return !total ? 'Sin señales' : !n ? `Ninguna de ${total} escala` : `${n} de ${total} ${total === 1 ? 'señal' : 'señales'} ${n === 1 ? 'escala' : 'escalan'}`; }
 function paneles() {
-  ROOT.classList.toggle('cp-esp-on', eje === 'esp');
+  ROOT.classList.toggle('cp-esp-on', eje === 'esp'); ROOT.classList.toggle('cp-todos', eje === 'todo');
   if (eje === 'esp') { ROOT.style.setProperty('--c', 'var(--esp)'); return; }
-  const s = D.semanas[semana], lista = s.s.filter((x) => eje === 'todo' || x.e === eje);
-  const esc = lista.filter((x) => x.t === 'escala').length, est = lista.filter((x) => x.t === 'estable').length, afl = lista.filter((x) => x.t === 'afloja').length;
+  const s = D.semanas[semana], lista = s.s.filter((x) => eje === 'todo' || x.e === eje), hoy = semana === HOY;
   ROOT.style.setProperty('--c', eje === 'todo' ? 'var(--todo)' : `var(--${eje})`);
   $('cp-capa').textContent = eje === 'todo' ? 'Todos los ejes' : NOMBRE[eje];
-  $('cp-que').textContent = QUE[eje];
-  $('cp-ed').textContent = `Semana ${s.sem}, del ${s.fecha}`;
-  $('cp-cuantas').textContent = `${lista.length} en la semana`;
-  $('cp-sem').textContent = `Semana ${s.sem}`;
-  $('cp-fecha').textContent = `Edición del ${s.fecha}`;
-  $('cp-num').textContent = String(esc);
-  $('cp-num-txt').textContent = frase(esc, lista.length);
-  const r = [est && `${est} ${est === 1 ? 'se sostiene' : 'se sostienen'}`, afl && `${afl} ${afl === 1 ? 'afloja' : 'aflojan'}`].filter(Boolean);
-  $('cp-resto').textContent = r.length ? r.join(' y ').replace(/^./, (l) => l.toUpperCase()) + '.' : (lista.length ? 'Ninguna afloja.' : '');
-  $('cp-rango').value = semana;
+  $('cp-cuenta').textContent = frase(lista.filter((x) => x.t === 'escala').length, lista.length) + '.';
+  $('cp-ed').textContent = `Semana ${s.sem}, edición del ${s.fecha}.`;
+  $('cp-sem').textContent = `Semana ${s.sem}, ${s.fecha}`;
+  $('cp-rango').value = semana; $('cp-rango').setAttribute('aria-valuetext', `Semana ${s.sem}, del ${s.fecha}`);
+  $('cp-hoy').hidden = hoy; $('cp-viejas').hidden = hoy;
+  ROOT.querySelectorAll('[data-grupo]').forEach((g) => (g.hidden = !hoy || !(eje === 'todo' || g.dataset.grupo === eje)));
+  if (!hoy) { if (sel && !sel.esp) cerrar(); listaVieja(s); }
   curva();
 }
+function avisar() { if (eje !== 'esp') $('cp-aviso').textContent = `${$('cp-capa').textContent}. ${$('cp-cuenta').textContent} ${$('cp-ed').textContent}`; }
 function curva() {
   const vals = D.semanas.map((s) => s.s.filter((x) => (eje === 'todo' || x.e === eje) && x.t === 'escala').length);
   const mx = Math.max(1, ...vals), n = vals.length, X = (i) => (i / (n - 1)) * 236 + 2, Y = (v) => 60 - (v / mx) * 54;
@@ -261,14 +319,16 @@ function encuadre() {
 const LUZ = { esp: 0.45, ia: 1 };
 function elegirEje(id) {
   if (id === 'esp' && !E) id = 'todo';
-  eje = id; sel = null; $('cp-ficha').hidden = true; if (id === 'esp') parar();
+  eje = id; cerrar(); $('cp-ficha').hidden = true; if (id === 'esp') parar();
   document.querySelectorAll('[data-eje]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.eje === id));
   for (const k of Object.keys(objetivo)) objetivo[k] = k === 'esp' ? +(id === 'esp') : +(id === 'todo' || id === k);
   mat && (mat.uniforms.uLuz.value = LUZ[id] ?? 0.15);
+  armarMarcas(); paneles(); avisar(); $('cp-senales').scrollTop = 0;
   const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 });
-  armarMarcas(); paneles(); requestAnimationFrame(medirTapas);
+  if (id !== 'esp') abrirPrimera();
+  requestAnimationFrame(medirTapas);
 }
-function irSemana(i) { semana = Math.max(0, Math.min(D.semanas.length - 1, i)); if (!play) t = semana; armarMarcas(); paneles(); subir(); }
+function irSemana(i) { semana = Math.max(0, Math.min(D.semanas.length - 1, i)); if (!play) t = semana; $('cp-ficha').hidden = true; armarMarcas(); paneles(); avisar(); subir(); requestAnimationFrame(medirTapas); }
 document.querySelectorAll('[data-eje]').forEach((b) => (b.onclick = () => elegirEje(b.dataset.eje)));
 $('cp-rango').oninput = (e) => { parar(); irSemana(+e.target.value); };
 function parar() { play = false; $('cp-play').setAttribute('aria-pressed', 'false'); $('cp-play').firstElementChild.textContent = '▶'; }
@@ -299,6 +359,7 @@ function cuadro(now) {
     if (t >= D.semanas.length - 1) { t = semana = D.semanas.length - 1; parar(); paneles(); }
     cambia = true;
   }
+  if (CORRE !== CENTRO) { CORRE = Math.abs(CENTRO - CORRE) < 0.5 ? CENTRO : CORRE + (CENTRO - CORRE) * Math.min(1, dt * 4); sucio = true; }
   if (cambia) subir();
   if (!quieto) { mat.uniforms.uT.value = now / 1000; sucio = true; }
   if (!sucio) return; sucio = false;
@@ -316,3 +377,12 @@ Object.assign(c, encuadre()); c.r *= ajuste(); medir(); if (mat) mat.uniforms.uL
   }
 }
 armarMarcas(); paneles(); subir(); medirTapas(); requestAnimationFrame(cuadro);
+/** "/#ver-7": viene de /senales y abre esa señal en su eje. */
+function desdeEnlace() {
+  const n = +(location.hash.match(/^#ver-(\d+)$/)?.[1] ?? 0), x = n && D.semanas[HOY].s.find((s) => s.n === n);
+  if (!x) return false;
+  if (semana !== HOY) irSemana(HOY);
+  elegirEje(x.e); abrir(n, { mover: true }); return true;
+}
+addEventListener('hashchange', desdeEnlace);
+if (!desdeEnlace() && eje !== 'esp') abrirPrimera();

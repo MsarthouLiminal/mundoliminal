@@ -15,9 +15,11 @@ interface Props {
   /** id del titular, para nombrar la sección que lo contiene. */
   idTitular?: string;
   archivada?: boolean;
+  /** Sin la cuenta general, cuando la página ya la dijo arriba. */
+  sinTitular?: boolean;
 }
 
-const { edicion, base = '', idTitular, archivada = false } = Astro.props;
+const { edicion, base = '', idTitular, archivada = false, sinTitular = false } = Astro.props;
 const total = contarSenales(edicion);
 const hayAntes = edicion.ejes.some((e) => e.antes.length > 0);
 const general = cuenta(edicion.ejes.flatMap((e) => e.senales));
@@ -38,10 +40,14 @@ const ejes = edicion.ejes.map((eje) => {
 });
 ---
 
-<h2 class="sintesis__titular" id={idTitular}>
-  {general.escala > 0 ? <><b>{general.escala}</b> de {total} señales {general.escala === 1 ? 'escala' : 'escalan'}</> : <>Ninguna de las {total} señales escala</>}
-</h2>
-<p class="sintesis__resto">{resto(general) ? `${mayuscula(resto(general))}.` : 'Ninguna afloja.'}</p>
+{!sinTitular && (
+  <>
+    <h2 class="sintesis__titular" id={idTitular}>
+      {general.escala > 0 ? <><b>{general.escala}</b> de {total} señales {general.escala === 1 ? 'escala' : 'escalan'}</> : <>Ninguna de las {total} señales escala</>}
+    </h2>
+    <p class="sintesis__resto">{resto(general) ? `${mayuscula(resto(general))}.` : 'Ninguna afloja.'}</p>
+  </>
+)}
 
 <div class="pulso">
   {ejes.map(({ eje, c, columnas, lectura }) => (
