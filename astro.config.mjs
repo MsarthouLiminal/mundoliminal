@@ -14,7 +14,7 @@ const vigente = readdirSync(DIR_SENALES)
 
 // Fuera del mapa del sitio: rutas de pilares sin uso, la vista de sala del Big board, el globo, el enlace de la bio
 // de Instagram y la edición vigente.
-const SIN_INDEXAR = [/\/catalogo\/[^/]+\/?$/, /\/senales\/(sala|globo)\/?$/, /\/bio\/?$/];
+const SIN_INDEXAR = [/\/catalogo\/[^/]+\/?$/, /\/senales\/(sala|globo|capas)\/?$/, /\/bio\/?$/];
 if (vigente) SIN_INDEXAR.push(new RegExp(`/senales/${vigente}/?$`));
 
 export default defineConfig({
