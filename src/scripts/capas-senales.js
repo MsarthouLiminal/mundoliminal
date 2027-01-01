@@ -254,7 +254,7 @@ function abrirPrimera() { const v = aLaVista(), f = v.find((o) => o.querySelecto
 function soltar() { cerrar(); medirTapas(); const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 }, 1400); }
 FILAS.forEach((f) => {
   const n = +f.dataset.n, b = f.querySelector('.cp-s__b');
-  b.onclick = () => { if (b.getAttribute('aria-expanded') === 'true') return soltar(); const antes = b.getBoundingClientRect().top; abrir(n); if (EW() <= 900) { const d = b.getBoundingClientRect().top - antes; if (Math.abs(d) > 1) scrollBy(0, d); } };
+  b.onclick = () => { if (b.getAttribute('aria-expanded') === 'true') return soltar(); const antes = b.getBoundingClientRect().top; abrir(n); if (EW() <= 900) { const d = b.getBoundingClientRect().top - antes; if (Math.abs(d) > 1) scrollBy(0, d); if (b.getBoundingClientRect().top > innerHeight * 0.4) f.scrollIntoView({ block: 'start', behavior: quieto ? 'auto' : 'smooth' }); } };
   f.querySelector('.cp-s__x').onclick = () => { soltar(); b.focus(); };
   f.querySelectorAll('[data-paso]').forEach((k) => (k.onclick = () => { const v = aLaVista(), o = v[v.indexOf(f) + +k.dataset.paso]; if (o) abrir(+o.dataset.n, { mover: true, foco: true }); }));
 });
