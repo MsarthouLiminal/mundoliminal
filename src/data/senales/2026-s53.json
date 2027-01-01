@@ -44,6 +44,28 @@
           }
         },
         {
+          "n": 19,
+          "titulo": "EE.UU. e Israel vuelven a atacar Irán, con explosiones en Teherán",
+          "lugar": "Teherán y Mashhad, Irán",
+          "lugarMapa": "Teherán",
+          "lat": 35.69,
+          "lon": 51.39,
+          "etiqueta": "der",
+          "fecha": "2027-01-01",
+          "hecho": "La noche del viernes 1, ya madrugada del sábado en Irán, Estados Unidos e Israel volvieron a bombardear Irán, por orden de Donald Trump, presidente de Estados Unidos, según funcionarios de ese país (Fox News); hubo explosiones en el centro de Teherán y tres en Mashhad (AFP, vía Infobae), donde Israel quiso matar a un alto dirigente iraní, según Reuters (LBC). De confirmarse su alcance, sería el ataque más amplio desde al menos julio (AP, vía Boston 25 News), y llega menos de 48 horas antes de que asuma un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae). Israel hizo sonar las sirenas en todo el país, Jerusalén incluida, como aviso preventivo por posibles misiles (JBizNews y LBC); el jueves 31, Donald Trump había dicho que no había \"nada inminente\" (Townhall).",
+          "lectura": "Donald Trump dijo el jueves que no había nada inminente y el viernes ordenó el ataque, con un Congreso demócrata a punto de asumir. Es probable que el calendario haya pesado tanto como los blancos, porque desde el domingo cada bombardeo va a tener que defenderse ante una mayoría que ya anunció que quiere terminar la guerra.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Irán",
+          "objetivo": "Teherán y Mashhad",
+          "fuente": {
+            "nombre": "Fox News",
+            "url": "https://foxnews.com/world/us-launches-new-strikes-against-iran-after-trump-eisenkot-talks-escalating-pressure-tehran"
+          },
+          "ultimoMomento": true,
+          "actualizado": "2027-01-01T20:22"
+        },
+        {
           "n": 16,
           "titulo": "Etiopía acusa al ejército de Sudán de matar a decenas de civiles",
           "lugar": "Metema, Etiopía / Gedaref, Sudán",
@@ -95,7 +117,8 @@
               "nombre": "Reuters, vía Yahoo",
               "url": "https://www.yahoo.com/news/articles/seven-killed-strike-school-yemens-131433161.html"
             }
-          }
+          },
+          "rotada": "2027-01-01T20:22"
         },
         {
           "n": 2,
@@ -441,14 +464,14 @@
         },
         {
           "n": 7,
-          "titulo": "Ormuz: Londres retira a su personal de Irán por precaución",
+          "titulo": "Ormuz: Londres retiró a su personal de Irán horas antes del ataque",
           "lugar": "Teherán y Bandar Abás, Irán / Sohar, Omán",
           "lugarMapa": "Bandar Abás",
           "lat": 27.18,
           "lon": 56.27,
           "etiqueta": "der",
           "fecha": "2027-01-01",
-          "hecho": "El viernes 1, el Reino Unido informó que retiró por precaución, y de forma temporal, a su personal de la embajada en Teherán, como había hecho en febrero, justo antes de los ataques de Estados Unidos e Israel, y en julio, cuando se reanudaron las hostilidades; Donald Trump, presidente de Estados Unidos, evalúa volver a bombardear Irán, según medios de su país, y dijo que no hay \"nada inminente\" (BBC, vía AOL). El mismo día se conocieron dos incidentes con petroleros frente a Sohar, en Omán, la explosión de un proyectil junto a uno y la caída de otro proyectil cerca de un segundo, sin víctimas informadas, según la agencia británica UKMTO (Reuters, vía Arab News), e Irán dijo que otros dos se incendiaron al chocar con minas en Ormuz, sin confirmación independiente (Anadolu); las explosiones de esa madrugada en Bandar Abás y Qeshm siguen sin causa conocida, y Estados Unidos e Irán niegan un ataque (Euronews). El miércoles 30, otro proyectil había incendiado un buque portavehículos a cinco millas náuticas de Fuyaira, en Emiratos Árabes Unidos (Reuters, vía Al Arabiya), y en la semana previa al jueves 24 los cruces de Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
+          "hecho": "El viernes 1, el Reino Unido informó que retiró por precaución, y de forma temporal, a su personal de la embajada en Teherán, como había hecho en febrero, justo antes de los ataques de Estados Unidos e Israel, y en julio, cuando se reanudaron las hostilidades; horas después, Estados Unidos e Israel volvieron a atacar Irán, según funcionarios de Estados Unidos (Fox News). El mismo día se conocieron dos incidentes con petroleros frente a Sohar, en Omán, la explosión de un proyectil junto a uno y la caída de otro proyectil cerca de un segundo, sin víctimas informadas, según la agencia británica UKMTO (Reuters, vía Arab News), e Irán dijo que otros dos se incendiaron al chocar con minas en Ormuz, sin confirmación independiente (Anadolu); las explosiones de esa madrugada en Bandar Abás y Qeshm siguen sin causa conocida, y Estados Unidos e Irán negaron que esas fueran por un ataque (Euronews). El miércoles 30, otro proyectil había incendiado un buque portavehículos a cinco millas náuticas de Fuyaira, en Emiratos Árabes Unidos (Reuters, vía Al Arabiya), y en la semana previa al jueves 24 los cruces de Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
           "lectura": "Un buque que lleva vehículos se sumó el miércoles a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -459,7 +482,7 @@
             "nombre": "BBC, vía AOL",
             "url": "https://www.aol.com/articles/staff-temporarily-pulled-uk-embassy-191015000.html"
           },
-          "actualizado": "2027-01-01T19:26",
+          "actualizado": "2027-01-01T20:22",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
