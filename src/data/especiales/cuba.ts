@@ -817,6 +817,13 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, el 2 de enero pasa a Delta y entran el regreso de American Airlines a Santa Clara y la actualización de Southwest.',
       ],
     },
+    {
+      n: 86,
+      hora: '2027-01-01T19:41',
+      cambios: [
+        'Sin novedades.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
