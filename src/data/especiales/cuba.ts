@@ -792,6 +792,15 @@ export const ESPECIAL_CUBA = {
         'Díaz-Canel dice que la Revolución llega a su aniversario "bajo las peores amenazas y riesgos".',
       ],
     },
+    {
+      n: 83,
+      hora: '2027-01-01T16:45',
+      cambios: [
+        'Las agencias de inteligencia de Estados Unidos informan al Congreso sobre los drones cubanos, sin probar una amenaza inminente; también en lo que no se sabe.',
+        'La entrada de Cubalex sube la cuenta de 106 a 112 episodios.',
+        'Sale de lo que viene el aniversario de la Revolución y el vencimiento de la prohibición de volar sobre el este de Cuba, que pasa a lo que no se sabe.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1299,6 +1308,15 @@ export const ESPECIAL_CUBA = {
       lugar: 'Washington', lat: 38.897, lon: -77.036,
       corregido: 'El 1 de enero a las 13:02 se agregó que el Miami Herald considera "remoto" un acuerdo.',
     },
+    {
+      id: 'eeuu-carta-inteligencia', revision: 83, hora: '', categoria: 'eeuu',
+      titulo: 'Las agencias de inteligencia de Estados Unidos informan al Congreso sobre los drones cubanos, sin probar una amenaza inminente',
+      hecho: 'Los jefes de la CIA, de la Oficina del Director de Inteligencia Nacional y de otras agencias le mandaron el viernes 1 una carta al Congreso que dice que "a comienzos de 2026, funcionarios cubanos pidieron con más urgencia drones a otro país" y que, si La Habana viera amenazada la estabilidad del gobierno, "podría recurrir a una serie de opciones" contra intereses de Estados Unidos. La carta no afirma que Cuba fuera una amenaza inminente ni da pruebas de que preparara un ataque (AP). Mark Warner, senador demócrata del Comité de Inteligencia del Senado, dijo que casi todo lo divulgado "ya es información pública" y que el gobierno no demostró una justificación de seguridad nacional para el ataque (PBS News).',
+      estado: 'confirmado',
+      fuente: { nombre: 'PBS News', url: 'https://www.pbs.org/newshour/politics/read-what-intelligence-agencies-told-congress-about-cuba-after-u-s-strikes' },
+      fuente2: { nombre: 'AP, vía WSLS', url: 'https://www.wsls.com/news/politics/2027/01/01/intel-agencies-brief-congress-on-cuba-drone-program-but-didnt-assess-imminent-threat-before-strike/' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
 
     // Cuba
     {
@@ -1504,12 +1522,13 @@ export const ESPECIAL_CUBA = {
     },
     {
       id: 'cuba-cubalex-106', revision: 76, hora: '31 dic', categoria: 'cuba',
-      titulo: 'Cubalex cuenta 106 episodios de represión en Cuba desde el ataque',
-      hecho: 'Cubalex, organización de derechos humanos, registró 106 episodios entre el lunes 28 y la tarde del jueves 31, en 10 provincias: 60 de vigilancia, 20 encierros domiciliarios sin orden judicial, 19 de amenazas o coacción y siete detenciones, entre otros; un episodio puede sumar en más de una categoría, y el medio no pudo verificar las cifras ni cuántos casos se vinculan con el ataque (Antigua News). Justicia 11J, que sigue las detenciones, dijo que al menos cinco personas arrestadas desde el ataque seguían presas o desaparecidas el jueves (AP). El gobierno cubano niega tener presos políticos y no respondió a las consultas de AP.',
+      titulo: 'Cubalex cuenta 112 episodios de represión en Cuba desde el ataque',
+      hecho: 'Cubalex, organización de derechos humanos, registró 106 episodios entre el lunes 28 y la tarde del jueves 31, en 10 provincias: 60 de vigilancia, 20 encierros domiciliarios sin orden judicial, 19 de amenazas o coacción y siete detenciones, entre otros; un episodio puede sumar en más de una categoría, y el medio no pudo verificar las cifras ni cuántos casos se vinculan con el ataque (Antigua News). Justicia 11J, que sigue las detenciones, dijo que al menos cinco personas arrestadas desde el ataque seguían presas o desaparecidas el jueves (AP). El gobierno cubano niega tener presos políticos y no respondió a las consultas de AP. El viernes 1, Cubalex subió la cuenta a 112 episodios, 50 de ellos en La Habana, con siete detenciones (Antigua News).',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/31/cubalex-cuba-106-repression-cases-us-strike-havana' },
       fuente2: { nombre: 'AP, vía ABC News', url: 'https://abcnews.com/US/wireStory/cuba-releases-opposition-activist-detained-after-us-strike-139286159' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
+      corregido: 'El 1 de enero a las 16:45 se actualizó la cuenta: de 106 a 112 episodios, según Antigua News.',
     },
     {
       id: 'cuba-elecciones-embajador', revision: 77, hora: '30 dic', categoria: 'cuba',
@@ -2140,11 +2159,11 @@ export const ESPECIAL_CUBA = {
     'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
     'Cómo y cuándo sacaría Estados Unidos a sus ciudadanos varados en Cuba: Donald Trump no lo detalló (Reuters).',
     'Si habrá un encuentro presencial entre Washington y La Habana, con quiénes y cuándo: Carlos Fernández de Cossío dice que es posible, sin dar fecha (AP).',
+    'Si Estados Unidos extendió la prohibición a sus aerolíneas de volar sobre el este de Cuba, que vencía el viernes 1 a las 16:00: no encontramos un aviso nuevo de la FAA.',
+    'A qué país pidió drones Cuba a comienzos de 2026, según la carta de las agencias de inteligencia de Estados Unidos al Congreso: no lo nombra (PBS News).',
   ],
 
   viene: [
-    { cuando: '1 ene', texto: 'Aniversario del triunfo de la Revolución cubana, una de las fechas "muy simbólicas" que señaló Miguel Díaz-Canel, presidente de Cuba (RT).' },
-    { cuando: '1 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda otra vez (FAA).' },
     { cuando: '2 ene', texto: 'Fecha en que American Airlines prevé volver a volar a Cuba (Miami Herald).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
