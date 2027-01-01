@@ -761,6 +761,16 @@ export const ESPECIAL_CUBA = {
         'En lo que viene entra el vencimiento del control aéreo junto a Guantánamo.',
       ],
     },
+    {
+      n: 79,
+      hora: '2027-01-01T13:02',
+      cambios: [
+        'Irán niega haberle dado drones o armas ofensivas a Cuba.',
+        'La Habana recibe el año con 21 salvas y armas antiaéreas en la Plaza de la Revolución.',
+        'La entrada sobre Marco Rubio y el nieto de Raúl Castro suma que el Miami Herald ve "remoto" un acuerdo.',
+        'En lo que no se sabe entra una línea sobre los asesores militares iraníes.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1261,11 +1271,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-rubio-canal', revision: 78, hora: '31 dic', categoria: 'eeuu',
       titulo: 'Rubio y el nieto de Raúl Castro avanzan en sus contactos, según una fuente del Miami Herald',
-      hecho: 'Marco Rubio, secretario de Estado de Estados Unidos, está en contacto directo con Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro y coronel del Ministerio del Interior, y hay "avances", según una fuente anónima del Miami Herald, que no detalla ningún acuerdo. La fuente dice que el ataque le dio urgencia al nieto para convencer a su abuelo de alinear a los sectores duros. Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, niega que haya negociaciones (Miami Herald).',
+      hecho: 'Marco Rubio, secretario de Estado de Estados Unidos, está en contacto directo con Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro y coronel del Ministerio del Interior, y hay "avances", según una fuente anónima del Miami Herald, que no detalla ningún acuerdo. La fuente dice que el ataque le dio urgencia al nieto para convencer a su abuelo de alinear a los sectores duros. Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, niega que haya negociaciones (Miami Herald). El diario considera que un acuerdo parece "remoto".',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Miami Herald, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/u-strike-rubio-talks-castro-220250900.html' },
       fuente2: { nombre: 'CiberCuba', url: 'https://cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349865-nuevo-herald-fuente-habla-avances-canal-rubio' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+      corregido: 'El 1 de enero a las 13:02 se agregó que el Miami Herald considera "remoto" un acuerdo.',
     },
 
     // Cuba
@@ -1607,6 +1618,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'CiberCuba', url: 'https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349862-eeuu-amplia-restricciones-aereas-guantanamo-cuba' },
       lugar: 'Base naval de Guantánamo', lat: 19.906, lon: -75.097,
     },
+    {
+      id: 'terreno-ano-nuevo', revision: 79, hora: '1 ene', categoria: 'terreno',
+      titulo: 'La Habana recibe el año con 21 salvas y armas antiaéreas en la Plaza de la Revolución',
+      hecho: 'A la medianoche cubana sonaron 21 salvas de artillería desde una fortaleza colonial sobre el puerto, una tradición anual por el aniversario de la Revolución. El jueves 31, periodistas de AFP vieron armas antiaéreas y un vehículo blindado en la Plaza de la Revolución (AFP). El Ministerio de las Fuerzas Armadas Revolucionarias había anunciado las salvas (Demócrata).',
+      estado: 'confirmado',
+      fuente: { nombre: 'AFP, vía Channels Television', url: 'https://www.channelstv.com/2027/01/01/cubans-celebrate-new-year-against-backdrop-of-trump-warning/' },
+      fuente2: { nombre: 'Demócrata', url: 'https://www.democrata.es/internacional/cuba-ultima-hora-ataques-estados-unidos/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // Reacciones
     {
@@ -1922,6 +1942,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'APA', url: 'https://en.apa.az/america/us-considers-urgent-reforms-in-cuba-necessary-us-secretary-of-state-545495' },
       lugar: 'Ottawa', lat: 45.421, lon: -75.697,
     },
+    {
+      id: 'dip-iran-niega-armas', revision: 79, hora: '31 dic', categoria: 'diplomacia',
+      titulo: 'Irán niega haberle dado drones o armas ofensivas a Cuba: "absolutamente una mentira"',
+      hecho: 'Esmail Baqai, vocero de la Cancillería iraní, negó en una entrevista de televisión, la noche del jueves 31, que su país le haya dado a Cuba drones o armas ofensivas, y dijo que Irán cooperará en defensa con cualquier país que lo desee, si lo considera apropiado (CBS News). La Casa Blanca había citado "informes" sobre drones de ataque y asesores militares iraníes que ayudaban a La Habana (Asharq Al-Awsat). Las notas no traen pruebas de ese envío.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CBS News', url: 'https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/' },
+      fuente2: { nombre: 'Asharq Al-Awsat', url: 'https://english.aawsat.com/world/5359160-iran-denies-us-claim-it-provided-military-aid-cuba' },
+      lugar: 'Teherán', lat: 35.689, lon: 51.389,
+    },
 
     // Uruguay
     {
@@ -2060,6 +2089,7 @@ export const ESPECIAL_CUBA = {
     'Si la Asamblea General de la ONU, donde no hay veto, tratará el ataque: su presidente, Khalilur Rahman, canceló el debate del 5 de enero que había pedido La Habana, sin dar motivo ni fecha nueva (Antigua News).',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente, y la CIA había evaluado que los de fabricación cubana no llegaban a su territorio continental (CNN y CBS News).',
     'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
+    'Si hubo asesores militares iraníes en Cuba, como sugieren los "informes" que citó la Casa Blanca: en las citas publicadas, Irán niega haber dado drones y armas ofensivas, pero no menciona a los asesores (CBS News).',
     'Dónde están los demás opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe, y Justicia 11J cuenta al menos cinco personas que el jueves 31 seguían presas o desaparecidas (AP). Manuel Cuesta Morúa está en su casa, con arresto domiciliario, según su organización.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
     'A qué tercer país llevaría Estados Unidos a los cubanos que intercepte en el mar: Markwayne Mullin no lo dijo.',
