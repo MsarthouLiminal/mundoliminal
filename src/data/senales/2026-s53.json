@@ -12,14 +12,14 @@
       "senales": [
         {
           "n": 1,
-          "titulo": "Cuba despliega soldados y baterías antiaéreas en La Habana",
+          "titulo": "Trump no descarta mandar tropas a Cuba tras el ataque a La Habana",
           "lugar": "Puerto de La Habana, Cuba",
           "lugarMapa": "La Habana",
           "lat": 23.14,
           "lon": -82.34,
           "etiqueta": "izq",
           "fecha": "2026-12-31",
-          "hecho": "El jueves 31, tres testigos de Reuters vieron soldados, vehículos militares armados y baterías antiaéreas en puntos estratégicos de La Habana (Reuters, vía WHBL). El mismo día, Reuters informó que la inteligencia de Estados Unidos no ha determinado que Cuba desarrolle misiles capaces de llegar a su territorio continental, según tres fuentes anónimas; Donald Trump, presidente de Estados Unidos, había dicho que el ataque del lunes 28 al puerto de La Habana destruyó un programa secreto de drones y misiles, y la Casa Blanca no respondió a la consulta (Reuters, vía WHTC). El miércoles 30, el Pentágono ordenó al Comando Sur ajustar planes ante represalias cubanas o un eventual colapso del gobierno, según un funcionario anónimo citado por NBC News (Telemundo 51), la embajada en La Habana recomendó a los estadounidenses considerar irse de Cuba (EFE, vía Infobae), y La Habana, que negaba todo contacto, reconoció que hubo comunicación, aunque no una negociación (EFE, vía Yahoo Noticias). Cuba rompió relaciones con Estados Unidos (NBC Miami) e informó un herido; Reuters verificó daños en al menos seis edificios, y Donald Trump amenaza con un golpe \"mucho más poderoso\" si Cuba responde (AP).",
+          "hecho": "La noche del jueves 31, en Mar-a-Lago, Donald Trump, presidente de Estados Unidos, respondió \"todas las opciones están abiertas\" cuando CNN le preguntó si podía liberar a Cuba sin tropas en el terreno, y dijo que cree que los Castro se irán (CNN, vía KITV); no anunció un despliegue ni dio plazos (Antigua News), y ya había amenazado con un golpe \"mucho más poderoso\" si Cuba responde (AP). El mismo día, tres testigos de Reuters vieron soldados, vehículos militares armados y baterías antiaéreas en puntos estratégicos de La Habana (Reuters, vía WHBL), y Raúl Castro, expresidente de Cuba, afirmó que \"venceremos todos los obstáculos\" en su primer mensaje desde el ataque, que no menciona (EFE, vía Infobae). Cuba rompió relaciones con Estados Unidos (NBC Miami) por el bombardeo del lunes 28 al puerto de La Habana, que dañó al menos seis edificios, según verificó Reuters, y dejó un herido, según el gobierno cubano; Donald Trump dijo que destruyó un programa secreto de drones y misiles, y la inteligencia de su país no ha determinado que Cuba desarrolle misiles capaces de llegar a su territorio continental, según tres fuentes anónimas (Reuters, vía WHTC).",
           "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -27,11 +27,11 @@
           "dato": "seis edificios",
           "objetivo": "Puerto y drones",
           "fuente": {
-            "nombre": "Reuters, vía WHBL",
-            "url": "https://whbl.com/2026/12/31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witness/"
+            "nombre": "CNN, vía KITV",
+            "url": "https://www.kitv.com/news/national/trump-declines-to-rule-out-sending-troops-into-cuba/article_a3c891fa-4879-564e-b02b-662de81e54d2.html"
           },
           "fija": true,
-          "actualizado": "2026-12-31T17:18",
+          "actualizado": "2027-01-01T09:33",
           "anterior": {
             "titulo": "Cuba y EE.UU. mueven fuerzas mientras Trump decide si ataca",
             "fecha": "2026-12-26",
@@ -152,15 +152,15 @@
       "senales": [
         {
           "n": 15,
-          "titulo": "Brasil: parte del alivio fiscal a data centers vence el 31 sin decreto",
+          "titulo": "Brasil: vence sin decreto la mayor parte del alivio a data centers",
           "lugar": "Brasilia, Brasil",
           "lugarMapa": "Brasilia",
           "lat": -15.79,
           "lon": -47.88,
           "etiqueta": "der",
-          "fecha": "2026-12-30",
-          "hecho": "Al miércoles 30, Brasil no había publicado el decreto que reglamenta el Redata, el régimen fiscal para data centers sancionado en setiembre, y el jueves 31 vence la suspensión de tres impuestos: PIS/Pasep, Cofins e IPI; la del impuesto de importación sigue (TV Sim Brasil). Sin decreto ninguna empresa puede pedir el beneficio (Corporis Brasil), y una de las trabas es el gas natural, que el Ministerio de Minas y Energía quiere admitir como fuente y el de Hacienda rechaza (DCD). Brasscom, la cámara del sector, calcula que en seis meses se fueron proyectos por USD 5.000 millones a México, Chile y Estados Unidos, y que otros USD 10.000 millones pueden irse si el régimen no arranca el próximo trimestre (Jornal de Brasília).",
-          "lectura": "Brasil sancionó la rebaja en setiembre y pasó el resto del año discutiendo si el gas natural entra en ella, así que tres de las exenciones llegan a su vencimiento sin que una empresa haya podido pedirlas. Es probable que buena parte del costo sea de confianza, porque un impuesto se puede volver a bajar por ley, pero al inversor que ya se llevó el proyecto a Chile habrá que venderle dos veces el mismo régimen.",
+          "fecha": "2027-01-01",
+          "hecho": "Desde el viernes 1 de enero, del Redata, el régimen fiscal para data centers que Brasil sancionó en setiembre, solo sigue la suspensión del impuesto de importación para equipos sin producción nacional equivalente: el jueves 31 vencieron los beneficios sobre PIS/Pasep, Cofins e IPI (TV Sim Brasil). Hasta la mañana del jueves, el decreto que lo reglamenta no había aparecido en el Diario Oficial (Painel Político); sin él ninguna empresa puede pedir el beneficio (Corporis Brasil), y una de las trabas es el gas natural, que el Ministerio de Minas y Energía quiere admitir como fuente y el de Hacienda rechaza (DCD). Brasscom, la cámara del sector, calcula que en seis meses se fueron proyectos por USD 5.000 millones a México, Chile y Estados Unidos, y que otros USD 10.000 millones pueden irse si el régimen no arranca en el primer trimestre (Jornal de Brasília).",
+          "lectura": "Brasil sancionó la rebaja en setiembre y pasó el resto del año discutiendo si el gas natural entra en ella, así que tres de las exenciones llegaron a su vencimiento sin que una empresa haya podido pedirlas. Es probable que buena parte del costo sea de confianza, porque un impuesto se puede volver a bajar por ley, pero al inversor que ya se llevó el proyecto a Chile habrá que venderle dos veces el mismo régimen.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Redata",
@@ -168,9 +168,9 @@
           "objetivo": "Data centers",
           "fuente": {
             "nombre": "TV Sim Brasil",
-            "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/30/decreto-redata-nao-sai-brasil-arrisca-perder-85-bi"
+            "url": "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2027/01/01/desconto-redata-vence-sem-decreto-brasil-perdeu-5-bi"
           },
-          "actualizado": "2026-12-30T08:20"
+          "actualizado": "2027-01-01T09:33"
         },
         {
           "n": 12,
@@ -307,6 +307,33 @@
           "actualizado": "2026-12-31T19:26"
         },
         {
+          "n": 18,
+          "titulo": "El Pentágono extiende hasta la mina su veto a los imanes chinos",
+          "lugar": "Washington, Estados Unidos / Beijing, China",
+          "lugarMapa": "Pentágono",
+          "lat": 38.87,
+          "lon": -77.06,
+          "etiqueta": "arriba",
+          "arco": {
+            "lat": 39.9,
+            "lon": 116.41,
+            "nombre": "Beijing"
+          },
+          "fecha": "2027-01-01",
+          "hecho": "Desde el viernes 1 de enero, el Pentágono no puede comprar, salvo excepciones, imanes de neodimio o de samario y cobalto, tantalio ni tungsteno metálicos que se hayan extraído, refinado, separado, fundido o producido en China, Rusia, Irán o Corea del Norte; hasta el 31 de diciembre, la regla miraba solo dónde se fundían o producían (Registro Federal de Estados Unidos), y algunos contratos anteriores a 2027 pueden seguir con la regla vieja (Meridian). Una orden que Donald Trump, presidente de Estados Unidos, firmó en julio limita además las excepciones a casos acotados, pero funcionarios del Pentágono les dijeron a grandes contratistas que las darán en casos urgentes, y los proveedores avisan que no pueden entregar misiles, municiones y motores solo con insumos propios o de aliados (Bloomberg, vía Yahoo Finance). Una mina o refinería nueva fuera de China puede tardar hasta 10 años, según la cámara aeroespacial AIA (The Oregon Group).",
+          "lectura": "La regla vieja preguntaba dónde se fundió el metal y la nueva pregunta también de qué mina salió, así que al imán con mineral chino ya no le alcanza con haberse terminado en un país aliado. Es probable que las excepciones pesen tanto como el veto, porque una norma entra en vigor a medianoche y una refinería puede tardar diez años, y los misiles tienen fecha de entrega.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Imanes",
+          "dato": "10 años",
+          "objetivo": "Compras de defensa",
+          "fuente": {
+            "nombre": "Registro Federal de Estados Unidos",
+            "url": "https://www.federalregister.gov/documents/2024/05/30/2024-11513/defense-federal-acquisition-regulation-supplement-restriction-on-certain-metal-products-dfars-case"
+          },
+          "actualizado": "2027-01-01T09:33"
+        },
+        {
           "n": 11,
           "titulo": "Anglo American pone USD 100 M por Los Bronces y Chile estima más daño",
           "lugar": "Los Bronces, Chile",
@@ -326,7 +353,8 @@
             "nombre": "La Tercera",
             "url": "https://latercera.com/nacional/noticia/mas-senala-que-fondos-compensatorios-de-anglo-american-son-insuficientes-nuestras-estimaciones-son-que-los-danos-son-mayores"
           },
-          "actualizado": "2026-12-31T07:22"
+          "actualizado": "2026-12-31T07:22",
+          "rotada": "2027-01-01T09:33"
         },
         {
           "n": 6,
@@ -423,7 +451,7 @@
           "etiqueta": "der",
           "fecha": "2026-12-31",
           "hecho": "La noche del jueves 31, ya madrugada del viernes en Irán, medios iraníes informaron explosiones en Bandar Abás y en la isla de Qeshm, junto al estrecho de Ormuz, sin causa confirmada; altos funcionarios del Comando Central de Estados Unidos, sin nombre, negaron un ataque, y la gobernación de Hormozgán dijo que el aeropuerto de Bandar Abás no fue alcanzado (The Jerusalem Post). Esa misma noche, el capitán de un petrolero avisó de la explosión de un proyectil sin identificar a unas nueve millas náuticas al norte de Sohar, en Omán, sin víctimas informadas, según la agencia británica UKMTO (Iran International). El miércoles 30, otro proyectil había incendiado un buque portavehículos a cinco millas náuticas de Fuyaira, en Emiratos Árabes Unidos (Reuters, vía Al Arabiya), y en la semana previa al jueves 24 los cruces de Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
-          "lectura": "Un buque que lleva vehículos se suma a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
+          "lectura": "Un buque que lleva vehículos se sumó el miércoles a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
@@ -433,7 +461,7 @@
             "nombre": "The Jerusalem Post",
             "url": "https://www.jpost.com/middle-east/iran-news/article-920017"
           },
-          "actualizado": "2027-01-01T00:37",
+          "actualizado": "2027-01-01T09:33",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
