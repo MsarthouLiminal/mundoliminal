@@ -836,6 +836,13 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, la línea de las reformas suma lo que enumera The Wall Street Journal.',
       ],
     },
+    {
+      n: 88,
+      hora: '2027-01-01T20:50',
+      cambios: [
+        'La entrada sobre la ayuda eléctrica de China se corrige: lo conectado a la red es equipo de almacenamiento, no las plantas solares.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -2082,11 +2089,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'dip-china-ayuda-electrica', revision: 87, hora: '1 ene', categoria: 'diplomacia',
       titulo: 'China promete más ayuda eléctrica a Cuba después del ataque',
-      hecho: 'Hua Xin, embajador de China en Cuba, dijo que su país seguirá ayudando a los cubanos con el suministro eléctrico (South China Morning Post). Según China, ya se conectaron a la red cubana plantas solares por 85 megavatios con su asistencia, y el embajador reiteró el rechazo al uso de la fuerza de Estados Unidos contra Cuba (Anadolu).',
+      hecho: 'Hua Xin, embajador de China en Cuba, dijo que su país seguirá ayudando a los cubanos con el suministro eléctrico (South China Morning Post). Según la embajada china, ya se conectó a la red cubana, con ayuda de China, equipo de almacenamiento para plantas solares por 85 megavatios (South China Morning Post). El embajador reiteró el rechazo al uso de la fuerza de Estados Unidos contra Cuba (Anadolu).',
       estado: 'confirmado',
       fuente: { nombre: 'South China Morning Post', url: 'https://www.scmp.com/news/china/diplomacy/article/3380078/china-keep-energy-aid-cuba-aftermath-us-air-strikes' },
       fuente2: { nombre: 'Anadolu, vía A News', url: 'https://www.anews.com.tr/world/2027/01/01/china-vows-continued-energy-assistance-to-cuba' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
+      corregido: 'El 1 de enero a las 20:50 se corrigió qué se conectó a la red: equipo de almacenamiento para plantas solares, no las plantas.',
     },
 
     // Uruguay
