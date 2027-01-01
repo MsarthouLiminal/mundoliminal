@@ -389,7 +389,6 @@
             "nombre": "Middle East Eye",
             "url": "https://www.middleeasteye.net/live-blog/live-blog-update/yemens-houthis-say-they-struck-tanker-saudi-port"
           },
-          "ultimoMomento": true,
           "actualizado": "2026-12-30T22:12"
         },
         {
@@ -416,14 +415,14 @@
         },
         {
           "n": 7,
-          "titulo": "Un proyectil incendia un buque frente a Emiratos, fuera de Ormuz",
-          "lugar": "Frente a Fuyaira, Emiratos Árabes Unidos / Estrecho de Ormuz",
-          "lugarMapa": "Fuyaira",
-          "lat": 25.13,
-          "lon": 56.45,
+          "titulo": "Explosiones sin explicar junto a Ormuz, y EE.UU. niega un ataque",
+          "lugar": "Bandar Abás y Qeshm, Irán / Golfo de Omán",
+          "lugarMapa": "Bandar Abás",
+          "lat": 27.18,
+          "lon": 56.27,
           "etiqueta": "der",
-          "fecha": "2026-12-30",
-          "hecho": "El miércoles 30, un proyectil sin identificar alcanzó a un buque portavehículos a cinco millas náuticas al este de Fuyaira, en Emiratos Árabes Unidos, y causó un incendio a bordo, según la agencia británica UKMTO, que cita a un tercero (Reuters, vía Al Arabiya). El martes 29, otro había alcanzado a un petrolero que entraba a Ormuz, con la tripulación a salvo (Reuters, vía MarineLink), y el ejército de Irán dice que en dos noches, hasta la madrugada del jueves 31, 13 barcos tocaron minas al este del estrecho, algo que nadie independiente confirmó; hay expertos que creen que Irán ataca con drones y misiles, y no con minas (Reuters, vía Arab News). El lunes 28, un dron mató en Ormuz al marino indio Tudar Bellarmine Fernando, del Ocean Freedom (Gulf News), y en la semana previa al jueves 24 los cruces habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
+          "fecha": "2026-12-31",
+          "hecho": "La noche del jueves 31, ya madrugada del viernes en Irán, medios iraníes informaron explosiones en Bandar Abás y en la isla de Qeshm, junto al estrecho de Ormuz, sin causa confirmada; altos funcionarios del Comando Central de Estados Unidos, sin nombre, negaron un ataque, y la gobernación de Hormozgán dijo que el aeropuerto de Bandar Abás no fue alcanzado (The Jerusalem Post). Esa misma noche, el capitán de un petrolero avisó de la explosión de un proyectil sin identificar a unas nueve millas náuticas al norte de Sohar, en Omán, sin víctimas informadas, según la agencia británica UKMTO (Iran International). El miércoles 30, otro proyectil había incendiado un buque portavehículos a cinco millas náuticas de Fuyaira, en Emiratos Árabes Unidos (Reuters, vía Al Arabiya), y en la semana previa al jueves 24 los cruces de Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
           "lectura": "Un buque que lleva vehículos se suma a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
           "tendencia": "escala",
           "intensidad": 3,
@@ -431,10 +430,10 @@
           "dato": "41,4%",
           "objetivo": "Barcos",
           "fuente": {
-            "nombre": "Reuters, vía Al Arabiya",
-            "url": "https://english.alarabiya.net/News/middle-east/2026/12/30/vehicle-carrier-hit-by-projectile-off-fujairah-ukmto-says"
+            "nombre": "The Jerusalem Post",
+            "url": "https://www.jpost.com/middle-east/iran-news/article-920017"
           },
-          "actualizado": "2026-12-31T07:22",
+          "actualizado": "2027-01-01T00:37",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
