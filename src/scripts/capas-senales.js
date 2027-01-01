@@ -85,7 +85,7 @@ try {
   let cargadas = 0; const listo = () => { if (++cargadas === 2) { esfera.visible = true; sucio = true; ROOT.classList.add('cp-listo'); } };
   tx.load(BASE + 'tierra-noche-4k.webp', (x) => { x.anisotropy = ren.capabilities.getMaxAnisotropy(); mat.uniforms.tBase.value = x; listo(); });
   tx.load(BASE + 'tierra-luces-2k.webp', (x) => { mat.uniforms.tLuz.value = x; listo(); });
-} catch (e) { ok = false; ROOT.classList.add('cp-listo'); }
+} catch (e) { ok = false; ROOT.classList.add('cp-listo'); $('cp-marcas').hidden = true; } // sin 3D no hay globo: quedan los paneles y la lista
 
 /* ---------- cámara ---------- */
 function ir(o, ms = 1800) {
@@ -249,8 +249,8 @@ function abrir(n, { mover = false, foco = false, lejos = false } = {}) {
   if (lejos) ir({ ...(cerca ? e : { lat: x.la * 0.7, lon: x.lo }), r: Math.max(2, e.r) * ajuste(), p: 90 }); else ir({ lat: x.la, lon: x.lo, r: 1.75 * ajuste(), p: 88 }, 1400);
   sucio = true;
 }
-/** Con lugar al costado del globo, la primera señal de la pestaña ya viene abierta. */
-function abrirPrimera() { const f = aLaVista()[0]; if (f && semana === HOY && alCostado()) abrir(+f.dataset.n, { lejos: true }); }
+/** Con lugar al costado del globo, una señal de la pestaña ya viene abierta: la de último momento, si hay, o la primera. El orden de la lista no cambia. */
+function abrirPrimera() { const v = aLaVista(), f = v.find((o) => o.querySelector('.cp-um:not([hidden])')) ?? v[0]; if (f && semana === HOY && alCostado()) abrir(+f.dataset.n, { lejos: true }); }
 function soltar() { cerrar(); medirTapas(); const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 }, 1400); }
 FILAS.forEach((f) => {
   const n = +f.dataset.n, b = f.querySelector('.cp-s__b');
