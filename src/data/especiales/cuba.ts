@@ -724,6 +724,13 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, cambia la línea sobre la reunión del 30 de diciembre en Mar-a-Lago.',
       ],
     },
+    {
+      n: 75,
+      hora: '2026-12-31T21:21',
+      cambios: [
+        'La Habana dice que es posible un encuentro presencial con Washington, si respeta a Cuba, también en lo que no se sabe.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1397,6 +1404,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-31-u1-e199291-s27061-nid349821-diaz-canel-insiste-defender-revolucion-socialismo' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-cossio-encuentro', revision: 75, hora: '31 dic', categoria: 'cuba',
+      titulo: 'La Habana dice que es posible un encuentro presencial con Washington, si respeta a Cuba',
+      hecho: 'Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, dijo el jueves 31 a AP que "por supuesto existe la posibilidad de un encuentro presencial" y de "un diálogo estructurado, serio y responsable", pero que hace falta "la voluntad de respetar a Cuba". Reconoció que hay "canales de comunicación", aunque los intercambios no avanzaron este año. También dijo que no sabe de planes de Estados Unidos para mandar un avión militar a evacuar a su embajada (AP, vía WRAL).',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'AP, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/entrevista-ap-pese-ataque-ruptura-220652398.html' },
+      fuente2: { nombre: 'AP, vía WRAL', url: 'https://www.wral.com/news/ap/16aac-cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1961,6 +1977,7 @@ export const ESPECIAL_CUBA = {
     'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá, y USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
     'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
     'Cómo y cuándo sacaría Estados Unidos a sus ciudadanos varados en Cuba: Donald Trump no lo detalló (Reuters).',
+    'Si habrá un encuentro presencial entre Washington y La Habana, con quiénes y cuándo: Carlos Fernández de Cossío dice que es posible, sin dar fecha (AP).',
   ],
 
   viene: [
