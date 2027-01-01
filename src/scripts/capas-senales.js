@@ -5,6 +5,10 @@
  * juntos. El tiempo recorre las últimas ediciones y el campo pasa de una a otra
  * sin saltos. Las cuentas salen del JSON de cada edición. La textura que se
  * mueve adentro del campo es decorativa y la página lo dice.
+ *
+ * Si hay un especial activo, su pestaña ("esp") va primera y el globo abre en
+ * ella: un punto por lugar de los hechos del especial, con el color de su
+ * categoría. Sus paneles vienen armados desde el servidor.
  */
 const $ = (i) => document.getElementById(i), R = Math.PI / 180;
 const ROOT = $('cp'), BASE = ROOT.dataset.base, D = JSON.parse($('cp-datos').textContent);
@@ -12,6 +16,8 @@ const quieto = matchMedia('(prefers-reduced-motion:reduce)').matches;
 const EW = () => $('cp-esc').clientWidth, EH = () => $('cp-esc').clientHeight;
 const COL = { con: [1, 0.42, 0.3], ia: [0.27, 0.74, 1], min: [0.94, 0.69, 0.23], cho: [0.21, 0.85, 0.64] };
 const PESO_T = { escala: 1, estable: 0.72, afloja: 0.45 };
+const E = D.especial;
+const COL_ESP = { eeuu: [0.93, 0.48, 0.37], cuba: [0.89, 0.73, 0.15], terreno: [0.9, 0.91, 0.9], diplomacia: [0.47, 0.68, 0.88], uruguay: [0.42, 0.77, 0.63], antes: [0.54, 0.6, 0.68] };
 const NOMBRE = Object.fromEntries(D.ejes.map((e) => [e.id, e.nombre]));
 const QUE = {
   todo: 'Las señales de los cuatro ejes del monitor, cada una en el lugar del hecho. Cada eje tiene su color.',
@@ -23,8 +29,9 @@ const QUE = {
 const MAX = 64;
 const v3 = (la, lo, r = 1) => new THREE.Vector3(Math.cos(la * R) * Math.cos(lo * R) * r, Math.sin(la * R) * r, -Math.cos(la * R) * Math.sin(lo * R) * r);
 
-let eje = 'todo', semana = D.semanas.length - 1, t = semana, play = false, sel = null;
-let ren, esc3, cam, mat, ok = true, sucio = true, vuelo = null, visible = true, mezcla = { todo: 1, con: 1, ia: 1, min: 1, cho: 1 }, objetivo = { ...mezcla };
+let eje = E ? 'esp' : 'todo', semana = D.semanas.length - 1, t = semana, play = false, sel = null;
+let ren, esc3, cam, mat, ok = true, sucio = true, vuelo = null, visible = true;
+const mezcla = E ? { con: 0, ia: 0, min: 0, cho: 0, esp: 1 } : { con: 1, ia: 1, min: 1, cho: 1, esp: 0 }, objetivo = { ...mezcla };
 const c = { lat: 18, lon: -30, r: 2.35, p: 90, h: 0 };
 
 /* ---------- escena ---------- */
@@ -113,11 +120,15 @@ function puntosEn(x) {
   if (a !== b) B.forEach((o, j) => { if (!usadosB.has(j)) out.push({ e: o.e, la: o.la, lo: o.lo, w: peso(o) * f, sg: sigma(o) }); });
   return out;
 }
+const pesoEsp = (n) => Math.min(1.9, 0.5 + 0.3 * Math.log2(1 + n));
+const sigmaEsp = (n) => (2 + 0.5 * Math.log2(1 + n)) * R;
 function subir() {
   if (!ok) return;
-  const pts = puntosEn(t).map((p) => ({ ...p, w: p.w * (eje === 'todo' ? mezcla.todo : 1) * mezcla[p.e] })).filter((p) => p.w > 0.002).slice(0, MAX);
+  const esp = E && mezcla.esp > 0.002 ? E.lugares.map((l) => ({ la: l.la, lo: l.lo, w: pesoEsp(l.t) * mezcla.esp, sg: sigmaEsp(l.t), k: COL_ESP[l.k] ?? COL_ESP.terreno })) : [];
+  const sig = puntosEn(t).map((p) => ({ ...p, w: p.w * mezcla[p.e], k: COL[p.e] }));
+  const pts = [...esp, ...sig].filter((p) => p.w > 0.002).slice(0, MAX);
   const P = mat.uniforms.uP.value, K = mat.uniforms.uK.value;
-  pts.forEach((p, i) => { const u = v3(p.la, p.lo); P[i].set(u.x, u.y, u.z, p.w); const k = COL[p.e]; K[i].set(k[0], k[1], k[2], p.sg); });
+  pts.forEach((p, i) => { const u = v3(p.la, p.lo); P[i].set(u.x, u.y, u.z, p.w); K[i].set(p.k[0], p.k[1], p.k[2], p.sg); });
   mat.uniforms.uN.value = pts.length; sucio = true;
 }
 
@@ -126,7 +137,12 @@ let marcas = [];
 function armarMarcas() {
   $('cp-marcas').replaceChildren();
   const s = D.semanas[semana];
-  marcas = s.s.filter((x) => eje === 'todo' || x.e === eje).map((x) => {
+  const lista = eje === 'esp' ? E.lugares.map((g) => ({ esp: true, e: g.k, la: g.la, lo: g.lo, i: g.t, c: g.n, ti: `${g.t} ${g.t === 1 ? 'hecho' : 'hechos'}`, g }))
+    : s.s.filter((x) => eje === 'todo' || x.e === eje);
+  if (eje === 'esp' && lista.length) { // el lugar del foco del especial siempre lleva su nombre
+    const f = v3(E.foco.lat, E.foco.lon); lista.reduce((a, b) => (v3(a.la, a.lo).angleTo(f) <= v3(b.la, b.lo).angleTo(f) ? a : b)).foco = true;
+  }
+  marcas = lista.map((x) => {
     const b = document.createElement('button'), i = document.createElement('i'), l = document.createElement('span');
     b.className = 'cp-m c-' + x.e; b.type = 'button'; b.setAttribute('aria-label', `${x.c}: ${x.ti}`); b.title = x.c;
     l.textContent = x.c; b.append(i, l); b.onclick = () => ficha(x); $('cp-marcas').append(b);
@@ -153,7 +169,7 @@ function ubicar() {
     m.cara = d.copy(cp).sub(m.p).normalize().dot(m.p) / m.p.length();
     m.atras = m.cara <= 0.06; m.dx = 1;
     let libre = true;
-    if (m.atras && rr * 1.08 + 18 > Math.min(W, H) / 2 + 60) libre = false; // globo muy cerca: no hay borde donde ponerlas
+    if (m.atras && (m.x.esp || rr * 1.08 + 18 > Math.min(W, H) / 2 + 60)) libre = false; // globo muy cerca: no hay borde donde ponerlas
     else if (m.atras) { // en el borde, en la dirección de la señal; si un panel lo tapa, se corre por el borde
       const a0 = Math.atan2(sy - cy, sx - cx), tapa = (x, y) => x < 10 || x > W - 10 || y < 10 || y > H - 10 || tapas.some((r) => x > r[0] - 60 && x < r[2] + 60 && y > r[1] - 14 && y < r[3] + 14);
       libre = false;
@@ -161,37 +177,48 @@ function ubicar() {
       m.dx = sx - cx;
     }
     m.sx = sx; m.sy = sy;
-    m.on = libre && sx > 10 && sx < W - 10 && sy > 10 && sy < H - 10;
+    m.on = libre && sx > 10 && sx < W - 10 && sy > 10 && sy < H - 10 && (m.atras || !tapas.some((r) => sx > r[0] && sx < r[2] && sy > r[1] && sy < r[3]));
     return m;
-  }).sort((a, b) => (b.x === sel) - (a.x === sel) || a.atras - b.atras || b.x.i - a.x.i);
-  for (const m of L) if (m.on) oc.push([m.sx - 6, m.sy - 6, m.sx + 6, m.sy + 6, m]);
+  }).sort((a, b) => (b.x === sel || !!b.x.foco) - (a.x === sel || !!a.x.foco) || a.atras - b.atras || b.x.i - a.x.i);
+  for (const m of L) if (m.on) oc.push([m.sx - 6, m.sy - 6, m.sx + 6, m.sy + 6, m, 'punto']);
   for (const m of L) {
     m.b.style.display = m.on ? '' : 'none'; if (!m.on) continue;
     m.b.classList.toggle('sel', m.x === sel); m.b.classList.toggle('atras', m.atras); m.b.style.transform = `translate(${m.sx}px,${m.sy}px)`;
     const w = m.l.offsetWidth, h = m.l.offsetHeight || 18, der = [10, -h / 2], izq = [-10 - w, -h / 2];
     const op = m.atras ? (m.dx >= 0 ? [der, izq] : [izq, der]) : [der, izq, [-w / 2, -10 - h], [-w / 2, 10]];
     let y = null;
-    if (m.atras || m.cara > 0.2 || m.x === sel) for (const [a, b] of op) { const r = [m.sx + a, m.sy + b, m.sx + a + w, m.sy + b + h]; if (r[0] < 4 || r[2] > W - 4 || r[1] < 4 || r[3] > H - 4) continue; if (!oc.some((o) => o[4] !== m && r[0] < o[2] && r[2] > o[0] && r[1] < o[3] && r[3] > o[1])) { y = [a, b]; oc.push([...r, m]); break; } }
+    const fuerte = m.x === sel || m.x.foco; // a estas las tapa solo otro nombre o un panel, no un punto
+    if (m.atras || m.cara > 0.2 || fuerte) for (const [a, b] of op) { const r = [m.sx + a, m.sy + b, m.sx + a + w, m.sy + b + h]; if (r[0] < 4 || r[2] > W - 4 || r[1] < 4 || r[3] > H - 4) continue; if (!oc.some((o) => o[4] !== m && !(fuerte && o[5]) && r[0] < o[2] && r[2] > o[0] && r[1] < o[3] && r[3] > o[1])) { y = [a, b]; oc.push([...r, m]); break; } }
     m.l.style.visibility = y ? '' : 'hidden'; if (y) { m.l.style.left = y[0] + 'px'; m.l.style.top = y[1] + 'px'; }
   }
 }
 function ficha(x) {
   sel = x; const s = D.semanas[semana];
   $('cp-ficha').className = 'cp-ficha c-' + x.e; $('cp-ficha').hidden = false;
-  $('cp-f-k').textContent = `${NOMBRE[x.e]} · señal ${x.n}`;
-  $('cp-f-t').textContent = x.ti;
-  $('cp-f-l').textContent = `${x.l} · ${{ escala: 'Escala', estable: 'Se sostiene', afloja: 'Afloja' }[x.t] ?? ''} · intensidad ${x.i}`;
-  $('cp-f-a').href = `${s.url}#senal-${x.n}`;
+  if (x.esp) {
+    const u = x.g.u;
+    $('cp-f-k').textContent = `Especial ${E.nombre} · ${x.c} · ${x.ti}`;
+    $('cp-f-t').textContent = u.ti;
+    $('cp-f-l').textContent = `${E.cats[u.cat] ?? ''} · ${u.cu}`;
+    $('cp-f-a').href = `${E.url}#e-${u.id}`; $('cp-f-a').firstChild.textContent = 'Ver en el especial ';
+  } else {
+    $('cp-f-k').textContent = `${NOMBRE[x.e]} · señal ${x.n}`;
+    $('cp-f-t').textContent = x.ti;
+    $('cp-f-l').textContent = `${x.l} · ${{ escala: 'Escala', estable: 'Se sostiene', afloja: 'Afloja' }[x.t] ?? ''} · intensidad ${x.i}`;
+    $('cp-f-a').href = `${s.url}#senal-${x.n}`; $('cp-f-a').firstChild.textContent = 'Leer la señal ';
+  }
   ir({ lat: x.la, lon: x.lo, r: 1.5 * ajuste(), p: 86 }, 1400); medirTapas(); sucio = true;
 }
 $('cp-ficha').querySelector('.cp-ficha__x').onclick = () => {
   $('cp-ficha').hidden = true; sel = null; medirTapas(); sucio = true;
-  const k = vista(D.semanas[semana].s.filter((x) => eje === 'todo' || x.e === eje)); ir({ ...k, r: k.r * ajuste(), p: 90 }, 1400);
+  const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 }, 1400);
 };
 
 /* ---------- paneles ---------- */
 function frase(n, total) { return `de ${total} ${total === 1 ? 'señal' : 'señales'} ${n === 1 ? 'escala' : 'escalan'}`; }
 function paneles() {
+  ROOT.classList.toggle('cp-esp-on', eje === 'esp');
+  if (eje === 'esp') { ROOT.style.setProperty('--c', 'var(--esp)'); return; }
   const s = D.semanas[semana], lista = s.s.filter((x) => eje === 'todo' || x.e === eje);
   const esc = lista.filter((x) => x.t === 'escala').length, est = lista.filter((x) => x.t === 'estable').length, afl = lista.filter((x) => x.t === 'afloja').length;
   ROOT.style.setProperty('--c', eje === 'todo' ? 'var(--todo)' : `var(--${eje})`);
@@ -226,13 +253,19 @@ function vista(lista) {
   const abre = Math.max(...lista.map((x) => u.angleTo(v3(x.la, x.lo)) / R));
   return { lat, lon, r: 1.9 + Math.max(0, Math.min(1, (abre - 20) / 55)) * 1.15 };
 }
+/** Dónde mira el globo en cada pestaña: el especial, en su foco; un eje, en el centro de sus señales. */
+function encuadre() {
+  if (eje === 'esp') return { lat: E.foco.lat + 5, lon: E.foco.lon + 3, r: 2.0 };
+  return vista(D.semanas[semana].s.filter((x) => eje === 'todo' || x.e === eje));
+}
+const LUZ = { esp: 0.45, ia: 1 };
 function elegirEje(id) {
-  eje = id; sel = null; $('cp-ficha').hidden = true;
+  if (id === 'esp' && !E) id = 'todo';
+  eje = id; sel = null; $('cp-ficha').hidden = true; if (id === 'esp') parar();
   document.querySelectorAll('[data-eje]').forEach((b) => b.setAttribute('aria-pressed', b.dataset.eje === id));
-  for (const k of Object.keys(objetivo)) objetivo[k] = id === 'todo' || k === id || k === 'todo' ? 1 : 0;
-  mat && (mat.uniforms.uLuz.value = id === 'ia' ? 1 : 0.15);
-  const l = D.semanas[semana].s.filter((x) => id === 'todo' || x.e === id);
-  const k = vista(l); ir({ ...k, r: k.r * ajuste(), p: 90 });
+  for (const k of Object.keys(objetivo)) objetivo[k] = k === 'esp' ? +(id === 'esp') : +(id === 'todo' || id === k);
+  mat && (mat.uniforms.uLuz.value = LUZ[id] ?? 0.15);
+  const k = encuadre(); ir({ ...k, r: k.r * ajuste(), p: 90 });
   armarMarcas(); paneles(); requestAnimationFrame(medirTapas);
 }
 function irSemana(i) { semana = Math.max(0, Math.min(D.semanas.length - 1, i)); if (!play) t = semana; armarMarcas(); paneles(); subir(); }
@@ -274,5 +307,12 @@ function cuadro(now) {
 function medir() { if (!ok) return; ren.setPixelRatio(Math.min(devicePixelRatio, EW() < 700 ? 1.5 : 2)); ren.setSize(EW(), EH(), false); medirTapas(); sucio = true; }
 new ResizeObserver(medir).observe($('cp-esc'));
 new IntersectionObserver(([e]) => { visible = e.isIntersecting; sucio = true; }).observe($('cp-esc'));
-Object.assign(c, vista(D.semanas[semana].s)); c.r *= ajuste(); medir(); if (mat) mat.uniforms.uLuz.value = 0.15;
+Object.assign(c, encuadre()); c.r *= ajuste(); medir(); if (mat) mat.uniforms.uLuz.value = LUZ[eje] ?? 0.15;
+{ // la hora del especial: si la última actualización no es de hoy, se dice el día
+  const h = $('cp-esp-hora'), iso = h?.dataset.iso;
+  if (iso && iso.slice(0, 10) !== new Date().toLocaleDateString('en-CA', { timeZone: 'America/Montevideo' })) {
+    const dia = new Date(`${iso}:00-03:00`).toLocaleDateString('es-UY', { day: 'numeric', month: 'short', timeZone: 'America/Montevideo' }).replace('.', '');
+    h.textContent = `Actualizado el ${dia}, a las ${iso.slice(11, 16).replace(/^0/, '')}`;
+  }
+}
 armarMarcas(); paneles(); subir(); medirTapas(); requestAnimationFrame(cuadro);

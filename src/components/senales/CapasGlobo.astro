@@ -1,0 +1,335 @@
+---
+/**
+ * Globo de Señales por capas: la portada de mundoliminal.com (desde el
+ * 1/1/2027, pedido de Martín Sarthou) y /senales/capas.
+ *
+ * Una Tierra de noche con las luces de las ciudades y, encima, un campo que
+ * brilla donde están las señales del monitor: cada eje con su color, en
+ * pestañas, y las últimas 12 ediciones en el tiempo. Sale de los JSON de
+ * src/data/senales/: no hay textos ni cifras propias.
+ *
+ * Especial: si hay uno activo (hoy, Cuba), su pestaña va primera y la página
+ * abre en ella, con la lectura, los últimos hechos, lo que viene y la hora de
+ * actualización. Sale de src/data/especiales/cuba.ts, así que cada revisión
+ * del especial la pone al día al publicarse. Con `activo: false` la pestaña
+ * desaparece y el globo abre en "Todos".
+ */
+import { ediciones, edicionVigente, fechaCorta, ORDEN_EJES } from '../../lib/senales';
+import { ESPECIAL_CUBA as E, CATEGORIAS, type Categoria, type Entrada } from '../../data/especiales/cuba';
+
+interface Props { nivel?: 'h1' | 'h2' }
+const { nivel = 'h2' } = Astro.props;
+const H = nivel;
+
+const vigente = edicionVigente();
+const eds = [...ediciones()].slice(0, 12).reverse();
+const nombres = Object.fromEntries(vigente.ejes.map((e) => [e.id, e.nombre]));
+const primera = eds[0];
+const CORTO: Record<string, string> = { con: 'Conflictos', ia: 'IA', min: 'Minerales', cho: 'Chokepoints' };
+
+/* ---------- especial ---------- */
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'dic'];
+const fecha = (iso: string) => new Date(`${iso}:00-03:00`);
+const hm = (iso: string) => iso.slice(11, 16).replace(/^0/, '');
+const diaCorto = (iso: string) => fecha(iso).toLocaleDateString('es-UY', { day: 'numeric', month: 'short', timeZone: 'America/Montevideo' }).replace('.', '');
+const esp = (() => {
+  if (!E.activo) return null;
+  const revs = [...E.revisiones].sort((a, b) => a.n - b.n);
+  const ultima = revs[revs.length - 1];
+  const isoRev = new Map(revs.map((r) => [r.n, r.hora]));
+  /* "Nuevo" y la hora de cada hecho, con el mismo criterio que la página del especial */
+  const desde = new Date(fecha(ultima.hora).getTime() - 3 * 3600e3);
+  const esNueva = (e: Entrada) => e.revision > 1 && fecha(isoRev.get(e.revision) ?? ultima.hora) >= desde;
+  const cuando = (e: Entrada) => {
+    if (e.hora && !/^\d{1,2}:\d{2}$/.test(e.hora)) return e.hora;
+    const iso = isoRev.get(e.revision) ?? ultima.hora;
+    const hora = e.hora || `antes de las ${hm(iso)}`;
+    return iso.slice(0, 10) < ultima.hora.slice(0, 10) ? `${diaCorto(iso)}, ${hora}` : hora;
+  };
+  const entradas = E.entradas.filter((e) => E.borrador || !e.verificar);
+  const minutos = (e: Entrada) => (/^\d{1,2}:\d{2}$/.test(e.hora) ? +e.hora.split(':')[0] * 60 + +e.hora.split(':')[1] : -1);
+  const recientes = entradas.filter((e) => e.categoria !== 'antes').sort((a, b) => b.revision - a.revision || minutos(b) - minutos(a));
+  /* un punto por lugar: brilla según cuántos hechos tiene, con el color de la categoría que más aparece */
+  const lugares = new Map<string, { n: string; la: number; lo: number; t: number; cats: Record<string, number>; ult: Entrada }>();
+  for (const e of entradas) {
+    const n = e.punto ?? e.lugar.split(',').pop()!.trim();
+    const g = lugares.get(n) ?? { n, la: e.lat, lo: e.lon, t: 0, cats: {}, ult: e };
+    g.t++; g.cats[e.categoria] = (g.cats[e.categoria] ?? 0) + 1;
+    if (e.revision > g.ult.revision) g.ult = e;
+    lugares.set(n, g);
+  }
+  const listaLugares = [...lugares.values()].sort((a, b) => b.t - a.t).slice(0, 40).map((g) => ({
+    n: g.n, la: g.la, lo: g.lo, t: g.t,
+    k: Object.entries(g.cats).sort((a, b) => b[1] - a[1])[0][0],
+    u: { id: g.ult.id, cat: g.ult.categoria, ti: g.ult.titulo, cu: cuando(g.ult) },
+  }));
+  /* la lectura de Martín Sarthou: las primeras oraciones, sin tocarlas */
+  const oraciones = (E.lectura || '').split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿"“])/);
+  let lectura = '';
+  for (const o of oraciones) { if (lectura && (lectura + ' ' + o).length > 300) break; lectura = lectura ? `${lectura} ${o}` : o; }
+  /* lo que viene: desde hoy (hora de Montevideo) en adelante */
+  const hoy = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Montevideo' });
+  const [dy, dm] = [+E.desde.slice(0, 4), +E.desde.slice(5, 7)];
+  const viene = E.viene.filter((v) => {
+    const m = v.cuando.match(/^(\d{1,2}) (\w{3})/);
+    if (!m || !MESES.includes(m[2])) return true;
+    const mes = MESES.indexOf(m[2]) + 1, anio = mes < dm ? dy + 1 : dy;
+    return `${anio}-${String(mes).padStart(2, '0')}-${m[1].padStart(2, '0')}` >= hoy;
+  }).slice(0, 2);
+  const cats = (['eeuu', 'cuba', 'terreno', 'diplomacia', 'uruguay', 'antes'] as Categoria[]).filter((c) => entradas.some((e) => e.categoria === c));
+  return {
+    nombre: E.slug.charAt(0).toUpperCase() + E.slug.slice(1), titulo: E.titulo, url: `/${E.slug}/`,
+    iso: ultima.hora, hora: hm(ultima.hora), desde: diaCorto(`${E.desde}T12:00`),
+    total: entradas.length, nuevos: entradas.filter(esNueva).length,
+    ultimos: recientes.slice(0, 4).map((e) => ({ id: e.id, cat: e.categoria, ti: e.titulo, cu: cuando(e), nuevo: esNueva(e) })),
+    lectura, viene, cats, lugares: listaLugares, foco: E.foco,
+  };
+})();
+
+const datos = {
+  ejes: ORDEN_EJES.map((id) => ({ id, nombre: nombres[id] ?? id })),
+  semanas: eds.map((e) => ({
+    id: e.id,
+    sem: e.semana,
+    fecha: fechaCorta(e.fechaEdicion),
+    url: e.id === vigente.id ? '/senales/' : `/senales/${e.id}/`,
+    s: e.ejes.flatMap((eje) =>
+      eje.senales.map((s) => ({
+        n: s.n, e: eje.id, la: Number(s.lat), lo: Number(s.lon), i: s.intensidad, t: s.tendencia,
+        c: s.corto ?? s.lugarMapa, ti: s.titulo, l: s.lugar,
+      })),
+    ),
+  })),
+  especial: esp && { nombre: esp.nombre, url: esp.url, foco: esp.foco, lugares: esp.lugares, cats: CATEGORIAS },
+};
+---
+
+<section id="cp" class:list={[{ 'cp-esp-on': !!esp }]} data-base="/senales-globo/" aria-label="Señales por capas">
+ <div class="cp-vista">
+  <div id="cp-esc">
+    <canvas id="cp-cv" aria-hidden="true"></canvas>
+    <div id="cp-marcas"></div>
+  </div>
+
+  <nav class="cp-pest" aria-label="Capas">
+    {esp && <button type="button" data-eje="esp" class="cp-pest__esp c-esp" aria-pressed="true"><span class="cp-vivo" aria-hidden="true"></span><span>Especial {esp.nombre}</span></button>}
+    <button type="button" data-eje="todo" aria-pressed={esp ? 'false' : 'true'}><i class="c-todo"></i><span>Todos</span></button>
+    {datos.ejes.map((e) => <button type="button" data-eje={e.id} aria-pressed="false" aria-label={e.nombre}><i class={`c-${e.id}`}></i><span class="cp-largo">{e.nombre}</span><span class="cp-corto" aria-hidden="true">{CORTO[e.id] ?? e.nombre}</span></button>)}
+  </nav>
+
+  {esp && (
+    <aside class="cp-izq cp-solo-esp cp-esp-izq">
+      <p class="cp-kick cp-kick--esp"><span class="cp-vivo" aria-hidden="true"></span>Especial · Análisis estratégico</p>
+      <H class="cp-h c-esp">{esp.nombre}</H>
+      <p class="cp-esp-tit">{esp.titulo}</p>
+      {esp.lectura && (
+        <div class="cp-esp-lec">
+          <p class="cp-sub">La lectura de Martín Sarthou</p>
+          <p>{esp.lectura}</p>
+          <a href={`${esp.url}#lectura`}>Leer la lectura completa <span aria-hidden="true">→</span></a>
+        </div>
+      )}
+      <a class="cp-esp-cta" href={esp.url}>Seguir el especial <span aria-hidden="true">→</span></a>
+      <ul class="cp-esp-ley">
+        {esp.cats.map((k) => <li class={`c-${k}`}><i></i>{CATEGORIAS[k]}</li>)}
+        <li class="cp-esp-ley__nota">Cada punto es un lugar de los hechos: brilla más donde hay más.</li>
+      </ul>
+    </aside>
+  )}
+
+  <aside class="cp-izq cp-solo-ejes">
+    <p class="cp-kick">Señales · Capas</p>
+    <H id="cp-capa" class="cp-h">Todos los ejes</H>
+    <p id="cp-que" class="cp-que"></p>
+    <dl class="cp-meta">
+      <dt>Fuente</dt><dd>Monitor Señales de LIMINAL</dd>
+      <dt>Edición</dt><dd id="cp-ed"></dd>
+      <dt>Señales</dt><dd id="cp-cuantas"></dd>
+      <dt>Cadencia</dt><dd>Semanal, con actualizaciones diarias</dd>
+      <dt>Ventana</dt><dd>Últimas {eds.length} ediciones, desde el {fechaCorta(primera.fechaEdicion)}</dd>
+    </dl>
+    <div class="cp-ley">
+      <p>Intensidad de la señal</p>
+      <span id="cp-rampa" class="cp-rampa"></span>
+      <p class="cp-ley__ej"><span>1</span><span>2</span><span>3</span></p>
+      <p class="cp-ley__nota">Brilla más si escala, menos si afloja.</p>
+    </div>
+  </aside>
+
+  {esp && (
+    <aside class="cp-der cp-solo-esp cp-esp-der">
+      <p class="cp-fecha"><b id="cp-esp-hora" data-iso={esp.iso}>Actualizado a las {esp.hora}</b><span>Se actualiza cada hora</span></p>
+      <p class="cp-cifra"><span class="cp-num">{esp.total}</span><small>hechos y declaraciones con fuente, desde el {esp.desde}</small></p>
+      {esp.nuevos > 0 && <p class="cp-resto">{esp.nuevos} {esp.nuevos === 1 ? 'nuevo' : 'nuevos'} en las últimas tres horas.</p>}
+      <div class="cp-ult">
+        <p class="cp-sub">Lo último</p>
+        <ol>
+          {esp.ultimos.map((u) => (
+            <li class={`c-${u.cat}`}><a href={`${esp.url}#e-${u.id}`}><span class="cp-ult__k"><i></i>{CATEGORIAS[u.cat]} · {u.cu}{u.nuevo && <em>Nuevo</em>}</span><b>{u.ti}</b></a></li>
+          ))}
+        </ol>
+      </div>
+      {esp.viene.length > 0 && (
+        <div class="cp-viene">
+          <p class="cp-sub">Lo que viene</p>
+          <ul>{esp.viene.map((v) => <li><b>{v.cuando}.</b> {v.texto}</li>)}</ul>
+        </div>
+      )}
+    </aside>
+  )}
+
+  <aside class="cp-der cp-solo-ejes">
+    <p class="cp-fecha"><b id="cp-sem"></b><span id="cp-fecha"></span></p>
+    <p class="cp-cifra"><span id="cp-num"></span><small id="cp-num-txt"></small></p>
+    <p id="cp-resto" class="cp-resto"></p>
+    <div class="cp-curva">
+      <p>Señales que escalan, por semana</p>
+      <svg id="cp-svg" viewBox="0 0 240 64" preserveAspectRatio="none" aria-hidden="true"></svg>
+      <p class="cp-curva__pie"><span>{fechaCorta(primera.fechaEdicion)}</span><span>{fechaCorta(vigente.fechaEdicion)}</span></p>
+    </div>
+    <div class="cp-tiempo">
+      <button type="button" id="cp-play" aria-label="Reproducir las últimas semanas"><span aria-hidden="true">▶</span></button>
+      <input id="cp-rango" type="range" min="0" max={eds.length - 1} step="1" value={eds.length - 1} aria-label="Semana" />
+    </div>
+  </aside>
+
+  <div id="cp-ficha" class="cp-ficha" hidden>
+    <button type="button" class="cp-ficha__x" aria-label="Cerrar">×</button>
+    <p class="cp-ficha__k" id="cp-f-k"></p>
+    <p class="cp-ficha__t" id="cp-f-t"></p>
+    <p class="cp-ficha__l" id="cp-f-l"></p>
+    <a id="cp-f-a" href="/senales/">Leer la señal <span aria-hidden="true">→</span></a>
+  </div>
+ </div>
+
+  <footer class="cp-pie">
+    <p><b>Cómo se hace.</b> Cada señal del monitor ilumina su lugar: el brillo crece con su intensidad (1 a 3) y es mayor si escala.{esp && ` En la pestaña del especial, cada punto es un lugar de los hechos publicados, con el color de su categoría.`} La textura en movimiento es decorativa, no representa datos. Es una forma de mirar el monitor, no una medición.</p>
+    <p><b>Fuentes.</b> Señales: Monitor Señales de LIMINAL.{esp && ` Especial ${esp.nombre}: seguimiento de LIMINAL, con la fuente enlazada en cada hecho.`} Luces nocturnas: NASA Earth Observatory, Black Marble. Costas y fronteras: Natural Earth.</p>
+  </footer>
+
+  <script is:inline type="application/json" id="cp-datos" set:html={JSON.stringify(datos)} />
+</section>
+
+<script is:inline src="/senales-globo/three-r160.min.js" defer></script>
+<script>import '../../scripts/capas-senales.js';</script>
+
+<style is:global>
+main:has(#cp){padding-top:0!important}
+#cp{--ink:#e6e8e5;--ink2:#9fb0c4;--lin:#2c3a4e;--fon:#03070d;
+ --con:#ff6b4d;--ia:#45bcff;--min:#efb13a;--cho:#35d8a3;--todo:#e6e8e5;--c:var(--todo);
+ position:relative;width:100vw;margin-left:calc(50% - 50vw);background:var(--fon);color:var(--ink);font:15px/1.45 Chivo,system-ui,sans-serif}
+.cp-vista{position:relative;height:calc(100svh - 91px);min-height:640px;overflow:hidden}
+#cp *{box-sizing:border-box}#cp p{margin:0;max-width:none}#cp [hidden]{display:none!important}
+#cp button{font-family:inherit;color:var(--ink);background:none;border:0;cursor:pointer;padding:0}
+#cp :is(a,button,input):focus-visible{outline:2px solid var(--c);outline-offset:2px}
+#cp .c-con{--c:var(--con)}#cp .c-ia{--c:var(--ia)}#cp .c-min{--c:var(--min)}#cp .c-cho{--c:var(--cho)}#cp .c-todo{--c:var(--todo)}
+#cp-esc{position:absolute;inset:0}
+@media(min-width:901px){#cp-esc::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#03070df2,#03070dcc 240px,#03070d00 400px),linear-gradient(270deg,#03070df2,#03070dcc 200px,#03070d00 360px)}}
+#cp-cv{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab;opacity:0;transition:opacity 1s}.cp-listo #cp-cv{opacity:1}#cp-cv:active{cursor:grabbing}
+#cp-marcas{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+#cp .cp-m{position:absolute;left:0;top:0;pointer-events:auto}
+.cp-m i{position:absolute;left:-18px;top:-18px;width:36px;height:36px;display:grid;place-items:center}
+.cp-m i::after{content:"";width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 0 2px var(--c),0 0 10px var(--c)}
+.cp-m span{position:absolute;white-space:nowrap;font:700 13px/18px Chivo,sans-serif;color:#f2f4f3;text-shadow:0 0 4px #000,0 0 4px #000,0 0 8px #000}
+.cp-m.sel i::after{width:10px;height:10px}
+.cp-m.atras i::after{width:6px;height:6px;background:#03070d;box-shadow:0 0 0 1.5px var(--c)}
+.cp-m.atras span{font-weight:500;font-size:12px;color:var(--ink2)}
+.cp-m.atras span::after{content:" ↻";opacity:.7}
+
+.cp-pest{position:absolute;top:16px;left:50%;transform:translateX(-50%);display:flex;gap:4px;padding:4px;border:1px solid var(--lin);border-radius:999px;background:#03070dcc;z-index:3;max-width:calc(100% - 24px);overflow-x:auto}
+#cp .cp-pest button{display:flex;align-items:center;gap:8px;white-space:nowrap;min-height:36px;padding:0 14px;border-radius:999px;font-size:14px;color:var(--ink2)}
+#cp .cp-pest i{width:9px;height:9px;border-radius:50%;background:var(--c);box-shadow:0 0 8px var(--c)}
+#cp .cp-pest [aria-pressed=true]{background:#e6e8e51a;color:var(--ink);box-shadow:inset 0 0 0 1px #e6e8e540}
+
+.cp-izq{position:absolute;left:28px;top:76px;width:300px;display:grid;gap:12px;z-index:2}
+.cp-kick{font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink2)}
+#cp .cp-h{font:800 40px/1 "Big Shoulders Display","Arial Narrow",sans-serif;color:var(--c);margin:0;letter-spacing:0;text-transform:none;text-shadow:0 0 18px #000}
+.cp-que{color:var(--ink);font-size:14px}
+.cp-meta{display:grid;grid-template-columns:auto 1fr;gap:3px 12px;margin:0;font-size:12.5px;border-top:1px solid var(--lin);padding-top:10px}
+.cp-meta dt{color:var(--ink2)}.cp-meta dd{margin:0}
+.cp-ley{display:grid;gap:5px;font-size:12px;color:var(--ink2)}
+.cp-rampa{display:block;height:10px;border-radius:2px;background:linear-gradient(90deg,#03070d,var(--c) 60%,#fff)}
+.cp-ley__ej{display:flex;justify-content:space-between}
+.cp-ley__nota{font-size:12px}
+
+.cp-der{position:absolute;right:28px;top:76px;width:270px;display:grid;gap:10px;z-index:2;text-align:right}
+.cp-fecha{font-size:13px;color:var(--ink2);display:grid}.cp-fecha b{font:800 22px/1.1 "Big Shoulders Display","Arial Narrow",sans-serif;color:var(--ink)}
+.cp-cifra{display:grid;justify-items:end}
+#cp-num{font:300 64px/1 Chivo,sans-serif;color:var(--c);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+#cp-num-txt{font-size:14px;color:var(--ink)}
+.cp-resto{font-size:13px;color:var(--ink2)}
+.cp-curva{display:grid;gap:4px;font-size:12px;color:var(--ink2);border-top:1px solid var(--lin);padding-top:10px}
+#cp-svg{width:100%;height:64px;overflow:visible}
+.cp-curva__pie{display:flex;justify-content:space-between}
+.cp-tiempo{display:flex;align-items:center;gap:10px}
+#cp #cp-play{flex:none;width:38px;height:38px;border-radius:50%;border:1px solid var(--lin);display:grid;place-items:center;font-size:13px;color:var(--ink)}
+#cp #cp-play[aria-pressed=true]{background:var(--ink);color:#03070d}
+#cp-rango{flex:1;accent-color:var(--c)}
+
+.cp-ficha{position:absolute;right:28px;bottom:96px;width:300px;background:#0a1320ee;border:1px solid var(--lin);border-left:3px solid var(--c);border-radius:6px;padding:14px 16px;display:grid;gap:6px;z-index:4}
+#cp .cp-ficha__x{position:absolute;top:6px;right:10px;font-size:20px;color:var(--ink2)}
+.cp-ficha__k{font-size:12px;color:var(--ink2);text-transform:uppercase;letter-spacing:.06em}
+.cp-ficha__t{font-weight:700;font-size:15px;line-height:1.35}
+.cp-ficha__l{font-size:13px;color:var(--ink2)}
+.cp-ficha a{color:var(--ink);font-weight:700;font-size:14px;text-underline-offset:3px}
+
+.cp-pie{display:grid;grid-template-columns:1fr 1fr;gap:6px 48px;padding:20px 28px 30px;border-top:1px solid var(--lin);font-size:12.5px;color:var(--ink2)}
+.cp-corto{display:none}
+.cp-pie b{color:var(--ink)}
+
+
+/* especial: pestaña primera, abierta de entrada */
+#cp{--esp:#ee7a5f;--eeuu:#ee7a5f;--cuba:#e4ba27;--terreno:#e6e8e5;--diplomacia:#79aee0;--uruguay:#6cc4a1;--antes:#8a99ad}
+#cp .c-esp{--c:var(--esp)}#cp .c-eeuu{--c:var(--eeuu)}#cp .c-cuba{--c:var(--cuba)}#cp .c-terreno{--c:var(--terreno)}#cp .c-diplomacia{--c:var(--diplomacia)}#cp .c-uruguay{--c:var(--uruguay)}#cp .c-antes{--c:var(--antes)}
+#cp .cp-solo-esp{display:none}#cp.cp-esp-on .cp-solo-esp{display:grid}#cp.cp-esp-on .cp-solo-ejes{display:none}
+.cp-vivo{width:9px;height:9px;border-radius:50%;background:var(--esp);box-shadow:0 0 0 0 #ee7a5f99;animation:cp-latido 2s infinite;flex:none}
+@keyframes cp-latido{0%{box-shadow:0 0 0 0 #ee7a5f99}70%{box-shadow:0 0 0 8px #ee7a5f00}100%{box-shadow:0 0 0 0 #ee7a5f00}}
+#cp .cp-pest .cp-pest__esp{color:var(--ink);box-shadow:inset 0 0 0 1px #ee7a5f66}
+#cp .cp-pest .cp-pest__esp[aria-pressed=true]{background:#ee7a5f26;box-shadow:inset 0 0 0 1px var(--esp)}
+#cp .cp-pest .cp-pest__esp i{display:none}
+.cp-kick--esp{display:flex;align-items:center;gap:9px;color:var(--esp)}
+.cp-esp-tit{font-size:16px;font-weight:700;line-height:1.35}
+.cp-sub{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+.cp-esp-lec{display:grid;gap:5px;border-top:1px solid var(--lin);padding-top:10px;font-size:14px}
+.cp-esp-lec a,.cp-esp-pie a{color:var(--ink);font-size:13px;font-weight:700;text-underline-offset:3px}
+#cp .cp-esp-cta{justify-self:start;display:inline-flex;align-items:center;gap:8px;min-height:42px;padding:0 18px;border-radius:999px;background:var(--esp);color:#140805;font-weight:700;font-size:14px;text-decoration:none}
+#cp .cp-esp-cta:hover{background:#f39a84}
+.cp-esp-ley{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:3px 12px;font-size:12px;color:var(--ink2)}
+.cp-esp-ley li{display:flex;align-items:center;gap:7px}.cp-esp-ley i{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 6px var(--c)}
+.cp-esp-ley__nota{grid-column:1/-1;margin-top:2px}
+.cp-esp-der .cp-num{font:300 64px/1 Chivo,sans-serif;color:var(--esp);letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.cp-esp-der .cp-cifra small{font-size:13.5px;color:var(--ink);max-width:250px}
+.cp-ult,.cp-viene{display:grid;gap:6px;border-top:1px solid var(--lin);padding-top:10px}
+.cp-ult ol,.cp-viene ul{list-style:none;margin:0;padding:0;display:grid;gap:9px}
+#cp .cp-ult a{display:grid;gap:2px;color:var(--ink);text-decoration:none}
+#cp .cp-ult a:hover b{text-decoration:underline;text-underline-offset:3px}
+.cp-ult__k{display:flex;align-items:center;justify-content:flex-end;gap:6px;font-size:11.5px;color:var(--ink2)}
+.cp-ult__k i{width:7px;height:7px;border-radius:50%;background:var(--c)}
+.cp-ult__k em{font-style:normal;font-weight:700;font-size:10.5px;color:#09131f;background:var(--cuba);padding:0 6px;border-radius:3px}
+.cp-ult b{font-size:13.5px;line-height:1.3;font-weight:700}
+.cp-viene li{font-size:12.5px;line-height:1.35;color:var(--ink2)}.cp-viene b{color:var(--ink);font-weight:700}
+@media(min-width:901px){#cp.cp-esp-on .cp-ficha{right:auto;left:50%;transform:translateX(-50%);bottom:22px}}
+@media(min-width:901px) and (max-height:880px){.cp-ult li:nth-child(n+4),.cp-viene li:nth-child(n+2){display:none}}
+@media(min-width:901px) and (max-height:720px){.cp-esp-der .cp-viene,.cp-esp-der .cp-resto{display:none}}
+@media(max-width:900px){
+ .cp-vista{height:auto;min-height:0;overflow:clip;display:flex;flex-direction:column}
+ #cp-esc{position:relative;height:60svh;min-height:340px;order:1}
+ .cp-pest{top:10px}
+ .cp-izq,.cp-der,.cp-ficha{position:static;width:auto;transform:none;text-align:left;padding:0 18px}
+ .cp-ficha{order:2;margin:12px 18px 0;padding:14px 16px}
+ .cp-der{order:3;padding-top:16px}
+ .cp-izq{order:4;padding-top:18px;margin-top:18px;border-top:1px solid var(--lin)}
+ .cp-esp-izq{order:3;margin-top:0;border-top:0;padding-top:16px}
+ .cp-esp-der{order:4;margin-top:18px;border-top:1px solid var(--lin);padding-top:16px}
+ .cp-ult__k{justify-content:flex-start}
+ .cp-cifra{justify-items:start}
+ .cp-pie{grid-template-columns:1fr;padding:18px 18px 28px;margin-top:22px}
+}
+@media(max-width:600px){
+ .cp-pest{left:10px;right:10px;transform:none;max-width:none;display:grid;grid-template-columns:repeat(5,1fr);gap:2px;border-radius:12px}
+ #cp .cp-pest button{flex-direction:column;justify-content:center;gap:5px;min-height:46px;padding:4px 2px;border-radius:9px;font-size:11.5px}
+ .cp-largo{display:none}.cp-corto{display:inline}
+ #cp .cp-pest .cp-pest__esp{grid-column:1/-1;flex-direction:row;min-height:38px;font-size:13px;margin-bottom:2px}
+}
+@media(prefers-reduced-motion:reduce){#cp *{transition:none!important}}
+</style>
