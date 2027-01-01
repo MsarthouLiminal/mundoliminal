@@ -808,6 +808,15 @@ export const ESPECIAL_CUBA = {
         'El astillero bombardeado deja sin trabajo a unos 200 empleados, y La Habana dice que empeoró la salud de los vecinos (AP).',
       ],
     },
+    {
+      n: 85,
+      hora: '2027-01-01T18:42',
+      cambios: [
+        'American Airlines posterga su regreso a Cuba y Delta prevé volver a La Habana el sábado 2.',
+        'La entrada de los vuelos del 30 de diciembre se corrige: American Airlines ya no vuelve el 2 de enero.',
+        'En lo que viene, el 2 de enero pasa a Delta y entran el regreso de American Airlines a Santa Clara y la actualización de Southwest.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1621,14 +1630,22 @@ export const ESPECIAL_CUBA = {
       corregido: 'El 28 de diciembre a las 15:14 se actualizó el plazo: la prohibición vencía el lunes a las 16:00 y se extendió hasta el martes a las 11:00. El 29 de diciembre se actualizó de nuevo: vencía a las 11:00 y se extendió hasta las 16:00. Ese día se actualizó otra vez: la prohibición se extendió hasta el miércoles 30 a las 16:00 y se redujo al este de la isla. También se movió el punto del mapa, de La Habana a Santiago de Cuba. El 30 de diciembre se actualizó el plazo: la prohibición vencía ese día a las 16:00 y se extendió hasta el 1 de enero a las 16:00.',
     },
     {
+      id: 'terreno-vuelos-ene', revision: 85, hora: '', categoria: 'terreno',
+      titulo: 'American Airlines posterga su regreso a Cuba y Delta prevé volver a La Habana el sábado 2',
+      hecho: 'American Airlines canceló sus vuelos a Cuba un día más y prevé volver primero a Santa Clara, "el domingo como muy pronto", sin fecha para La Habana. Delta planea retomar el sábado 2 su vuelo entre Miami y La Habana, según dijo a USA Today. Southwest canceló sus vuelos a La Habana hasta el lunes 4, cuando dará una actualización.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2027/01/01/delta-miami-havana-flights-american-airlines-cuba-santa-clara' },
+      lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
+    },
+    {
       id: 'terreno-vuelos', revision: 67, hora: '30 dic', categoria: 'terreno',
-      titulo: 'Vuelven a Cuba los chárter de Miami, y American Airlines prevé hacerlo el 2 de enero',
-      hecho: 'Copa Airlines reanuda el miércoles 30 sus vuelos a Cuba (Europa Press), solo de día (Independiente). Desde la noche del martes 29 volvieron a salir chárter de Miami hacia Cuba; American Airlines prevé volver el 2 de enero y Delta canceló sus vuelos hasta el 31 de diciembre (Miami Herald). Air Europa canceló sus vuelos entre Madrid y La Habana hasta el 4 de enero (EFE), y Air China, los del miércoles. La agencia europea de seguridad aérea, EASA, recomienda evitar el espacio aéreo cubano hasta esa fecha (Europa Press).',
+      titulo: 'Vuelven a Cuba los chárter de Miami, y American Airlines preveía hacerlo el 2 de enero',
+      hecho: 'Copa Airlines reanuda el miércoles 30 sus vuelos a Cuba (Europa Press), solo de día (Independiente). Desde la noche del martes 29 volvieron a salir chárter de Miami hacia Cuba; American Airlines preveía volver el 2 de enero y Delta canceló sus vuelos hasta el 31 de diciembre (Miami Herald); el viernes 1, American postergó su regreso. Air Europa canceló sus vuelos entre Madrid y La Habana hasta el 4 de enero (EFE), y Air China, los del miércoles. La agencia europea de seguridad aérea, EASA, recomienda evitar el espacio aéreo cubano hasta esa fecha (Europa Press).',
       estado: 'confirmado',
       fuente: { nombre: 'Europa Press, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/copa-airlines-reanuda-vuelos-a-cuba-y-las-aerolineas-de-eeuu-volveran-el-2-de-enero-tras-aliviar-restricciones/' },
       fuente2: { nombre: 'Miami Herald, vía Yahoo', url: 'https://www.yahoo.com/news/us/articles/flights-mia-cuba-resume-airspace-153008444.html' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
-      corregido: 'El 30 de diciembre se actualizó la cancelación de Air Europa: abarcaba los vuelos del miércoles y se extendió hasta el 4 de enero. El 31 de diciembre se agregó el regreso de los chárter de Miami y se precisó qué aerolíneas de Estados Unidos informaron fechas.',
+      corregido: 'El 30 de diciembre se actualizó la cancelación de Air Europa: abarcaba los vuelos del miércoles y se extendió hasta el 4 de enero. El 31 de diciembre se agregó el regreso de los chárter de Miami y se precisó qué aerolíneas de Estados Unidos informaron fechas. El 1 de enero a las 18:42 se corrigieron el título y el hecho: American Airlines postergó su regreso del 2 de enero.',
     },
     {
       id: 'terreno-estadounidenses-varados', revision: 56, hora: '', categoria: 'terreno',
@@ -2180,8 +2197,10 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '2 ene', texto: 'Fecha en que American Airlines prevé volver a volar a Cuba (Miami Herald).' },
+    { cuando: '2 ene', texto: 'Delta prevé retomar su vuelo entre Miami y La Habana (Antigua News).' },
+    { cuando: '3 ene', texto: 'Lo antes que American Airlines prevé volver a Cuba, primero a Santa Clara (Antigua News).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
+    { cuando: '4 ene', texto: 'Southwest, que canceló sus vuelos a La Habana hasta ese día, da una actualización (Antigua News).' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: '5 ene, 1:59', texto: 'Vence el control aéreo de Estados Unidos en la zona W-1001, junto a Guantánamo, salvo que lo extienda (Antigua News).' },
     { cuando: '5 ene', texto: 'Los demócratas prevén votar en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba (Politico).' },
