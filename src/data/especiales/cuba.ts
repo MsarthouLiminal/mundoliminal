@@ -801,6 +801,13 @@ export const ESPECIAL_CUBA = {
         'Sale de lo que viene el aniversario de la Revolución y el vencimiento de la prohibición de volar sobre el este de Cuba, que pasa a lo que no se sabe.',
       ],
     },
+    {
+      n: 84,
+      hora: '2027-01-01T17:42',
+      cambios: [
+        'El astillero bombardeado deja sin trabajo a unos 200 empleados, y La Habana dice que empeoró la salud de los vecinos (AP).',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1568,6 +1575,15 @@ export const ESPECIAL_CUBA = {
     },
 
     // En el terreno
+    {
+      id: 'terreno-astillero-trabajadores', revision: 84, hora: '', categoria: 'terreno',
+      titulo: 'El astillero bombardeado deja sin trabajo a unos 200 empleados, y La Habana dice que empeoró la salud de los vecinos',
+      hecho: 'El ataque dejó sin trabajo por ahora a entre 200 y 220 de los cerca de 900 civiles y 32 oficiales del astillero, y no se publicó una estimación de pérdidas (AP). Lázaro Hernández Gómez, capitán de flotilla y director de la Empresa Militar Industrial Granma, dijo que el complejo fabricó unos 70 drones sin capacidad ofensiva, que un modelo no vuela más allá de 10 kilómetros y que ninguno de los cuatro buques de la Marina amarrados allí fue alcanzado. Yajen Pomarez Pérez, máxima autoridad de salud de La Habana, dijo que junto al astillero viven unas 4.100 personas, el 75% mayores, y que empeoraron sus enfermedades crónicas, en especial la presión alta.',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'AP, vía Yahoo News', url: 'https://www.yahoo.com/news/world/articles/havanas-bombed-shipyard-collapsed-roofs-201415283.html' },
+      lugar: 'Astillero de Casablanca, La Habana', ...CASABLANCA,
+    },
+
     {
       id: 'terreno-humo', revision: 1, hora: '', categoria: 'terreno',
       titulo: 'Humo en la base naval y escombros en el astillero',
