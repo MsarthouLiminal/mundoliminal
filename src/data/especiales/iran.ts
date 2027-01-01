@@ -71,6 +71,11 @@ const ESPECIAL: Especial = {
       hora: '2027-01-01T20:45',
       cambios: ['Misiles iraníes contra Israel, detectados por el ejército israelí.', 'Israel confirma su parte en el ataque y dice a qué apuntó.'],
     },
+    {
+      n: 3,
+      hora: '2027-01-01T20:52',
+      cambios: ['Donald Trump amenaza con destruir la energía de Irán si ataca la de la región.', 'Irán e Irak cierran su espacio aéreo.', 'Dos líneas en lo que no se sabe y una en lo que viene.'],
+    },
   ],
 
   entradas: [
@@ -94,6 +99,15 @@ const ESPECIAL: Especial = {
       lugar: 'Mashhad, Irán', punto: 'Mashhad', lat: 36.3, lon: 59.61,
     },
     {
+      id: 'terreno-espacio-aereo', revision: 3, hora: '20:08', categoria: 'terreno',
+      titulo: 'Irán e Irak cierran su espacio aéreo',
+      hecho: 'Irán lo cerró hasta la 1:30 del sábado, hora de Montevideo, según su Organización de Aviación Civil (Europa Press, vía Teleprensa). Irak lo había cerrado a las 19:57, por 24 horas, según los avisos aeronáuticos que revisó The Contrail, que no encontró cierres nacionales en Kuwait, Emiratos Árabes Unidos, Catar, Baréin ni Arabia Saudita.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Europa Press, vía Teleprensa', url: 'https://www.teleprensa.com/internacional/iran-confirma-ataque-israeli-estadounidense-cierra-espacio-aereo/202701012337232592210.html' },
+      fuente2: { nombre: 'The Contrail', url: 'https://www.thecontrail.org/israel-iran-iraq-airspace-passenger-flights-suspended-jan-2027/' },
+      ...TEHERAN,
+    },
+    {
       id: 'ciudades', revision: 1, hora: '', categoria: 'terreno',
       titulo: 'Medios iraníes informan explosiones en otras cinco ciudades',
       hecho: 'Isfahán, Karaj y Sanandaj, según la televisión estatal (The Standard), más Tabriz y Bandar Abás (ABC de Australia). De confirmarse, sería el ataque más amplio desde al menos julio, según AP.',
@@ -112,6 +126,15 @@ const ESPECIAL: Especial = {
     },
 
     // Estados Unidos
+    {
+      id: 'eeuu-energia', revision: 3, hora: '', categoria: 'eeuu',
+      titulo: 'Donald Trump amenaza con destruir la energía de Irán si ataca la de la región',
+      hecho: 'Donald Trump, presidente de Estados Unidos, advirtió en Truth Social que, si Irán ataca instalaciones de energía de la región, destruirá la energía iraní y otras partes de su infraestructura y su economía (IntelliNews).',
+      estado: 'confirmado',
+      fuente: { nombre: 'IntelliNews', url: 'https://www.intellinews.com/trump-threatens-to-destroy-irans-energy-sector/' },
+      fuente2: { nombre: 'ABC de Australia', url: 'https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
     {
       id: 'eeuu-motivos', revision: 1, hora: '', categoria: 'eeuu',
       titulo: 'Trump dice por qué atacó: atentados, armas químicas y Ormuz',
@@ -230,6 +253,8 @@ const ESPECIAL: Especial = {
   noSabemos: [
     'Cuántas víctimas hay: ni Irán ni Estados Unidos dieron una cifra.',
     'Cómo está Mojtaba Jamenei, líder supremo de Irán: Axios dice que era el blanco en Mashhad, y no aclara si resultó herido.',
+    'Cuántos misiles lanzó Irán contra Israel, y si causaron daños o víctimas.',
+    'Si Irán atacó también bases de Estados Unidos en la región: lo dice el medio iraní Nournews, citado por RT, y no encontramos una confirmación de Washington ni de los países del Golfo.',
     'Si fueron alcanzadas instalaciones nucleares, y cuáles.',
     'Cuánto va a durar: en lo que se conoce de su mensaje, Donald Trump no lo dice (NBC).',
     'Qué muestra la inteligencia que Donald Trump dice haber desclasificado.',
@@ -238,6 +263,7 @@ const ESPECIAL: Especial = {
   ],
 
   viene: [
+    { cuando: '2 ene, 1:30', texto: 'Vence el cierre del espacio aéreo de Irán, salvo que lo extienda (Europa Press).' },
     { cuando: '3 ene, 14:00', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras. Hakeem Jeffries prometió votar el fin de la guerra con Irán en las primeras 100 horas (Politico).' },
     { cuando: '4 ene', texto: 'Primer lunes de mercados después del ataque: el Brent había cerrado 2026 en US$ 90,33 (The Rio Times).' },
   ],
