@@ -778,6 +778,13 @@ export const ESPECIAL_CUBA = {
         'Sin novedades.',
       ],
     },
+    {
+      n: 81,
+      hora: '2027-01-01T14:43',
+      cambios: [
+        'La Habana muestra a la prensa el complejo bombardeado y dice que sus drones eran defensivos.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1514,6 +1521,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/' },
       fuente2: { nombre: 'CiberCuba', url: 'https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349859-raul-castro-rompe-silencio-tras-ataque-eeuu-mensaje' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'terreno-visita-drones', revision: 81, hora: '', categoria: 'terreno',
+      titulo: 'La Habana muestra a la prensa el complejo bombardeado y dice que sus drones eran defensivos',
+      hecho: 'Las autoridades cubanas llevaron el viernes 1 a periodistas extranjeros por los edificios militares bombardeados junto al puerto de La Habana, la primera vez que la prensa internacional ve los blancos del ataque. Lázaro Hernández, director del complejo militar industrial Granma, confirmó que uno de los edificios destruidos fabricaba drones, dijo que eran solo para la defensa, que 16 bombas alcanzaron el complejo y que dos edificios quedaron destruidos y dos en parte, y reconoció como auténticas las fotos de drones que difundió el gobierno de Estados Unidos. Reuters vio el interior del edificio de drones vaciado y camiones que se habían llevado parte de los restos antes de la visita.',
+      estado: 'segun-cuba',
+      fuente: { nombre: 'Reuters, vía WSAU', url: 'https://wsau.com/2027/01/01/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349907-regimen-cubano-muestra-drones-prensa-asegura-eeuu' },
+      lugar: 'Astillero de Casablanca, La Habana', ...CASABLANCA,
     },
 
     // En el terreno
