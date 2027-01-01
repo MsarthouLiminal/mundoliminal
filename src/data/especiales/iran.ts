@@ -139,7 +139,7 @@ const ESPECIAL: Especial = {
     {
       id: 'israel-sirenas', revision: 1, hora: '20:00', categoria: 'israel',
       titulo: 'Suenan sirenas en todo Israel, y Jerusalén queda en alerta por misiles',
-      hecho: 'El ejército israelí avisó por sirenas y celulares "ante la posibilidad de que se lancen misiles" (EFE, vía Infobae). Es una alerta preventiva. Testigos contaron a Reuters que las sirenas se oyeron en todo el país (LBC).',
+      hecho: 'El ejército israelí avisó por sirenas y celulares "ante la posibilidad de que se lancen misiles" (EFE, vía Infobae). Testigos contaron a Reuters que las sirenas se oyeron en todo el país (LBC).',
       estado: 'confirmado',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2027/01/01/suenan-las-alarmas-en-todo-israel-en-prevencion-de-un-ataque-israeli/' },
       fuente2: LBC,
@@ -216,7 +216,6 @@ const ESPECIAL: Especial = {
   noSabemos: [
     'Cuántas víctimas hay: ni Irán ni Estados Unidos dieron una cifra.',
     'Cómo está Mojtaba Jamenei, líder supremo de Irán: Axios dice que era el blanco en Mashhad, y no aclara si resultó herido.',
-    'Contra qué disparó Irán. Un medio iraquí, con fuentes anónimas, habla de bases de Estados Unidos en el Golfo, sin decir cuáles (APA).',
     'Si fueron alcanzadas instalaciones nucleares, y cuáles.',
     'Cuánto va a durar: en lo que se conoce de su mensaje, Donald Trump no lo dice (NBC).',
     'Qué muestra la inteligencia que Donald Trump dice haber desclasificado.',
