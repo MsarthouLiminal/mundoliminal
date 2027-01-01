@@ -79,7 +79,7 @@ export const ESPECIAL_CUBA = {
   borrador: false,
   slug: 'cuba',
   titulo: 'Ataque a Cuba: todo lo que debés saber, con análisis hora a hora',
-  bajada: 'Análisis estratégico: la lectura de Martín Sarthou, lo confirmado, lo que falta saber y lo que viene. Se actualiza cada hora.',
+  bajada: 'Análisis estratégico: la lectura de Martín Sarthou, lo confirmado, lo que falta saber y lo que viene. Se revisa cada hora.',
   desde: '2026-12-28',
   foco: CASABLANCA,
 
