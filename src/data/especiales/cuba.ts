@@ -747,6 +747,20 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, la línea de las reformas suma lo que preguntó Marco Rubio sobre las elecciones.',
       ],
     },
+    {
+      n: 78,
+      hora: '2027-01-01T09:34',
+      cambios: [
+        'Donald Trump no descarta mandar tropas a Cuba.',
+        'Raúl Castro da su primer mensaje desde el ataque.',
+        'Donald Trump manda evaluar acciones judiciales con la Ley de Control Comunista de 1954.',
+        'La embajada de Estados Unidos deja de recomendar que sus ciudadanos se resguarden: cambia el título y se suma una frase.',
+        'Marco Rubio y el nieto de Raúl Castro, según una fuente anónima del Miami Herald.',
+        'Estados Unidos extiende el control aéreo junto a Guantánamo hasta el 5 de enero.',
+        'En lo que no se sabe cambia la línea de la Asamblea General y suma una frase la de los contactos.',
+        'En lo que viene entra el vencimiento del control aéreo junto a Guantánamo.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -830,13 +844,13 @@ export const ESPECIAL_CUBA = {
     },
     {
       id: 'eeuu-embajada', revision: 4, hora: '', categoria: 'eeuu',
-      titulo: 'La embajada de Estados Unidos pide a sus ciudadanos que se resguarden',
-      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia. Washington no redujo el personal antes del ataque y no hay una evacuación en marcha, aunque se planifica una por si hace falta, según fuentes de NBC News (NBC Miami). En una alerta posterior, el Departamento de Estado mantuvo el pedido de resguardarse y aconsejó a quienes quieran irse que consideren "todas las opciones comerciales", incluso con escala en un tercer país (Semana). El miércoles 30, la embajada agregó que los estadounidenses "también deben considerar salir de Cuba" (EFE).',
+      titulo: 'La embajada de Estados Unidos aconseja a sus ciudadanos considerar irse de Cuba',
+      hecho: 'En una alerta de seguridad, la Embajada de Estados Unidos en La Habana pidió a los ciudadanos estadounidenses que están en Cuba que se resguarden donde están y no se hagan visibles, y describió un entorno "complejo, impredecible" y que "puede cambiar rápidamente". Suspendió los servicios consulares de rutina hasta el 1 de enero y mantiene los de emergencia. Washington no redujo el personal antes del ataque y no hay una evacuación en marcha, aunque se planifica una por si hace falta, según fuentes de NBC News (NBC Miami). En una alerta posterior, el Departamento de Estado mantuvo el pedido de resguardarse y aconsejó a quienes quieran irse que consideren "todas las opciones comerciales", incluso con escala en un tercer país (Semana). El miércoles 30, la embajada agregó que los estadounidenses "también deben considerar salir de Cuba" (EFE). El jueves 31 dejó de recomendar que se resguarden donde están, y mantuvo el consejo de limitar la visibilidad y considerar irse (CiberCuba).',
       estado: 'confirmado',
       fuente: { nombre: 'Embajada de Estados Unidos en Cuba', url: 'https://cu.usembassy.gov/security-alert-u-s-embassy-havana-december-28-2026/' },
       fuente2: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/31/eeuu-recomienda-a-sus-ciudadanos-abandonar-cuba-en-una-nueva-alerta-de-seguridad/' },
       lugar: 'Embajada de Estados Unidos, La Habana', lat: 23.146, lon: -82.388,
-      corregido: 'El 28 de diciembre a las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada. El 30 de diciembre se agregó una alerta posterior del Departamento de Estado. El 31 de diciembre se agregó la recomendación de considerar salir de Cuba.',
+      corregido: 'El 28 de diciembre a las 11:01 se amplió con el texto de la alerta oficial de la embajada. A las 20:39 se agregó la situación del personal de la embajada. El 30 de diciembre se agregó una alerta posterior del Departamento de Estado. El 31 de diciembre se agregó la recomendación de considerar salir de Cuba. El 1 de enero a las 9:34 se cambió el título y se agregó que la embajada dejó de recomendar que se resguarden.',
     },
     {
       id: 'eeuu-conferencia', revision: 7, hora: '', categoria: 'eeuu',
@@ -1226,6 +1240,33 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'WSVN', url: 'https://wsvn.com/news/us-world/us-state-dept-caribbean-alert/' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
+    {
+      id: 'eeuu-tropas', revision: 78, hora: '31 dic', categoria: 'eeuu',
+      titulo: 'Trump no descarta mandar tropas a Cuba: "todas las opciones están abiertas"',
+      hecho: 'Donald Trump, presidente de Estados Unidos, respondió "todas las opciones están abiertas" cuando CNN le preguntó la noche del jueves 31 si podía liberar a Cuba sin tropas en el terreno. No anunció un despliegue ni dio plazos (Antigua News). También dijo que cree que los Castro se irán de Cuba, sin decir si aceptaron hacerlo.',
+      estado: 'confirmado',
+      fuente: { nombre: 'CNN, vía KITV', url: 'https://www.kitv.com/news/national/trump-declines-to-rule-out-sending-troops-into-cuba/article_a3c891fa-4879-564e-b02b-662de81e54d2.html' },
+      fuente2: { nombre: 'Antigua News', url: 'https://antigua.news/2027/01/01/trump-leaves-open-option-us-ground-troops-cuba' },
+      lugar: 'Mar-a-Lago', lat: 26.677, lon: -80.037,
+    },
+    {
+      id: 'eeuu-ley-comunista', revision: 78, hora: '31 dic', categoria: 'eeuu',
+      titulo: 'Trump manda evaluar acciones por vínculos con La Habana, con una ley anticomunista de 1954',
+      hecho: 'Donald Trump, presidente de Estados Unidos, firmó el jueves 31 un memorando que pide evaluar acciones judiciales contra personas y organizaciones vinculadas al gobierno cubano, con la Ley de Control Comunista de 1954 (EFE). El texto no nombra a ninguna organización del país, y un juez federal de Arizona declaró inconstitucional en 1973 la parte que ilegalizaba al Partido Comunista (Axios).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Unitel', url: 'https://unitel.bo/noticias/agencias/trump-firma-un-memorando-para-prevenir-conspiraciones-del-gobierno-de-cuba-contra-ee-uu-LK25855907' },
+      fuente2: { nombre: 'Axios', url: 'https://www.axios.com/2026/12/31/trump-cuba-communist-control-act-red-scare' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-rubio-canal', revision: 78, hora: '31 dic', categoria: 'eeuu',
+      titulo: 'Rubio y el nieto de Raúl Castro avanzan en sus contactos, según una fuente del Miami Herald',
+      hecho: 'Marco Rubio, secretario de Estado de Estados Unidos, está en contacto directo con Raúl Guillermo Rodríguez Castro, nieto de Raúl Castro y coronel del Ministerio del Interior, y hay "avances", según una fuente anónima del Miami Herald, que no detalla ningún acuerdo. La fuente dice que el ataque le dio urgencia al nieto para convencer a su abuelo de alinear a los sectores duros. Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, niega que haya negociaciones (Miami Herald).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Miami Herald, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/u-strike-rubio-talks-castro-220250900.html' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349865-nuevo-herald-fuente-habla-avances-canal-rubio' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
 
     // Cuba
     {
@@ -1447,6 +1488,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2026/12/30/marco-rubio-por-que-cuba-es-la-excepcion-en-un-continente-donde-se-elige-a-los-lideres/' },
       lugar: 'Londres', lat: 51.507, lon: -0.128,
     },
+    {
+      id: 'cuba-raul-castro', revision: 78, hora: '31 dic', categoria: 'cuba',
+      titulo: 'Raúl Castro da su primer mensaje desde el ataque, y no lo menciona',
+      hecho: 'Raúl Castro, expresidente de Cuba, de 95 años, dijo en una carta de Año Nuevo que "saldremos adelante y venceremos todos los obstáculos". La leyó un presentador de la televisión estatal (EFE). No nombra el ataque, a Donald Trump ni la ruptura de relaciones, y Raúl Castro no apareció ante las cámaras (CiberCuba).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349859-raul-castro-rompe-silencio-tras-ataque-eeuu-mensaje' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1547,6 +1597,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Reuters, vía WHBL', url: 'https://whbl.com/2026/12/31/armed-military-vehicles-soldiers-posted-in-cubas-capital-reuters-witness/' },
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2026-12-31-u1-e13-s27061-nid349805-vehiculos-militares-armados-baterias-antiaereas-soldados' },
       lugar: 'Plaza de la Revolución, La Habana', lat: 23.123, lon: -82.387,
+    },
+    {
+      id: 'terreno-guantanamo-aire', revision: 78, hora: '31 dic', categoria: 'terreno',
+      titulo: 'Estados Unidos extiende hasta el 5 de enero el control aéreo junto a Guantánamo',
+      hecho: 'Estados Unidos extendió hasta el martes 5 de enero a la 1:59 de Montevideo la exigencia de permiso previo para volar en la zona W-1001, junto a la base de Guantánamo, desde la superficie hasta unos 13.700 metros. El aviso no da el motivo (Antigua News). El aeródromo de la base está cerrado hasta el lunes 4, por el feriado de Año Nuevo (CiberCuba).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/31/us-extends-guantanamo-bay-flight-restrictions-four-days' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349862-eeuu-amplia-restricciones-aereas-guantanamo-cuba' },
+      lugar: 'Base naval de Guantánamo', lat: 19.906, lon: -75.097,
     },
 
     // Reacciones
@@ -1994,11 +2053,11 @@ export const ESPECIAL_CUBA = {
     'Si hubo más víctimas que el herido que informa La Habana.',
     'Qué había dentro de los edificios alcanzados: Reuters verificó el daño, pero no las armas que Washington dice haber destruido.',
     'Qué haría Cuba ante otro ataque: Miguel Díaz-Canel, presidente de Cuba, dice que no atacará a Estados Unidos, pero que se defenderá; su embajador en Nueva Zelanda dice que La Habana decidió no responder militarmente al del 28 de diciembre (1News).',
-    'Qué contactos hay entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, niega una negociación y reconoce que hubo comunicación, sin decir cuándo ni entre quiénes. Hasta el martes 29 no se habían retomado las conversaciones formales, según The Wall Street Journal (Raw Story).',
+    'Qué contactos hay entre Washington y La Habana, y sobre qué: Donald Trump, presidente de Estados Unidos, dice que hay conversaciones; Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, niega una negociación y reconoce que hubo comunicación, sin decir cuándo ni entre quiénes. Hasta el martes 29 no se habían retomado las conversaciones formales, según The Wall Street Journal (Raw Story). Una fuente anónima del Miami Herald habla de un canal directo con el nieto de Raúl Castro y de "avances", sin decir cuáles.',
     'Si La Habana recibió el mensaje de que no habría otro ataque, que según Marco Rubio se mandó por cinco vías, y por cuáles.',
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
-    'Si la Asamblea General de la ONU, donde no hay veto, hará la sesión de emergencia que pidió Cuba (14ymedio).',
+    'Si la Asamblea General de la ONU, donde no hay veto, tratará el ataque: su presidente, Khalilur Rahman, canceló el debate del 5 de enero que había pedido La Habana, sin dar motivo ni fecha nueva (Antigua News).',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente, y la CIA había evaluado que los de fabricación cubana no llegaban a su territorio continental (CNN y CBS News).',
     'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
     'Dónde están los demás opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe, y Justicia 11J cuenta al menos cinco personas que el jueves 31 seguían presas o desaparecidas (AP). Manuel Cuesta Morúa está en su casa, con arresto domiciliario, según su organización.',
@@ -2020,6 +2079,7 @@ export const ESPECIAL_CUBA = {
     { cuando: '2 ene', texto: 'Fecha en que American Airlines prevé volver a volar a Cuba (Miami Herald).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
+    { cuando: '5 ene, 1:59', texto: 'Vence el control aéreo de Estados Unidos en la zona W-1001, junto a Guantánamo, salvo que lo extienda (Antigua News).' },
     { cuando: '5 ene', texto: 'Los demócratas prevén votar en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba (Politico).' },
     { cuando: '5 ene', texto: 'Sesión clasificada del Comité de Inteligencia del Senado de Estados Unidos sobre el ataque, con Jay Clayton, director de Inteligencia Nacional, y John Ratcliffe, director de la CIA (NBC Miami).' },
     { cuando: '27 ene', texto: 'Audiencia con Marco Rubio, secretario de Estado, que planea el senador demócrata Chris Coons; Rubio aceptó de manera informal (AP).' },
