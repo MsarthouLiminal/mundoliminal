@@ -785,6 +785,13 @@ export const ESPECIAL_CUBA = {
         'La Habana muestra a la prensa el complejo bombardeado y dice que sus drones eran defensivos.',
       ],
     },
+    {
+      n: 82,
+      hora: '2027-01-01T15:43',
+      cambios: [
+        'Díaz-Canel dice que la Revolución llega a su aniversario "bajo las peores amenazas y riesgos".',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1520,6 +1527,15 @@ export const ESPECIAL_CUBA = {
       estado: 'confirmado',
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/cuba/2027/01/01/el-exdictador-cubano-raul-castro-se-pronuncio-por-primera-vez-tras-el-ataque-de-estados-unidos-venceremos-todos-los-obstaculos/' },
       fuente2: { nombre: 'CiberCuba', url: 'https://en.cibercuba.com/noticias/2027-01-01-u1-e208933-s27061-nid349859-raul-castro-rompe-silencio-tras-ataque-eeuu-mensaje' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'cuba-diazcanel-aniversario', revision: 82, hora: '', categoria: 'cuba',
+      titulo: 'Díaz-Canel: la Revolución llega a su aniversario "bajo las peores amenazas y riesgos"',
+      hecho: 'Miguel Díaz-Canel, presidente de Cuba, escribió en X el viernes 1, a 68 años del triunfo de la Revolución, que esta "llega a un nuevo aniversario bajo las peores amenazas y riesgos" y que "jamás renunciará a la alegría y a su derecho a celebrar" (EFE). En las frases citadas no nombra a Estados Unidos ni el ataque (Infobae).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/d%C3%ADaz-canel-advierte-revoluci%C3%B3n-peores-160456891.html' },
+      fuente2: { nombre: 'Infobae', url: 'https://www.infobae.com/cuba/2027/01/01/en-un-nuevo-aniversario-de-la-revolucion-diaz-canel-dijo-que-cuba-esta-bajo-amenaza-e-insiste-con-su-lema-patria-o-muerte/' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
     {
