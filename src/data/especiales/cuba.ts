@@ -731,6 +731,14 @@ export const ESPECIAL_CUBA = {
         'La Habana dice que es posible un encuentro presencial con Washington, si respeta a Cuba, también en lo que no se sabe.',
       ],
     },
+    {
+      n: 76,
+      hora: '2026-12-31T21:57',
+      cambios: [
+        'Cubalex cuenta 106 episodios de represión en Cuba desde el ataque.',
+        'En lo que no se sabe, la línea de los detenidos suma el conteo de Justicia 11J.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1413,6 +1421,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'AP, vía WRAL', url: 'https://www.wral.com/news/ap/16aac-cuban-military-increases-havana-presence-days-after-trump-ordered-strikes/' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
+    {
+      id: 'cuba-cubalex-106', revision: 76, hora: '31 dic', categoria: 'cuba',
+      titulo: 'Cubalex cuenta 106 episodios de represión en Cuba desde el ataque',
+      hecho: 'Cubalex, organización de derechos humanos, registró 106 episodios entre el lunes 28 y la tarde del jueves 31, en 10 provincias: 60 de vigilancia, 20 encierros domiciliarios sin orden judicial, 19 de amenazas o coacción y siete detenciones, entre otros; un episodio puede sumar en más de una categoría, y el medio no pudo verificar las cifras ni cuántos casos se vinculan con el ataque (Antigua News). Justicia 11J, que sigue las detenciones, dijo que al menos cinco personas arrestadas desde el ataque seguían presas o desaparecidas el jueves (AP). El gobierno cubano niega tener presos políticos y no respondió a las consultas de AP.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/31/cubalex-cuba-106-repression-cases-us-strike-havana' },
+      fuente2: { nombre: 'AP, vía ABC News', url: 'https://abcnews.com/US/wireStory/cuba-releases-opposition-activist-detained-after-us-strike-139286159' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
 
     // En el terreno
     {
@@ -1967,7 +1984,7 @@ export const ESPECIAL_CUBA = {
     'Si la Asamblea General de la ONU, donde no hay veto, hará la sesión de emergencia que pidió Cuba (14ymedio).',
     'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente, y la CIA había evaluado que los de fabricación cubana no llegaban a su territorio continental (CNN y CBS News).',
     'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
-    'Dónde están los demás opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe. Manuel Cuesta Morúa está en su casa, con arresto domiciliario, según su organización.',
+    'Dónde están los demás opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe, y Justicia 11J cuenta al menos cinco personas que el jueves 31 seguían presas o desaparecidas (AP). Manuel Cuesta Morúa está en su casa, con arresto domiciliario, según su organización.',
     'Si habrá una reunión de urgencia de la CELAC o del Grupo de 77 más China por Cuba, y quién la convocaría.',
     'A qué tercer país llevaría Estados Unidos a los cubanos que intercepte en el mar: Markwayne Mullin no lo dijo.',
     'Qué propuso Miguel Díaz-Canel por medio de Vladimir Putin y qué respondió Donald Trump: el Kremlin no lo detalló.',
