@@ -854,6 +854,15 @@ export const ESPECIAL_CUBA = {
         'En lo que no se sabe, Mike Waltz figura como el entonces embajador de Estados Unidos ante la ONU.',
       ],
     },
+    {
+      n: 90,
+      hora: '2027-01-01T23:04',
+      cambios: [
+        'Cuba detuvo a un ciudadano estadounidense, según su familia; también en lo que no se sabe.',
+        'México busca volver a mandar petróleo a Cuba.',
+        'La entrada de Cubalex sube la cuenta de 112 a 120 episodios.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1602,13 +1611,13 @@ export const ESPECIAL_CUBA = {
     },
     {
       id: 'cuba-cubalex-106', revision: 76, hora: '31 dic', categoria: 'cuba',
-      titulo: 'Cubalex cuenta 112 episodios de represión en Cuba desde el ataque',
-      hecho: 'Cubalex, organización de derechos humanos, registró 106 episodios entre el lunes 28 y la tarde del jueves 31, en 10 provincias: 60 de vigilancia, 20 encierros domiciliarios sin orden judicial, 19 de amenazas o coacción y siete detenciones, entre otros; un episodio puede sumar en más de una categoría, y el medio no pudo verificar las cifras ni cuántos casos se vinculan con el ataque (Antigua News). Justicia 11J, que sigue las detenciones, dijo que al menos cinco personas arrestadas desde el ataque seguían presas o desaparecidas el jueves (AP). El gobierno cubano niega tener presos políticos y no respondió a las consultas de AP. El viernes 1, Cubalex subió la cuenta a 112 episodios, 50 de ellos en La Habana, con siete detenciones (Antigua News).',
+      titulo: 'Cubalex cuenta 120 episodios de represión en Cuba desde el ataque',
+      hecho: 'Cubalex, organización de derechos humanos, registró 106 episodios entre el lunes 28 y la tarde del jueves 31, en 10 provincias: 60 de vigilancia, 20 encierros domiciliarios sin orden judicial, 19 de amenazas o coacción y siete detenciones, entre otros; un episodio puede sumar en más de una categoría, y el medio no pudo verificar las cifras ni cuántos casos se vinculan con el ataque (Antigua News). Justicia 11J, que sigue las detenciones, dijo que al menos cinco personas arrestadas desde el ataque seguían presas o desaparecidas el jueves (AP). El gobierno cubano niega tener presos políticos y no respondió a las consultas de AP. El viernes 1, Cubalex subió la cuenta a 120 episodios en 11 provincias, 53 de ellos en La Habana, con siete detenciones (adiario.mx).',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2026/12/31/cubalex-cuba-106-repression-cases-us-strike-havana' },
       fuente2: { nombre: 'AP, vía ABC News', url: 'https://abcnews.com/US/wireStory/cuba-releases-opposition-activist-detained-after-us-strike-139286159' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
-      corregido: 'El 1 de enero a las 16:45 se actualizó la cuenta: de 106 a 112 episodios, según Antigua News.',
+      corregido: 'El 1 de enero se actualizó la cuenta: de 106 a 112 episodios, según Antigua News, y después a 120, según adiario.mx.',
     },
     {
       id: 'cuba-elecciones-embajador', revision: 77, hora: '30 dic', categoria: 'cuba',
@@ -1645,6 +1654,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Reuters, vía WSAU', url: 'https://wsau.com/2027/01/01/cuba-says-drones-built-at-bombed-military-site-were-strictly-for-defense/' },
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-01-u1-e13-s27061-nid349907-regimen-cubano-muestra-drones-prensa-asegura-eeuu' },
       lugar: 'Astillero de Casablanca, La Habana', ...CASABLANCA,
+    },
+    {
+      id: 'cuba-detenido-estadounidense', revision: 90, hora: '30 dic', categoria: 'cuba',
+      titulo: 'Cuba detuvo a un ciudadano estadounidense, según su familia',
+      hecho: 'Jorge Hernández, ciudadano estadounidense de origen cubano, fue detenido el 30 de diciembre en San José de las Lajas, según su hermana, Marina Hernández Lamela. Ella dice que ya lo habían interrogado y soltado el 28, que lo retendrían hasta después del 3 de enero y que el motivo parece ser una bandera cubana que puso en una casa (Telemundo 51). No se conocen cargos, y el gobierno cubano no informó sobre el caso (Infobae).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Telemundo 51', url: 'https://www.telemundo51.com/noticias/local/familia-denuncia-detencion-de-ciudadano-estadounidense-en-cuba-y-teme-por-su-seguridad/2866001/' },
+      fuente2: { nombre: 'Infobae', url: 'https://www.infobae.com/cuba/2027/01/02/la-dictadura-cubana-detuvo-a-un-cubanoamericano-tras-colocar-una-bandera-frente-a-su-casa/' },
+      lugar: 'San José de las Lajas, Mayabeque', lat: 22.968, lon: -82.156,
     },
 
     // En el terreno
@@ -2140,6 +2158,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Deccan Herald', url: 'https://www.deccanherald.com/india/us-strikes-on-cuba-india-calls-for-respecting-sovereignty-and-territorial-integrity-4270290' },
       lugar: 'Nueva Delhi', lat: 28.614, lon: 77.209,
     },
+    {
+      id: 'dip-mexico-petroleo', revision: 90, hora: '30 dic', categoria: 'diplomacia',
+      titulo: 'México busca volver a mandar petróleo a Cuba, pese a la amenaza de aranceles',
+      hecho: 'Claudia Sheinbaum, presidenta de México, pidió que se den las condiciones para que llegue combustible a Cuba por razones humanitarias, y dijo que habló del tema con Donald Trump, presidente de Estados Unidos. México cortó los envíos en enero de 2026, después de que Donald Trump amenazara con aranceles; en 2025 mandaba unos 22.000 barriles diarios, según Jorge Piñón, investigador de la Universidad de Texas en Austin. La nota no da una fecha para reanudarlos (Bloomberg Línea).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Bloomberg Línea', url: 'https://www.bloomberglinea.com/latinoamerica/mexico/mexico-busca-reanudar-envios-de-petroleo-a-cuba-a-pesar-de-la-amenaza-de-trump/' },
+      fuente2: { nombre: 'Bloomberg, vía Rigzone', url: 'https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-01-jan-2027-185446-article/' },
+      lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
+    },
 
     // Uruguay
     {
@@ -2293,6 +2320,7 @@ export const ESPECIAL_CUBA = {
     'Si Donald Trump ordenará un segundo ataque, cuándo y contra qué blancos: dijo que lo evalúa, sin hablar de plazos (NBC News, citada por WLRN), y funcionarios dijeron a The Wall Street Journal que no tomó una decisión final (Mediaite).',
     'A qué país pidió drones Cuba a comienzos de 2026, según la carta de las agencias de inteligencia de Estados Unidos al Congreso: no lo nombra (PBS News).',
     'Qué altos funcionarios cubanos recibieron la oferta de exilio de Washington, y si alguno la aceptó: The Wall Street Journal no los nombra (CiberCuba).',
+    'Por qué está detenido Jorge Hernández, ciudadano estadounidense según su familia, y si Washington interviene: la familia dice que no tuvo respuesta de las autoridades de Estados Unidos en Cuba (Telemundo 51).',
   ],
 
   viene: [
