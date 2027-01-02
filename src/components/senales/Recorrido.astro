@@ -189,10 +189,11 @@ const tieneFocos = (ejeId: string, titulo: string) => /foco/i.test(titulo) && ed
 </script>
 
 <style is:global>
-  .rec--recorrido { --fondo:#060d17; --panel:#14233a; --tinta:#d3dae3; --tinta-fuerte:#f2f4f3; --meta:#a3b2c6; --regla:#3a4a60; --escala:#e4ba27; --afloja:#e6e8e5; --estable:#a3b2c6; }
+  /* Collage 27 sobre negro (2/1/2027): negro pleno, papel, grises de lectura y rojo para lo que escala, como en la portada. */
+  .rec--recorrido { --fondo:#060607; --panel:#131214; --tinta:#E6E1D7; --tinta-fuerte:#F5F0E6; --meta:#A9A5A0; --regla:#3A3936; --escala:#FF3B40; --afloja:#6E6A64; --estable:#F5F0E6; }
   .rec--recorrido .recorrido { grid-template-columns: 250px minmax(0, 720px); gap: 0 88px; }
   .rec--recorrido .indice { position: sticky; top: 0; max-height: 100dvh; overflow-y: auto; padding: 32px 0; display: grid; gap: 20px; align-content: start; }
-  .rec--recorrido .indice__globo { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; background: #e6e8e5; color: #09131f !important; font-weight: 700; text-decoration: none; justify-self: start; }
+  .rec--recorrido .indice__globo { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; background: #F5F0E6; color: #131214 !important; font-weight: 620; text-decoration: none; justify-self: start; }
   .rec--recorrido .indice p { font-size: .88rem; color: var(--meta); }
   .rec--recorrido .indice li a { display: flex; align-items: center; gap: 10px; min-height: 36px; text-decoration: none; font-weight: 500; }
   .rec--recorrido .indice li a:hover { text-decoration: underline; }

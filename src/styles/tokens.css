@@ -1,20 +1,24 @@
 :root {
-  /* === Paleta LIMINAL — Brand Kit v1.1 (10 tonos) === */
-  --color-vacio: #060C08;
-  --color-selva: #0B2419;
-  --color-bosque: #1A3D2B;
-  --color-teal: #0B8B6E;
-  --color-teal-brillante: #0FBA94;
-  --color-neon: #FF4C08;
-  --color-ocre: #C47A18;
-  --color-hueso: #DED8CE;
-  --color-ceniza: #6E7D6C;
+  /* === Paleta de Collage 27 (desde el 2/1/2027, pedido de Martín Sarthou: "ese tono más verdoso
+     debe desaparecer, quiero una unidad gráfica coherente con Collage 27") ===
+     Los nombres del Brand Kit v1.1 y v2.1 se conservan para no romper componentes, pero ahora
+     guardan los tonos de Collage 27: papel #F5F0E6, negro #131214, negro pleno #060607, rojo #E0202A,
+     ámbar #F2A91E (acento mínimo) y los grises de lectura #5A554D (sobre papel) y #A9A5A0 (sobre negro). */
+  --color-vacio: #060607;            /* antes verde casi negro: negro pleno */
+  --color-selva: #131214;            /* antes verde selva: negro */
+  --color-bosque: #2A2826;           /* antes verde bosque: gris muy oscuro */
+  --color-teal: #131214;             /* antes verde azulado de las líneas: líneas finas en negro */
+  --color-teal-brillante: #A9A5A0;   /* antes verde brillante sobre oscuro: gris claro */
+  --color-neon: #E0202A;             /* rojo */
+  --color-ocre: #F2A91E;             /* ámbar, acento mínimo */
+  --color-hueso: #F5F0E6;            /* papel */
+  --color-ceniza: #8A857E;           /* gris neutro */
   --color-blanco: #FFFFFF;
 
   /* Combinación por defecto: modo papel (ver "Roles" más abajo) */
   --bg-default: var(--fondo);
   --fg-default: var(--tinta);
-  --accent-default: var(--color-teal);
+  --accent-default: var(--color-oxido);
   --accent-hover: var(--senal);
   --muted: var(--tinta-suave);
   --rule: color-mix(in oklab, var(--tinta) 16%, transparent);
@@ -60,14 +64,15 @@
      Conviven con v1.1 mientras dura la migración. Cada tono tiene un rol:
      Horizonte = señal sobre oscuro, Óxido = señal sobre claro,
      Lila = metadata sobre oscuro, Ciruela = metadata sobre claro. */
-  --color-horizonte: #FF7A1A;
-  --color-oxido: #C4530F;
-  --color-lila: #C6B8DB;
-  --color-ciruela: #4A2E5C;
-  --color-sal: #E8EAE3;
+  --color-horizonte: #FF3B40;        /* rojo para texto chico sobre negro */
+  --color-oxido: #E0202A;            /* rojo */
+  --color-lila: #A9A5A0;             /* metadatos sobre negro */
+  --color-ciruela: #5A554D;          /* metadatos sobre papel */
+  --color-sal: #F5F0E6;              /* antes Sal verdoso: papel */
 
-  --font-display-v2: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
-  --font-text-v2: 'Chivo', 'Helvetica Neue', Arial, sans-serif;
+  /* Collage 27: una sola familia, Archivo (archivo propio en /fonts, cargado en global.css). */
+  --font-display-v2: 'Archivo LIMINAL', Archivo, 'Helvetica Neue', Arial, sans-serif;
+  --font-text-v2: 'Archivo LIMINAL', Archivo, 'Helvetica Neue', Arial, sans-serif;
 
   /* === Roles de color (desde el 17-oct-2026) ===
      El sitio se lee en papel: combinación "Papel Sal" del Brand Kit
@@ -84,14 +89,14 @@
   --tinta-meta: var(--color-ciruela);   /* fechas, pies, etiquetas */
   --tinta-suave: var(--color-ciruela);
   --senal: var(--color-oxido);          /* umbral, marcas, cifras grandes */
-  --senal-texto: var(--color-selva);    /* texto chico con rol de señal: Óxido no llega a 4,5:1 sobre Sal */
+  --senal-texto: #C91820;               /* rojo de Collage 27 para texto chico sobre papel */
   --acento: var(--color-selva);         /* texto de enlaces y acentos chicos */
   --serie: var(--color-teal);           /* series y trazos de gráficos */
   --sobre-senal: var(--color-blanco);   /* texto sobre un fondo --senal */
   --boton: var(--color-selva);
   --sobre-boton: var(--color-blanco);
   --boton-hover: var(--color-oxido);
-  --mapa-tierra: var(--color-bosque);
+  --mapa-tierra: #3A3936;
   --mapa-fondo: var(--color-vacio);
 }
 
