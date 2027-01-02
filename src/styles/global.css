@@ -1,6 +1,9 @@
 @import './fonts.css';
 @import './tokens.css';
 
+/* Archivo, la letra de Collage 27 en todo el sitio. El tope de 640 hace que un pedido de 700 u 800 caiga en 640 (Collage 27: peso 520 a 640). */
+@font-face{font-family:'Archivo LIMINAL';src:url(/fonts/archivo.woff2) format('woff2');font-weight:100 640;font-stretch:62% 125%;font-display:swap}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
@@ -23,13 +26,12 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
-/* Brand Kit v2.1: titulares en Big Shoulders Display 800, caja mixta,
-   tracking entre -0,01em y 0, interlineado 0,92 a 1,0. */
+/* Collage 27: titulares en Archivo, caja mixta, letra apretada. */
 h1, h2, h3, h4 {
   font-family: var(--font-display-v2);
-  font-weight: 800;
-  letter-spacing: -0.005em;
-  line-height: 1;
+  font-weight: 620;             /* Collage 27: Archivo entre 520 y 640, muy apretada */
+  letter-spacing: -0.025em;
+  line-height: 1.02;
   text-wrap: balance;
   margin: 0;
 }

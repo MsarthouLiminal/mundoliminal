@@ -76,6 +76,8 @@ export interface Especial {
   imagenAlt?: string;
   revisiones: Revision[];
   entradas: Entrada[];
+  /** Ids de las entradas que van primeras en "Lo último" de la portada, en ese orden. Solo cambia la portada. Para soltarlas se borra la línea. */
+  portada?: string[];
   noSabemos: string[];
   viene: { cuando: string; texto: string }[];
   /** La escribe y la firma Martín Sarthou. Vacía, la página dice que está pendiente. */

@@ -49,7 +49,9 @@ const armar = (E: Especial) => {
   };
   const entradas = E.entradas.filter((e) => E.borrador || !e.verificar);
   const minutos = (e: Entrada) => (/^\d{1,2}:\d{2}$/.test(e.hora) ? +e.hora.split(':')[0] * 60 + +e.hora.split(':')[1] : -1);
-  const recientes = entradas.filter((e) => e.categoria !== 'antes').sort((a, b) => b.revision - a.revision || minutos(b) - minutos(a));
+  // `portada` fija arriba las entradas que nombra, en ese orden; el resto sigue por actualización y hora.
+  const fija = (e: Entrada) => { const i = (E.portada ?? []).indexOf(e.id); return i < 0 ? Infinity : i; };
+  const recientes = entradas.filter((e) => e.categoria !== 'antes').sort((a, b) => (fija(a) === fija(b) ? 0 : fija(a) - fija(b)) || b.revision - a.revision || minutos(b) - minutos(a));
   /* un punto por lugar: brilla según cuántos hechos tiene, con el color de la categoría que más aparece */
   const lugares = new Map<string, { n: string; la: number; lo: number; t: number; cats: Record<string, number>; ult: Entrada }>();
   for (const e of entradas) {

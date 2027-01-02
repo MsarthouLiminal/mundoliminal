@@ -27,10 +27,10 @@
   --regla: rgba(222, 216, 206, 0.16);
   /* El color dice una sola cosa: hacia dónde va la señal.
      El script del globo lee estos tres valores: tienen que ser hexadecimales. */
-  --escala: #ff7a1a;
-  --afloja: #0fba94;
-  --estable: #a9a69c;
-  --foco: #c6b8db;
+  --escala: #FF3B40;
+  --afloja: #6E6A64;
+  --estable: #F5F0E6;
+  --foco: #A9A5A0;
 
   --display: var(--font-display-v2, 'Big Shoulders Display', 'Arial Narrow', sans-serif);
   --texto: var(--font-text-v2, 'Chivo', 'Helvetica Neue', Arial, sans-serif);

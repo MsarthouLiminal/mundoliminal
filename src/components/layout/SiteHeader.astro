@@ -1,5 +1,4 @@
 ---
-import Logo from '../brand/Logo.astro';
 import Nav from './Nav.astro';
 
 const isHome = Astro.url.pathname === '/' || Astro.url.pathname === '';
@@ -7,7 +6,10 @@ const isHome = Astro.url.pathname === '/' || Astro.url.pathname === '';
 
 <header class="site-header">
   <a href="/" class="brand" aria-label="LIMINAL, inicio" aria-current={isHome ? 'page' : undefined}>
-    <Logo variant="sal" width={140} />
+    <picture>
+      <source media="(max-width: 340px)" srcset="/brand/logos/liminal_2027_chico_claro.svg" />
+      <img class="brand__logo" src="/brand/logos/liminal_2027_principal_claro.svg" alt="LIMINAL" width="140" height="37" />
+    </picture>
   </a>
   <Nav />
 </header>
@@ -20,12 +22,23 @@ const isHome = Astro.url.pathname === '/' || Astro.url.pathname === '';
     gap: var(--space-6);
     padding: var(--space-6) var(--space-8);
     border-bottom: 1px solid var(--rule);
+    background: #F5F0E6;
   }
   .brand {
     display: inline-flex;
     align-items: center;
     text-decoration: none;
     justify-self: start;
+  }
+  /* Logo de Collage 27, tal cual el archivo. El padding de la cabecera le deja más de 10 px libres por lado. */
+  .brand__logo {
+    display: block;
+    width: 140px;
+    height: auto;
+  }
+  /* Donde el logo bajaría de 120 px va la versión chica (picture elige el archivo). */
+  @media (max-width: 340px) {
+    .brand__logo { width: 110px; }
   }
 
   @media (max-width: 720px) {
