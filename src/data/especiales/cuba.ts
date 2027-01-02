@@ -888,6 +888,14 @@ export const ESPECIAL_CUBA = {
         'El partido que gobierna México convoca a movilizarse por Cuba el 3 de enero; también en lo que viene.',
       ],
     },
+    {
+      n: 94,
+      hora: '2027-01-02T09:39',
+      cambios: [
+        'Los vuelos de Delta entre Miami y La Habana figuran cancelados el sábado 2; sale su regreso de lo que viene.',
+        'Washington dice que hay asientos en vuelos directos para los estadounidenses que quieran irse de Cuba; también en lo que no se sabe.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1450,6 +1458,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Clash Report', url: 'https://clashreport.com/world/articles/trump-administration-launches-south-florida-probe-of-pro-cuba-activists-leakers-u7anytjp58f' },
       lugar: 'Miami', lat: 25.77, lon: -80.19,
     },
+    {
+      id: 'eeuu-vuelos-asientos', revision: 94, hora: '1 ene', categoria: 'eeuu',
+      titulo: 'Washington dice que hay asientos en vuelos directos para los estadounidenses que quieran irse de Cuba',
+      hecho: 'Un portavoz del Departamento de Estado, sin identificar, dijo el viernes 1 que se reanudaron los vuelos directos a Estados Unidos y que hay asientos disponibles para estadounidenses. No dijo cuántos salieron ni si habrá vuelos de evacuación (International Business Times). El organismo recibió un "número limitado" de pedidos de ayuda (Antigua News).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'International Business Times', url: 'https://www.ibtimes.com/nonstop-flights-cuba-us-resume-americans-leave-3811509' },
+      fuente2: { nombre: 'Antigua News', url: 'https://antigua.news/2027/01/01/us-helps-americans-find-seats-nonstop-flights-from-cuba' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
 
     // Cuba
     {
@@ -1766,11 +1783,13 @@ export const ESPECIAL_CUBA = {
     },
     {
       id: 'terreno-vuelos-ene', revision: 85, hora: '', categoria: 'terreno',
-      titulo: 'American Airlines posterga su regreso a Cuba y Delta prevé volver a La Habana el sábado 2',
-      hecho: 'American Airlines canceló sus vuelos a Cuba un día más y prevé volver primero a Santa Clara, "el domingo como muy pronto", sin fecha para La Habana. Delta planea retomar el sábado 2 su vuelo entre Miami y La Habana, según dijo a USA Today. Southwest canceló sus vuelos a La Habana hasta el lunes 4, cuando dará una actualización.',
+      titulo: 'American Airlines posterga su regreso a Cuba, y los vuelos de Delta a La Habana figuran cancelados el sábado 2',
+      hecho: 'American Airlines canceló sus vuelos a Cuba un día más y prevé volver primero a Santa Clara, "el domingo como muy pronto", sin fecha para La Habana. Delta le había dicho a USA Today que planeaba retomar el sábado 2 su vuelo entre Miami y La Habana, pero a las 9:33 la ida y la vuelta figuraban canceladas en Flightradar24, y su aviso a pasajeros no da fecha de regreso (Antigua News). Southwest canceló sus vuelos a La Habana hasta el lunes 4, cuando dará una actualización.',
       estado: 'confirmado',
-      fuente: { nombre: 'Antigua News', url: 'https://antigua.news/2027/01/01/delta-miami-havana-flights-american-airlines-cuba-santa-clara' },
+      fuente: { nombre: 'Antigua News, 2 de enero', url: 'https://antigua.news/2027/01/02/delta-miami-havana-flights-listed-cancelled-2-january' },
+      fuente2: { nombre: 'Antigua News, 1 de enero', url: 'https://antigua.news/2027/01/01/delta-miami-havana-flights-american-airlines-cuba-santa-clara' },
       lugar: 'Aeropuerto José Martí, La Habana', lat: 22.989, lon: -82.409,
+      corregido: 'El 2 de enero se cambió el regreso de Delta: sus vuelos de ese día figuran cancelados.',
     },
     {
       id: 'terreno-vuelos', revision: 67, hora: '30 dic', categoria: 'terreno',
@@ -2386,7 +2405,7 @@ export const ESPECIAL_CUBA = {
     'Si de la reunión de seguridad nacional del 30 de diciembre en Mar-a-Lago salió alguna decisión sobre Cuba: un funcionario anónimo dice que la isla fue uno de los temas, junto con Irán y Ucrania (NBC News).',
     'Qué reformas concretas exige Washington, y en qué plazo: Marco Rubio, secretario de Estado, las pide "inmediatas" sin detallarlas en las notas sobre su llamada con Canadá. El martes 29 preguntó por qué en casi todo el hemisferio la gente puede elegir a sus líderes, "excepto en un lugar" (EFE). USA Today habló de ceder grandes empresas estatales, según fuentes anónimas. The Wall Street Journal enumera privatizar empresas estatales, reformar la banca, dar acceso a internet sin restricciones, liberar a los presos políticos y terminar la cooperación de seguridad con Rusia y China (CiberCuba). La Habana responde que los asuntos internos no entran en las conversaciones (EFE).',
     'Cuándo empezó el despliegue militar en La Habana y cuántos efectivos participan: ni Reuters ni CNN lo precisaron (CiberCuba).',
-    'Cómo y cuándo sacaría Estados Unidos a sus ciudadanos varados en Cuba: Donald Trump no lo detalló (Reuters).',
+    'Cuántos estadounidenses siguen varados en Cuba y cuántos ya salieron: el Departamento de Estado dice que hay asientos en vuelos directos, pero no da una cifra ni aclara si prevé vuelos de evacuación (International Business Times).',
     'Si habrá un encuentro presencial entre Washington y La Habana, con quiénes y cuándo: Carlos Fernández de Cossío dice que es posible, sin dar fecha (AP).',
     'Si Donald Trump ordenará un segundo ataque, cuándo y contra qué blancos: dijo que lo evalúa, sin hablar de plazos (NBC News, citada por WLRN), y funcionarios dijeron a The Wall Street Journal que no tomó una decisión final (Mediaite).',
     'A qué país pidió drones Cuba a comienzos de 2026, según la carta de las agencias de inteligencia de Estados Unidos al Congreso: no lo nombra (PBS News).',
@@ -2396,7 +2415,6 @@ export const ESPECIAL_CUBA = {
   ],
 
   viene: [
-    { cuando: '2 ene', texto: 'Delta prevé retomar su vuelo entre Miami y La Habana (Antigua News).' },
     { cuando: '3 ene', texto: 'Lo antes que American Airlines prevé volver a Cuba, primero a Santa Clara (Antigua News).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '3 ene', texto: 'Ro Khanna y Angela Gonzales-Torres, demócratas de California, prevén presentar un pedido de juicio político contra Donald Trump, presidente de Estados Unidos (AP).' },
