@@ -896,6 +896,13 @@ export const ESPECIAL_CUBA = {
         'Washington dice que hay asientos en vuelos directos para los estadounidenses que quieran irse de Cuba; también en lo que no se sabe.',
       ],
     },
+    {
+      n: 95,
+      hora: '2027-01-02T10:57',
+      cambios: [
+        'Los ataques a Irán ponen en duda cuándo votará el Congreso sobre Cuba; también en lo que no se sabe y en lo que viene.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1466,6 +1473,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'International Business Times', url: 'https://www.ibtimes.com/nonstop-flights-cuba-us-resume-americans-leave-3811509' },
       fuente2: { nombre: 'Antigua News', url: 'https://antigua.news/2027/01/01/us-helps-americans-find-seats-nonstop-flights-from-cuba' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-congreso-iran-cuba', revision: 95, hora: '2 ene', categoria: 'eeuu',
+      titulo: 'Los ataques a Irán ponen en duda cuándo votará el Congreso sobre Cuba',
+      hecho: 'Los demócratas de la Cámara de Representantes ya preparaban una ley para prohibir más ataques a Cuba, y no está claro si la nueva urgencia por Irán la demora. Eugene Vindman, representante demócrata por Virginia, dijo antes de los ataques a Irán que esperaba algo para la semana del 4 de enero (Reuters). Bernie Sanders, senador independiente por Vermont, pidió en X que el Congreso le retenga los fondos militares a Donald Trump, presidente de Estados Unidos, por los ataques a los dos países (CiberCuba).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Reuters, vía Freedom 96.9', url: 'https://www.freedom969.com/politics/trumps-new-iran-strikes-test-democrats-power-to-rein-in-his-military-ambitions' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-02-u1-e199370-s27061-nid349965-bernie-sanders-pide-al-congreso-retener-fondos' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
 
     // Cuba
@@ -2412,6 +2428,7 @@ export const ESPECIAL_CUBA = {
     'Qué altos funcionarios cubanos recibieron la oferta de exilio de Washington, y si alguno la aceptó: The Wall Street Journal no los nombra (CiberCuba).',
     'Por qué está detenido Jorge Hernández, ciudadano estadounidense según su familia, y si Washington interviene: la familia dice que no tuvo respuesta de las autoridades de Estados Unidos en Cuba (Telemundo 51).',
     'A quiénes alcanzará la investigación penal que Washington abre en el sur de Florida, y con qué cargos: los funcionarios que hablaron con Axios son anónimos, y el Departamento de Justicia no nombró a nadie (Clash Report).',
+    'Si la Cámara de Representantes votará el 5 de enero sobre Cuba, como planeaban los demócratas: no está claro si la urgencia por Irán demora esa votación (Reuters).',
   ],
 
   viene: [
@@ -2424,7 +2441,7 @@ export const ESPECIAL_CUBA = {
     { cuando: '4 ene', texto: 'Southwest, que canceló sus vuelos a La Habana hasta ese día, da una actualización (Antigua News).' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: '5 ene, 1:59', texto: 'Vence el control aéreo de Estados Unidos en la zona W-1001, junto a Guantánamo, salvo que lo extienda (Antigua News).' },
-    { cuando: '5 ene', texto: 'Los demócratas prevén votar en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba (Politico).' },
+    { cuando: '5 ene', texto: 'Fecha en que los demócratas preveían votar en la Cámara de Representantes una resolución de poderes de guerra sobre Cuba (Politico); los ataques a Irán podrían demorarla (Reuters).' },
     { cuando: '5 ene', texto: 'Sesión clasificada del Comité de Inteligencia del Senado de Estados Unidos sobre el ataque, con Jay Clayton, director de Inteligencia Nacional, y John Ratcliffe, director de la CIA (NBC Miami).' },
     { cuando: '27 ene', texto: 'Audiencia con Marco Rubio, secretario de Estado, que planea el senador demócrata Chris Coons; Rubio aceptó de manera informal (AP).' },
   ],
