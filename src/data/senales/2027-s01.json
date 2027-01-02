@@ -318,23 +318,23 @@
       "senales": [
         {
           "n": 12,
-          "titulo": "Catar frena sus puertos de gas y petróleo tras la amenaza de Irán",
+          "titulo": "Irán da por cerrado Ormuz y ataca una refinería saudita",
           "lugar": "Estrecho de Ormuz / Sohar, Omán / Fuyaira, Emiratos Árabes Unidos / Ras Laffan, Catar",
           "lugarMapa": "Ormuz",
           "lat": 26.57,
           "lon": 56.25,
           "etiqueta": "der",
           "fecha": "2027-01-02",
-          "hecho": "El sábado 2, QatarEnergy, la empresa estatal de energía de Catar, suspendió hasta nuevo aviso las operaciones en los puertos de Ras Laffan y Mesaieed y ordenó salir a todos los barcos por una \"amenaza directa\" a los puertos de la región (Doha News), sin nombrar de dónde viene (The Thursday Times). Antes, la Guardia Revolucionaria de Irán había prohibido a los petroleros atracar en los puertos del golfo Pérsico y del golfo de Omán desde las 10:30 de Montevideo (EFE, vía Infobae), y un alto funcionario iraní anónimo dijo que, si siguen los ataques, Irán golpeará puertos, terminales petroleras y cables submarinos de internet (Reuters, vía The Jerusalem Post). Estados Unidos suspendió el apoyo de seguridad a los barcos que cruzan Ormuz, que a fines de diciembre cubría hasta 39 cruces por día, y parecen suspendidas las cargas en Sohar y en Fuyaira, dos puertos fuera del estrecho, según fuentes del sector (Bloomberg, vía Business Standard); el jueves 31, antes del ataque, el Brent había subido 7,1%, a USD 90,33 (Reuters, vía TimesLIVE).",
-          "lectura": "La amenaza iraní pasa del barco al muelle que lo recibe, y los de Sohar y Fuyaira servían para cargar sin entrar en Ormuz. Es probable que el veto se cumpla en buena parte sin un disparo, porque Washington suspendió su apoyo el mismo día en que Teherán puso el horario, y un armador con hora límite y sin respaldo hace la cuenta antes de que nadie apunte.",
+          "hecho": "El sábado 2, el Ministerio de Defensa de Arabia Saudita informó un ataque \"brutal\" desde Irán contra la refinería de Ras Tanura, sin detallar los daños (AFP, vía Al Arabiya), y otro contra la planta de gas de Tanajib (EFE, vía Infobae); la Guardia Revolucionaria de Irán dice que también atacó la petroquímica de Jubail y la refinería de Ruwais, en Emiratos Árabes Unidos (Clash Report), sin confirmación de Riad ni de Abu Dabi. El mismo día, Abbas Araghchi, ministro de Relaciones Exteriores iraní, dijo que el estrecho de Ormuz \"está cerrado\" (Garowe Online), la Guardia Revolucionaria prohibió a los petroleros atracar en los puertos del golfo Pérsico y del golfo de Omán desde las 10:30 de Montevideo (EFE, vía Infobae) y QatarEnergy, la empresa estatal de energía de Catar, suspendió hasta nuevo aviso las operaciones en Ras Laffan y Mesaieed (Doha News). Estados Unidos suspendió el apoyo de seguridad a los barcos que cruzan Ormuz, que a fines de diciembre cubría hasta 39 cruces por día, y parecen suspendidas las cargas en Sohar y en Fuyaira, dos puertos fuera del estrecho, según fuentes del sector (Bloomberg, vía Business Standard); el jueves 31, antes del ataque a Irán, el Brent había subido 7,1%, a USD 90,33 (Reuters, vía TimesLIVE).",
+          "lectura": "La amenaza iraní pasó del barco al muelle y del muelle a la refinería, y los puertos de Sohar y Fuyaira servían para cargar sin entrar en Ormuz. Es probable que el veto a los petroleros se cumpla en buena parte sin que Irán tenga que apuntarles, porque Washington suspendió su apoyo el mismo día en que Teherán puso el horario, y un armador sin respaldo saca la cuenta con lo que pasó en Ras Tanura.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
           "dato": "39 cruces por día",
           "objetivo": "Terminales",
           "fuente": {
-            "nombre": "Doha News",
-            "url": "https://dohanews.co/qatarenergy-suspends-all-port-operations-amid-renewed-u-s-israel-war-on-iran/"
+            "nombre": "AFP, vía Al Arabiya",
+            "url": "https://english.alarabiya.net/News/saudi-arabia/2027/01/02/saudi-defense-ministry-says-ras-tanura-refinery-targeted-by-iranian-attack"
           }
         },
         {
