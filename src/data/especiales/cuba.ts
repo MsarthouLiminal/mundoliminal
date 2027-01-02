@@ -903,6 +903,13 @@ export const ESPECIAL_CUBA = {
         'Los ataques a Irán ponen en duda cuándo votará el Congreso sobre Cuba; también en lo que no se sabe y en lo que viene.',
       ],
     },
+    {
+      n: 96,
+      hora: '2027-01-02T11:48',
+      cambios: [
+        'Marco Rubio quiere a Delcy Rodríguez como mediadora con Cuba, según dos medios; también en lo que no se sabe.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1482,6 +1489,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Reuters, vía Freedom 96.9', url: 'https://www.freedom969.com/politics/trumps-new-iran-strikes-test-democrats-power-to-rein-in-his-military-ambitions' },
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-02-u1-e199370-s27061-nid349965-bernie-sanders-pide-al-congreso-retener-fondos' },
       lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
+    },
+    {
+      id: 'eeuu-delcy-mediadora', revision: 96, hora: '1 ene', categoria: 'eeuu',
+      titulo: 'Marco Rubio quiere a Delcy Rodríguez como mediadora con Cuba, según dos medios',
+      hecho: 'Marco Rubio, secretario de Estado de Estados Unidos, planteó que Delcy Rodríguez, presidenta encargada de Venezuela, medie en un posible diálogo entre Washington y La Habana, según fuentes anónimas de Folha de S.Paulo (CiberCuba). La Política Online, también con fuentes anónimas, da la decisión por tomada. No se sabe si Delcy Rodríguez aceptó.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-02-u1-e13-s27061-nid349963-marco-rubio-plantea-delcy-rodriguez-medie-eeuu-cuba' },
+      fuente2: { nombre: 'La Política Online', url: 'https://www.lapoliticaonline.com/internacionales/delcy-rodriguez-sera-la-mediadora-del-dialogo-entre-estados-unidos-y-cuba/' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
     // Cuba
@@ -2429,6 +2445,7 @@ export const ESPECIAL_CUBA = {
     'Por qué está detenido Jorge Hernández, ciudadano estadounidense según su familia, y si Washington interviene: la familia dice que no tuvo respuesta de las autoridades de Estados Unidos en Cuba (Telemundo 51).',
     'A quiénes alcanzará la investigación penal que Washington abre en el sur de Florida, y con qué cargos: los funcionarios que hablaron con Axios son anónimos, y el Departamento de Justicia no nombró a nadie (Clash Report).',
     'Si la Cámara de Representantes votará el 5 de enero sobre Cuba, como planeaban los demócratas: no está claro si la urgencia por Irán demora esa votación (Reuters).',
+    'Si Delcy Rodríguez, presidenta encargada de Venezuela, aceptó mediar entre Washington y La Habana, y si el gobierno cubano lo admitiría (CiberCuba).',
   ],
 
   viene: [
