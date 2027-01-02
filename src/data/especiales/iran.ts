@@ -64,6 +64,11 @@ const ESPECIAL: Especial = {
 
   revisiones: [
     {
+      n: 9,
+      hora: '2027-01-02T11:48',
+      cambios: ['Tres entradas nuevas: la conferencia de Donald Trump, lo que Abbas Araghchi dice de Mojtaba Jamenei y el puerto de Sohar.', 'Cambian dos líneas de lo que no se sabe y sale la conferencia de lo que viene.'],
+    },
+    {
       n: 8,
       hora: '2027-01-02T10:58',
       cambios: ['Ocho entradas nuevas: los muertos de Riad, Ahmad Vahidi en la televisión iraní, la amenaza y el anuncio de ataques a refinerías, Chipre, el gas a Egipto, los documentos de la Casa Blanca y el pedido de Irán a la ONU.', 'Cambian Dubái, Jordania, Abadán, el Canal 12, las embajadas, los petroleros y las víctimas, cinco líneas de lo que no se sabe y tres de lo que viene.'],
@@ -106,6 +111,34 @@ const ESPECIAL: Especial = {
   ],
 
   entradas: [
+    // Revisión 9, 2 de enero, de lo más nuevo a lo más viejo
+    {
+      id: 'eeuu-conferencia', revision: 9, hora: '2 ene, 11:27', categoria: 'eeuu',
+      titulo: 'Donald Trump dice que este ataque superó por mucho al que abrió la guerra',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en Mar-a-Lago que el ataque de anoche "eclipsó" a los primeros bombardeos de febrero y que busca desmantelar la amenaza de un "régimen terrorista fanático" (The Times of Israel). También dijo que Irán quedó sin marina, sin fuerza aérea y sin economía, y que atacó a cinco países de manera "algo modesta" (PinkNews).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/trump-iran-strikes-aimed-at-dismantling-and-demolishing-threat-posed-by-this-fanatical-terrorist-regime' },
+      fuente2: { nombre: 'PinkNews', url: 'https://www.thepinknews.com/2027/01/02/trump-iran-news-conference-key-points-mar-a-lago/' },
+      ...MAR,
+    },
+    {
+      id: 'iran-araghchi-jamenei', revision: 9, hora: '2 ene, 10:40', categoria: 'iran',
+      titulo: 'Abbas Araghchi confía en que Mojtaba Jamenei está bien, pero no habló con él',
+      hecho: 'Abbas Araghchi, ministro de Relaciones Exteriores iraní, le dijo a Christiane Amanpour, de CNN, que no se comunicó personalmente con el líder supremo, que confía en que está bien y que "pronto lo verán" (Middle East Eye).',
+      estado: 'segun-iran',
+      fuente: { nombre: 'Middle East Eye', url: 'https://www.middleeasteye.net/live-blog/live-blog-update/irans-foreign-minister-says-supreme-leader-fine' },
+      ...TEHERAN,
+    },
+    {
+      id: 'terreno-sohar', revision: 9, hora: '2 ene, 5:51', categoria: 'terreno',
+      titulo: 'El puerto de Sohar, en Omán, manda los barcos a aguas internacionales, según Reuters',
+      hecho: 'Lo dijeron dos fuentes a Reuters, después de que Irán amenazara a los petroleros atracados en las terminales del Golfo (Reuters, vía Arab News). Sohar está fuera del estrecho de Ormuz.',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Reuters, vía Arab News', url: 'https://arabnews.com/middle-east/middle-east-ports-order-vessels-to-leave-after-iran-threats-3018577' },
+      fuente2: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/omans-sohar-port-tells-ships-to-move-to-international-waters-after-iran-threatens-tankers-sources-say/' },
+      lugar: 'Sohar, Omán', punto: 'Sohar', lat: 24.5, lon: 56.63,
+    },
+
     // Revisión 8, 2 de enero, de lo más nuevo a lo más viejo
     {
       id: 'iran-refinerias-golfo', revision: 8, hora: '2 ene, antes de las 10:31', categoria: 'iran',
@@ -647,8 +680,8 @@ const ESPECIAL: Especial = {
   ],
 
   noSabemos: [
-    'Cuántas víctimas hay en Irán: el Ministerio de Salud cuenta al menos 97 muertos y 389 heridos (AP), y no encontramos un conteo independiente.',
-    'Si murió Mojtaba Jamenei, líder supremo de Irán: el Canal 12 de Israel dice que sí, el ejército israelí todavía lo revisa (The Times of Israel), y Ahmad Vahidi, comandante de la Guardia Revolucionaria, a quien también daban por muerto, lo negó en la televisión estatal (Clash Report). No hay una prueba independiente.',
+    'Cuántas víctimas hay en Irán: el Ministerio de Salud contó al menos 97 muertos y 389 heridos (AP), medios iraníes hablan de al menos 161 muertos (PinkNews), y no encontramos un conteo independiente.',
+    'Si murió Mojtaba Jamenei, líder supremo de Irán: el Canal 12 de Israel dice que sí, el ejército israelí todavía lo revisa (The Times of Israel), y Ahmad Vahidi, comandante de la Guardia Revolucionaria, a quien también daban por muerto, lo negó en la televisión estatal (Clash Report). No hay una prueba independiente. Donald Trump le dijo a The New York Times que la probabilidad de que haya muerto es "50 y 50, quizá 70 y 30" (Breitbart). Abbas Araghchi, ministro de Relaciones Exteriores iraní, confía en que está bien, pero dice que no habló con él (Middle East Eye).',
     'Si Irán alcanzó alguna base de Estados Unidos: Arabia Saudita dice que destruyó los cinco misiles que iban hacia Al Kharj, donde está la base Príncipe Sultán (AFP), y no encontramos una confirmación de Washington.',
     'Si Arabia Saudita va a responder por los muertos de Riad: dice que se reserva ese derecho (Saudi Gazette).',
     'Si Irán alcanzó Jubail, Ras Tanura y Ruwais, y con qué daño: lo afirma la Guardia Revolucionaria, sin pruebas (Clash Report).',
@@ -663,7 +696,6 @@ const ESPECIAL: Especial = {
   ],
 
   viene: [
-    { cuando: '2 ene, 11:00', texto: 'Donald Trump da una conferencia de prensa en Mar-a-Lago sobre el ataque, con Pete Hegseth, secretario de Guerra; Dan Caine, jefe del Estado Mayor Conjunto, y John Ratcliffe, director de la CIA (EFE).' },
     { cuando: '3 ene', texto: 'Irán esperaba en Teherán a los cancilleres de Pakistán, Catar, Egipto, Arabia Saudita y Turquía, según fuentes de su cancillería (Geo). No encontramos si la reunión sigue en pie.' },
     { cuando: '3 ene, 5:30', texto: 'Vence el cierre del espacio aéreo de Irán, que ya se extendió una vez (The Peninsula).' },
     { cuando: '3 ene, 14:00', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras. Hakeem Jeffries prometió votar el fin de la guerra con Irán en las primeras 100 horas (Politico).' },
