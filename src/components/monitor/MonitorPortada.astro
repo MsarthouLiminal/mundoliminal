@@ -1,0 +1,338 @@
+---
+/**
+ * Portada del monitor (rediseño del 2/1/2027, pedido de Martín Sarthou, a partir
+ * de LiveWar): un solo globo, en Collage 27.
+ *
+ * Arriba a la izquierda, un desplegable con los especiales activos y Señales
+ * (Todas y los cuatro ejes). A la izquierda, la lectura fija, un buscador y la
+ * lista de todo lo que se puede tocar: una fila por hecho en los especiales
+ * (con filtros por categoría y su contador) y una fila por señal en Señales
+ * (eje, título, tendencia, intensidad y la tirita de las últimas siete semanas).
+ * Tocar una fila lleva el globo al lugar y abre la ficha (el hecho, la lectura,
+ * las fuentes) sin salir de la página. Tocar un punto resalta su fila. A la
+ * derecha, el contador, la hora y lo que viene.
+ *
+ * No tiene textos propios: todo sale de src/data/especiales/ y de los JSON de
+ * src/data/senales/, así que cada revisión aprobada la pone al día.
+ */
+import { existsSync } from 'node:fs';
+import { ediciones, edicionVigente, fechaCorta, fechaHora, ORDEN_EJES, ultimaActualizacion, umHasta } from '../../lib/senales';
+import { ACTIVOS } from '../../data/especiales';
+import type { Entrada, Especial } from '../../data/especiales/tipos';
+
+interface Props { nivel?: 'h1' | 'h2' }
+const { nivel = 'h2' } = Astro.props;
+const H = nivel;
+
+const MESES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'set', 'oct', 'nov', 'dic'];
+const fecha = (iso: string) => new Date(`${iso}:00-03:00`);
+const hm = (iso: string) => iso.slice(11, 16).replace(/^0/, '');
+const diaCorto = (iso: string) => fecha(iso).toLocaleDateString('es-UY', { day: 'numeric', month: 'short', timeZone: 'America/Montevideo' }).replace('.', '');
+const hoy = new Date().toLocaleDateString('en-CA', { timeZone: 'America/Montevideo' });
+/** La lectura de Martín Sarthou: sus primeras oraciones, sin tocarlas. */
+const primeras = (txt: string, max = 300) => {
+  let out = '';
+  for (const o of (txt || '').split(/(?<=[.!?])\s+(?=[A-ZÁÉÍÓÚÑ¿"“])/)) { if (out && (out + ' ' + o).length > max) break; out = out ? `${out} ${o}` : o; }
+  return out;
+};
+
+/* ---------- especiales: una fila por hecho ---------- */
+const armarEsp = (E: Especial) => {
+  const revs = [...E.revisiones].sort((a, b) => a.n - b.n);
+  const ultima = revs[revs.length - 1];
+  const isoRev = new Map(revs.map((r) => [r.n, r.hora]));
+  // "Nuevo" y la hora de cada hecho, con el mismo criterio que la página del especial
+  const desde = new Date(fecha(ultima.hora).getTime() - 3 * 3600e3);
+  const esNueva = (e: Entrada) => e.revision > 1 && fecha(isoRev.get(e.revision) ?? ultima.hora) >= desde;
+  const cuando = (e: Entrada) => {
+    if (e.hora && !/^\d{1,2}:\d{2}$/.test(e.hora)) return e.hora;
+    const iso = isoRev.get(e.revision) ?? ultima.hora;
+    const hora = e.hora || `antes de las ${hm(iso)}`;
+    return iso.slice(0, 10) < ultima.hora.slice(0, 10) ? `${diaCorto(iso)}, ${hora}` : hora;
+  };
+  const minutos = (e: Entrada) => (/^\d{1,2}:\d{2}$/.test(e.hora) ? +e.hora.split(':')[0] * 60 + +e.hora.split(':')[1] : -1);
+  const fija = (e: Entrada) => { const i = (E.portada ?? []).indexOf(e.id); return i < 0 ? 999 : i; };
+  const entradas = E.entradas.filter((e) => E.borrador || !e.verificar);
+  // lo fijado arriba, después lo más nuevo; "antes" va siempre al final
+  const orden = [...entradas].sort((a, b) => +(a.categoria === 'antes') - +(b.categoria === 'antes') || fija(a) - fija(b) || b.revision - a.revision || minutos(b) - minutos(a));
+  const viene = E.viene.filter((v) => {
+    const m = v.cuando.match(/^(\d{1,2}) (\w{3})/);
+    if (!m || !MESES.includes(m[2])) return true;
+    const mes = MESES.indexOf(m[2]) + 1, dy = +E.desde.slice(0, 4), dm = +E.desde.slice(5, 7), anio = mes < dm ? dy + 1 : dy;
+    return `${anio}-${String(mes).padStart(2, '0')}-${m[1].padStart(2, '0')}` >= hoy;
+  }).slice(0, 3).map((v) => ({ c: v.cuando, t: v.texto }));
+  return {
+    id: `esp-${E.slug}`, tipo: 'esp' as const, nombre: `Especial ${E.nombre}`, corto: E.nombre, url: `/${E.slug}/`, titulo: E.titulo,
+    foco: E.foco, pais: existsSync(`public/senales-globo/pais-${E.slug}.webp`) ? `/senales-globo/pais-${E.slug}.webp` : null,
+    lectura: primeras(E.lectura), borrador: !!E.lecturaBorrador,
+    iso: ultima.hora, hora: hm(ultima.hora), cadencia: E.cadencia, desde: diaCorto(`${E.desde}T12:00`),
+    total: entradas.length, nuevos: entradas.filter(esNueva).length, viene,
+    cats: Object.entries(E.categorias).map(([k, v]) => ({ k, n: v.nombre, c: entradas.filter((e) => e.categoria === k).length })).filter((x) => x.c),
+    filas: orden.map((e) => ({
+      id: e.id, k: e.categoria, kn: E.categorias[e.categoria]?.nombre ?? e.categoria, cu: cuando(e), ti: e.titulo, h: e.hecho,
+      es: E.estados[e.estado] ?? '', co: e.corregido ?? '', nu: esNueva(e),
+      f: [e.fuente, e.fuente2].filter((x): x is NonNullable<typeof x> => !!x).map((x) => ({ n: x.nombre, u: x.url })),
+      lu: e.lugar, p: e.punto ?? e.lugar.split(',').pop()!.trim(), la: e.lat, lo: e.lon,
+    })),
+  };
+};
+const esps = ACTIVOS.map(armarEsp);
+
+/* ---------- Señales: una fila por señal, con la tirita de siete semanas ---------- */
+const vig = edicionVigente();
+const siete = ediciones().slice(0, 7).reverse();
+const grados = (a: { lat: number; lon: number }, b: { lat: number; lon: number }) => {
+  const R = Math.PI / 180, x = Math.sin(a.lat * R) * Math.sin(b.lat * R) + Math.cos(a.lat * R) * Math.cos(b.lat * R) * Math.cos((a.lon - b.lon) * R);
+  return Math.acos(Math.max(-1, Math.min(1, x))) / R;
+};
+const nombreEje = Object.fromEntries(vig.ejes.map((e) => [e.id, e.nombre]));
+const filasSen = ORDEN_EJES.flatMap((id) => {
+  const eje = vig.ejes.find((x) => x.id === id);
+  if (!eje) return [];
+  return eje.senales.map((s) => ({
+    id: `senal-${s.n}`, n: s.n, e: id, en: eje.nombre, ti: s.titulo, h: s.hecho, lec: s.lectura,
+    f: [{ n: s.fuente.nombre, u: s.fuente.url }], lu: s.lugar, p: s.corto ?? s.lugarMapa ?? s.lugar, la: Number(s.lat), lo: Number(s.lon),
+    t: s.tendencia, i: s.intensidad, um: umHasta(s), act: s.actualizado ? fechaHora(s.actualizado) : fechaCorta(s.fecha),
+    // la misma señal en cada edición: mismo eje y a menos de 4 grados
+    tir: siete.map((ed) => {
+      if (ed.id === vig.id) return { s: ed.semana, t: s.tendencia, i: s.intensidad };
+      let mejor: { t: string; i: number } | null = null, dm = 4;
+      for (const o of ed.ejes.find((x) => x.id === id)?.senales.concat(ed.ejes.find((x) => x.id === id)?.antes ?? []) ?? []) {
+        const d = grados({ lat: Number(s.lat), lon: Number(s.lon) }, { lat: Number(o.lat), lon: Number(o.lon) });
+        if (d < dm) { dm = d; mejor = { t: o.tendencia, i: o.intensidad }; }
+      }
+      return mejor ? { s: ed.semana, ...mejor } : { s: ed.semana };
+    }),
+  }));
+});
+const ultSen = ultimaActualizacion(vig);
+const sen = {
+  semana: vig.semana, edicion: fechaCorta(vig.fechaEdicion), hora: ultSen ? fechaHora(ultSen) : null,
+  desde: siete[0].semana, hasta: siete[siete.length - 1].semana,
+  agenda: vig.agenda.filter((a) => !a.fecha || a.fecha >= hoy).map((a) => ({ c: a.texto, t: a.detalle, e: vig.ejes.find((x) => x.nombre === a.eje)?.id ?? '' })),
+};
+const modosSen = [{ id: 'sen-todo', eje: '', nombre: 'Todas' }, ...ORDEN_EJES.filter((id) => nombreEje[id]).map((id) => ({ id: `sen-${id}`, eje: id, nombre: nombreEje[id] }))];
+
+const datos = { esps, filasSen, sen, modosSen };
+const ini = esps[0];
+const modoIni = ini ? ini.id : 'sen-todo';
+const nombreIni = ini ? ini.nombre : 'Señales: todas';
+const TEND: Record<string, string> = { escala: 'Escala', estable: 'Se sostiene', afloja: 'Afloja' };
+---
+
+<section id="mp" data-base="/senales-globo/" data-modo={modoIni} aria-label="Monitor de LIMINAL">
+  <div class="mp-vista">
+    <div id="mp-esc">
+      <canvas id="mp-cv" aria-hidden="true"></canvas>
+      <div id="mp-marcas"></div>
+    </div>
+
+    <div class="mp-menu">
+      <button type="button" id="mp-modo" aria-haspopup="listbox" aria-expanded="false" aria-controls="mp-opciones">
+        {ini && <span class="mp-vivo" aria-hidden="true"></span>}
+        <span id="mp-modo-txt">{nombreIni}</span>
+        <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+      </button>
+      <div id="mp-opciones" role="listbox" aria-label="Qué mirar" hidden>
+        {esps.length > 0 && <p class="mp-grupo">Especiales</p>}
+        {esps.map((e) => <button type="button" role="option" data-modo={e.id} aria-selected={e.id === modoIni ? 'true' : 'false'}><span class="mp-vivo" aria-hidden="true"></span>{e.nombre}</button>)}
+        <p class="mp-grupo">Señales</p>
+        {modosSen.map((m) => <button type="button" role="option" data-modo={m.id} aria-selected={m.id === modoIni ? 'true' : 'false'}>{m.nombre}</button>)}
+      </div>
+    </div>
+
+    <aside class="mp-izq" aria-label="Lista">
+      <div id="mp-cabeza" class="mp-cabeza">
+        {ini && (
+          <>
+            <H class="mp-h">{ini.titulo}</H>
+            {ini.lectura && (
+              <div class="mp-lec">
+                <p class="mp-sub">{ini.borrador ? 'La lectura (borrador, sin firmar)' : 'La lectura de Martín Sarthou'}</p>
+                <p>{ini.lectura}</p>
+                <a href={`${ini.url}#lectura`}>Seguir leyendo <span aria-hidden="true">→</span></a>
+              </div>
+            )}
+          </>
+        )}
+      </div>
+      <label class="mp-buscar">
+        <span class="sr">Buscar</span>
+        <svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" fill="none" stroke="currentColor" stroke-width="1.5" /><path d="m11 11 3.5 3.5" stroke="currentColor" stroke-width="1.5" /></svg>
+        <input id="mp-q" type="search" autocomplete="off" placeholder={ini ? `Buscar en el especial ${ini.corto}` : 'Buscar en Señales'} />
+      </label>
+      <div id="mp-filtros" class="mp-filtros" role="tablist" aria-label="Filtrar">
+        {ini && (
+          <>
+            <button type="button" role="tab" data-cat="" aria-selected="true">Todo <small>{ini.total}</small></button>
+            {ini.cats.map((c) => <button type="button" role="tab" data-cat={c.k} aria-selected="false">{c.n} <small>{c.c}</small></button>)}
+          </>
+        )}
+      </div>
+      <ol id="mp-lista" class="mp-lista">
+        {ini && ini.filas.map((f, i) => (
+          <li><button type="button" class="mp-f" data-i={i}>
+            <span class="mp-f__k">{f.kn} · {f.cu}{f.nu && <em>Nuevo</em>}</span>
+            <span class="mp-f__t">{f.ti}</span>
+          </button></li>
+        ))}
+      </ol>
+      <p id="mp-vacio" class="mp-vacio" hidden>No hay resultados para esa búsqueda.</p>
+    </aside>
+
+    <aside id="mp-der" class="mp-der" aria-label="Resumen">
+      {ini && (
+        <>
+          <p class="mp-num">{ini.total}</p>
+          <p class="mp-num-txt">hechos y declaraciones con fuente, desde el {ini.desde}</p>
+          {ini.nuevos > 0 && <p class="mp-nuevos">{ini.nuevos} {ini.nuevos === 1 ? 'nuevo' : 'nuevos'} en las últimas tres horas</p>}
+          <p class="mp-hora mp-hora-esp" data-iso={ini.iso}>Actualizado a las {ini.hora}</p>
+          <p class="mp-cad">{ini.cadencia}</p>
+          {ini.viene.length > 0 && (
+            <div class="mp-viene">
+              <p class="mp-sub">Lo que viene</p>
+              <ul>{ini.viene.map((v) => <li><b>{v.c}.</b> {v.t}</li>)}</ul>
+            </div>
+          )}
+        </>
+      )}
+    </aside>
+
+    <div id="mp-viene2"></div>
+
+    <article id="mp-ficha" class="mp-ficha" hidden aria-live="polite">
+      <button type="button" class="mp-ficha__x" aria-label="Cerrar la ficha">×</button>
+      <p class="mp-ficha__k" id="mp-f-k"></p>
+      <h3 class="mp-ficha__t" id="mp-f-t"></h3>
+      <div class="mp-ficha__c" id="mp-f-c"></div>
+      <a class="mp-ficha__a" id="mp-f-a" href="/">Ver la página completa <span aria-hidden="true">→</span></a>
+    </article>
+  </div>
+
+  <noscript><p class="mp-sin">El monitor necesita JavaScript. <a href="/senales/">Señales</a>{esps.map((e) => <> · <a href={e.url}>{e.nombre}</a></>)}</p></noscript>
+  <script is:inline type="application/json" id="mp-datos" set:html={JSON.stringify(datos)} />
+  <script is:inline type="application/json" id="mp-tend" set:html={JSON.stringify(TEND)} />
+</section>
+
+<script is:inline src="/senales-globo/three-r160.min.js" defer></script>
+<script>import '../../scripts/monitor-portada.js';</script>
+
+<style is:global>
+@font-face{font-family:'Archivo LIMINAL';src:url(/fonts/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+main:has(#mp){padding-top:0!important}
+#mp{--pleno:#060607;--papel:#F5F0E6;--rojo:#E0202A;--rojo-t:#FF3B40;--gris:#A9A5A0;--gris2:#6e6a64;--lin:#f5f0e624;--panel:#060607e6;
+ position:relative;width:100vw;margin-left:calc(50% - 50vw);background:var(--pleno);color:var(--papel);font:15px/1.45 'Archivo LIMINAL',Archivo,system-ui,sans-serif;letter-spacing:-.005em}
+#mp *{box-sizing:border-box}
+#mp button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:left;padding:0}
+#mp a{color:var(--papel)}
+#mp .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.mp-vista{position:relative;height:calc(100svh - 91px);min-height:640px;overflow:hidden}
+#mp-esc{position:absolute;inset:0}
+#mp-cv{position:absolute;inset:0;width:100%;height:100%;display:block;cursor:grab;touch-action:pan-y;opacity:0;transition:opacity .8s}
+#mp.mp-listo #mp-cv{opacity:1}
+#mp-marcas{position:absolute;inset:0;pointer-events:none}
+.mp-m{position:absolute;left:0;top:0;pointer-events:auto;width:0;height:0}
+.mp-m i{position:absolute;left:-14px;top:-14px;width:28px;height:28px;display:grid;place-items:center}
+.mp-m i::after{content:"";width:7px;height:7px;border-radius:50%;background:var(--papel);box-shadow:0 0 0 2px #060607cc}
+.mp-m[data-t="2"] i::after{width:9px;height:9px}.mp-m[data-t="3"] i::after{width:11px;height:11px}
+.mp-m span{position:absolute;white-space:nowrap;font-weight:560;font-size:13px;line-height:18px;color:var(--papel);text-shadow:0 0 3px #060607,0 0 3px #060607,0 0 8px #060607}
+.mp-m.on i::before{content:"";position:absolute;inset:-2px;border-radius:50%;border:2px solid var(--rojo)}
+.mp-m.on i::after{background:var(--rojo)}
+.mp-m.on span{color:var(--papel);font-weight:640}
+.mp-m.atras i::after{width:6px;height:6px;background:var(--pleno);box-shadow:0 0 0 1.5px var(--gris)}
+.mp-m.atras span{color:var(--gris);font-size:12px}
+
+/* desplegable */
+.mp-menu{position:absolute;left:24px;top:18px;width:380px;z-index:5}
+#mp-modo{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;padding:0 16px;border:1px solid var(--lin);background:var(--panel);font-weight:620;font-size:17px;letter-spacing:-.02em}
+#mp-modo svg{width:12px;margin-left:auto;color:var(--gris);transition:transform .2s}
+#mp-modo[aria-expanded=true] svg{transform:rotate(180deg)}
+#mp-opciones{position:absolute;left:0;right:0;top:calc(100% + 4px);background:#0b0b0d;border:1px solid var(--lin);padding:6px 0 8px;box-shadow:0 18px 40px #000a}
+#mp-opciones .mp-grupo{margin:8px 16px 4px;font-size:12px;color:var(--gris)}
+#mp-opciones button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 16px;font-size:15px}
+#mp-opciones button:hover,#mp-opciones button:focus-visible{background:#f5f0e60f}
+#mp-opciones button[aria-selected=true]{font-weight:640;box-shadow:inset 3px 0 0 var(--rojo)}
+.mp-vivo{width:8px;height:8px;border-radius:50%;background:var(--rojo);flex:none;animation:mp-latido 2s infinite}
+@keyframes mp-latido{0%{box-shadow:0 0 0 0 #e0202a99}70%{box-shadow:0 0 0 7px #e0202a00}100%{box-shadow:0 0 0 0 #e0202a00}}
+
+/* columna izquierda */
+.mp-izq{position:absolute;left:24px;top:74px;bottom:20px;width:380px;z-index:3;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--lin)}
+.mp-cabeza{padding:16px 18px 12px;border-bottom:1px solid var(--lin);display:grid;gap:10px}
+.mp-cabeza:empty{display:none}
+#mp .mp-h,#mp .mp-ficha__t{font-family:'Archivo LIMINAL',Archivo,system-ui,sans-serif;font-stretch:100%;text-transform:none}
+#mp .mp-h{margin:0;font-weight:620;font-size:20px;line-height:1.15;letter-spacing:-.025em}
+.mp-sub{margin:0;font-size:12px;color:var(--gris)}
+.mp-lec{display:grid;gap:4px;font-size:14px;line-height:1.45}
+.mp-lec p{margin:0}
+.mp-lec a,.mp-ficha__a{font-size:13px;font-weight:620;text-underline-offset:3px}
+.mp-res{margin:0;font-size:14px}.mp-res b{font-weight:640}
+.mp-buscar{display:flex;align-items:center;gap:8px;margin:12px 18px 8px;padding:0 12px;border:1px solid var(--lin);min-height:40px;color:var(--gris)}
+.mp-buscar svg{width:15px;flex:none}
+#mp-q{flex:1;min-width:0;background:none;border:0;color:var(--papel);font:inherit;font-size:14px;outline:none;min-height:38px}
+#mp-q::placeholder{color:var(--gris)}
+.mp-filtros{display:flex;flex-wrap:wrap;gap:6px;padding:0 18px 10px;border-bottom:1px solid var(--lin)}
+.mp-filtros:empty{display:none}
+#mp .mp-filtros button{min-height:30px;padding:0 10px;border:1px solid var(--lin);font-size:13px;color:var(--gris)}
+#mp .mp-filtros button small{font-size:12px;margin-left:3px}
+#mp .mp-filtros [aria-selected=true]{color:var(--papel);border-color:var(--papel)}
+.mp-lista{list-style:none;margin:0;padding:0;overflow-y:auto;flex:1;scrollbar-width:thin;scrollbar-color:#f5f0e633 transparent}
+#mp .mp-f{display:grid;gap:3px;width:100%;padding:11px 18px;border-bottom:1px solid #f5f0e614}
+#mp .mp-f:hover{background:#f5f0e60a}
+#mp .mp-f.on{background:#f5f0e612;box-shadow:inset 3px 0 0 var(--rojo)}
+#mp .mp-f.luz{background:#e0202a1f}
+.mp-f__k{display:flex;align-items:center;gap:6px;font-size:12px;color:var(--gris)}
+.mp-f__k em{font-style:normal;font-weight:640;font-size:11px;color:var(--rojo-t)}
+.mp-f__t{font-size:15px;font-weight:580;line-height:1.3;letter-spacing:-.012em}
+.mp-f__m{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--gris);margin-top:3px}
+.mp-f__m b{font-weight:620}.mp-f__m .t-escala{color:var(--rojo-t)}.mp-f__m .t-estable{color:var(--papel)}.mp-f__m .t-afloja{color:var(--gris)}
+.mp-int{display:inline-flex;gap:2px}.mp-int i{width:5px;height:5px;border-radius:50%;border:1px solid var(--gris)}.mp-int i.l{background:var(--papel);border-color:var(--papel)}
+.mp-tir{display:inline-flex;align-items:flex-end;gap:2px;height:14px;margin-left:auto}
+.mp-tir i{width:6px;background:var(--gris2)}.mp-tir i.escala{background:var(--rojo-t)}.mp-tir i.estable{background:var(--papel)}.mp-tir i.afloja{background:var(--gris2)}
+.mp-tir i.no{height:1px!important;background:#f5f0e633}
+.mp-tir-pie{font-size:10.5px;color:var(--gris)}
+.mp-vacio{margin:16px 18px;color:var(--gris);font-size:14px}
+
+/* columna derecha */
+.mp-der{position:absolute;right:24px;top:18px;width:250px;z-index:3;display:grid;gap:6px;text-align:right;justify-items:end;text-shadow:0 0 10px #060607}
+#mp .mp-num{margin:0;font-weight:300;font-size:64px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.mp-num-txt{margin:0;font-size:14px;max-width:230px}
+.mp-nuevos{margin:0;font-size:13px;color:var(--rojo-t);font-weight:600}
+.mp-hora{margin:8px 0 0;font-size:14px;font-weight:600}
+.mp-cad{margin:0;font-size:13px;color:var(--gris)}
+.mp-viene{margin-top:10px;padding-top:10px;border-top:1px solid var(--lin);display:grid;gap:6px;width:100%}
+.mp-viene ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.mp-viene li{font-size:13px;line-height:1.35;color:var(--gris)}.mp-viene b{color:var(--papel);font-weight:620}
+
+/* ficha */
+.mp-ficha{position:absolute;z-index:6;right:24px;top:18px;width:400px;max-height:calc(100% - 38px);overflow-y:auto;background:#0b0b0d;border:1px solid var(--lin);border-top:3px solid var(--rojo);padding:18px 20px 18px;box-shadow:0 24px 60px #000c}
+.mp-ficha__x{position:absolute;right:8px;top:6px;width:40px;height:40px;font-size:24px!important;color:var(--gris)!important;text-align:center!important}
+.mp-ficha__k{margin:0 40px 6px 0;font-size:12px;color:var(--gris)}
+#mp .mp-ficha__t{margin:0 30px 12px 0;font-weight:620;font-size:21px;line-height:1.2;letter-spacing:-.025em}
+.mp-ficha__c{display:grid;gap:12px;font-size:14.5px;line-height:1.5}
+.mp-ficha__c section{display:grid;gap:3px}
+.mp-ficha__c p{margin:0}
+.mp-ficha__c ul{margin:0;padding:0;list-style:none;display:grid;gap:3px}
+.mp-ficha__c .mp-lec-f{border-left:2px solid var(--rojo);padding-left:12px}
+.mp-ficha__c .mp-est{font-size:12.5px;color:var(--gris)}
+.mp-ficha__a{display:inline-block;margin-top:14px}
+.mp-sin{padding:20px 24px;margin:0}
+#mp.mp-con-ficha .mp-der{visibility:hidden}
+#mp-viene2{display:none}
+
+@media(max-width:1180px){.mp-der{width:210px}#mp .mp-num{font-size:52px}.mp-ficha{width:340px}}
+@media(max-width:1000px){
+ .mp-vista{height:auto;min-height:0;overflow:visible;display:flex;flex-direction:column}
+ #mp-esc{position:relative;height:54svh;min-height:320px;order:2}
+ .mp-menu{position:sticky;top:0;left:auto;width:auto;order:1;padding:10px 12px;background:var(--pleno);z-index:7}
+ .mp-der{position:static;order:3;width:auto;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px;text-align:left;padding:12px 16px 4px;border-bottom:1px solid var(--lin)}
+ #mp .mp-num{font-size:40px}.mp-num-txt{max-width:none;flex:1;min-width:180px}
+ .mp-hora{margin:0}.mp-der .mp-viene{display:none}
+ #mp-viene2{display:block;order:5;padding:4px 16px 24px}#mp-viene2:empty{display:none}
+ #mp.mp-con-ficha .mp-der{visibility:visible}
+ .mp-izq{position:static;order:4;width:auto;border:0;background:none}
+ .mp-lista{overflow:visible;flex:none}
+ .mp-filtros{flex-wrap:nowrap;overflow-x:auto}#mp .mp-filtros button{flex:none}
+ .mp-ficha{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;max-height:72svh;border-left:0;border-right:0;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
+}
+@media(prefers-reduced-motion:reduce){.mp-vivo{animation:none}#mp-cv{transition:none}}
+</style>
