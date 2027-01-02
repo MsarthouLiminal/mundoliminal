@@ -917,6 +917,13 @@ export const ESPECIAL_CUBA = {
         'Los demócratas prometen frenos por Cuba e Irán en las primeras 100 horas del Congreso; también en lo que no se sabe.',
       ],
     },
+    {
+      n: 98,
+      hora: '2027-01-02T13:24',
+      cambios: [
+        'Cuba condena los ataques de Estados Unidos e Israel a Irán.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1773,6 +1780,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2027/01/01/la-aviacion-civil-de-cuba-pide-preservar-la-seguridad-aerea-tras-el-veto-de-eeuu/' },
       fuente2: { nombre: 'EFE, vía El Financiero', url: 'https://www.elfinanciero.com.mx/mundo/2027/01/01/cuba-pide-apoyo-a-la-oaci-tras-restriccion-de-vuelos-de-eu-sobre-la-isla-por-ataques-militares/' },
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
+    },
+    {
+      id: 'cuba-condena-iran', revision: 98, hora: '2 ene, 12:33', categoria: 'cuba',
+      titulo: 'Cuba condena los ataques de Estados Unidos e Israel a Irán',
+      hecho: 'Bruno Rodríguez Parrilla, canciller cubano, condenó en X "los nuevos bombardeos" y dijo que muestran "falta de compromiso con la paz" (EFE, vía Infobae). Miguel Díaz-Canel, presidente de Cuba, dijo que "violan la soberanía iraní" (Demócrata).',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2027/01/02/cuba-critica-a-eeuu-e-israel-tras-ataques-iran-demuestra-falta-de-compromiso-con-la-paz/' },
+      fuente2: { nombre: 'Demócrata', url: 'https://democrata.es/internacional/diaz-canel-condena-los-ataques-de-eeuu-e-israel-contra-iran-y-denuncia-la-violacion-de-su-soberania' },
+      lugar: 'La Habana', lat: 23.13, lon: -82.38,
     },
 
     // En el terreno
