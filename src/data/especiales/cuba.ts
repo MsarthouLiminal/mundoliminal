@@ -924,6 +924,15 @@ export const ESPECIAL_CUBA = {
         'Cuba condena los ataques de Estados Unidos e Israel a Irán.',
       ],
     },
+    {
+      n: 99,
+      hora: '2027-01-02T13:41',
+      cambios: [
+        'Los demócratas incluyen el freno a los ataques a Cuba en las reglas de la nueva Cámara.',
+        'En lo que no sabemos: el proyecto de reglas habilita el debate sobre Cuba, pero no fija el día.',
+        'En lo que viene: la hora en que asume el nuevo Congreso y la aprobación de sus reglas, el 3 de enero.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1513,6 +1522,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-02-u1-e13-s27061-nid349963-marco-rubio-plantea-delcy-rodriguez-medie-eeuu-cuba' },
       fuente2: { nombre: 'La Política Online', url: 'https://www.lapoliticaonline.com/internacionales/delcy-rodriguez-sera-la-mediadora-del-dialogo-entre-estados-unidos-y-cuba/' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-reglas-camara', revision: 99, hora: '1 ene', categoria: 'eeuu',
+      titulo: 'Los demócratas incluyen el freno a los ataques a Cuba en las reglas de la nueva Cámara',
+      hecho: 'El proyecto de reglas de la Cámara de Representantes habilita a tratar, apenas se apruebe, una resolución conjunta que ordena retirar a las fuerzas de Estados Unidos de las hostilidades contra Cuba. Prevé una hora de debate, repartida por mitades entre los líderes de la mayoría y de la minoría, y tres horas para otra resolución sobre Irán. No fija el día de la votación (Antigua News).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Proyecto de reglas de la Cámara', url: 'https://docs.house.gov/billsthisweek/20261228/BILLS-119hres5.pdf' },
+      fuente2: { nombre: 'Antigua News', url: 'https://antigua.news/2027/01/02/us-house-democrats-cuba-war-powers-resolution-debate' },
+      lugar: 'Capitolio, Washington', lat: 38.889, lon: -77.009,
     },
 
     // Cuba
@@ -2468,14 +2486,14 @@ export const ESPECIAL_CUBA = {
     'Qué altos funcionarios cubanos recibieron la oferta de exilio de Washington, y si alguno la aceptó: The Wall Street Journal no los nombra (CiberCuba).',
     'Por qué está detenido Jorge Hernández, ciudadano estadounidense según su familia, y si Washington interviene: la familia dice que no tuvo respuesta de las autoridades de Estados Unidos en Cuba (Telemundo 51).',
     'A quiénes alcanzará la investigación penal que Washington abre en el sur de Florida, y con qué cargos: los funcionarios que hablaron con Axios son anónimos, y el Departamento de Justicia no nombró a nadie (Clash Report).',
-    'Si la Cámara de Representantes votará el 5 de enero sobre Cuba, como planeaban los demócratas: Gregory Meeks, próximo presidente de su Comité de Asuntos Exteriores, promete aprobar la resolución en las primeras 100 horas del nuevo Congreso, sin confirmar el día en su comunicado, y no está claro si la urgencia por Irán la demora (Reuters).',
+    'Si la Cámara de Representantes votará el 5 de enero sobre Cuba, como planeaban los demócratas: el proyecto de reglas habilita el debate, pero no fija el día (Antigua News). Gregory Meeks, próximo presidente de su Comité de Asuntos Exteriores, promete aprobar la resolución en las primeras 100 horas del nuevo Congreso, y no está claro si la urgencia por Irán la demora (Reuters).',
     'Si Delcy Rodríguez, presidenta encargada de Venezuela, aceptó mediar entre Washington y La Habana, y si el gobierno cubano lo admitiría (CiberCuba).',
   ],
 
   viene: [
     { cuando: '3 ene', texto: 'Lo antes que American Airlines prevé volver a Cuba, primero a Santa Clara (Antigua News).' },
-    { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '3 ene', texto: 'Ro Khanna y Angela Gonzales-Torres, demócratas de California, prevén presentar un pedido de juicio político contra Donald Trump, presidente de Estados Unidos (AP).' },
+    { cuando: '3 ene, 14:00', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras. Esa noche se espera que la Cámara de Representantes apruebe sus reglas, que habilitan el debate sobre Cuba (Raw Story).' },
     { cuando: '3 ene, 14:00', texto: 'Concentración de Morena, el partido que gobierna México, en apoyo a Cuba, en Ciudad de México (Diario Red).' },
     { cuando: '3 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda (CiberCuba).' },
     { cuando: '4 ene', texto: 'Reabre la embajada de Estados Unidos en La Habana para trámites consulares de rutina (Minuto30).' },
