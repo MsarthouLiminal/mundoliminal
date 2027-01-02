@@ -112,6 +112,8 @@ const sen = {
   agenda: vig.agenda.filter((a) => !a.fecha || a.fecha >= hoy).map((a) => ({ c: a.texto, t: a.detalle, e: vig.ejes.find((x) => x.nombre === a.eje)?.id ?? '' })),
 };
 const modosSen = [{ id: 'sen-todo', eje: '', nombre: 'Todas' }, ...ORDEN_EJES.filter((id) => nombreEje[id]).map((id) => ({ id: `sen-${id}`, eje: id, nombre: nombreEje[id] }))];
+const cuenta = (n: number, uno: string, varios: string) => `${n} ${n === 1 ? uno : varios}`;
+const cuantasSen = (eje: string) => filasSen.filter((f) => !eje || f.e === eje).length;
 
 const datos = { esps, filasSen, sen, modosSen };
 const ini = esps[0];
@@ -129,15 +131,14 @@ const TEND: Record<string, string> = { escala: 'Escala', estable: 'Se sostiene',
 
     <div class="mp-menu">
       <button type="button" id="mp-modo" aria-haspopup="listbox" aria-expanded="false" aria-controls="mp-opciones">
-        {ini && <span class="mp-vivo" aria-hidden="true"></span>}
-        <span id="mp-modo-txt">{nombreIni}</span>
-        <svg viewBox="0 0 12 8" aria-hidden="true"><path d="M1 1.5 6 6.5 11 1.5" fill="none" stroke="currentColor" stroke-width="1.6" /></svg>
+        <span class="mp-modo__txt"><small>Estás viendo</small><strong id="mp-modo-txt">{nombreIni}</strong></span>
+        <svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2.5 5 7 9.5 11.5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" /></svg>
       </button>
       <div id="mp-opciones" role="listbox" aria-label="Qué mirar" hidden>
         {esps.length > 0 && <p class="mp-grupo">Especiales</p>}
-        {esps.map((e) => <button type="button" role="option" data-modo={e.id} aria-selected={e.id === modoIni ? 'true' : 'false'}><span class="mp-vivo" aria-hidden="true"></span>{e.nombre}</button>)}
+        {esps.map((e) => <button type="button" role="option" data-modo={e.id} aria-selected={e.id === modoIni ? 'true' : 'false'}><i class="mp-op__p" aria-hidden="true"></i><span class="mp-op__n">{e.nombre}</span><span class="mp-op__c">{cuenta(e.total, 'hecho', 'hechos')}</span></button>)}
         <p class="mp-grupo">Señales</p>
-        {modosSen.map((m) => <button type="button" role="option" data-modo={m.id} aria-selected={m.id === modoIni ? 'true' : 'false'}>{m.nombre}</button>)}
+        {modosSen.map((m) => <button type="button" role="option" data-modo={m.id} aria-selected={m.id === modoIni ? 'true' : 'false'}><i class="mp-op__p" aria-hidden="true"></i><span class="mp-op__n">{m.nombre}</span><span class="mp-op__c">{cuenta(cuantasSen(m.eje), 'señal', 'señales')}</span></button>)}
       </div>
     </div>
 
@@ -244,19 +245,22 @@ main:has(#mp){padding-top:0!important}
 
 /* desplegable */
 .mp-menu{position:absolute;left:24px;top:18px;width:380px;z-index:5}
-#mp-modo{display:flex;align-items:center;gap:10px;width:100%;min-height:46px;padding:0 16px;border:1px solid var(--lin);background:var(--panel);font-weight:620;font-size:17px;letter-spacing:-.02em}
-#mp-modo svg{width:12px;margin-left:auto;color:var(--gris);transition:transform .2s}
+#mp #mp-modo{display:flex;align-items:center;gap:12px;box-sizing:border-box;width:100%;padding:10px 14px;border:1px solid var(--papel);background:var(--panel)}
+.mp-modo__txt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.mp-modo__txt small{font-size:11.5px;font-weight:500;line-height:1.2;color:var(--gris);letter-spacing:0}
+#mp-modo-txt{font-size:16px;font-weight:600;line-height:1.25;letter-spacing:-.01em;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#mp-modo svg{width:14px;height:14px;flex:none;margin-left:auto;color:var(--papel);transition:transform .2s}
 #mp-modo[aria-expanded=true] svg{transform:rotate(180deg)}
-#mp-opciones{position:absolute;left:0;right:0;top:calc(100% + 4px);background:#0b0b0d;border:1px solid var(--lin);padding:6px 0 8px;box-shadow:0 18px 40px #000a}
-#mp-opciones .mp-grupo{margin:8px 16px 4px;font-size:12px;color:var(--gris)}
-#mp-opciones button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 16px;font-size:15px}
+#mp-opciones{position:absolute;left:0;right:0;top:calc(100% + 4px);box-sizing:border-box;background:#0b0b0d;border:1px solid var(--papel);padding:4px 0 8px;box-shadow:0 18px 40px #000a}
+#mp-opciones .mp-grupo{margin:10px 14px 4px;font-size:11.5px;font-weight:500;line-height:1.2;color:var(--gris)}
+#mp #mp-opciones button{display:flex;align-items:center;gap:10px;width:100%;min-height:40px;padding:0 14px;font-size:15px;font-weight:600}
 #mp-opciones button:hover,#mp-opciones button:focus-visible{background:#f5f0e60f}
-#mp-opciones button[aria-selected=true]{font-weight:640;box-shadow:inset 3px 0 0 var(--rojo)}
-.mp-vivo{width:8px;height:8px;border-radius:50%;background:var(--rojo);flex:none;animation:mp-latido 2s infinite}
-@keyframes mp-latido{0%{box-shadow:0 0 0 0 #e0202a99}70%{box-shadow:0 0 0 7px #e0202a00}100%{box-shadow:0 0 0 0 #e0202a00}}
+.mp-op__p{width:8px;height:8px;border-radius:50%;flex:none;background:var(--rojo);visibility:hidden}
+#mp-opciones [aria-selected=true] .mp-op__p{visibility:visible}
+.mp-op__c{margin-left:auto;padding-left:12px;font-size:12.5px;font-weight:500;color:var(--gris);white-space:nowrap}
 
 /* columna izquierda */
-.mp-izq{position:absolute;left:24px;top:74px;bottom:20px;width:380px;z-index:3;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--lin)}
+.mp-izq{position:absolute;left:24px;top:86px;bottom:20px;width:380px;z-index:3;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--lin)}
 .mp-cabeza{padding:16px 18px 12px;border-bottom:1px solid var(--lin);display:grid;gap:10px}
 .mp-cabeza:empty{display:none}
 #mp .mp-h,#mp .mp-ficha__t{font-family:'Archivo LIMINAL',Archivo,system-ui,sans-serif;font-stretch:100%;text-transform:none}
@@ -324,6 +328,7 @@ main:has(#mp){padding-top:0!important}
  .mp-vista{height:auto;min-height:0;overflow:visible;display:flex;flex-direction:column}
  #mp-esc{position:relative;height:54svh;min-height:320px;order:2}
  .mp-menu{position:sticky;top:0;left:auto;width:auto;order:1;padding:10px 12px;background:var(--pleno);z-index:7}
+ #mp-opciones{left:12px;right:12px}
  .mp-der{position:static;order:3;width:auto;display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:4px 14px;text-align:left;padding:12px 16px 4px;border-bottom:1px solid var(--lin)}
  #mp .mp-num{font-size:40px}.mp-num-txt{max-width:none;flex:1;min-width:180px}
  .mp-hora{margin:0}.mp-der .mp-viene{display:none}
@@ -334,5 +339,5 @@ main:has(#mp){padding-top:0!important}
  .mp-filtros{flex-wrap:nowrap;overflow-x:auto}#mp .mp-filtros button{flex:none}
  .mp-ficha{position:fixed;left:0;right:0;bottom:0;top:auto;width:auto;max-height:72svh;border-left:0;border-right:0;padding:18px 18px calc(18px + env(safe-area-inset-bottom))}
 }
-@media(prefers-reduced-motion:reduce){.mp-vivo{animation:none}#mp-cv{transition:none}}
+@media(prefers-reduced-motion:reduce){#mp-cv{transition:none}}
 </style>

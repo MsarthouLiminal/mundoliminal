@@ -145,9 +145,6 @@ function pintarMarco() {
     $('mp-q').placeholder = 'Buscar en Señales';
   }
   $('mp-modo-txt').textContent = modo.tipo === 'esp' ? modo.nombre : `Señales: ${modo.eje ? modo.nombre : 'todas'}`;
-  const vivo = $('mp-modo').querySelector('.mp-vivo');
-  if (modo.tipo === 'esp' && !vivo) $('mp-modo').insertAdjacentHTML('afterbegin', '<span class="mp-vivo" aria-hidden="true"></span>');
-  if (modo.tipo !== 'esp' && vivo) vivo.remove();
   for (const o of $('mp-opciones').querySelectorAll('[data-modo]')) o.setAttribute('aria-selected', String(o.dataset.modo === modo.id));
 }
 
