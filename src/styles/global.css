@@ -1,6 +1,9 @@
 @import './fonts.css';
 @import './tokens.css';
 
+/* Archivo, la letra de Collage 27 (menú de la cabecera y portada del monitor). */
+@font-face{font-family:'Archivo LIMINAL';src:url(/fonts/archivo.woff2) format('woff2');font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+
 *, *::before, *::after {
   box-sizing: border-box;
 }
