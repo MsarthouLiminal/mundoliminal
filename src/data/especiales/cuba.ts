@@ -843,6 +843,17 @@ export const ESPECIAL_CUBA = {
         'La entrada sobre la ayuda eléctrica de China se corrige: lo conectado a la red es equipo de almacenamiento, no las plantas solares.',
       ],
     },
+    {
+      n: 89,
+      hora: '2027-01-01T21:43',
+      cambios: [
+        'Washington ofreció el exilio a altos funcionarios cubanos, también según The Wall Street Journal; también en lo que no se sabe.',
+        'Alemania no ve base legal para el ataque de Estados Unidos a Cuba.',
+        'Japón pide evitar una escalada en Cuba.',
+        'India pide moderación y respeto a la soberanía.',
+        'En lo que no se sabe, Mike Waltz figura como el entonces embajador de Estados Unidos ante la ONU.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1375,6 +1386,15 @@ export const ESPECIAL_CUBA = {
       estado: 'sin-confirmar',
       fuente: { nombre: 'Reuters, vía Yahoo Noticias', url: 'https://es-us.noticias.yahoo.com/eeuu-prepara-ronda-ataques-cuba-213623444.html' },
       fuente2: { nombre: 'Mediaite, vía Yahoo', url: 'https://www.yahoo.com/news/politics/articles/just-u-reportedly-moving-military-215209656.html' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-oferta-exilio', revision: 89, hora: '', categoria: 'eeuu',
+      titulo: 'Washington ofreció el exilio a altos funcionarios cubanos, también según The Wall Street Journal',
+      hecho: 'Estados Unidos les ofreció a algunos altos funcionarios cubanos la opción de irse al exilio, según The Wall Street Journal, y Marco Rubio, secretario de Estado, les hizo llegar que se acabó el tiempo (Anadolu). El diario no nombra a quienes recibieron la oferta ni confirma que alguno la haya aceptado; el aviso de Marco Rubio es de las últimas semanas, según una fuente anónima (CiberCuba). The New York Times ya había informado en diciembre de una oferta de exilio en Turquía, que Carlos Fernández de Cossío, viceministro de Relaciones Exteriores de Cuba, llamó fábulas (USA Today).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Anadolu', url: 'https://www.aa.com.tr/en/americas/us-positions-military-equipment-for-possible-further-strikes-on-cuba-report/4178371' },
+      fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349941-eeuu-ofrece-exilio-altos-dirigentes-regimen-cubano' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
 
@@ -2096,6 +2116,30 @@ export const ESPECIAL_CUBA = {
       lugar: 'La Habana', lat: 23.136, lon: -82.359,
       corregido: 'El 1 de enero a las 20:50 se corrigió qué se conectó a la red: equipo de almacenamiento para plantas solares, no las plantas.',
     },
+    {
+      id: 'dip-alemania', revision: 89, hora: '30 dic', categoria: 'diplomacia',
+      titulo: 'Alemania no ve base legal para el ataque de Estados Unidos a Cuba',
+      hecho: 'Un portavoz del gobierno alemán dijo en Berlín que, con la información presentada hasta ahora, su país no concluye que el ataque militar de Estados Unidos se haya hecho de acuerdo con el derecho internacional (Reuters). La nota no da el nombre del portavoz.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Reuters, vía Devdiscourse', url: 'https://www.devdiscourse.com/article/international/4027085-germany-sees-no-legal-basis-for-us-strikes-on-cuba' },
+      lugar: 'Berlín', lat: 52.52, lon: 13.405,
+    },
+    {
+      id: 'dip-japon', revision: 89, hora: '29 dic', categoria: 'diplomacia',
+      titulo: 'Japón pide evitar una escalada en Cuba y volver a la diplomacia',
+      hecho: 'Toshimitsu Motegi, ministro de Relaciones Exteriores de Japón, pidió en un comunicado que las dos partes eviten una escalada y bajen la tensión por la vía diplomática. Reafirmó el compromiso de su país con el derecho internacional y dijo que la prioridad es la seguridad de los japoneses en Cuba.',
+      estado: 'confirmado',
+      fuente: { nombre: 'Ministerio de Relaciones Exteriores de Japón', url: 'https://www.mofa.go.jp/press/statement/pageite_000001_02003.html' },
+      lugar: 'Tokio', lat: 35.676, lon: 139.65,
+    },
+    {
+      id: 'dip-india', revision: 89, hora: '28 dic', categoria: 'diplomacia',
+      titulo: 'India pide moderación y respeto a la soberanía tras el ataque a Cuba',
+      hecho: 'Randhir Jaiswal, portavoz del Ministerio de Asuntos Exteriores de India, publicó un comunicado que llama "profundamente preocupante" a la situación y advierte que tiene graves implicancias para la paz y la estabilidad de la región. Pide moderación, respeto a la soberanía y la integridad territorial, y volver al diálogo (Deccan Herald).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Deccan Herald', url: 'https://www.deccanherald.com/india/us-strikes-on-cuba-india-calls-for-respecting-sovereignty-and-territorial-integrity-4270290' },
+      lugar: 'Nueva Delhi', lat: 28.614, lon: 77.209,
+    },
 
     // Uruguay
     {
@@ -2232,7 +2276,7 @@ export const ESPECIAL_CUBA = {
     'Qué plazo tendrán los diplomáticos de Estados Unidos para irse de Cuba: Fox News habla de 72 a 96 horas, y un funcionario del Departamento de Estado dijo a EFE que La Habana no fijó ninguno.',
     'Cuánto dura el "periodo corto" que Donald Trump da para hablar, si él mismo dice que no pone plazos, y qué haría después.',
     'Si la Asamblea General de la ONU, donde no hay veto, tratará el ataque: su presidente, Khalilur Rahman, canceló el debate del 5 de enero que había pedido La Habana, sin dar motivo ni fecha nueva (Antigua News).',
-    'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente, y la CIA había evaluado que los de fabricación cubana no llegaban a su territorio continental (CNN y CBS News).',
+    'Qué pruebas tiene Washington de que los drones cubanos eran una amenaza para Estados Unidos: Mike Waltz, entonces su embajador ante la ONU, mostró fotos en el Consejo de Seguridad, sin verificación independiente, y la CIA había evaluado que los de fabricación cubana no llegaban a su territorio continental (CNN y CBS News).',
     'Si el informe israelí sobre drones iraníes influyó en la decisión de atacar: Reuters no pudo determinarlo.',
     'Si hubo asesores militares iraníes en Cuba, como sugieren los "informes" que citó la Casa Blanca: en las citas publicadas, Irán niega haber dado drones y armas ofensivas, pero no menciona a los asesores (CBS News).',
     'Dónde están los demás opositores detenidos y los presos trasladados después del ataque: Amnistía Internacional pide que La Habana lo informe, y Justicia 11J cuenta al menos cinco personas que el jueves 31 seguían presas o desaparecidas (AP). Manuel Cuesta Morúa está en su casa, con arresto domiciliario, según su organización.',
@@ -2248,6 +2292,7 @@ export const ESPECIAL_CUBA = {
     'Si habrá un encuentro presencial entre Washington y La Habana, con quiénes y cuándo: Carlos Fernández de Cossío dice que es posible, sin dar fecha (AP).',
     'Si Donald Trump ordenará un segundo ataque, cuándo y contra qué blancos: dijo que lo evalúa, sin hablar de plazos (NBC News, citada por WLRN), y funcionarios dijeron a The Wall Street Journal que no tomó una decisión final (Mediaite).',
     'A qué país pidió drones Cuba a comienzos de 2026, según la carta de las agencias de inteligencia de Estados Unidos al Congreso: no lo nombra (PBS News).',
+    'Qué altos funcionarios cubanos recibieron la oferta de exilio de Washington, y si alguno la aceptó: The Wall Street Journal no los nombra (CiberCuba).',
   ],
 
   viene: [
