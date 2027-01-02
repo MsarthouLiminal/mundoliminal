@@ -863,6 +863,17 @@ export const ESPECIAL_CUBA = {
         'La entrada de Cubalex sube la cuenta de 112 a 120 episodios.',
       ],
     },
+    {
+      n: 91,
+      hora: '2027-01-02T08:19',
+      cambios: [
+        'Dos demócratas preparan un pedido de juicio político contra Donald Trump por Cuba e Irán; también en lo que viene.',
+        'Washington abre una investigación penal en el sur de Florida, según Axios; también en lo que no se sabe.',
+        'Cuba pide apoyo al organismo de aviación de la ONU tras la prohibición de vuelos de Estados Unidos.',
+        'Entra Cabildo Abierto en Uruguay, con Guido Manini Ríos.',
+        'En lo que viene, la embajada de Estados Unidos en La Habana reabre el 4 de enero para trámites consulares.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1406,6 +1417,24 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'CiberCuba', url: 'https://www.cibercuba.com/noticias/2027-01-01-u1-e199291-s27061-nid349941-eeuu-ofrece-exilio-altos-dirigentes-regimen-cubano' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
     },
+    {
+      id: 'eeuu-juicio-politico', revision: 91, hora: '1 ene', categoria: 'eeuu',
+      titulo: 'Dos demócratas preparan un pedido de juicio político contra Donald Trump por Cuba e Irán',
+      hecho: 'Ro Khanna, representante demócrata por California, dijo que trabaja con Angela Gonzales-Torres, representante electa por el mismo estado, en un pedido de juicio político contra Donald Trump, presidente de Estados Unidos, que ella presentaría el domingo 3. Lo justificó con la guerra en Irán, "además de Cuba" (Clash Report). Es poco probable que reúna un apoyo amplio en el Congreso (AP). La Cámara de Representantes puede aprobarlo por mayoría simple, pero la destitución exige dos tercios del Senado.',
+      estado: 'confirmado',
+      fuente: { nombre: 'AP, vía ClickOrlando', url: 'https://www.clickorlando.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/' },
+      fuente2: { nombre: 'Clash Report', url: 'https://clashreport.com/world/articles/ro-khanna-says-ally-will-introduce-trump-impeachment-articles-on-jan-3-2zpjakyc7xx' },
+      lugar: 'Washington', lat: 38.897, lon: -77.036,
+    },
+    {
+      id: 'eeuu-investigacion-florida', revision: 91, hora: '1 ene', categoria: 'eeuu',
+      titulo: 'Washington abre una investigación penal sobre activistas favorables a La Habana y filtradores, según Axios',
+      hecho: 'Funcionarios anónimos del gobierno de Donald Trump, presidente de Estados Unidos, dijeron a Axios que la investigación apunta a activistas comunistas favorables a La Habana y a quienes le habrían filtrado a CNN evaluaciones de inteligencia que ponen en duda lo que dice Donald Trump sobre los drones cubanos. Entre los posibles investigados figuran los Socialistas Democráticos de Estados Unidos y el Partido Comunista de ese país. El Departamento de Justicia no anunció cargos ni nombró a nadie (Clash Report).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Axios', url: 'https://www.axios.com/2027/01/01/trump-justice-dsa-communist-probe' },
+      fuente2: { nombre: 'Clash Report', url: 'https://clashreport.com/world/articles/trump-administration-launches-south-florida-probe-of-pro-cuba-activists-leakers-u7anytjp58f' },
+      lugar: 'Miami', lat: 25.77, lon: -80.19,
+    },
 
     // Cuba
     {
@@ -1663,6 +1692,15 @@ export const ESPECIAL_CUBA = {
       fuente: { nombre: 'Telemundo 51', url: 'https://www.telemundo51.com/noticias/local/familia-denuncia-detencion-de-ciudadano-estadounidense-en-cuba-y-teme-por-su-seguridad/2866001/' },
       fuente2: { nombre: 'Infobae', url: 'https://www.infobae.com/cuba/2027/01/02/la-dictadura-cubana-detuvo-a-un-cubanoamericano-tras-colocar-una-bandera-frente-a-su-casa/' },
       lugar: 'San José de las Lajas, Mayabeque', lat: 22.968, lon: -82.156,
+    },
+    {
+      id: 'cuba-oaci', revision: 91, hora: '31 dic', categoria: 'cuba',
+      titulo: 'Cuba pide apoyo al organismo de aviación de la ONU tras la prohibición de vuelos de Estados Unidos',
+      hecho: 'La estatal Corporación de la Aviación Cubana pidió el jueves 31 a la Organización de Aviación Civil Internacional (OACI) y a la comunidad aeronáutica que ayuden a preservar "la seguridad de la navegación aérea y su carácter pacífico" (EFE). Responde a la prohibición de Estados Unidos a sus operadores de volar sobre el este de la isla, y reclama evitar decisiones que generen "incertidumbre innecesaria".',
+      estado: 'confirmado',
+      fuente: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2027/01/01/la-aviacion-civil-de-cuba-pide-preservar-la-seguridad-aerea-tras-el-veto-de-eeuu/' },
+      fuente2: { nombre: 'EFE, vía El Financiero', url: 'https://www.elfinanciero.com.mx/mundo/2027/01/01/cuba-pide-apoyo-a-la-oaci-tras-restriccion-de-vuelos-de-eu-sobre-la-isla-por-ataques-militares/' },
+      lugar: 'La Habana', lat: 23.136, lon: -82.359,
     },
 
     // En el terreno
@@ -2257,6 +2295,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Subrayado', url: 'https://www.subrayado.com.uy/pit-cnt-y-frente-amplio-realizan-movilizacion-rechazo-la-intervencion-estados-unidos-cuba-n1027215' },
       lugar: 'Embajada de Estados Unidos, Montevideo', lat: -34.915, lon: -56.165,
     },
+    {
+      id: 'uy-ca', revision: 91, hora: '28 dic', categoria: 'uruguay',
+      titulo: 'Guido Manini Ríos, de Cabildo Abierto: la libertad de Cuba no saldrá "de las bombas norteamericanas"',
+      hecho: 'Guido Manini Ríos, presidente de Cabildo Abierto, dijo que 68 años de dictadura son "una herida profunda" en la región, "pero no por ello vamos a aplaudir una agresión militar por parte de quienes no dudan en considerarnos su patio trasero". Sostuvo que la libertad de Cuba debe surgir "del levantamiento de su propio pueblo" (Cadena del Mar).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Cadena del Mar', url: 'https://cadenadelmar.uy/internacional/guido-manini-rios-intervencion-a-cuba-cuestiono-la-dictadura-y-rechazo-la-ofensiva-militar-de-estados-unidos-27952' },
+      fuente2: { nombre: 'En Perspectiva', url: 'https://enperspectiva.uy/en-perspectiva-programa/la-mesa/ataque-de-ee-uu-contra-cuba-genera-reacciones-cruzadas-en-los-partidos-politicos/' },
+      lugar: 'Montevideo', lat: -34.906, lon: -56.199,
+    },
 
     // Antes del ataque
     {
@@ -2321,13 +2368,16 @@ export const ESPECIAL_CUBA = {
     'A qué país pidió drones Cuba a comienzos de 2026, según la carta de las agencias de inteligencia de Estados Unidos al Congreso: no lo nombra (PBS News).',
     'Qué altos funcionarios cubanos recibieron la oferta de exilio de Washington, y si alguno la aceptó: The Wall Street Journal no los nombra (CiberCuba).',
     'Por qué está detenido Jorge Hernández, ciudadano estadounidense según su familia, y si Washington interviene: la familia dice que no tuvo respuesta de las autoridades de Estados Unidos en Cuba (Telemundo 51).',
+    'A quiénes alcanzará la investigación penal que Washington abre en el sur de Florida, y con qué cargos: los funcionarios que hablaron con Axios son anónimos, y el Departamento de Justicia no nombró a nadie (Clash Report).',
   ],
 
   viene: [
     { cuando: '2 ene', texto: 'Delta prevé retomar su vuelo entre Miami y La Habana (Antigua News).' },
     { cuando: '3 ene', texto: 'Lo antes que American Airlines prevé volver a Cuba, primero a Santa Clara (Antigua News).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
+    { cuando: '3 ene', texto: 'Ro Khanna y Angela Gonzales-Torres, demócratas de California, prevén presentar un pedido de juicio político contra Donald Trump, presidente de Estados Unidos (AP).' },
     { cuando: '3 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda (CiberCuba).' },
+    { cuando: '4 ene', texto: 'Reabre la embajada de Estados Unidos en La Habana para trámites consulares de rutina (Minuto30).' },
     { cuando: '4 ene', texto: 'Southwest, que canceló sus vuelos a La Habana hasta ese día, da una actualización (Antigua News).' },
     { cuando: '4 ene', texto: 'Fecha límite que 18 senadores demócratas le pusieron a Donald Trump para responder por escrito sobre el ataque.' },
     { cuando: '5 ene, 1:59', texto: 'Vence el control aéreo de Estados Unidos en la zona W-1001, junto a Guantánamo, salvo que lo extienda (Antigua News).' },
