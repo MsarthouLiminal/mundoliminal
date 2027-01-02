@@ -59,6 +59,9 @@ const ESPECIAL: Especial = {
     relieve: [[35.7, 51.4], [36.3, 59.6], [27, 56], [33, 45], [31.5, 35]],
   },
 
+  // Fija en la portada (Martín Sarthou, 2/1/2027, 11:03). Para soltarla, borrar esta línea.
+  portada: ['terreno-riad'],
+
   revisiones: [
     {
       n: 8,
