@@ -64,6 +64,11 @@ const ESPECIAL: Especial = {
 
   revisiones: [
     {
+      n: 12,
+      hora: '2027-01-02T13:24',
+      cambios: ['Tres entradas nuevas: Ras Tanura y Tanajib, el cierre de Ormuz según Abbas Araghchi y lo que dijeron Pete Hegseth y Dan Caine.', 'Cambia la línea de las refinerías en lo que no se sabe, y se suma una sobre Ormuz.'],
+    },
+    {
       n: 11,
       hora: '2027-01-02T12:48',
       cambios: ['Una entrada nueva: el ataque a la fábrica de camiones de Hashtgerd.', 'Cambian el conteo de víctimas en Irán y el de Irak, tres líneas de lo que no se sabe, y se suma una sobre Hezbolá.'],
@@ -121,6 +126,35 @@ const ESPECIAL: Especial = {
   ],
 
   entradas: [
+    // Revisión 12, 2 de enero
+    {
+      id: 'eeuu-mil-blancos', revision: 12, hora: '2 ene, 12:43', categoria: 'eeuu',
+      titulo: 'Pete Hegseth da por terminadas las negociaciones: "Ahora negociamos con bombas"',
+      hecho: 'Lo dijo Pete Hegseth, secretario de Guerra de Estados Unidos, en la conferencia de Mar-a-Lago (OPB). Dan Caine, jefe del Estado Mayor Conjunto, dijo que atacaron más de 1.000 blancos en Irán, entre ellos instalaciones de enriquecimiento de uranio (Ynet).',
+      estado: 'segun-eeuu',
+      fuente: { nombre: 'OPB', url: 'https://www.opb.org/article/2027/01/02/trump-holds-news-conference-on-iran-attacks/' },
+      fuente2: { nombre: 'Ynet', url: 'https://www.ynetnews.com/article/hjjdjyim7l' },
+      ...MAR,
+    },
+    {
+      id: 'terreno-ras-tanura', revision: 12, hora: '2 ene, 12:01', categoria: 'terreno',
+      titulo: 'Arabia Saudita confirma ataques de Irán a Ras Tanura y a una planta de gas',
+      hecho: 'El Ministerio de Defensa saudita habló de un ataque "brutal" contra la refinería de Ras Tanura (AFP, vía Al Arabiya) y de otro contra la planta de gas de Tanajib. No informó daños (EFE, vía Infobae).',
+      estado: 'confirmado',
+      fuente: { nombre: 'AFP, vía Al Arabiya', url: 'https://english.alarabiya.net/News/saudi-arabia/2027/01/02/saudi-defense-ministry-says-ras-tanura-refinery-targeted-by-iranian-attack' },
+      fuente2: { nombre: 'EFE, vía Infobae', url: 'https://www.infobae.com/america/agencias/2027/01/02/arabia-saudi-confirma-ataques-iranies-contra-una-refineria-y-una-planta-de-gas/' },
+      lugar: 'Ras Tanura, Arabia Saudita', punto: 'Ras Tanura', lat: 26.7, lon: 50.1,
+    },
+    {
+      id: 'iran-ormuz-cerrado', revision: 12, hora: '2 ene, 10:48', categoria: 'iran',
+      titulo: 'Abbas Araghchi dice que el estrecho de Ormuz está cerrado',
+      hecho: 'Lo dijo el ministro de Relaciones Exteriores iraní en una entrevista de televisión (Garowe Online), horas después de los ataques (Shipping Telegraph). No encontramos un conteo de cruces posterior.',
+      estado: 'segun-iran',
+      fuente: { nombre: 'Garowe Online', url: 'https://www.garoweonline.com/en/live/live-us-israel-war-on-iran-latest-updates' },
+      fuente2: { nombre: 'Shipping Telegraph', url: 'https://shippingtelegraph.com/shipping-reports/hormuz-closed-iran-bans-tanker-berthing-in-gulf-after-us-israeli-attacks/' },
+      ...ORMUZ,
+    },
+
     // Revisión 11, 2 de enero
     {
       id: 'iran-victimas', revision: 11, hora: '2 ene, 11:58', categoria: 'iran',
@@ -733,7 +767,8 @@ const ESPECIAL: Especial = {
     'Si murió Mojtaba Jamenei, líder supremo de Irán: Israel concluyó que sí, según tres funcionarios citados por The New York Times, pero su ejército no lo confirmó. Donald Trump le dijo al mismo diario que la probabilidad es "50 y 50, quizá 70 y 30". Abbas Araghchi, ministro de Relaciones Exteriores iraní, confía en que está bien, pero dice que no habló con él (Middle East Eye). No hay una prueba independiente.',
     'Si Irán alcanzó alguna base de Estados Unidos: un funcionario del Departamento de Defensa dice que apuntó a bases aéreas en Emiratos Árabes Unidos, Catar, Kuwait y Arabia Saudita, y también a depósitos de combustible y radares (CBS News). No encontramos un informe de daños.',
     'Si Arabia Saudita va a responder por los muertos de Riad: dice que se reserva ese derecho (Saudi Gazette).',
-    'Si Irán alcanzó Jubail, Ras Tanura y Ruwais, y con qué daño: lo afirma la Guardia Revolucionaria, sin pruebas (Clash Report).',
+    'Qué daño hubo en Ras Tanura y Tanajib, que Arabia Saudita no detalló (EFE), y si Irán alcanzó Jubail y Ruwais, como afirma la Guardia Revolucionaria (Clash Report).',
+    'Si Ormuz está cerrado en los hechos: lo dice Abbas Araghchi, y no encontramos un conteo de cruces posterior al ataque.',
     'Qué causó las explosiones de Akrotiri, en Chipre, y si los misiles iraníes apuntaban a la base británica (SigmaLive).',
     'Quién lanzó lo que interceptó Emiratos Árabes Unidos, y contra qué iba.',
     'Quién atacó Irak: el gobierno cuenta 42 muertos y no nombra a un responsable; la alianza chií gobernante señala a Estados Unidos e Israel (The Defense Post).',
