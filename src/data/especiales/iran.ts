@@ -59,10 +59,15 @@ const ESPECIAL: Especial = {
     relieve: [[35.7, 51.4], [36.3, 59.6], [27, 56], [33, 45], [31.5, 35]],
   },
 
-  // Fija en la portada (Martín Sarthou, 2/1/2027, 11:03). Para soltarla, borrar esta línea.
-  portada: ['terreno-riad'],
+  // Fijas en la portada, en este orden (Martín Sarthou, 2/1/2027, 12:35). Para soltarlas, borrar esta línea.
+  portada: ['israel-jamenei-nyt', 'terreno-riad'],
 
   revisiones: [
+    {
+      n: 10,
+      hora: '2027-01-02T12:36',
+      cambios: ['Tres entradas nuevas: la conclusión de Israel sobre Mojtaba Jamenei, lo que dijo Gadi Eisenkot y las casas de dirigentes en Teherán.', 'Cambian la conferencia de Donald Trump, el conteo de víctimas y dos líneas de lo que no se sabe.'],
+    },
     {
       n: 9,
       hora: '2027-01-02T11:48',
@@ -111,16 +116,54 @@ const ESPECIAL: Especial = {
   ],
 
   entradas: [
-    // Revisión 9, 2 de enero, de lo más nuevo a lo más viejo
+    // Revisión 10, 2 de enero
     {
-      id: 'eeuu-conferencia', revision: 9, hora: '2 ene, 11:27', categoria: 'eeuu',
-      titulo: 'Donald Trump dice que este ataque superó por mucho al que abrió la guerra',
-      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en Mar-a-Lago que el ataque de anoche "eclipsó" a los primeros bombardeos de febrero y que busca desmantelar la amenaza de un "régimen terrorista fanático" (The Times of Israel). También dijo que Irán quedó sin marina, sin fuerza aérea y sin economía, y que atacó a cinco países de manera "algo modesta" (PinkNews).',
+      id: 'israel-jamenei-nyt', revision: 10, hora: '2 ene, 11:34', categoria: 'israel',
+      titulo: 'Israel concluyó que Mojtaba Jamenei murió, según The New York Times',
+      hecho: 'Lo dijeron tres funcionarios de defensa israelíes que pidieron no ser nombrados. Israel le pasó esa conclusión a Estados Unidos. Mojtaba Jamenei, líder supremo de Irán, se refugiaba en un búnker en Mashhad, según dos altos funcionarios iraníes y un miembro de la Guardia Revolucionaria (The New York Times). El ejército israelí no confirmó la muerte (The Times of Israel).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'The New York Times', url: 'https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes' },
+      fuente2: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/defense-officials-tell-nyt-that-israel-assesses-mojtaba-khamenei-killed-in-overnight-strike/' },
+      lugar: 'Mashhad, Irán', punto: 'Mashhad', lat: 36.3, lon: 59.61,
+    },
+    {
+      id: 'eeuu-conferencia', revision: 10, hora: '2 ene, 11:27', categoria: 'eeuu',
+      titulo: 'Donald Trump promete seguir hasta completar los objetivos: "No nos vamos"',
+      hecho: 'Donald Trump, presidente de Estados Unidos, dijo en Florida que los ataques van a seguir "hasta completar todos nuestros objetivos militares". "Esperan que tengamos que irnos. No nos vamos", agregó. Para él, la victoria total es que Irán nunca tenga un arma nuclear (The New York Times). También dijo que el ataque de anoche "eclipsó" a los primeros bombardeos de febrero (The Times of Israel).',
       estado: 'segun-eeuu',
-      fuente: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/trump-iran-strikes-aimed-at-dismantling-and-demolishing-threat-posed-by-this-fanatical-terrorist-regime' },
-      fuente2: { nombre: 'PinkNews', url: 'https://www.thepinknews.com/2027/01/02/trump-iran-news-conference-key-points-mar-a-lago/' },
+      fuente: { nombre: 'The New York Times', url: 'https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes' },
+      fuente2: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/trump-iran-strikes-aimed-at-dismantling-and-demolishing-threat-posed-by-this-fanatical-terrorist-regime' },
+      corregido: 'El 2 de enero se agregó información posterior.',
       ...MAR,
     },
+    {
+      id: 'israel-eisenkot-comienzo', revision: 10, hora: '2 ene', categoria: 'israel',
+      titulo: 'Gadi Eisenkot dice que el combate "es solo el comienzo"',
+      hecho: 'Gadi Eisenkot, primer ministro de Israel, dijo en una reunión de emergencia del gobierno que el objetivo central es dañar la capacidad nuclear de Irán (The New York Times).',
+      estado: 'segun-israel',
+      fuente: { nombre: 'The New York Times', url: 'https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes' },
+      ...ISRAEL,
+    },
+    {
+      id: 'terreno-casas-lideres', revision: 10, hora: '2 ene', categoria: 'terreno',
+      titulo: 'Los ataques a Teherán apuntaron a las casas de dirigentes iraníes',
+      hecho: 'Entre ellas, la de Mohammad Bagher Ghalibaf, presidente del Parlamento, según altos funcionarios iraníes que pidieron no ser nombrados (The New York Times).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'The New York Times', url: 'https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes' },
+      ...TEHERAN,
+    },
+    {
+      id: 'iran-victimas', revision: 10, hora: '2 ene, antes de las 8:34', categoria: 'iran',
+      titulo: 'Irán cuenta más de 160 muertos y casi 400 heridos',
+      hecho: 'Lo dicen las autoridades iraníes (The New York Times); el dato anterior del Ministerio de Salud era de 97 muertos y 389 heridos (AP). No separa civiles de militares en las notas que leímos. Hay 215 personas internadas (CBS News).',
+      estado: 'segun-iran',
+      fuente: { nombre: 'The New York Times', url: 'https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes' },
+      fuente2: { nombre: 'AP, vía FOX10', url: 'https://www.fox10tv.com/2027/01/02/iran-health-ministry-nearly-100-killed-us-israeli-attacks/' },
+      corregido: 'El 2 de enero se agregó información posterior.',
+      ...TEHERAN,
+    },
+
+    // Revisión 9, 2 de enero, de lo más nuevo a lo más viejo
     {
       id: 'iran-araghchi-jamenei', revision: 9, hora: '2 ene, 10:40', categoria: 'iran',
       titulo: 'Abbas Araghchi confía en que Mojtaba Jamenei está bien, pero no habló con él',
@@ -192,16 +235,6 @@ const ESPECIAL: Especial = {
       estado: 'confirmado',
       fuente: { nombre: 'Demócrata', url: 'https://www.democrata.es/internacional/iran-anuncia-represalias-contra-instalaciones-petroleras-tras-los-bombardeos-de-eeuu-e-israel/' },
       fuente2: { nombre: 'ROIC AI', url: 'https://www.roic.ai/news/irgc-warns-us-opened-the-door-to-attacks-on-refineries-petrochemical-infrastructure-01-02-2027' },
-      ...TEHERAN,
-    },
-    {
-      id: 'iran-victimas', revision: 8, hora: '2 ene, antes de las 8:34', categoria: 'iran',
-      titulo: 'Irán cuenta al menos 97 muertos y 389 heridos',
-      hecho: 'Es el primer conteo nacional que encontramos, y lo dio el Ministerio de Salud iraní (AP). No separa civiles de militares en las notas que leímos. Hay 215 personas internadas (CBS News).',
-      estado: 'segun-iran',
-      fuente: { nombre: 'AP, vía FOX10', url: 'https://www.fox10tv.com/2027/01/02/iran-health-ministry-nearly-100-killed-us-israeli-attacks/' },
-      fuente2: { nombre: 'CBS News', url: 'https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/' },
-      corregido: 'El 2 de enero se agregó información posterior.',
       ...TEHERAN,
     },
     {
@@ -680,8 +713,8 @@ const ESPECIAL: Especial = {
   ],
 
   noSabemos: [
-    'Cuántas víctimas hay en Irán: el Ministerio de Salud contó al menos 97 muertos y 389 heridos (AP), medios iraníes hablan de al menos 161 muertos (PinkNews), y no encontramos un conteo independiente.',
-    'Si murió Mojtaba Jamenei, líder supremo de Irán: el Canal 12 de Israel dice que sí, el ejército israelí todavía lo revisa (The Times of Israel), y Ahmad Vahidi, comandante de la Guardia Revolucionaria, a quien también daban por muerto, lo negó en la televisión estatal (Clash Report). No hay una prueba independiente. Donald Trump le dijo a The New York Times que la probabilidad de que haya muerto es "50 y 50, quizá 70 y 30" (AFP, vía The Daily Star). Abbas Araghchi, ministro de Relaciones Exteriores iraní, confía en que está bien, pero dice que no habló con él (Middle East Eye).',
+    'Cuántas víctimas hay en Irán: las autoridades cuentan más de 160 muertos y casi 400 heridos (The New York Times), y no encontramos un conteo independiente.',
+    'Si murió Mojtaba Jamenei, líder supremo de Irán: Israel concluyó que sí, según tres funcionarios citados por The New York Times, pero su ejército no lo confirmó. Donald Trump le dijo al mismo diario que la probabilidad es "50 y 50, quizá 70 y 30". Abbas Araghchi, ministro de Relaciones Exteriores iraní, confía en que está bien, pero dice que no habló con él (Middle East Eye). No hay una prueba independiente.',
     'Si Irán alcanzó alguna base de Estados Unidos: Arabia Saudita dice que destruyó los cinco misiles que iban hacia Al Kharj, donde está la base Príncipe Sultán (AFP), y no encontramos una confirmación de Washington.',
     'Si Arabia Saudita va a responder por los muertos de Riad: dice que se reserva ese derecho (Saudi Gazette).',
     'Si Irán alcanzó Jubail, Ras Tanura y Ruwais, y con qué daño: lo afirma la Guardia Revolucionaria, sin pruebas (Clash Report).',
