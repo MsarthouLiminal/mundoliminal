@@ -881,6 +881,13 @@ export const ESPECIAL_CUBA = {
         'La entrada del juicio político ya no dice quién lo presentaría: AP y Clash Report no coinciden.',
       ],
     },
+    {
+      n: 93,
+      hora: '2027-01-02T08:47',
+      cambios: [
+        'El partido que gobierna México convoca a movilizarse por Cuba el 3 de enero; también en lo que viene.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -2213,6 +2220,15 @@ export const ESPECIAL_CUBA = {
       fuente2: { nombre: 'Bloomberg, vía Rigzone', url: 'https://www.rigzone.com/news/wire/mexico_pushes_to_revive_cuba_oil_shipments-01-jan-2027-185446-article/' },
       lugar: 'Ciudad de México', lat: 19.433, lon: -99.133,
     },
+    {
+      id: 'dip-mexico-morena', revision: 93, hora: '29 dic', categoria: 'diplomacia',
+      titulo: 'El partido que gobierna México convoca a movilizarse por Cuba el 3 de enero',
+      hecho: 'Ariadna Montiel Reyes, presidenta nacional de Morena, convocó a una concentración el domingo 3 en el Monumento a la Revolución, en Ciudad de México, con actos en otros estados. Claudia Sheinbaum, presidenta de México, dijo que "está bien" que haya "expresiones de defensa de la soberanía" (Diario Red), pero que no asistirá (El Independiente).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Diario Red', url: 'https://www.diario-red.com/america-latina/cuba/morena-convoca-concentracion-favor-cuba-sheinbaum-respalda-movilizacion/20261230202449082908.html' },
+      fuente2: { nombre: 'El Independiente', url: 'https://elindependiente.mx/nacional/2026/12/30/sheinbaum-descarta-asistir-a-marcha-de-morena-en-apoyo-a-cuba/' },
+      lugar: 'Ciudad de México', lat: 19.436, lon: -99.155,
+    },
 
     // Uruguay
     {
@@ -2384,6 +2400,7 @@ export const ESPECIAL_CUBA = {
     { cuando: '3 ene', texto: 'Lo antes que American Airlines prevé volver a Cuba, primero a Santa Clara (Antigua News).' },
     { cuando: '3 ene', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras.' },
     { cuando: '3 ene', texto: 'Ro Khanna y Angela Gonzales-Torres, demócratas de California, prevén presentar un pedido de juicio político contra Donald Trump, presidente de Estados Unidos (AP).' },
+    { cuando: '3 ene, 14:00', texto: 'Concentración de Morena, el partido que gobierna México, en apoyo a Cuba, en Ciudad de México (Diario Red).' },
     { cuando: '3 ene, 16:00', texto: 'Vence la prohibición de Estados Unidos a sus aerolíneas de volar sobre el este de Cuba, salvo que la extienda (CiberCuba).' },
     { cuando: '4 ene', texto: 'Reabre la embajada de Estados Unidos en La Habana para trámites consulares de rutina (Minuto30).' },
     { cuando: '4 ene', texto: 'Southwest, que canceló sus vuelos a La Habana hasta ese día, da una actualización (Antigua News).' },
