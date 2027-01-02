@@ -45,25 +45,25 @@
         },
         {
           "n": 19,
-          "titulo": "Irán lanza misiles a Israel tras el ataque de EE.UU. e Israel",
-          "lugar": "Teherán y Mashhad, Irán",
-          "lugarMapa": "Teherán",
-          "lat": 35.69,
-          "lon": 51.39,
+          "titulo": "Israel atacó para matar a Mojtaba Jamenei y no confirma si murió",
+          "lugar": "Mashhad y Teherán, Irán",
+          "lugarMapa": "Mashhad",
+          "lat": 36.3,
+          "lon": 59.61,
           "etiqueta": "der",
-          "fecha": "2027-01-01",
-          "hecho": "La noche del viernes 1, ya madrugada del sábado en Irán, Estados Unidos e Israel volvieron a bombardear Irán, según confirmaron Donald Trump, presidente de Estados Unidos, en Truth Social (LBC), su Comando Central, que habla de operaciones en curso (DVIDS), y el ejército israelí, que dijo haber apuntado a comandantes, sitios de lanzamiento de misiles y defensas aéreas (The Times of Israel); hubo explosiones en Teherán y en Mashhad (AFP, vía Infobae), donde Israel quiso matar a Mojtaba Jamenei, líder supremo de Irán, según tres fuentes de Axios, sin que se sepa si resultó herido. Irán respondió con más de 30 misiles balísticos contra Israel, donde 17 personas fueron hospitalizadas con heridas leves por caídas camino a los refugios (The Times of Israel), y su Guardia Revolucionaria dijo que también atacó blancos de Estados Unidos, sin nombrarlos (Iran International); hacia las 21:28, Emiratos Árabes Unidos dijo que interceptaba amenazas aéreas, sin decir de quién (Dubai Eye), y en Irak fueron atacados cuatro lugares, tres de ellos sedes de las Fuerzas de Movilización Popular, la alianza oficial de milicias (AP, vía KAAL), que informó muertos y heridos sin dar cifras ni autor (INA). El jueves 31, Donald Trump había dicho que no había \"nada inminente\" (Townhall), y el ataque llegó menos de 48 horas antes de que asuma un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
-          "lectura": "Donald Trump dijo el jueves que no había nada inminente y el viernes ordenó el ataque, con un Congreso demócrata a punto de asumir. Es probable que el calendario haya pesado tanto como los blancos, porque desde el domingo cada bombardeo va a tener que defenderse ante una mayoría que ya anunció que quiere terminar la guerra.",
+          "fecha": "2027-01-02",
+          "hecho": "El sábado 2, Effie Defrin, portavoz del ejército israelí, confirmó que el bombardeo de la noche sobre Mashhad buscaba matar a Mojtaba Jamenei, líder supremo de Irán, y dijo que todavía revisa el resultado (The Times of Israel); Israel le dijo a Washington que cree que murió, según Axios (Gulf News), Abbas Araghchi, ministro de Relaciones Exteriores iraní, les dijo a líderes de la región que sigue vivo, según The Guardian (Demócrata), sin confirmación independiente, y la televisora estatal iraní sí dio por muerto a Saeed Jalili, su representante en el Consejo Supremo de Seguridad Nacional (CBS News). Los ataques de Estados Unidos e Israel alcanzaron 27 de las 31 provincias iraníes, según la Media Luna Roja del país (EFE, vía 7 Días), y la planta nuclear de Fordo, según las autoridades iraníes (CBS News), con al menos 13 muertos solo en la provincia de Fars, según su gobierno (Channels Television); Irán respondió con misiles contra Israel y contra países de la región que alojan a militares de Estados Unidos (Stars and Stripes), en Dubái murió una persona por los restos de una intercepción (CBS News), y hubo ataques con drones contra las embajadas de Estados Unidos en Riad y en Bagdad (AFP, vía ARY News). El jueves 31, Donald Trump, presidente de Estados Unidos, había dicho que no había \"nada inminente\" (Townhall), y el domingo 3 asume un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
+          "lectura": "Donald Trump dijo el jueves que no había nada inminente y el viernes atacó, con un Congreso demócrata a punto de asumir. Es probable que el calendario haya pesado tanto como los blancos, porque desde el domingo cada bombardeo va a tener que defenderse ante una mayoría que ya anunció que quiere terminar la guerra.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Irán",
-          "objetivo": "Teherán y Mashhad",
+          "objetivo": "Líder supremo",
           "fuente": {
             "nombre": "The Times of Israel",
-            "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-it-identified-ballistic-missile-launch-from-iran-sirens-expected-in-central-israel/"
+            "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear"
           },
           "ultimoMomento": true,
-          "actualizado": "2027-01-01T23:05"
+          "actualizado": "2027-01-02T08:20"
         },
         {
           "n": 16,
@@ -218,24 +218,25 @@
         },
         {
           "n": 10,
-          "titulo": "Trump no firma la ley de chips a China, pero la deja avanzar",
+          "titulo": "Ya es ley el freno a los chips para China, sin firma de Donald Trump",
           "lugar": "Washington, EE.UU.",
           "lugarMapa": "Washington",
           "lat": 38.9,
           "lon": -77.04,
           "etiqueta": "izq",
-          "fecha": "2026-12-27",
-          "hecho": "El domingo 27, Donald Trump, presidente de Estados Unidos, dijo que no firmará la ley que endurece los controles a la venta de chips avanzados de IA a China y otros países, y dio a entender que no la vetará; se espera que sea ley el 1 de enero, según AP, o el 2, según The New York Times. En Nochebuena había dicho a NBC News que la firmaría. También llamó \"China\" a Taiwán (The New York Times).",
+          "fecha": "2027-01-02",
+          "hecho": "Ya es ley la norma que endurece los controles a la venta de chips avanzados de IA a China, porque Donald Trump, presidente de Estados Unidos, dejó pasar el plazo del 1 de enero sin firmarla ni vetarla (Reuters, vía Free Malaysia Today). Obliga a las empresas a rastrear los chips para frenar el contrabando y limita más las máquinas para fabricarlos que los aliados de Washington le venden a China (Reuters); la multa máxima sube a USD 1,2 millones por violación, o a cuatro veces el valor de la operación si es mayor (Nakachi Eckhardt & Jacobson). Beijing dice que tomará contramedidas, y evalúa nuevas restricciones a la exportación de tierras raras (Reuters), sin una decisión anunciada (Outlook India).",
           "lectura": "Donald Trump deja pasar la ley sin poner la firma, y así puede decirle a Beijing que la decisión fue del Congreso. Es probable que la respuesta china llegue por los minerales, porque ya amenazó con contramedidas y las tierras raras son la herramienta que tiene más a mano.",
           "tendencia": "escala",
           "intensidad": 2,
           "corto": "Ley de chips",
+          "dato": "USD 1,2 millones",
           "objetivo": "Chips de IA",
           "fuente": {
-            "nombre": "Axios",
-            "url": "https://www.axios.com/2026/12/27/trump-chip-exports-china-bill"
+            "nombre": "Reuters, vía Free Malaysia Today",
+            "url": "https://www.freemalaysiatoday.com/category/business/2027/01/02/trump-allows-law-tightening-curbs-on-china-s-access-to-ai-chips-after-nvidia-scandal"
           },
-          "actualizado": "2026-12-28T19:33"
+          "actualizado": "2027-01-02T08:20"
         },
         {
           "n": 4,
@@ -464,25 +465,25 @@
         },
         {
           "n": 7,
-          "titulo": "Ormuz: Londres retiró a su personal de Irán horas antes del ataque",
-          "lugar": "Teherán y Bandar Abás, Irán / Sohar, Omán",
-          "lugarMapa": "Bandar Abás",
-          "lat": 27.18,
-          "lon": 56.27,
+          "titulo": "Catar frena sus puertos de gas y petróleo tras la amenaza de Irán",
+          "lugar": "Estrecho de Ormuz / Sohar, Omán / Fuyaira, Emiratos Árabes Unidos / Ras Laffan, Catar",
+          "lugarMapa": "Ormuz",
+          "lat": 26.57,
+          "lon": 56.25,
           "etiqueta": "der",
-          "fecha": "2027-01-01",
-          "hecho": "El viernes 1, el Reino Unido informó que retiró por precaución, y de forma temporal, a su personal de la embajada en Teherán, como había hecho en febrero, justo antes de los ataques de Estados Unidos e Israel, y en julio, cuando se reanudaron las hostilidades; horas después, Estados Unidos e Israel volvieron a atacar Irán, según funcionarios de Estados Unidos (Fox News). El mismo día se conocieron dos incidentes con petroleros frente a Sohar, en Omán, la explosión de un proyectil junto a uno y la caída de otro proyectil cerca de un segundo, sin víctimas informadas, según la agencia británica UKMTO (Reuters, vía Arab News), e Irán dijo que otros dos se incendiaron al chocar con minas en Ormuz, sin confirmación independiente (Anadolu); las explosiones de esa madrugada en Bandar Abás y Qeshm siguen sin causa conocida, y Estados Unidos e Irán negaron que esas fueran por un ataque (Euronews). El miércoles 30, otro proyectil había incendiado un buque portavehículos a cinco millas náuticas de Fuyaira, en Emiratos Árabes Unidos (Reuters, vía Al Arabiya), y en la semana previa al jueves 24 los cruces de Ormuz habían bajado 41,4%, según Kpler y MarineTraffic (The National).",
-          "lectura": "Un buque que lleva vehículos se sumó el miércoles a los petroleros alcanzados, y estaba del lado de afuera del estrecho, así que ni la carga ni la distancia sirvieron de resguardo. Con 41,4% menos de cruces en una semana y ningún responsable identificado, es probable que los armadores calculen el riesgo por la zona entera, y que la prudencia de quedarse lejos del estrecho también pase a tener precio.",
+          "fecha": "2027-01-02",
+          "hecho": "El sábado 2, QatarEnergy, la empresa estatal de energía de Catar, suspendió hasta nuevo aviso las operaciones en los puertos de Ras Laffan y Mesaieed y ordenó salir a todos los barcos por una \"amenaza directa\" a los puertos de la región (Doha News), sin nombrar de dónde viene (The Thursday Times). Antes, la Guardia Revolucionaria de Irán había prohibido a los petroleros atracar en los puertos del golfo Pérsico y del golfo de Omán desde las 10:30 de Montevideo (EFE, vía Infobae), y un alto funcionario iraní anónimo dijo que, si siguen los ataques, Irán golpeará puertos, terminales petroleras y cables submarinos de internet (Reuters, vía The Jerusalem Post). Estados Unidos suspendió el apoyo de seguridad a los barcos que cruzan Ormuz, que a fines de diciembre cubría hasta 39 cruces por día, y parecen suspendidas las cargas en Sohar y en Fuyaira, dos puertos fuera del estrecho, según fuentes del sector (Bloomberg, vía Business Standard); el jueves 31, antes del ataque, el Brent había subido 7,1%, a USD 90,33 (Reuters, vía TimesLIVE).",
+          "lectura": "La amenaza iraní pasa del barco al muelle que lo recibe, y los de Sohar y Fuyaira servían para cargar sin entrar en Ormuz. Es probable que el veto se cumpla en buena parte sin un disparo, porque Washington suspendió su apoyo el mismo día en que Teherán puso el horario, y un armador con hora límite y sin respaldo hace la cuenta antes de que nadie apunte.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Ormuz",
-          "dato": "41,4%",
-          "objetivo": "Barcos",
+          "dato": "39 cruces por día",
+          "objetivo": "Terminales",
           "fuente": {
-            "nombre": "BBC, vía AOL",
-            "url": "https://www.aol.com/articles/staff-temporarily-pulled-uk-embassy-191015000.html"
+            "nombre": "Doha News",
+            "url": "https://dohanews.co/qatarenergy-suspends-all-port-operations-amid-renewed-u-s-israel-war-on-iran/"
           },
-          "actualizado": "2027-01-01T20:22",
+          "actualizado": "2027-01-02T08:20",
           "anterior": {
             "titulo": "Atacan un petrolero en Omán y caen 41,4% los cruces de Ormuz",
             "fecha": "2026-12-24",
@@ -587,24 +588,6 @@
     }
   ],
   "agenda": [
-    {
-      "fecha": "2027-01-01",
-      "texto": "1 ene",
-      "eje": "Minerales críticos",
-      "detalle": "Entra en vigor el veto de Zimbabue a exportar concentrado de litio, salvo que el comité de gabinete lo corra."
-    },
-    {
-      "fecha": "2027-01-01",
-      "texto": "1 ene",
-      "eje": "Infraestructura IA",
-      "detalle": "Rigen leyes estatales de inteligencia artificial en Colorado, California, Illinois, Nueva York y Washington."
-    },
-    {
-      "fecha": "2027-01-01",
-      "texto": "1 ene",
-      "eje": "Infraestructura IA",
-      "detalle": "Se convertiría en ley, sin la firma de Donald Trump, presidente de Estados Unidos, la norma que endurece los controles a la venta de chips avanzados de IA a China y otros países (AP; The New York Times da el 2 de enero)."
-    },
     {
       "fecha": "2027-01-03",
       "texto": "3 ene",
