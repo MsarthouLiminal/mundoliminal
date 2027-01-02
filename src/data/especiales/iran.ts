@@ -246,10 +246,11 @@ const ESPECIAL: Especial = {
     {
       id: 'iran-refinerias-golfo', revision: 8, hora: '2 ene, antes de las 10:31', categoria: 'iran',
       titulo: 'Irán dice que atacó refinerías en Arabia Saudita y Emiratos',
-      hecho: 'La Guardia Revolucionaria nombró la petroquímica de Jubail y la refinería de Ras Tanura, en Arabia Saudita, y la de Ruwais, en Emiratos Árabes Unidos, y lo presentó como respuesta a los ataques contra su industria petrolera. No mostró pruebas de daños. La Defensa Civil saudita había alertado a Ras Tanura a las 10:06 y levantó el aviso 15 minutos después (Clash Report).',
+      hecho: 'La Guardia Revolucionaria nombró la petroquímica de Jubail y la refinería de Ras Tanura, en Arabia Saudita, y la de Ruwais, en Emiratos Árabes Unidos, y lo presentó como respuesta a los ataques contra su industria petrolera. No mostró pruebas de daños. La Defensa Civil saudita había alertado a Ras Tanura a las 10:06 y levantó el aviso 15 minutos después (Clash Report). Arabia Saudita confirmó después el ataque a Ras Tanura (AFP, vía Al Arabiya).',
       estado: 'segun-iran',
       fuente: { nombre: 'Clash Report', url: 'https://clashreport.com/world/articles/iran-s-irgc-claims-strikes-on-jubail-ras-tanura-and-ruwais-oil-facilities-k5wnalrcbg' },
       fuente2: { nombre: 'Greek City Times', url: 'https://greekcitytimes.com/2027/01/03/iran-irgc-claims-strikes-saudi-uae-oil-facilities/' },
+      corregido: 'El 2 de enero se agregó información posterior.',
       lugar: 'Jubail, Arabia Saudita', punto: 'Jubail', lat: 27.01, lon: 49.66,
     },
     {
