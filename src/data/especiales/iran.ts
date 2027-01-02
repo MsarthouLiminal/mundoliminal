@@ -64,6 +64,11 @@ const ESPECIAL: Especial = {
 
   revisiones: [
     {
+      n: 11,
+      hora: '2027-01-02T12:48',
+      cambios: ['Una entrada nueva: el ataque a la fábrica de camiones de Hashtgerd.', 'Cambian el conteo de víctimas en Irán y el de Irak, tres líneas de lo que no se sabe, y se suma una sobre Hezbolá.'],
+    },
+    {
       n: 10,
       hora: '2027-01-02T12:36',
       cambios: ['Tres entradas nuevas: la conclusión de Israel sobre Mojtaba Jamenei, lo que dijo Gadi Eisenkot y las casas de dirigentes en Teherán.', 'Cambian la conferencia de Donald Trump, el conteo de víctimas y dos líneas de lo que no se sabe.'],
@@ -116,6 +121,37 @@ const ESPECIAL: Especial = {
   ],
 
   entradas: [
+    // Revisión 11, 2 de enero
+    {
+      id: 'iran-victimas', revision: 11, hora: '2 ene, 11:58', categoria: 'iran',
+      titulo: 'Irán cuenta 161 muertos y 765 heridos',
+      hecho: 'Lo dijo Jafar Miadfar, jefe de la Organización Nacional de Gestión de Emergencias, en la televisión estatal (AFP, vía The Times of Israel). El dato anterior del Ministerio de Salud era de 97 muertos y 389 heridos (AP). Las notas que leímos no separan civiles de militares.',
+      estado: 'segun-iran',
+      fuente: { nombre: 'AFP, vía The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/iranian-health-official-says-161-killed-765-injured-in-strikes-so-far/' },
+      fuente2: { nombre: 'AP, vía FOX10', url: 'https://www.fox10tv.com/2027/01/02/iran-health-ministry-nearly-100-killed-us-israeli-attacks/' },
+      corregido: 'El 2 de enero se agregó información posterior.',
+      ...TEHERAN,
+    },
+    {
+      id: 'terreno-mammut', revision: 11, hora: '2 ene, 10:10', categoria: 'terreno',
+      titulo: 'Irán dice que murieron 27 personas en el ataque a una fábrica de camiones',
+      hecho: 'Eran trabajadores e ingenieros, y hay más de 60 heridos, según Ghodratollah Seif, vicegobernador de la provincia de Alborz (AFP, vía The Times of Israel). El complejo de Mammut Khodro, en Hashtgerd, fabrica camiones, remolques y cisternas (Türkiye Today). En las notas que leímos no hay respuesta de Estados Unidos ni de Israel.',
+      estado: 'segun-iran',
+      fuente: { nombre: 'AFP, vía The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/iran-says-us-israeli-strikes-hit-car-factory-killing-27/' },
+      fuente2: { nombre: 'Türkiye Today', url: 'https://www.turkiyetoday.com/region/us-israeli-strikes-hit-mammut-khodro-car-plant-in-iran-killing-27-3235771' },
+      lugar: 'Hashtgerd, Irán', punto: 'Hashtgerd', lat: 35.96, lon: 50.68,
+    },
+    {
+      id: 'terreno-irak', revision: 11, hora: '1 ene, antes de las 21:32', categoria: 'terreno',
+      titulo: 'Irak cuenta 42 muertos y 165 heridos en ataques en varias provincias',
+      hecho: 'El mando militar iraquí informó ataques contra tres sedes de las Fuerzas de Movilización Popular, la alianza oficial de milicias, en la Zona Verde de Bagdad, Akashat y Tuz Khurmatu, y contra un centro religioso chiita en Karbala, sin decir quién los hizo (Shafaq). La alianza habla de muertos y heridos, sin dar cifras (INA). El sábado, la oficina de prensa del mando militar contó 42 muertos y 165 heridos, entre militares y civiles, sin decir quién atacó (The Defense Post).',
+      estado: 'confirmado',
+      fuente: { nombre: 'The Defense Post', url: 'https://thedefensepost.com/2027/01/02/iraq-says-attacks-across-country-killed-42-without-naming-culprit/' },
+      fuente2: { nombre: '964media', url: 'https://en.964media.com/58093/' },
+      corregido: 'El 2 de enero se agregó el dato oficial del sábado.',
+      lugar: 'Bagdad', lat: 33.31, lon: 44.37,
+    },
+
     // Revisión 10, 2 de enero
     {
       id: 'israel-jamenei-nyt', revision: 10, hora: '2 ene, 11:34', categoria: 'israel',
@@ -150,16 +186,6 @@ const ESPECIAL: Especial = {
       hecho: 'Entre ellas, la de Mohammad Bagher Ghalibaf, presidente del Parlamento, según altos funcionarios iraníes que pidieron no ser nombrados (The New York Times).',
       estado: 'sin-confirmar',
       fuente: { nombre: 'The New York Times', url: 'https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes' },
-      ...TEHERAN,
-    },
-    {
-      id: 'iran-victimas', revision: 10, hora: '2 ene, antes de las 8:34', categoria: 'iran',
-      titulo: 'Irán cuenta más de 160 muertos y casi 400 heridos',
-      hecho: 'Lo dicen las autoridades iraníes (The New York Times); el dato anterior del Ministerio de Salud era de 97 muertos y 389 heridos (AP). No separa civiles de militares en las notas que leímos. Hay 215 personas internadas (CBS News).',
-      estado: 'segun-iran',
-      fuente: { nombre: 'The New York Times', url: 'https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes' },
-      fuente2: { nombre: 'AP, vía FOX10', url: 'https://www.fox10tv.com/2027/01/02/iran-health-ministry-nearly-100-killed-us-israeli-attacks/' },
-      corregido: 'El 2 de enero se agregó información posterior.',
       ...TEHERAN,
     },
 
@@ -369,16 +395,6 @@ const ESPECIAL: Especial = {
       fuente2: { nombre: 'Times Kuwait', url: 'https://timeskuwait.com/three-egyptian-nationals-killed-three-injured-in-iranian-attacks-on-kuwait/' },
       corregido: 'El 2 de enero se agregó el dato oficial del sábado.',
       lugar: 'Kuwait', lat: 29.38, lon: 47.99,
-    },
-    {
-      id: 'terreno-irak', revision: 7, hora: '1 ene, antes de las 21:32', categoria: 'terreno',
-      titulo: 'Atacan cuatro lugares en Irak, entre ellos la jefatura de las milicias en Bagdad',
-      hecho: 'El mando militar iraquí informó ataques contra tres sedes de las Fuerzas de Movilización Popular, la alianza oficial de milicias, en la Zona Verde de Bagdad, Akashat y Tuz Khurmatu, y contra un centro religioso chiita en Karbala, sin decir quién los hizo (Shafaq). La alianza habla de muertos y heridos, sin dar cifras (INA). El sábado, el gobierno contó 28 muertos en ataques en varias provincias, sin decir quién los hizo (IntelliNews).',
-      estado: 'confirmado',
-      fuente: { nombre: 'IntelliNews', url: 'https://www.intellinews.com/israeli-and-american-airstrikes-across-iraq-kill-28/' },
-      fuente2: { nombre: 'Shafaq', url: 'https://www.shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6%D9%87-%D9%84%D9%804-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7-%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B4%D9%85%D8%A9' },
-      corregido: 'El 2 de enero se agregó el dato oficial del sábado.',
-      lugar: 'Bagdad', lat: 33.31, lon: 44.37,
     },
     {
       id: 'mashhad', revision: 7, hora: '1 ene, antes de las 20:35', categoria: 'terreno',
@@ -713,14 +729,15 @@ const ESPECIAL: Especial = {
   ],
 
   noSabemos: [
-    'Cuántas víctimas hay en Irán: las autoridades cuentan más de 160 muertos y casi 400 heridos (The New York Times), y no encontramos un conteo independiente.',
+    'Cuántas víctimas hay en Irán: el servicio de emergencias cuenta 161 muertos y 765 heridos (AFP), y no encontramos un conteo independiente.',
     'Si murió Mojtaba Jamenei, líder supremo de Irán: Israel concluyó que sí, según tres funcionarios citados por The New York Times, pero su ejército no lo confirmó. Donald Trump le dijo al mismo diario que la probabilidad es "50 y 50, quizá 70 y 30". Abbas Araghchi, ministro de Relaciones Exteriores iraní, confía en que está bien, pero dice que no habló con él (Middle East Eye). No hay una prueba independiente.',
-    'Si Irán alcanzó alguna base de Estados Unidos: Arabia Saudita dice que destruyó los cinco misiles que iban hacia Al Kharj, donde está la base Príncipe Sultán (AFP), y no encontramos una confirmación de Washington.',
+    'Si Irán alcanzó alguna base de Estados Unidos: un funcionario del Departamento de Defensa dice que apuntó a bases aéreas en Emiratos Árabes Unidos, Catar, Kuwait y Arabia Saudita, y también a depósitos de combustible y radares (CBS News). No encontramos un informe de daños.',
     'Si Arabia Saudita va a responder por los muertos de Riad: dice que se reserva ese derecho (Saudi Gazette).',
     'Si Irán alcanzó Jubail, Ras Tanura y Ruwais, y con qué daño: lo afirma la Guardia Revolucionaria, sin pruebas (Clash Report).',
     'Qué causó las explosiones de Akrotiri, en Chipre, y si los misiles iraníes apuntaban a la base británica (SigmaLive).',
     'Quién lanzó lo que interceptó Emiratos Árabes Unidos, y contra qué iba.',
-    'Quién atacó Irak: el gobierno cuenta 28 muertos y no nombra a un responsable (IntelliNews).',
+    'Quién atacó Irak: el gobierno cuenta 42 muertos y no nombra a un responsable; la alianza chií gobernante señala a Estados Unidos e Israel (The Defense Post).',
+    `Si Hezbolá se suma a la guerra: Israel le advirtió que pagará "un precio muy alto" si interviene (L'Orient Today).`,
     "Qué daño hubo en Fordo, Natanz e Isfahán, y si atacaron la montaña Pickaxe: la radiotelevisión israelí KAN dice que sí (Türkiye Today), y Donald Trump le dijo a The New York Times que todavía no (L'Orient Today).",
     'Cuándo reabren los puertos de Ras Laffan y Mesaieed: QatarEnergy no dio fecha (Doha News).',
     'Cuánto va a durar: un alto funcionario de Estados Unidos habla de días, y Gadi Eisenkot, primer ministro de Israel, de un esfuerzo que podría ser prolongado (The Jerusalem Post).',
