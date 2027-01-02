@@ -17,25 +17,27 @@ let vista='cerca';
 const ajuste=()=>EW()/EH()<.9?Math.min(1.8,.95/(EW()/EH())):1;
 
 try{
- ren=new THREE.WebGLRenderer({canvas:$('ec-cv'),antialias:true});ren.outputColorSpace=THREE.LinearSRGBColorSpace;THREE.ColorManagement.enabled=false;ren.setClearColor(new THREE.Color(6/255,13/255,23/255));
+ ren=new THREE.WebGLRenderer({canvas:$('ec-cv'),antialias:true});ren.outputColorSpace=THREE.LinearSRGBColorSpace;THREE.ColorManagement.enabled=false;ren.setClearColor(new THREE.Color(6/255,6/255,7/255));
  esc3=new THREE.Scene();cam=new THREE.PerspectiveCamera(36,1,.01,10);arcos=new THREE.Group();
- const tx=new THREE.TextureLoader(),mt=new THREE.ShaderMaterial({uniforms:{t:{value:null}},transparent:true,depthWrite:false,
+ const tx=new THREE.TextureLoader(),PAIS={value:null},HAY={value:0},mt=new THREE.ShaderMaterial({uniforms:{t:{value:null},tp:PAIS,up:HAY},transparent:true,depthWrite:false,
   vertexShader:'varying vec2 u;varying float f;void main(){u=uv;vec4 w=modelViewMatrix*vec4(position,1.);f=1.-max(0.,dot(normalize(normalMatrix*normal),normalize(-w.xyz)));gl_Position=projectionMatrix*w;}',
-  fragmentShader:'uniform sampler2D t;varying vec2 u;varying float f;void main(){vec3 k=texture2D(t,u).rgb;gl_FragColor=vec4(k*1.12+vec3(.20,.33,.50)*pow(f,5.)*.75,1.);}'});
+  fragmentShader:'uniform sampler2D t,tp;uniform float up;varying vec2 u;varying float f;void main(){vec3 k=texture2D(t,u).rgb;k=mix(k,vec3(.878,.125,.165)*.92,texture2D(tp,u).r*up);gl_FragColor=vec4(k+vec3(.42,.41,.39)*pow(f,5.)*.35,1.);}'});
  const esfera=new THREE.Mesh(new THREE.SphereGeometry(1,192,128),mt);esfera.visible=false;
  const aire=new THREE.Mesh(new THREE.SphereGeometry(1.045,96,64),new THREE.ShaderMaterial({side:THREE.BackSide,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending,
   vertexShader:'varying vec3 n,w;void main(){n=normalize(normalMatrix*normal);vec4 q=modelViewMatrix*vec4(position,1.);w=q.xyz;gl_Position=projectionMatrix*q;}',
-  fragmentShader:'varying vec3 n,w;void main(){float f=abs(dot(n,normalize(w)));gl_FragColor=vec4(.35,.52,.75,1.)*smoothstep(0.,.3,f)*.55*smoothstep(0.,.12,f);}'}));
+  fragmentShader:'varying vec3 n,w;void main(){float f=abs(dot(n,normalize(w)));gl_FragColor=vec4(.46,.45,.43,1.)*smoothstep(0.,.3,f)*.32*smoothstep(0.,.12,f);}'}));
  aire.renderOrder=0;esfera.renderOrder=1;arcos.renderOrder=3;esc3.add(aire,esfera,arcos);
- tx.load(BASE+'tierra-4k.jpg',t=>{t.anisotropy=ren.capabilities.getMaxAnisotropy();mt.uniforms.t.value=t;esfera.visible=true;sucio=true});
+ tx.load(BASE+'tierra-gris-4k.webp',t=>{t.anisotropy=ren.capabilities.getMaxAnisotropy();mt.uniforms.t.value=t;esfera.visible=true;sucio=true});
+ PAIS.value=new THREE.DataTexture(new Uint8Array([0,0,0,255]),1,1);PAIS.value.needsUpdate=true;
+ tx.load(BASE+'pais-'+ROOT.dataset.slug+'.webp',t=>{PAIS.value=t;HAY.value=1;sucio=true},undefined,()=>{});
  // Relieve de cerca: las mismas teselas de 10 grados que usa la portada.
  const hechos=new Set(),cache=new Map(),tesela=k=>cache.get(k)??cache.set(k,Promise.all(['.webp','.h.webp'].map(x=>tx.loadAsync(BASE+'r/'+k+x)))).get(k);
  parche=(la,lo)=>{const id=Math.round(la)+','+Math.round(lo);if(hechos.has(id))return;hechos.add(id);const ce=v3(la,lo),an=8.5/Math.max(.3,Math.cos(la*R));
   for(let a=Math.floor((la-8.5)/10)*10;a<la+8.5;a+=10)for(let o=Math.floor((lo-an)/10)*10;o<lo+an;o+=10){const w=((o+180)%360+360)%360-180,k=w+'_'+a;if(!TES.has(k))continue;tesela(k).then(([t,h])=>{
    t.anisotropy=8;const N=128,ge=new THREE.PlaneGeometry(1,1,N,N),ps=ge.attributes.position,uv=ge.attributes.uv;for(let i=0;i<ps.count;i++){const q=v3(a+uv.getY(i)*10,w+uv.getX(i)*10);ps.setXYZ(i,q.x,q.y,q.z)}ge.computeBoundingSphere();
-   const ma=new THREE.ShaderMaterial({transparent:true,uniforms:{t:{value:t},h:{value:h},c:{value:ce},o:{value:1}},
+   const ma=new THREE.ShaderMaterial({transparent:true,uniforms:{t:{value:t},h:{value:h},c:{value:ce},o:{value:1},tp:PAIS,up:HAY,ll:{value:new THREE.Vector2(a,w)}},
     vertexShader:'uniform sampler2D h;uniform vec3 c;varying vec2 u;varying float b;void main(){u=uv;b=1.-smoothstep(5.5,9.,degrees(acos(min(1.,dot(position,c)))));float z=texture2D(h,(uv*128.+.5)/129.).r;gl_Position=projectionMatrix*modelViewMatrix*vec4(position*(1.+z*z*b*.0062),1.);}',
-    fragmentShader:'uniform sampler2D t;uniform float o;varying vec2 u;varying float b;void main(){if(b<=0.)discard;gl_FragColor=vec4(texture2D(t,u).rgb*1.12,b*o);}'});
+    fragmentShader:'uniform sampler2D t,tp;uniform float o,up;uniform vec2 ll;varying vec2 u;varying float b;void main(){if(b<=0.)discard;float l=dot(texture2D(t,u).rgb,vec3(.299,.587,.114));vec3 k=vec3(max(0.,l-.045)*1.45)*vec3(1.,.985,.955);vec2 q=vec2((ll.y+u.x*10.+180.)/360.,(ll.x+u.y*10.+90.)/180.);k=mix(k,vec3(.878,.125,.165)*.92,texture2D(tp,q).r*up);gl_FragColor=vec4(k,b*o);}'});
    const me=new THREE.Mesh(ge,ma);me.renderOrder=2;esc3.add(me);sucio=true}).catch(()=>{})}};
 }catch(e){ok=false;parche=()=>{};$('ec-esc').classList.add('ec-sin-globo')}
 
