@@ -45,25 +45,25 @@
         },
         {
           "n": 19,
-          "titulo": "Israel ataca Natanz y no confirma si mató a Mojtaba Jamenei",
+          "titulo": "Israel da por muerto a Mojtaba Jamenei, según The New York Times",
           "lugar": "Mashhad, Teherán y Natanz, Irán",
           "lugarMapa": "Mashhad",
           "lat": 36.3,
           "lon": 59.61,
           "etiqueta": "der",
           "fecha": "2027-01-02",
-          "hecho": "El sábado 2, el ejército israelí anunció un ataque amplio contra Natanz, una de las mayores plantas iraníes de enriquecimiento de uranio (AFP, vía Al Arabiya), e Irán confirmó el ataque (IntelliNews); Effie Defrin, portavoz de ese ejército, había confirmado que el bombardeo sobre Mashhad buscaba matar a Mojtaba Jamenei, líder supremo de Irán, con el resultado en revisión, el Canal 12 de Israel dice que murió, según fuentes israelíes (The Times of Israel), y Abbas Araghchi, ministro de Relaciones Exteriores iraní, les dijo a líderes de la región que sigue vivo, según The Guardian (Demócrata); Ahmad Vahidi, comandante de la Guardia Revolucionaria, a quien el Canal 12 también daba por muerto, habló por teléfono en la televisión estatal iraní (Clash Report). Los ataques de Estados Unidos e Israel dejaron al menos 97 muertos y 389 heridos en Irán, según su Ministerio de Salud (AP, vía FOX10), y alcanzaron al menos 28 de las 31 provincias, según la Media Luna Roja del país (Iran International); Irán respondió con misiles contra Israel y contra países que alojan a militares de Estados Unidos (Stars and Stripes), los restos de las intercepciones mataron a 12 personas en Riad (Gulf News), a tres en Kuwait (Times Kuwait) y a una en Dubái (CBS News), y hubo ataques contra las embajadas de Estados Unidos en Riad, Bagdad, Doha, Kuwait y Baréin (AFP, vía Business Recorder). El jueves 31, Donald Trump, presidente de Estados Unidos, había dicho que no había \"nada inminente\" (Townhall), y el domingo 3 asume un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
+          "hecho": "Israel concluyó que Mojtaba Jamenei, líder supremo de Irán, murió en el bombardeo de Mashhad, según tres funcionarios de defensa israelíes que hablaron con The New York Times sin dar su nombre; el ejército israelí no lo confirmó (The Times of Israel) y Abbas Araghchi, ministro de Relaciones Exteriores iraní, dice que confía en que está bien, aunque no habló con él (Middle East Eye). El sábado 2, el ejército israelí anunció un ataque amplio contra Natanz, una de las mayores plantas iraníes de enriquecimiento de uranio (AFP, vía Al Arabiya), e Irán confirmó el ataque (IntelliNews); Effie Defrin, portavoz de ese ejército, había confirmado que el bombardeo de Mashhad buscaba matar al líder supremo (The Times of Israel). Ahmad Vahidi, comandante de la Guardia Revolucionaria, a quien el Canal 12 de Israel daba por muerto, habló por teléfono en la televisión estatal iraní (Clash Report). Los ataques de Estados Unidos e Israel dejaron más de 160 muertos y casi 400 heridos en Irán, según las autoridades iraníes (The New York Times), y alcanzaron al menos 28 de las 31 provincias, según la Media Luna Roja del país (Iran International); Irán respondió con misiles contra Israel y contra países que alojan a militares de Estados Unidos (Stars and Stripes), los restos de las intercepciones mataron a 12 personas en Riad (Gulf News), a tres en Kuwait (Times Kuwait) y a una en Dubái (CBS News), y hubo ataques contra las embajadas de Estados Unidos en Riad, Bagdad, Doha, Kuwait y Baréin (AFP, vía Business Recorder). El jueves 31, Donald Trump, presidente de Estados Unidos, había dicho que no había \"nada inminente\" (Townhall), y el domingo 3 asume un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
           "lectura": "Donald Trump dijo el jueves que no había nada inminente y el viernes atacó, con un Congreso demócrata a punto de asumir. Es probable que el calendario haya pesado tanto como los blancos, porque desde el domingo cada bombardeo va a tener que defenderse ante una mayoría que ya anunció que quiere terminar la guerra.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Irán",
           "objetivo": "Líder supremo",
           "fuente": {
-            "nombre": "AFP, vía Al Arabiya",
-            "url": "https://english.alarabiya.net/News/middle-east/2027/01/02/israel-army-says-conducting-extensive-strike-on-iran-s-natanz-nuclear-facility"
+            "nombre": "The New York Times",
+            "url": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes"
           },
           "ultimoMomento": true,
-          "actualizado": "2027-01-02T10:58"
+          "actualizado": "2027-01-02T12:36"
         },
         {
           "n": 16,
