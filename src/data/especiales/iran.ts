@@ -20,7 +20,6 @@ const ORMUZ = { lugar: 'Estrecho de Ormuz', punto: 'Ormuz', lat: 26.57, lon: 56.
 
 const NBC = { nombre: 'NBC', url: 'https://www.nbcmiami.com/news/national-international/live-updates-us-israel-strikes-iran/3906391/' };
 const LBC = { nombre: 'LBC', url: 'https://lbc.co.uk/article/iran-war-trump-tehran-explosion-5HjdqBy_2' };
-const TURKIYE = { nombre: 'Türkiye Today', url: 'https://www.turkiyetoday.com/region/us-launches-new-airstrikes-on-iran-as-explosions-rock-tehran-mashhad-and-other-cities-3235704' };
 const CLASH = { nombre: 'Clash Report', url: 'https://clashreport.com/world/articles/iran-begins-firing-at-targets-in-retaliation-for-u-s-israeli-strikes-hz97sm5med' };
 
 const ESPECIAL: Especial = {
@@ -72,6 +71,11 @@ const ESPECIAL: Especial = {
       cambios: ['Misiles iraníes contra Israel, detectados por el ejército israelí.', 'Israel confirma su parte en el ataque y dice a qué apuntó.'],
     },
     {
+      n: 4,
+      hora: '2027-01-01T23:05',
+      cambios: ['Emiratos Árabes Unidos, Irak, el Comando Central, la Guardia Revolucionaria, el gobierno iraní, la duración, internet y la GBU-43.', 'Cambian la respuesta iraní y Mashhad, y las líneas de lo que no se sabe y lo que viene.'],
+    },
+    {
       n: 3,
       hora: '2027-01-01T20:52',
       cambios: ['Donald Trump amenaza con destruir la energía de Irán si ataca la de la región.', 'Irán e Irak cierran su espacio aéreo.', 'Dos líneas en lo que no se sabe y una en lo que viene.'],
@@ -80,6 +84,24 @@ const ESPECIAL: Especial = {
 
   entradas: [
     // En el terreno
+    {
+      id: 'terreno-emiratos', revision: 4, hora: '21:28', categoria: 'terreno',
+      titulo: 'Emiratos Árabes Unidos activa sus defensas aéreas y alerta a la población',
+      hecho: 'El Ministerio de Defensa dijo que los ruidos que se oían eran de sus defensas, que interceptaban amenazas (Dubai Eye). La alerta en los celulares por un posible misil se levantó minutos después, y no se informó quién lo lanzó ni si hubo daños (Gulf News).',
+      estado: 'confirmado',
+      fuente: { nombre: 'Dubai Eye', url: 'https://www.dubaieye1038.com/news/local/uae-issues-emergency-alert-after-missile-threat/' },
+      fuente2: { nombre: 'Gulf News', url: 'https://gulfnews.com/uae/uae-lifts-missile-alert-situation-is-currently-safe-1.500802913' },
+      lugar: 'Emiratos Árabes Unidos', lat: 24.45, lon: 54.38,
+    },
+    {
+      id: 'terreno-irak', revision: 4, hora: 'antes de las 21:32', categoria: 'terreno',
+      titulo: 'Atacan cuatro lugares en Irak, entre ellos la jefatura de las milicias en Bagdad',
+      hecho: 'El mando militar iraquí informó ataques contra tres sedes de las Fuerzas de Movilización Popular, la alianza oficial de milicias, en la Zona Verde de Bagdad, Akashat y Tuz Khurmatu, y contra un centro religioso chiita en Karbala, sin decir quién los hizo (Shafaq). La alianza habla de muertos y heridos, sin dar cifras (INA).',
+      estado: 'confirmado',
+      fuente: { nombre: 'INA', url: 'https://ina.iq/ar/security/284484-.html' },
+      fuente2: { nombre: 'Shafaq', url: 'https://www.shafaq.com/ar/%D8%A3%D9%85%D9%80%D9%86/%D8%A7%D9%84%D8%B9%D8%B1%D8%A7%D9%82-%D9%8A%D8%B9%D9%84%D9%86-%D8%AA%D8%B9%D8%B1%D8%B6%D9%87-%D9%84%D9%804-%D8%A7%D8%B9%D8%AA%D8%AF%D8%A7-%D8%A7%D8%AA-%D8%BA%D8%A7%D8%B4%D9%85%D8%A9' },
+      lugar: 'Bagdad', lat: 33.31, lon: 44.37,
+    },
     {
       id: 'ataque', revision: 1, hora: '19:40', categoria: 'terreno',
       titulo: 'Estados Unidos e Israel vuelven a atacar Irán',
@@ -90,12 +112,13 @@ const ESPECIAL: Especial = {
       ...TEHERAN,
     },
     {
-      id: 'mashhad', revision: 1, hora: '', categoria: 'terreno',
+      id: 'mashhad', revision: 4, hora: 'antes de las 20:35', categoria: 'terreno',
       titulo: 'Mashhad: Israel buscaba matar a Mojtaba Jamenei, según tres fuentes',
-      hecho: 'Hubo tres explosiones en la segunda ciudad de Irán. Tres fuentes anónimas dijeron a Axios que Israel intentó matar a Mojtaba Jamenei, líder supremo iraní; no se sabe si resultó herido. La televisión estatal de Irán dice que alcanzaron dos edificios civiles (Türkiye Today).',
+      hecho: 'Hubo tres explosiones en la segunda ciudad de Irán. Tres fuentes anónimas dijeron a Axios que Israel intentó matar a Mojtaba Jamenei, líder supremo iraní; no se sabe si resultó herido. La televisión estatal de Irán dice que alcanzaron dos edificios civiles (Türkiye Today). Un alto funcionario militar y otro de inteligencia de Estados Unidos también dijeron a CBS News que Mojtaba Jamenei era un blanco.',
       estado: 'sin-confirmar',
       fuente: { nombre: 'Axios', url: 'https://www.axios.com/2027/01/01/khameni-assassination-attempt-israel' },
-      fuente2: TURKIYE,
+      fuente2: { nombre: 'CBS News', url: 'https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/' },
+      corregido: 'El 1 de enero a las 23:05 se agregó lo que dijeron dos funcionarios de Estados Unidos a CBS News.',
       lugar: 'Mashhad, Irán', punto: 'Mashhad', lat: 36.3, lon: 59.61,
     },
     {
@@ -126,6 +149,31 @@ const ESPECIAL: Especial = {
     },
 
     // Estados Unidos
+    {
+      id: 'eeuu-centcom', revision: 4, hora: '', categoria: 'eeuu',
+      titulo: 'El Comando Central anuncia "grandes operaciones de combate" contra la Guardia Revolucionaria',
+      hecho: 'El comunicado dice que las operaciones están en curso y les pide a los civiles iraníes quedarse adentro y lejos de la Guardia Revolucionaria. No da blancos ni plazos.',
+      estado: 'confirmado',
+      fuente: { nombre: 'DVIDS', url: 'https://www.dvidshub.net/video/1034784/centcom-initiates-major-combat-operations-against-irans-islamic-revolutionary-guard-corps-irgc' },
+      ...WASH,
+    },
+    {
+      id: 'eeuu-duracion', revision: 4, hora: '', categoria: 'eeuu',
+      titulo: 'El ataque va a durar días, según un alto funcionario de Estados Unidos',
+      hecho: 'Lo dijo un funcionario anónimo. Participan cientos de aviones de combate de los dos países, y bombarderos B-1 volaron más de 15 horas desde Estados Unidos, según otro funcionario que habló con Axios. Gadi Eisenkot, primer ministro de Israel, dijo que "podría ser un esfuerzo prolongado" (The Jerusalem Post).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'The Jerusalem Post', url: 'https://jpost.com/middle-east/iran-news/article-920074' },
+      ...WASH,
+    },
+    {
+      id: 'eeuu-moab', revision: 4, hora: '', categoria: 'eeuu',
+      titulo: 'Estados Unidos usó la "madre de todas las bombas", según un funcionario',
+      hecho: 'Un funcionario anónimo dijo que se lanzó una GBU-43, conocida por ese apodo (Air & Space Forces Magazine). Sería la primera vez en esta guerra, y no se sabe cuál era el blanco (CNN, citada por Iran International).',
+      estado: 'sin-confirmar',
+      fuente: { nombre: 'Air & Space Forces Magazine', url: 'https://www.airandspaceforces.com/us-israel-attack-iran-large-scale-airstrikes-renewing-conflict/' },
+      fuente2: { nombre: 'Iran International', url: 'https://www.iranintl.com/en/liveblog/202612267802' },
+      ...WASH,
+    },
     {
       id: 'eeuu-energia', revision: 3, hora: '', categoria: 'eeuu',
       titulo: 'Donald Trump amenaza con destruir la energía de Irán si ataca la de la región',
@@ -192,13 +240,39 @@ const ESPECIAL: Especial = {
 
     // Irán
     {
-      id: 'iran-respuesta', revision: 2, hora: 'antes de las 20:20', categoria: 'iran',
+      id: 'iran-guardia', revision: 4, hora: 'antes de las 21:51', categoria: 'iran',
+      titulo: 'La Guardia Revolucionaria dice que atacó blancos de Estados Unidos e Israel',
+      hecho: 'Anunció una primera oleada de misiles y drones, y dijo que los ataques contra Irán no lograron sus objetivos, sin dar pruebas (Iran International). No nombró los blancos.',
+      estado: 'segun-iran',
+      fuente: { nombre: 'Iran International', url: 'https://www.iranintl.com/en/liveblog/202612267802' },
+      fuente2: { nombre: 'TASS', url: 'https://tass.com/world/2244199' },
+      ...TEHERAN,
+    },
+    {
+      id: 'iran-gobierno', revision: 4, hora: 'antes de las 21:48', categoria: 'iran',
+      titulo: 'Irán dice que su gobierno sigue en funciones y no aclara cómo está Mojtaba Jamenei',
+      hecho: 'El Consejo Supremo de Seguridad Nacional dijo que Mojtaba Jamenei, líder supremo, había aprobado de antemano cómo gobernar el país en guerra (APA, que cita a Tasnim). El comunicado no menciona las versiones de que fue un blanco, y promete llevar la guerra fuera de sus fronteras (IntelliNews).',
+      estado: 'segun-iran',
+      fuente: { nombre: 'IntelliNews', url: 'https://www.intellinews.com/iran-vows-cross-border-war-silent-on-khamenei-after-strikes/' },
+      fuente2: { nombre: 'APA', url: 'https://en.apa.az/asia/tasnim-mojtaba-khamenei-approved-wartime-governance-procedures-for-iran-in-advance-545718' },
+      ...TEHERAN,
+    },
+    {
+      id: 'iran-internet', revision: 4, hora: '', categoria: 'iran',
+      titulo: 'Irán queda casi sin internet',
+      hecho: 'La conexión cayó al 8% de lo normal, según NetBlocks, que vigila la red en el mundo. Las autoridades iraníes no explicaron el corte ni dijeron cuánto va a durar (IntelliNews).',
+      estado: 'confirmado',
+      fuente: { nombre: 'IntelliNews', url: 'https://www.intellinews.com/iran-internet-connectivity-falls-to-8-as-strikes-resume/' },
+      ...TEHERAN,
+    },
+    {
+      id: 'iran-respuesta', revision: 4, hora: 'antes de las 20:20', categoria: 'iran',
       titulo: 'Irán responde con misiles contra Israel',
-      hecho: 'El ejército israelí dijo que detectó misiles lanzados desde Irán hacia su territorio (Ynet). La televisión estatal iraní ya había anunciado que empezaba a disparar (Clash Report). Hasta las 20:45 no encontramos un informe de impactos ni de víctimas en Israel.',
+      hecho: 'El ejército israelí dijo que detectó misiles lanzados desde Irán hacia su territorio (Ynet). Fueron más de 30, con más de una hora de sirenas, sin heridos directos ni daños importantes informados. El servicio de emergencias hospitalizó a 17 personas con heridas leves por caídas camino a los refugios, y atendió a otras 23 (The Times of Israel).',
       estado: 'confirmado',
       fuente: { nombre: 'Ynet', url: 'https://www.ynetnews.com/article/k6aunqbee' },
-      fuente2: CLASH,
-      corregido: 'El 1 de enero a las 20:45 se agregó que el ejército israelí detectó los misiles.',
+      fuente2: { nombre: 'The Times of Israel', url: 'https://www.timesofisrael.com/liveblog_entry/home-front-command-issues-all-clear-after-iranian-missile-volleys-dozens-treated-for-minor-injuries-amid-attacks/' },
+      corregido: 'El 1 de enero a las 20:45 se agregó que el ejército israelí detectó los misiles. Después se sumaron la cantidad de misiles y los heridos leves.',
       ...TEHERAN,
     },
     {
@@ -251,12 +325,13 @@ const ESPECIAL: Especial = {
   ],
 
   noSabemos: [
-    'Cuántas víctimas hay: ni Irán ni Estados Unidos dieron una cifra.',
-    'Cómo está Mojtaba Jamenei, líder supremo de Irán: Axios dice que era el blanco en Mashhad, y no aclara si resultó herido.',
-    'Cuántos misiles lanzó Irán contra Israel, y si causaron daños o víctimas.',
-    'Si Irán atacó también bases de Estados Unidos en la región: lo dice el medio iraní Nournews, citado por RT, y no encontramos una confirmación de Washington ni de los países del Golfo.',
+    'Cuántas víctimas hay en Irán: no encontramos una cifra oficial.',
+    'Cómo está Mojtaba Jamenei, líder supremo de Irán: Axios dice que era el blanco en Mashhad, y el comunicado del Consejo Supremo de Seguridad Nacional no aclara su estado (Iran International).',
+    'Si Irán atacó blancos de Estados Unidos, y cuáles: la Guardia Revolucionaria lo afirma sin nombrarlos, y no encontramos una confirmación de Washington.',
+    'Quién lanzó lo que interceptó Emiratos Árabes Unidos, y contra qué iba.',
+    'Quién atacó los cuatro lugares de Irak, y cuántos muertos y heridos hubo.',
     'Si fueron alcanzadas instalaciones nucleares, y cuáles.',
-    'Cuánto va a durar: en lo que se conoce de su mensaje, Donald Trump no lo dice (NBC).',
+    'Cuánto va a durar: un alto funcionario de Estados Unidos habla de días, y Gadi Eisenkot, primer ministro de Israel, de un esfuerzo que podría ser prolongado (The Jerusalem Post).',
     'Qué muestra la inteligencia que Donald Trump dice haber desclasificado.',
     'Si salieron misiles desde Kuwait e Irak, como afirma la agencia iraní Fars, que cita fuentes árabes (APA).',
     'Qué dirá Uruguay: a las 20:30 no encontramos un comunicado de Cancillería sobre este ataque.',
@@ -265,7 +340,9 @@ const ESPECIAL: Especial = {
   viene: [
     { cuando: '2 ene, 1:30', texto: 'Vence el cierre del espacio aéreo de Irán, salvo que lo extienda (Europa Press).' },
     { cuando: '3 ene, 14:00', texto: 'Asume el nuevo Congreso de Estados Unidos, con mayoría demócrata en las dos cámaras. Hakeem Jeffries prometió votar el fin de la guerra con Irán en las primeras 100 horas (Politico).' },
+    { cuando: '3 ene, 15:00', texto: 'Vence en Israel la prohibición de clases, reuniones y trabajo no esencial, salvo que la extiendan (EFE).' },
     { cuando: '4 ene', texto: 'Primer lunes de mercados después del ataque: el Brent había cerrado 2026 en US$ 90,33 (The Rio Times).' },
+    { cuando: 'Semana del 4 ene', texto: 'Los demócratas de la Cámara de Representantes impulsarán una ley vinculante para terminar la guerra, según Hakeem Jeffries, su líder (Reuters).' },
   ],
 
   lectura: 'Donald Trump, presidente de Estados Unidos, atacó Irán a dos días de que asuma un Congreso cuyos líderes prometen votar el fin de la guerra (Politico). El calendario cambia el costo de lo que sigue: el ataque de este viernes lo ordenó pese a las objeciones de varios funcionarios (Axios, vía International Business Times), y desde el domingo cada bombardeo va a tener que defenderse ante una mayoría adversa. Si en Mashhad buscaban a Mojtaba Jamenei, líder supremo de Irán, como dicen tres fuentes de Axios, Washington e Israel repiten la apuesta de febrero, cuando murió Alí Jamenei, su hijo ocupó el cargo y la guerra siguió diez meses. Irán llega más aislado, con sus puertos bloqueados, y conserva Ormuz, que es lo que más se siente lejos de Medio Oriente. Es probable que su respuesta se mida en petroleros tanto como en misiles. El barril ya había subido 7% el jueves, cuando el ataque todavía era un rumor.',
