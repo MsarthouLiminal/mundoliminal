@@ -568,7 +568,6 @@ const ESPECIAL: Especial = {
     'Cuánto va a durar: un alto funcionario de Estados Unidos habla de días, y Gadi Eisenkot, primer ministro de Israel, de un esfuerzo que podría ser prolongado (The Jerusalem Post).',
     'Qué muestra la inteligencia que Donald Trump dice haber desclasificado.',
     'Si salieron misiles desde Kuwait e Irak, como afirma la agencia iraní Fars, que cita fuentes árabes (APA).',
-    'Qué dirá Uruguay: a las 20:30 no encontramos un comunicado de Cancillería sobre este ataque.',
   ],
 
   viene: [
