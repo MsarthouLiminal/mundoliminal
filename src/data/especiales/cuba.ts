@@ -874,6 +874,13 @@ export const ESPECIAL_CUBA = {
         'En lo que viene, la embajada de Estados Unidos en La Habana reabre el 4 de enero para trámites consulares.',
       ],
     },
+    {
+      n: 92,
+      hora: '2027-01-02T08:25',
+      cambios: [
+        'La entrada del juicio político ya no dice quién lo presentaría: AP y Clash Report no coinciden.',
+      ],
+    },
   ] as Revision[],
 
   entradas: [
@@ -1420,11 +1427,12 @@ export const ESPECIAL_CUBA = {
     {
       id: 'eeuu-juicio-politico', revision: 91, hora: '1 ene', categoria: 'eeuu',
       titulo: 'Dos demócratas preparan un pedido de juicio político contra Donald Trump por Cuba e Irán',
-      hecho: 'Ro Khanna, representante demócrata por California, dijo que trabaja con Angela Gonzales-Torres, representante electa por el mismo estado, en un pedido de juicio político contra Donald Trump, presidente de Estados Unidos, que ella presentaría el domingo 3. Lo justificó con la guerra en Irán, "además de Cuba" (Clash Report). Es poco probable que reúna un apoyo amplio en el Congreso (AP). La Cámara de Representantes puede aprobarlo por mayoría simple, pero la destitución exige dos tercios del Senado.',
+      hecho: 'Ro Khanna, representante demócrata por California, dijo que trabaja con Angela Gonzales-Torres, representante electa por el mismo estado, en un pedido de juicio político contra Donald Trump, presidente de Estados Unidos, para presentarlo el domingo 3. Lo justificó con la guerra en Irán, "además de Cuba" (Clash Report). Es poco probable que reúna un apoyo amplio en el Congreso (AP). La Cámara de Representantes puede aprobarlo por mayoría simple, pero la destitución exige dos tercios del Senado.',
       estado: 'confirmado',
       fuente: { nombre: 'AP, vía ClickOrlando', url: 'https://www.clickorlando.com/news/politics/2027/01/02/democrats-preparing-war-powers-resolutions-to-halt-trump-in-iran-cuba/' },
       fuente2: { nombre: 'Clash Report', url: 'https://clashreport.com/world/articles/ro-khanna-says-ally-will-introduce-trump-impeachment-articles-on-jan-3-2zpjakyc7xx' },
       lugar: 'Washington', lat: 38.897, lon: -77.036,
+      corregido: 'El 2 de enero se quitó que lo presentaría Angela Gonzales-Torres: AP dice que lo haría Ro Khanna.',
     },
     {
       id: 'eeuu-investigacion-florida', revision: 91, hora: '1 ene', categoria: 'eeuu',
