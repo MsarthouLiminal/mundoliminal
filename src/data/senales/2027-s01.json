@@ -1,0 +1,488 @@
+{
+  "id": "2027-s01",
+  "semana": 1,
+  "fechaEdicion": "2027-01-04",
+  "corteDatos": "2027-01-02",
+  "ejes": [
+    {
+      "id": "con",
+      "slug": "conflictos",
+      "nombre": "Conflictos",
+      "alcance": "Guerras activas, cambios de fase y lo que derraman sobre la región.",
+      "senales": [
+        {
+          "n": 1,
+          "titulo": "Donald Trump evalúa otro ataque a Cuba y no habla de plazos",
+          "lugar": "Puerto de La Habana, Cuba",
+          "lugarMapa": "La Habana",
+          "lat": 23.14,
+          "lon": -82.34,
+          "etiqueta": "izq",
+          "fecha": "2027-01-01",
+          "hecho": "El viernes 1, Donald Trump, presidente de Estados Unidos, dijo a NBC News que evalúa más acciones militares contra Cuba, sin hablar de plazos (WLRN); el Pentágono ya mueve equipo ofensivo por si da la orden, según The Wall Street Journal, un informe que Reuters no pudo verificar (Reuters, vía Yahoo Noticias), y el presidente ya había amenazado con un golpe \"mucho más poderoso\" si Cuba responde (AP). El mismo día, el gobierno cubano mostró a la prensa extranjera el complejo del puerto de La Habana que Estados Unidos bombardeó el lunes 28 y reconoció que allí se fabricaban drones, \"puramente defensivos\" (CBS News) y sin alcance mayor a 10 kilómetros (AP, vía Yahoo); la inteligencia de Estados Unidos no dio pruebas de que Cuba preparara un ataque inminente (PBS News). Cuba rompió relaciones por el ataque (NBC Miami), que dañó al menos seis edificios, según verificó Reuters, y dejó un herido, según el gobierno cubano.",
+          "lectura": "Donald Trump se había dado un par de semanas para decidir y le alcanzaron cuatro días. Es probable que lo que sigue dependa de la respuesta de La Habana, porque Washington llama limitado a un ataque que viene acompañado por la amenaza de otro mayor, y una operación es limitada mientras las dos partes acepten que terminó.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Cuba",
+          "dato": "seis edificios",
+          "objetivo": "Puerto y drones",
+          "fuente": {
+            "nombre": "WLRN",
+            "url": "https://www.wlrn.org/americas/2027-01-01/trump-considers-more-military-action-against-cuba-nbc-news-reports"
+          },
+          "fija": true
+        },
+        {
+          "n": 19,
+          "titulo": "Israel ataca Natanz y no confirma si mató a Mojtaba Jamenei",
+          "lugar": "Mashhad, Teherán y Natanz, Irán",
+          "lugarMapa": "Mashhad",
+          "lat": 36.3,
+          "lon": 59.61,
+          "etiqueta": "der",
+          "fecha": "2027-01-02",
+          "hecho": "El sábado 2, el ejército israelí anunció un ataque amplio contra Natanz, una de las mayores plantas iraníes de enriquecimiento de uranio (AFP, vía Al Arabiya), e Irán confirmó el ataque (IntelliNews); Effie Defrin, portavoz de ese ejército, había confirmado que el bombardeo sobre Mashhad buscaba matar a Mojtaba Jamenei, líder supremo de Irán, con el resultado en revisión, el Canal 12 de Israel dice que murió, según fuentes israelíes (The Times of Israel), y Abbas Araghchi, ministro de Relaciones Exteriores iraní, les dijo a líderes de la región que sigue vivo, según The Guardian (Demócrata). Los ataques de Estados Unidos e Israel dejaron al menos 97 muertos y 389 heridos en Irán, según su Ministerio de Salud (AP, vía FOX10), y alcanzaron al menos 28 de las 31 provincias, según la Media Luna Roja del país (Iran International); Irán respondió con misiles contra Israel y contra países que alojan a militares de Estados Unidos (Stars and Stripes), los restos de las intercepciones mataron a tres personas en Kuwait (Times Kuwait) y a una en Dubái (CBS News), y hubo drones contra las embajadas de Estados Unidos en Riad y Bagdad (AFP, vía ARY News) y en Doha (The Peninsula). El jueves 31, Donald Trump, presidente de Estados Unidos, había dicho que no había \"nada inminente\" (Townhall), y el domingo 3 asume un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
+          "lectura": "Donald Trump dijo el jueves que no había nada inminente y el viernes atacó, con un Congreso demócrata a punto de asumir. Es probable que el calendario haya pesado tanto como los blancos, porque desde el domingo cada bombardeo va a tener que defenderse ante una mayoría que ya anunció que quiere terminar la guerra.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Irán",
+          "objetivo": "Líder supremo",
+          "fuente": {
+            "nombre": "AFP, vía Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2027/01/02/israel-army-says-conducting-extensive-strike-on-iran-s-natanz-nuclear-facility"
+          }
+        },
+        {
+          "n": 3,
+          "titulo": "Ucrania cuenta 107 drones rusos al vencer la tregua de Año Nuevo",
+          "lugar": "Sumy, Ucrania",
+          "lugarMapa": "Sumy",
+          "lat": 50.91,
+          "lon": 34.8,
+          "etiqueta": "arriba",
+          "fecha": "2027-01-02",
+          "hecho": "La tregua de 48 horas terminó el viernes 1 a las 18:01 de Montevideo, y esa noche Rusia atacó con 107 drones y misiles Kh-59/69, con impactos en nueve lugares, según la Fuerza Aérea ucraniana, que cuenta desde cinco horas antes del final (LB.ua). En Sumy, un dron golpeó un edificio de nueve pisos y dejó 11 heridos, dos de ellos niños (The Defense Post). Durante la tregua murieron 16 civiles, según el Estado Mayor ucraniano, que no registró misiles ni bombas guiadas en esas 48 horas; Moscú le atribuye a Kiev 6.770 violaciones (MY.UA).",
+          "lectura": "Durante dos días Rusia guardó los misiles sin guardar los drones, y al vencer el plazo volvió a usar los dos. Es probable que la tregua del 5 de enero repita el dibujo, porque a cada bando le alcanza con suspender lo que se ve desde lejos, el ataque a las grandes ciudades, mientras cerca del frente la cuenta de civiles muertos sigue corriendo con la tregua puesta.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "Ucrania",
+          "dato": "107 drones",
+          "objetivo": "Ciudades",
+          "fuente": {
+            "nombre": "LB.ua",
+            "url": "https://en.lb.ua/news/2027/01/02/57232_russia_attacks_ukraine_overnight.html"
+          }
+        },
+        {
+          "n": 4,
+          "titulo": "Gaza cuenta 20 muertos en un día, el peor saldo con Gadi Eisenkot",
+          "lugar": "Ciudad de Gaza",
+          "lugarMapa": "Gaza",
+          "lat": 31.5,
+          "lon": 34.47,
+          "etiqueta": "izq",
+          "fecha": "2027-01-02",
+          "hecho": "El viernes 1, ataques israelíes mataron al menos a 20 personas en Gaza, según autoridades palestinas, el saldo diario más alto desde que Gadi Eisenkot asumió como primer ministro de Israel, el 10 de diciembre; siete murieron en una misma casa de Tuffah, entre ellas dos menores, y el ejército israelí no respondió de inmediato al pedido de comentarios (Reuters, vía Business Recorder). Desde el alto el fuego de octubre de 2025 murieron más de 1.800 palestinos, según el Ministerio de Salud de Gaza, que controla Hamás. Gadi Eisenkot dijo que Hamás debe quedar desarmado en 18 meses y que las tropas siguen en Gaza hasta entonces (The Irish Times).",
+          "lectura": "El alto el fuego de octubre de 2025 sigue en los papeles y ya acumula más de 1.800 muertos, según el Ministerio de Salud de Gaza. Es probable que los 18 meses de Gadi Eisenkot funcionen más como permiso que como límite, porque las tropas se quedan mientras Hamás conserve las armas, y su día más letal en Gaza quedó tapado esa misma noche por las bombas sobre Irán.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Gaza",
+          "dato": "20 personas",
+          "objetivo": "Alto el fuego",
+          "fuente": {
+            "nombre": "Reuters, vía Business Recorder",
+            "url": "https://www.brecorder.com/news/40456413/israeli-strikes-kill-at-least-20-in-gaza-highest-daily-toll-under-eisenkot"
+          }
+        },
+        {
+          "n": 5,
+          "titulo": "Colombia abre 2027 con un bombardeo y un ataque atribuido al ELN",
+          "lugar": "La Guajira / Pamplona, Colombia",
+          "lugarMapa": "La Guajira",
+          "lat": 11.35,
+          "lon": -72.52,
+          "etiqueta": "der",
+          "arco": {
+            "lat": 7.38,
+            "lon": -72.65,
+            "nombre": "Pamplona"
+          },
+          "fecha": "2027-01-02",
+          "hecho": "En la madrugada del viernes 1, un bombardeo militar en La Guajira dejó 31 muertos de las Autodefensas Conquistadoras de la Sierra Nevada, según el último balance de Abelardo de la Espriella, presidente de Colombia, sin que se hayan divulgado las identidades (El Heraldo); si se confirma, sería el más letal de los 16 que ordenó desde que asumió, el 7 de agosto. El mismo día, un ataque contra instalaciones militares en Pamplona mató a dos civiles, una niña y una mujer mayor, y el Ejército se lo atribuyó al ELN. Medicina Legal cuenta al menos ocho menores muertos en operaciones militares de este gobierno (Euronews).",
+          "lectura": "El gobierno bombardeó a un grupo paramilitar en el Caribe y, el mismo día, un ataque que el Ejército le atribuye a la guerrilla mató a dos civiles en los Andes: una ofensiva, dos guerras. Es probable que las bajas crezcan más rápido que el control, porque una bomba borra un campamento en una noche, y la lista de menores que lleva Medicina Legal obliga a preguntar quién dormía ahí.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Colombia",
+          "dato": "31 muertos",
+          "objetivo": "Grupo armado",
+          "fuente": {
+            "nombre": "El Heraldo",
+            "url": "https://www.elheraldo.co/colombia/2027/01/02/asciende-a-31-la-cifra-de-presuntos-integrantes-de-las-acsn-muertos-en-bombardeo-en-la-guajira/"
+          }
+        }
+      ],
+      "tambienTitulo": "Focos en observación",
+      "tambien": [
+        {
+          "etiqueta": "Irak, 2 ene",
+          "texto": "Ataques aéreos en varias provincias mataron a 28 personas, según la oficina del comandante en jefe de las fuerzas armadas; la alianza de gobierno los atribuye a Estados Unidos e Israel, y ninguno de los dos los reivindicó (IntelliNews)."
+        },
+        {
+          "etiqueta": "Este del Congo, 31 dic",
+          "texto": "El gobierno y la alianza rebelde que integra el M23 acordaron un mes de pausa humanitaria; más de 665.000 personas huyeron de Kivu del Sur desde noviembre, según la ONU (Al Jazeera)."
+        },
+        {
+          "etiqueta": "Pakistán, 31 dic",
+          "texto": "El ejército informó 23 soldados y 45 combatientes muertos en Baluchistán y Jyber Pastunjuá (Al Jazeera)."
+        },
+        {
+          "etiqueta": "Líbano, 30 dic",
+          "texto": "Un dron israelí atacó un ómnibus en Trípoli, el primer ataque en el norte del país desde el alto el fuego de junio; no hubo heridos, según la agencia estatal libanesa (Al Jazeera)."
+        }
+      ]
+    },
+    {
+      "id": "ia",
+      "slug": "ia",
+      "nombre": "Infraestructura IA",
+      "alcance": "Data centers, chips, energía y agua. El cuerpo físico de la IA y quién lo decide.",
+      "senales": [
+        {
+          "n": 6,
+          "titulo": "La guerra vuelve a Irán con los data centers del Golfo en la mira",
+          "lugar": "Abu Dabi, Emiratos Árabes Unidos / Baréin",
+          "lugarMapa": "Abu Dabi",
+          "lat": 24.45,
+          "lon": 54.38,
+          "etiqueta": "izq",
+          "fecha": "2027-01-02",
+          "hecho": "Estados Unidos e Israel atacaron Irán la noche del viernes 1, una semana después de que Hossein Mohebbi, portavoz de la Guardia Revolucionaria, advirtiera que otro ataque convertiría \"en cenizas\" las inversiones de Estados Unidos en IA en la región, sin nombrar sitios (Al Jazeera). Hasta el mediodía del sábado 2, hora europea, no había informes de un data center alcanzado en esta ronda, y la conexión a internet de Irán había caído a 2% de lo normal, según NetBlocks (The Next Web). En marzo, drones iraníes golpearon dos centros de Amazon en Emiratos y dañaron un tercero en Baréin, y en setiembre la empresa dijo que no podía restaurar el acceso a parte de los datos (Al Jazeera).",
+          "lectura": "La Guardia Revolucionaria puso una condición, la condición se cumplió el viernes y, hasta ahora, la red que se cayó es la de los propios iraníes. Es probable que el primer daño se vea en los seguros y en los contratos antes que en los edificios, porque Amazon ya mostró en marzo que la nube tiene dirección postal y que los datos que había adentro pueden no volver.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Golfo IA",
+          "dato": "2%",
+          "objetivo": "Data centers",
+          "fuente": {
+            "nombre": "The Next Web",
+            "url": "https://thenextweb.com/news/iran-internet-blackout-us-israel-strikes-starlink"
+          }
+        },
+        {
+          "n": 7,
+          "titulo": "Nuevo México frena los data centers de más de 20 MW",
+          "lugar": "Santa Fe, Nuevo México, EE.UU.",
+          "lugarMapa": "Santa Fe",
+          "lat": 35.69,
+          "lon": -105.94,
+          "etiqueta": "izq",
+          "fecha": "2027-01-01",
+          "hecho": "El viernes 1, horas después de asumir, Deb Haaland, gobernadora de Nuevo México, firmó una orden que pausa los data centers nuevos de más de 20 MW hasta que una ley fije las reglas; la sesión legislativa empieza el 19 de enero. Las agencias del estado no podrán firmar acuerdos de confidencialidad sobre estos proyectos, salvo los que exija la ley (Gobernación de Nuevo México). Queda afuera Project Jupiter, el campus para Oracle y OpenAI en Santa Teresa, en obra desde 2025; es el segundo estado que frena proyectos nuevos, después de Nueva York (Albuquerque Journal).",
+          "lectura": "Nuevo México frena a los que todavía no llegaron y deja en obra el campus para Oracle y OpenAI, así que la pausa termina cuidando al que entró primero. Es probable que lo que más viaje a otros estados sea la cláusula contra el secreto, porque una moratoria se levanta con una ley, y un vecino que ya leyó los números de un proyecto no se los olvida.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Nuevo México",
+          "dato": "20 MW",
+          "objetivo": "Data centers",
+          "fuente": {
+            "nombre": "Gobernación de Nuevo México",
+            "url": "https://www.governor.state.nm.us/newsroom/governor-haaland-signs-executive-order-placing-a-moratorium-on-large-scale-data-centers"
+          }
+        },
+        {
+          "n": 8,
+          "titulo": "Un data center sin nombre pide 4.400 MW por 20 años en EE.UU.",
+          "lugar": "Minneapolis, EE.UU. (sede de Xcel)",
+          "lugarMapa": "Minneapolis",
+          "lat": 44.98,
+          "lon": -93.27,
+          "etiqueta": "arriba",
+          "fecha": "2026-12-31",
+          "hecho": "El jueves 31 se conoció que Xcel Energy, eléctrica que opera en ocho estados de EE.UU., firmó un contrato de 20 años para alimentar un solo data center, con unos 4.400 MW de generación nueva y una inversión cercana a USD 8.000 millones; no nombra al cliente, que cubrirá los costos adicionales, y pedirá la aprobación regulatoria en 2027 (formulario 8-K ante la SEC). Tampoco dijo en qué estado queda (DCD). El miércoles 30, NRG Energy había anunciado una planta de gas de 1.200 MW en Texas, sobre todo para una empresa de IA y nube que no nombró (The Next Web).",
+          "lectura": "Xcel comprometió 4.400 MW con un cliente que no nombra, en un lugar que tampoco dice, y los reguladores van a recibir el pedido recién en 2027. Es probable que el anonimato sea lo primero que se discuta, porque el contrato promete que el cliente paga los costos adicionales durante 20 años, y cuesta evaluar una promesa de ese tamaño sin saber quién la firma.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Xcel",
+          "dato": "4.400 MW",
+          "objetivo": "Energía para IA",
+          "fuente": {
+            "nombre": "Xcel, formulario 8-K ante la SEC",
+            "url": "https://www.sec.gov/Archives/edgar/data/0000072903/000007290326000195/xel-20261230.htm"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "1 ene",
+          "texto": "Ya es ley el freno a la venta de chips avanzados de IA a China, sin la firma de Donald Trump, presidente de Estados Unidos (Reuters, vía Free Malaysia Today)."
+        },
+        {
+          "etiqueta": "28 dic",
+          "texto": "En Chile, el data center que Google reformuló en Cerrillos quedó fuera de la evaluación ambiental, porque el umbral de diésel almacenado subió de 80 a 1.000 toneladas (The Clinic)."
+        }
+      ]
+    },
+    {
+      "id": "min",
+      "slug": "minerales",
+      "nombre": "Minerales críticos",
+      "alcance": "Tierras raras, cobre, cobalto, litio, uranio. Quién controla el acceso y a qué precio.",
+      "senales": [
+        {
+          "n": 9,
+          "titulo": "Zimbabue frena el concentrado de litio con una sola planta lista",
+          "lugar": "Harare, Zimbabue",
+          "lugarMapa": "Harare",
+          "lat": -17.83,
+          "lon": 31.05,
+          "etiqueta": "der",
+          "fecha": "2027-01-01",
+          "hecho": "Desde el viernes 1 rige el veto de Zimbabue a exportar concentrado de litio, que empuja a las mineras a transformarlo en sulfato dentro del país (Le Monde, vía 1News). Hoy lo procesa una sola empresa, la china Huayou; Sinomine y Sichuan Yahua esperan terminar sus plantas en julio, y el gobierno puede dar cuotas de exportación a las que muestren avances, según la Cámara de Minas. Zimbabue es el cuarto productor de litio del mundo, con cerca de 10% de lo que sale de las minas (Reuters, vía NewZimbabwe).",
+          "lectura": "Zimbabue cierra la salida del concentrado cuando solo la planta de Huayou está lista para procesarlo, así que la regla que empuja a todos le regala a uno medio año de ventaja. Es probable que las excepciones pesen más que el veto, porque el mineral que no sale se acumula al lado de la mina, y el gobierno ya estudia repartir cuotas entre las que avancen con la obra.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Litio",
+          "dato": "10%",
+          "objetivo": "Exportación de litio",
+          "fuente": {
+            "nombre": "Le Monde, vía 1News",
+            "url": "https://1news.me/article/f1fa0c03-3408-4612-9802-5a79ef7d4730"
+          }
+        },
+        {
+          "n": 10,
+          "titulo": "Litio: 25% de la exportación minera argentina, pero la tonelada baja",
+          "lugar": "Catamarca, Salta y Jujuy, Argentina",
+          "lugarMapa": "Salta",
+          "lat": -24.79,
+          "lon": -65.41,
+          "etiqueta": "izq",
+          "fecha": "2026-12-31",
+          "hecho": "Entre enero y noviembre de 2026, Argentina exportó litio por USD 2.051 millones, 156% más que un año antes, y el mineral pasó de 14,7% a 25,4% de las exportaciones mineras, según el informe de diciembre de la Cámara Argentina de Empresas Mineras (CAEM), con datos de la Secretaría de Minería. Medido a precios constantes, el aumento fue de 27,4%. En noviembre, la tonelada de carbonato se exportó a un promedio de USD 14.343, 26,7% menos que en octubre (Infobae).",
+          "lectura": "El litio pasó en un año de 14,7% a 25,4% de lo que exporta la minería argentina, y en un solo mes la tonelada perdió más de un cuarto de su valor. Es probable que la cuenta de 2027 se juegue más en el precio que en el salar, porque una provincia puede decidir cuánto litio saca, pero el valor de cada tonelada se lo ponen afuera.",
+          "tendencia": "estable",
+          "intensidad": 1,
+          "corto": "Litio AR",
+          "dato": "USD 2.051 millones",
+          "objetivo": "Exportación de litio",
+          "fuente": {
+            "nombre": "Infobae",
+            "url": "https://www.infobae.com/movant/2026/12/31/el-litio-ya-aporta-uno-de-cada-cuatro-dolares-de-las-exportaciones-mineras-de-la-argentina/"
+          }
+        },
+        {
+          "n": 11,
+          "titulo": "Caen 45% las tierras raras chinas a Japón, que va a buscarlas al mar",
+          "lugar": "Tokio / Minamitorishima, Japón",
+          "lugarMapa": "Tokio",
+          "lat": 35.68,
+          "lon": 139.69,
+          "etiqueta": "izq",
+          "arco": {
+            "lat": 24.29,
+            "lon": 153.98,
+            "nombre": "Minamitorishima"
+          },
+          "fecha": "2026-12-30",
+          "hecho": "Entre enero y noviembre de 2026, los envíos chinos de siete tierras raras a Japón cayeron 45% contra un año antes, y los de itrio, 98%, según un cálculo de Nikkei con datos de aduana; los de tungsteno, otro metal crítico, bajaron cerca de 70% (SMM). China restringe desde el 6 de enero de 2026 la venta a Japón de bienes de doble uso. El viernes 25, el gabinete japonés aprobó unos 370.200 millones de yenes (USD 2.300 millones) en cinco años para extraer barro con tierras raras cerca de la isla Minamitorishima, a más de 5.500 metros de profundidad, con una prueba desde el 2 de febrero y producción comercial en el año fiscal 2031 (The Oregon Group).",
+          "lectura": "Japón perdió en once meses 45% de esos envíos, y la respuesta que acaba de financiar llega, si todo sale bien, en el año fiscal 2031. Es probable que el plan submarino sirva antes para negociar que para abastecer, porque una licencia de exportación se corta en un día y un barro que está a más de 5.500 metros tarda años en convertirse en un imán.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Japón",
+          "dato": "45%",
+          "objetivo": "Tierras raras",
+          "fuente": {
+            "nombre": "SMM (Shanghai Metals Market)",
+            "url": "https://news.metal.com/newscontent/7GKYZ36SK6F2TGMJ352GL622PFCHDUXN62E73KI-china-rare-earth-exports-to-japan-fall-45-yoy-supply-unstable"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "1 ene",
+          "texto": "Rige el arancel de 15% de Estados Unidos al cobre refinado (Casa Blanca); Chile aporta 46% de esas importaciones (StoneX)."
+        },
+        {
+          "etiqueta": "24 dic",
+          "texto": "Emomali Rahmon, presidente de Tayikistán, anunció que prohibirá exportar concentrados sin procesar, sin dar fecha; el país produce cerca de 20% del antimonio del mundo (RFE/RL)."
+        }
+      ]
+    },
+    {
+      "id": "cho",
+      "slug": "chokepoints",
+      "nombre": "Chokepoints",
+      "alcance": "Estrechos, puertos, aranceles y cadenas de suministro. Dónde se traba el comercio.",
+      "senales": [
+        {
+          "n": 7,
+          "titulo": "Catar frena sus puertos de gas y petróleo tras la amenaza de Irán",
+          "lugar": "Estrecho de Ormuz / Sohar, Omán / Fuyaira, Emiratos Árabes Unidos / Ras Laffan, Catar",
+          "lugarMapa": "Ormuz",
+          "lat": 26.57,
+          "lon": 56.25,
+          "etiqueta": "der",
+          "fecha": "2027-01-02",
+          "hecho": "El sábado 2, QatarEnergy, la empresa estatal de energía de Catar, suspendió hasta nuevo aviso las operaciones en los puertos de Ras Laffan y Mesaieed y ordenó salir a todos los barcos por una \"amenaza directa\" a los puertos de la región (Doha News), sin nombrar de dónde viene (The Thursday Times). Antes, la Guardia Revolucionaria de Irán había prohibido a los petroleros atracar en los puertos del golfo Pérsico y del golfo de Omán desde las 10:30 de Montevideo (EFE, vía Infobae), y un alto funcionario iraní anónimo dijo que, si siguen los ataques, Irán golpeará puertos, terminales petroleras y cables submarinos de internet (Reuters, vía The Jerusalem Post). Estados Unidos suspendió el apoyo de seguridad a los barcos que cruzan Ormuz, que a fines de diciembre cubría hasta 39 cruces por día, y parecen suspendidas las cargas en Sohar y en Fuyaira, dos puertos fuera del estrecho, según fuentes del sector (Bloomberg, vía Business Standard); el jueves 31, antes del ataque, el Brent había subido 7,1%, a USD 90,33 (Reuters, vía TimesLIVE).",
+          "lectura": "La amenaza iraní pasa del barco al muelle que lo recibe, y los de Sohar y Fuyaira servían para cargar sin entrar en Ormuz. Es probable que el veto se cumpla en buena parte sin un disparo, porque Washington suspendió su apoyo el mismo día en que Teherán puso el horario, y un armador con hora límite y sin respaldo hace la cuenta antes de que nadie apunte.",
+          "tendencia": "escala",
+          "intensidad": 3,
+          "corto": "Ormuz",
+          "dato": "39 cruces por día",
+          "objetivo": "Terminales",
+          "fuente": {
+            "nombre": "Doha News",
+            "url": "https://dohanews.co/qatarenergy-suspends-all-port-operations-amid-renewed-u-s-israel-war-on-iran/"
+          }
+        },
+        {
+          "n": 13,
+          "titulo": "El acuerdo con la UE entra en su año uno y baja 6.560 aranceles",
+          "lugar": "Bruselas / Mercosur",
+          "lugarMapa": "Bruselas",
+          "lat": 50.85,
+          "lon": 4.35,
+          "etiqueta": "der",
+          "fecha": "2027-01-01",
+          "hecho": "El viernes 1 empezó el año uno del acuerdo comercial interino entre el Mercosur y la Unión Europea (Cancillería argentina), con la segunda rebaja desde que se aplica, el 1 de mayo de 2026. Bajan 6.560 líneas arancelarias: el langostino congelado pasa de 9,6% a 7,2%, el cuero bovino curtido, de 5,2% a 3,9%, y el limón, de 5,6% a 4,8%, según un relevamiento sobre la base europea TARIC. Sin prueba de origen se paga el arancel general, que en el langostino es 12%; la próxima rebaja es el 1 de enero de 2028 (Infobae).",
+          "lectura": "La rebaja llega sola cada 1 de enero, pero el exportador que no pruebe el origen sigue pagando el arancel general, así que el papel pesa tanto como el producto. Es probable que los primeros en cobrarla sean los que ya tienen quien les haga el trámite, porque en el langostino la diferencia entre presentarlo bien y no presentarlo es pagar 7,2% o pagar 12%.",
+          "tendencia": "afloja",
+          "intensidad": 2,
+          "corto": "UE Mercosur",
+          "dato": "6.560",
+          "objetivo": "Aranceles",
+          "fuente": {
+            "nombre": "Infobae",
+            "url": "https://www.infobae.com/movant/2027/01/01/acuerdo-mercosur-union-europea-que-productos-argentinos-pagan-menos-arancel-a-partir-de-hoy/"
+          }
+        },
+        {
+          "n": 14,
+          "titulo": "China reabre el cupo de carne: 331.000 toneladas para Uruguay",
+          "lugar": "Beijing / Montevideo",
+          "lugarMapa": "Beijing",
+          "lat": 39.9,
+          "lon": 116.41,
+          "etiqueta": "der",
+          "arco": {
+            "lat": -34.9,
+            "lon": -56.16,
+            "nombre": "Montevideo"
+          },
+          "fecha": "2027-01-01",
+          "hecho": "El viernes 1 empezó el segundo año de los cupos de China a la carne vacuna importada: 2,742 millones de toneladas en total, con 1,128 millones para Brasil, 521.000 para Argentina y 331.000 toneladas para Uruguay, según el Departamento de Agricultura de Estados Unidos (Agroempresario); lo que pasa del cupo paga 55% adicional y lo que no se usa se pierde (Ministerio de Comercio de China). Hasta setiembre de 2026, Brasil había superado el suyo en 9% y Uruguay había usado 36% (Blasina y Asociados); que Brasil aprovechara el sobrante uruguayo no era viable, según la \"respuesta informal\" de China que contó Rafael Ferber, presidente de la Asociación Rural del Uruguay (El Observador). Uruguay exportó en 2026 13,3% menos toneladas de carne que en 2025, según datos preliminares del INAC (Blasina y Asociados).",
+          "lectura": "Hasta setiembre, Brasil se había pasado de su cupo y Uruguay había usado poco más de un tercio del suyo: dos socios del Mercosur con el problema opuesto frente al mismo comprador. Es probable que a Uruguay le vuelva a sobrar lugar este año, porque el permiso no se guarda ni, por ahora, se presta, y un país que exportó 13,3% menos toneladas necesita vacas antes que permisos.",
+          "tendencia": "estable",
+          "intensidad": 2,
+          "corto": "Carne China",
+          "dato": "331.000 toneladas",
+          "objetivo": "Cupo de importación",
+          "fuente": {
+            "nombre": "Agroempresario",
+            "url": "https://agroempresario.com/publicacion/125433/cupo-de-carne-a-china-la-argentina-podra-vender-521-000-toneladas-en-2027/"
+          }
+        },
+        {
+          "n": 15,
+          "titulo": "Uruguay congela el gasoil de enero dos días antes del ataque a Irán",
+          "lugar": "Montevideo, Uruguay",
+          "lugarMapa": "Montevideo",
+          "lat": -34.9,
+          "lon": -56.16,
+          "etiqueta": "der",
+          "fecha": "2026-12-30",
+          "hecho": "El miércoles 30, el gobierno uruguayo mantuvo el gasoil en 62,79 pesos por litro para enero y evitó una suba de 6,2% (Ministerio de Industria, Energía y Minería). Ese porcentaje sale del último precio de importación que calcula la Ursea, el regulador de la energía; con el promedio de noviembre y diciembre, la suba era de 14% (El Cronista). La noche del viernes 1, Estados Unidos e Israel volvieron a atacar Irán, y el sábado 2 QatarEnergy, la estatal de Catar, suspendió las operaciones en los puertos de Ras Laffan y Mesaieed (Doha News).",
+          "lectura": "El gobierno fijó el precio de enero con un petróleo que todavía no cargaba con el nuevo ataque a Irán ni con los puertos de Catar parados. Es probable que la decisión difícil sea la de febrero, porque una suba de 6,2% se puede amortiguar un mes, y si la guerra sigue, la cuenta se corre hacia Ancap, que no fija el precio pero pone la caja.",
+          "tendencia": "escala",
+          "intensidad": 2,
+          "corto": "Gasoil UY",
+          "dato": "62,79 pesos",
+          "objetivo": "Precio del gasoil",
+          "fuente": {
+            "nombre": "Ministerio de Industria, Energía y Minería",
+            "url": "https://www.gub.uy/ministerio-industria-energia-mineria/comunicacion/noticias/precios-combustibles-se-mantienen-sin-cambios-enero-2027"
+          }
+        }
+      ],
+      "tambienTitulo": "También en el radar",
+      "tambien": [
+        {
+          "etiqueta": "31 dic",
+          "texto": "Suez sube sus recargos desde el 15 de marzo: 47% sobre el peaje a un petrolero cargado (The Maritime Executive). En Panamá, las esclusas grandes tienen desde el 27 de diciembre un calado máximo de 49 pies, uno menos, tras el mes más seco de su registro (Canal de Panamá)."
+        },
+        {
+          "etiqueta": "30 dic",
+          "texto": "Donald Trump, presidente de Estados Unidos, firmó la ley que veta los autos chinos hasta 2042, por lo menos (Reuters, vía Yahoo)."
+        }
+      ]
+    }
+  ],
+  "focos": [
+    {
+      "nombre": "Golfo e Irak",
+      "lugarMapa": "Bagdad",
+      "lat": 33.31,
+      "lon": 44.37,
+      "etiqueta": "arriba",
+      "eje": "con"
+    },
+    {
+      "nombre": "Líbano",
+      "lugarMapa": "Trípoli, Líbano",
+      "lat": 34.44,
+      "lon": 35.85,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Este del Congo",
+      "lugarMapa": "Kivu del Sur",
+      "lat": -2.51,
+      "lon": 28.86,
+      "etiqueta": "izq",
+      "eje": "con"
+    },
+    {
+      "nombre": "Pakistán y Afganistán",
+      "lugarMapa": "Noshki",
+      "lat": 29.55,
+      "lon": 66.02,
+      "etiqueta": "der",
+      "eje": "con"
+    }
+  ],
+  "agenda": [
+    {
+      "fecha": "2027-01-04",
+      "texto": "4 ene",
+      "eje": "Conflictos",
+      "detalle": "Primeros días del Congreso de Estados Unidos con mayoría demócrata: la Cámara de Representantes prevé votar en sus primeras 100 horas el retiro de las fuerzas que combaten en Irán."
+    },
+    {
+      "fecha": "2027-01-05",
+      "texto": "5 ene",
+      "eje": "Conflictos",
+      "detalle": "Empieza la tregua de la Navidad ortodoxa en Ucrania, a las 18:01 de Montevideo, hasta el 7 a la misma hora."
+    },
+    {
+      "fecha": "2027-01-05",
+      "texto": "5 ene",
+      "eje": "Chokepoints",
+      "detalle": "Fecha límite prevista para el pico del río Paraguay en Asunción, 9 centímetros arriba de los 9,41 metros del viernes 1."
+    },
+    {
+      "fecha": "2027-01-15",
+      "texto": "15 ene",
+      "eje": "Minerales críticos",
+      "detalle": "Vence la paralización de Los Bronces, en Chile, que el Segundo Tribunal Ambiental renovó el sábado 26 de diciembre."
+    },
+    {
+      "fecha": "2027-01-19",
+      "texto": "19 ene",
+      "eje": "Infraestructura IA",
+      "detalle": "Empieza la sesión legislativa de Nuevo México, que tiene que fijar las reglas para levantar la pausa a los data centers."
+    }
+  ]
+}
