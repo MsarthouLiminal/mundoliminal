@@ -45,25 +45,25 @@
         },
         {
           "n": 19,
-          "titulo": "Israel atacó para matar a Mojtaba Jamenei y no confirma si murió",
-          "lugar": "Mashhad y Teherán, Irán",
+          "titulo": "Israel ataca Natanz y no confirma si mató a Mojtaba Jamenei",
+          "lugar": "Mashhad, Teherán y Natanz, Irán",
           "lugarMapa": "Mashhad",
           "lat": 36.3,
           "lon": 59.61,
           "etiqueta": "der",
           "fecha": "2027-01-02",
-          "hecho": "El sábado 2, Effie Defrin, portavoz del ejército israelí, confirmó que el bombardeo de la noche sobre Mashhad buscaba matar a Mojtaba Jamenei, líder supremo de Irán, y dijo que todavía revisa el resultado (The Times of Israel); Israel le dijo a Washington que cree que murió, según Axios (Gulf News), Abbas Araghchi, ministro de Relaciones Exteriores iraní, les dijo a líderes de la región que sigue vivo, según The Guardian (Demócrata), sin confirmación independiente, y la televisora estatal iraní sí dio por muerto a Saeed Jalili, su representante en el Consejo Supremo de Seguridad Nacional (CBS News). Los ataques de Estados Unidos e Israel alcanzaron 27 de las 31 provincias iraníes, según la Media Luna Roja del país (EFE, vía 7 Días), y la planta nuclear de Fordo, según las autoridades iraníes (CBS News), con al menos 13 muertos solo en la provincia de Fars, según su gobierno (Channels Television); Irán respondió con misiles contra Israel y contra países de la región que alojan a militares de Estados Unidos (Stars and Stripes), en Dubái murió una persona por los restos de una intercepción (CBS News), y hubo ataques con drones contra las embajadas de Estados Unidos en Riad y en Bagdad (AFP, vía ARY News). El jueves 31, Donald Trump, presidente de Estados Unidos, había dicho que no había \"nada inminente\" (Townhall), y el domingo 3 asume un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
+          "hecho": "El sábado 2, el ejército israelí anunció un ataque amplio contra Natanz, una de las mayores plantas iraníes de enriquecimiento de uranio (AFP, vía Al Arabiya), e Irán confirmó el ataque (IntelliNews); Effie Defrin, portavoz de ese ejército, había confirmado que el bombardeo sobre Mashhad buscaba matar a Mojtaba Jamenei, líder supremo de Irán, con el resultado en revisión, el Canal 12 de Israel dice que murió, según fuentes israelíes (The Times of Israel), y Abbas Araghchi, ministro de Relaciones Exteriores iraní, les dijo a líderes de la región que sigue vivo, según The Guardian (Demócrata). Los ataques de Estados Unidos e Israel dejaron al menos 97 muertos y 389 heridos en Irán, según su Ministerio de Salud (AP, vía FOX10), y alcanzaron al menos 28 de las 31 provincias, según la Media Luna Roja del país (Iran International); Irán respondió con misiles contra Israel y contra países que alojan a militares de Estados Unidos (Stars and Stripes), los restos de las intercepciones mataron a tres personas en Kuwait (Times Kuwait) y a una en Dubái (CBS News), y hubo drones contra las embajadas de Estados Unidos en Riad y Bagdad (AFP, vía ARY News) y en Doha (The Peninsula). El jueves 31, Donald Trump, presidente de Estados Unidos, había dicho que no había \"nada inminente\" (Townhall), y el domingo 3 asume un Congreso con mayoría demócrata, cuyos líderes dijeron que impulsarán el fin de la guerra (Infobae).",
           "lectura": "Donald Trump dijo el jueves que no había nada inminente y el viernes atacó, con un Congreso demócrata a punto de asumir. Es probable que el calendario haya pesado tanto como los blancos, porque desde el domingo cada bombardeo va a tener que defenderse ante una mayoría que ya anunció que quiere terminar la guerra.",
           "tendencia": "escala",
           "intensidad": 3,
           "corto": "Irán",
           "objetivo": "Líder supremo",
           "fuente": {
-            "nombre": "The Times of Israel",
-            "url": "https://www.timesofisrael.com/liveblog_entry/idf-confirms-it-targeted-khamenei-in-overnight-strike-fate-remains-unclear"
+            "nombre": "AFP, vía Al Arabiya",
+            "url": "https://english.alarabiya.net/News/middle-east/2027/01/02/israel-army-says-conducting-extensive-strike-on-iran-s-natanz-nuclear-facility"
           },
           "ultimoMomento": true,
-          "actualizado": "2027-01-02T08:20"
+          "actualizado": "2027-01-02T08:47"
         },
         {
           "n": 16,
