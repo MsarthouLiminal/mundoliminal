@@ -61,6 +61,11 @@ const ESPECIAL: Especial = {
 
   revisiones: [
     {
+      n: 5,
+      hora: '2027-01-01T23:38',
+      cambios: ['Primeras víctimas informadas en Mashhad, según la agencia Fars, y la línea de víctimas de lo que no se sabe.'],
+    },
+    {
       n: 1,
       hora: '2027-01-01T20:35',
       cambios: ['Primera revisión: el ataque, lo que dice Donald Trump, la alerta en Israel y lo que Irán dice que empezó a responder.'],
@@ -84,6 +89,14 @@ const ESPECIAL: Especial = {
 
   entradas: [
     // En el terreno
+    {
+      id: 'mashhad-victimas', revision: 5, hora: 'antes de las 21:48', categoria: 'terreno',
+      titulo: 'Al menos 2 muertos y 20 heridos en Mashhad, según la agencia iraní Fars',
+      hecho: 'Es un conteo preliminar de la agencia, que es semioficial, a partir de un periodista que vio el rescate. Dos edificios residenciales se derrumbaron en el distrito de Javadiyeh y quedaba gente bajo los escombros (CNN Chile).',
+      estado: 'segun-iran',
+      fuente: { nombre: 'CNN Chile', url: 'https://www.cnnchile.com/mundo/iran-explosiones-teheran-mashhad-muertos-corte-internet/' },
+      lugar: 'Mashhad, Irán', punto: 'Mashhad', lat: 36.3, lon: 59.61,
+    },
     {
       id: 'terreno-emiratos', revision: 4, hora: '21:28', categoria: 'terreno',
       titulo: 'Emiratos Árabes Unidos activa sus defensas aéreas y alerta a la población',
@@ -325,7 +338,7 @@ const ESPECIAL: Especial = {
   ],
 
   noSabemos: [
-    'Cuántas víctimas hay en Irán: no encontramos una cifra oficial.',
+    'Cuántas víctimas hay en Irán: Fars habla de al menos 2 muertos y 20 heridos en Mashhad (CNN Chile), y no encontramos una cifra oficial del país.',
     'Cómo está Mojtaba Jamenei, líder supremo de Irán: Axios dice que era el blanco en Mashhad, y el comunicado del Consejo Supremo de Seguridad Nacional no aclara su estado (Iran International).',
     'Si Irán atacó blancos de Estados Unidos, y cuáles: la Guardia Revolucionaria lo afirma sin nombrarlos, y no encontramos una confirmación de Washington.',
     'Quién lanzó lo que interceptó Emiratos Árabes Unidos, y contra qué iba.',
